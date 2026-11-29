@@ -1,18 +1,25 @@
+using System;
 using System.Collections.Generic;
 using UnityEngine;
 using AprilTag;
 
-public class AprilTagAnchorManager : MonoBehaviour
+[Serializable]
+public class StaticDetectorView
 {
-    [Header("Detector Camera & Render Texture")]
-    [Tooltip("Flat virtual camera rendering the 360 Skybox into DetectorRT")]
+    public string viewName = "Camera View";
     public Camera detectorCamera;
     public RenderTexture detectorRT;
 
-    [Header("Vertical Head Tracking Follow")]
-    [Tooltip("Assign Main Camera so DetectorCamera tilts vertically (pitch) with your head")]
-    public Transform headCameraTransform;
-    public bool followVerticalRotationOnly = true;
+    [HideInInspector] public TagDetector detector;
+    [HideInInspector] public Texture2D readbackTex;
+    [HideInInspector] public Color32[] pixelBuffer;
+}
+
+public class AprilTagAnchorManager : MonoBehaviour
+{
+    [Header("3 Static Detector Cameras")]
+    [Tooltip("Assign your 3 static cameras and their separate RenderTextures")]
+    public List<StaticDetectorView> detectorViews = new List<StaticDetectorView>();
 
     [Header("Tag & Panel Distance Settings")]
     public float tagSizeMeters = 0.80f;
@@ -20,11 +27,12 @@ public class AprilTagAnchorManager : MonoBehaviour
     [Range(1, 4)]
     public int decimation = 2;
 
-    [Header("Anti-Drift Stabilization")]
-    [Tooltip("Ignore small detection shifts below this distance (meters) so the panel stays rock-solid")]
-    public float positionDeadzoneMeters = 0.08f;
-    [Tooltip("Ignore small angle jitter below this threshold (degrees)")]
-    public float rotationDeadzoneDegrees = 3.0f;
+    [Header("Continuous Tracking Settings")]
+    [Tooltip("Keep at 0 (or very low like 0.01) so moving tags in the video update immediately")]
+    public float positionDeadzoneMeters = 0.01f;
+    public float rotationDeadzoneDegrees = 0.5f;
+    [Tooltip("How fast the panel follows the moving tag (higher = tighter follow)")]
+    public float followSmoothSpeed = 25f;
 
     [Header("Annotation Anchor")]
     public GameObject tagAnchorPrefab;
@@ -33,118 +41,142 @@ public class AprilTagAnchorManager : MonoBehaviour
     public bool enableDebugLogs = true;
     public float logIntervalSeconds = 1.0f;
 
-    private TagDetector detector;
-    private Texture2D readbackTex;
-    private Color32[] pixelBuffer;
     private Dictionary<int, Transform> activeAnchors = new Dictionary<int, Transform>();
     private float nextLogTime = 0f;
-    private float fixedYaw;
-    private float fixedRoll;
+
+    private struct TagCandidate
+    {
+        public Vector3 worldPos;
+        public Quaternion worldRot;
+        public float centerScore;
+        public string sourceCamName;
+    }
 
     void Start()
     {
-        if (detectorCamera == null || detectorRT == null)
+        if (detectorViews == null || detectorViews.Count == 0)
         {
-            Debug.LogError("[AprilTag] ❌ Missing detectorCamera or detectorRT in Inspector!");
+            Debug.LogError("[AprilTag] ❌ Assign at least 1 StaticDetectorView in the Inspector!");
             return;
         }
 
-        if (headCameraTransform == null && Camera.main != null)
+        foreach (var view in detectorViews)
         {
-            headCameraTransform = Camera.main.transform;
+            if (view.detectorCamera == null || view.detectorRT == null)
+            {
+                Debug.LogError($"[AprilTag] ❌ Missing Camera or RenderTexture on '{view.viewName}'!");
+                continue;
+            }
+
+            int w = view.detectorRT.width;
+            int h = view.detectorRT.height;
+
+            view.detector = new TagDetector(w, h, decimation);
+            view.readbackTex = new Texture2D(w, h, TextureFormat.RGBA32, false);
+            view.pixelBuffer = new Color32[w * h];
         }
-
-        // Remember the initial horizontal (Y) and roll (Z) angles set on DetectorCamera
-        Vector3 initialEuler = detectorCamera.transform.eulerAngles;
-        fixedYaw = initialEuler.y;
-        fixedRoll = initialEuler.z;
-
-        int w = detectorRT.width;
-        int h = detectorRT.height;
-
-        detector = new TagDetector(w, h, decimation);
-        readbackTex = new Texture2D(w, h, TextureFormat.RGBA32, false);
-        pixelBuffer = new Color32[w * h];
     }
 
     void Update()
     {
-        if (detector == null || detectorRT == null || detectorCamera == null) return;
+        Dictionary<int, TagCandidate> bestDetections = new Dictionary<int, TagCandidate>();
+        RenderTexture previousRT = RenderTexture.active;
 
-        // Keep DetectorCamera centered at the 360 Skybox origin
-        detectorCamera.transform.localPosition = Vector3.zero;
-
-        // Follow ONLY vertical pitch (X-axis) from Main Camera; keep Y and Z fixed
-        if (followVerticalRotationOnly && headCameraTransform != null)
+        // 1. Continuously scan all 3 static cameras every frame
+        foreach (var view in detectorViews)
         {
-            float headPitchX = headCameraTransform.eulerAngles.x;
-            detectorCamera.transform.rotation = Quaternion.Euler(headPitchX, fixedYaw, fixedRoll);
+            if (view.detector == null || view.detectorRT == null || view.detectorCamera == null)
+                continue;
+
+            view.detectorCamera.transform.localPosition = Vector3.zero;
+
+            RenderTexture.active = view.detectorRT;
+            view.readbackTex.ReadPixels(new Rect(0, 0, view.detectorRT.width, view.detectorRT.height), 0, 0);
+            view.readbackTex.Apply();
+            view.pixelBuffer = view.readbackTex.GetPixels32();
+
+            float horizontalFov = Camera.VerticalToHorizontalFieldOfView(
+                view.detectorCamera.fieldOfView,
+                view.detectorCamera.aspect
+            );
+            view.detector.ProcessImage(view.pixelBuffer, horizontalFov, tagSizeMeters);
+
+            foreach (var tag in view.detector.DetectedTags)
+            {
+                Vector3 rawWorldPos = view.detectorCamera.transform.TransformPoint(tag.Position);
+                Vector3 rayDir = (rawWorldPos - view.detectorCamera.transform.position).normalized;
+                Vector3 targetPos = view.detectorCamera.transform.position + rayDir * panelDistanceMeters;
+                Quaternion targetRot = view.detectorCamera.transform.rotation * tag.Rotation;
+
+                // Pick the camera where the tag is closest to the center of the lens
+                float angleFromCenter = Vector3.Angle(view.detectorCamera.transform.forward, rayDir);
+
+                if (!bestDetections.TryGetValue(tag.ID, out TagCandidate existing) || angleFromCenter < existing.centerScore)
+                {
+                    bestDetections[tag.ID] = new TagCandidate
+                    {
+                        worldPos = targetPos,
+                        worldRot = targetRot,
+                        centerScore = angleFromCenter,
+                        sourceCamName = view.detectorCamera.name
+                    };
+                }
+            }
         }
 
-        // 1. Read pixels from DetectorRT
-        RenderTexture currentRT = RenderTexture.active;
-        RenderTexture.active = detectorRT;
-        readbackTex.ReadPixels(new Rect(0, 0, detectorRT.width, detectorRT.height), 0, 0);
-        readbackTex.Apply();
-        RenderTexture.active = currentRT;
+        RenderTexture.active = previousRT;
 
-        pixelBuffer = readbackTex.GetPixels32();
-
-        // 2. Run AprilTag detection
-        float horizontalFov = Camera.VerticalToHorizontalFieldOfView(
-            detectorCamera.fieldOfView,
-            detectorCamera.aspect
-        );
-        detector.ProcessImage(pixelBuffer, horizontalFov, tagSizeMeters);
-
-        int detectedCount = 0;
-        foreach (var tag in detector.DetectedTags)
+        // 2. Continuously update Anchor_Tag_<ID> whenever the tag moves in the video
+        foreach (var kvp in bestDetections)
         {
-            detectedCount++;
+            int tagId = kvp.Key;
+            TagCandidate best = kvp.Value;
 
-            // Convert tag center from detectorCamera space to World Space
-            Vector3 rawWorldPos = detectorCamera.transform.TransformPoint(tag.Position);
-            Vector3 rayDir = (rawWorldPos - detectorCamera.transform.position).normalized;
-            Vector3 targetPos = detectorCamera.transform.position + rayDir * panelDistanceMeters;
-            Quaternion targetRot = detectorCamera.transform.rotation * tag.Rotation;
-
-            if (!activeAnchors.TryGetValue(tag.ID, out Transform anchor))
+            if (!activeAnchors.TryGetValue(tagId, out Transform anchor))
             {
                 GameObject anchorObj = tagAnchorPrefab != null
                     ? Instantiate(tagAnchorPrefab)
-                    : new GameObject($"Anchor_Tag_{tag.ID}");
+                    : new GameObject($"Anchor_Tag_{tagId}");
 
-                anchorObj.name = $"Anchor_Tag_{tag.ID}";
+                anchorObj.name = $"Anchor_Tag_{tagId}";
                 anchor = anchorObj.transform;
-                anchor.position = targetPos;
-                anchor.rotation = targetRot;
-                activeAnchors[tag.ID] = anchor;
+                anchor.position = best.worldPos;
+                anchor.rotation = best.worldRot;
+                activeAnchors[tagId] = anchor;
 
                 if (enableDebugLogs)
-                    Debug.Log($"[AprilTag] 🎯 Locked Anchor_Tag_{tag.ID} at {targetPos:F2}");
+                    Debug.Log($"[AprilTag] 🎯 Found Anchor_Tag_{tagId} via '{best.sourceCamName}' at {best.worldPos:F2}");
             }
             else
             {
-                float posDelta = Vector3.Distance(anchor.position, targetPos);
-                float rotDelta = Quaternion.Angle(anchor.rotation, targetRot);
+                float posDelta = Vector3.Distance(anchor.position, best.worldPos);
+                float rotDelta = Quaternion.Angle(anchor.rotation, best.worldRot);
 
                 if (posDelta > positionDeadzoneMeters)
                 {
-                    anchor.position = Vector3.Lerp(anchor.position, targetPos, Time.deltaTime * 10f);
+                    anchor.position = Vector3.Lerp(anchor.position, best.worldPos, Time.deltaTime * followSmoothSpeed);
                 }
                 if (rotDelta > rotationDeadzoneDegrees)
                 {
-                    anchor.rotation = Quaternion.Slerp(anchor.rotation, targetRot, Time.deltaTime * 10f);
+                    anchor.rotation = Quaternion.Slerp(anchor.rotation, best.worldRot, Time.deltaTime * followSmoothSpeed);
                 }
             }
         }
 
+        // 3. Always log scanning status even after an anchor was already spawned
         if (enableDebugLogs && Time.time >= nextLogTime)
         {
             nextLogTime = Time.time + logIntervalSeconds;
-            if (detectedCount == 0 && activeAnchors.Count == 0)
+            if (bestDetections.Count == 0)
             {
-                Debug.Log($"[AprilTag] 🔍 Scanning... 0 tags found | CamRot={detectorCamera.transform.eulerAngles:F0}");
+                Debug.Log($"[AprilTag] 🔍 Scanning across {detectorViews.Count} cameras... 0 tags currently in view.");
+            }
+            else
+            {
+                foreach (var kvp in bestDetections)
+                {
+                    Debug.Log($"[AprilTag] 📍 Live tracking ID={kvp.Key} via '{kvp.Value.sourceCamName}' -> Pos={kvp.Value.worldPos:F2}");
+                }
             }
         }
     }
@@ -157,6 +189,9 @@ public class AprilTagAnchorManager : MonoBehaviour
 
     void OnDestroy()
     {
-        detector?.Dispose();
+        foreach (var view in detectorViews)
+        {
+            view.detector?.Dispose();
+        }
     }
 }
