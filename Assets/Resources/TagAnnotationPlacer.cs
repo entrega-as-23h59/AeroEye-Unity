@@ -5,7 +5,9 @@ using System.Text;
 using System.Threading;
 using System.Threading.Tasks;
 using UnityEngine;
+using UnityEngine.EventSystems;
 using UnityEngine.InputSystem;
+using UnityEngine.UI;
 
 [Serializable]
 public class StrokePayload
@@ -25,14 +27,21 @@ public class TagAnnotationPlacer : MonoBehaviour
     [Header("Drawing References")]
     public Transform rightHandRayOrigin;
     public LayerMask drawingSurfaceMask;
+    [Tooltip("Optional: Include UI layer here to block drawing if your toolbox uses 3D colliders")]
+    public LayerMask uiBlockingMask;
     public InputActionProperty triggerAction;
     public GameObject markerPrefab;
     public Material lineMaterial;
 
+    [Header("Undo Keybind (Right Controller Side / Grip Button)")]
+    public InputActionProperty undoAction;
+
+    [Header("Brush Settings")]
+    public Color activeDrawColor = Color.red;
+
     [Header("Aim Pointer Settings")]
     public bool showAimPointer = true;
     public float pointerDiameter = 0.03f;
-    public Color pointerColor = Color.cyan;
 
     [Header("Debug Logs")]
     public bool enableDebugLogs = true;
@@ -42,7 +51,10 @@ public class TagAnnotationPlacer : MonoBehaviour
     private int pointCount = 0;
     private bool wasHittingLastFrame = false;
 
+    private readonly List<GameObject> strokeHistory = new List<GameObject>();
+
     private GameObject aimPointerInstance;
+    private Renderer aimPointerRenderer;
 
     private ClientWebSocket drawSocket;
     private CancellationTokenSource cts;
@@ -63,6 +75,66 @@ public class TagAnnotationPlacer : MonoBehaviour
         await ConnectDrawSocket();
     }
 
+    // --- PUBLIC UI METHODS FOR HAND MENU BUTTONS ---
+
+    public void SelectRed()    => SetDrawColor(new Color(1f, 0.35f, 0.32f));
+    public void SelectBlue()   => SetDrawColor(new Color(0.35f, 0.62f, 1f));
+    public void SelectGreen()  => SetDrawColor(new Color(0.38f, 0.92f, 0.45f));
+    public void SelectYellow() => SetDrawColor(new Color(1f, 0.92f, 0.3f));
+    public void SelectBlack()  => SetDrawColor(Color.black);
+    public void SelectWhite()  => SetDrawColor(Color.white);
+
+    public void SetDrawColor(Color newColor)
+    {
+        activeDrawColor = newColor;
+
+        if (aimPointerRenderer != null)
+        {
+            if (aimPointerRenderer.material.HasProperty("_BaseColor"))
+                aimPointerRenderer.material.SetColor("_BaseColor", activeDrawColor);
+            aimPointerRenderer.material.color = activeDrawColor;
+        }
+
+        if (enableDebugLogs)
+            Debug.Log($"[TagPlacer] 🎨 Brush color changed to #{ColorUtility.ToHtmlStringRGB(activeDrawColor)}");
+    }
+
+    public void UndoLastStroke()
+    {
+        if (enableDebugLogs)
+            Debug.Log($"[TagPlacer] ↩️ Undo triggered! History count before undo: {strokeHistory.Count}");
+
+        for (int i = strokeHistory.Count - 1; i >= 0; i--)
+        {
+            if (strokeHistory[i] == null)
+                strokeHistory.RemoveAt(i);
+        }
+
+        if (strokeHistory.Count == 0)
+        {
+            if (enableDebugLogs)
+                Debug.Log("[TagPlacer] ↩️ Nothing to undo.");
+            return;
+        }
+
+        int lastIndex = strokeHistory.Count - 1;
+        GameObject lastStroke = strokeHistory[lastIndex];
+        strokeHistory.RemoveAt(lastIndex);
+
+        if (currentLine != null && lastStroke == currentLine.gameObject)
+        {
+            currentLine = null;
+            currentAnchor = null;
+        }
+
+        Destroy(lastStroke);
+
+        if (enableDebugLogs)
+            Debug.Log($"[TagPlacer] ✅ Undid last stroke. Remaining strokes: {strokeHistory.Count}");
+    }
+
+    // -----------------------------------------------
+
     private void CreateAimPointer()
     {
         if (!showAimPointer) return;
@@ -82,13 +154,19 @@ public class TagAnnotationPlacer : MonoBehaviour
                 Shader unlit = Shader.Find("Universal Render Pipeline/Unlit");
                 if (unlit == null) unlit = Shader.Find("Unlit/Color");
                 rend.material = new Material(unlit);
-                rend.material.color = pointerColor;
             }
         }
 
         aimPointerInstance.name = "DrawingAimPointer";
+        aimPointerRenderer = aimPointerInstance.GetComponentInChildren<Renderer>();
 
-        // Remove any colliders so the pointer never intercepts the drawing raycast
+        if (aimPointerRenderer != null)
+        {
+            if (aimPointerRenderer.material.HasProperty("_BaseColor"))
+                aimPointerRenderer.material.SetColor("_BaseColor", activeDrawColor);
+            aimPointerRenderer.material.color = activeDrawColor;
+        }
+
         foreach (Collider col in aimPointerInstance.GetComponentsInChildren<Collider>())
         {
             Destroy(col);
@@ -130,26 +208,76 @@ public class TagAnnotationPlacer : MonoBehaviour
         }
     }
 
-    void OnEnable() => triggerAction.action?.Enable();
-    void OnDisable() => triggerAction.action?.Disable();
+    void OnEnable()
+    {
+        triggerAction.action?.Enable();
+        undoAction.action?.Enable();
+    }
+
+    void OnDisable()
+    {
+        triggerAction.action?.Disable();
+        undoAction.action?.Disable();
+    }
+
+    private bool IsPointerOverHandMenu()
+    {
+        // 1. Check Unity EventSystem (works with XRI UI Ray Interactors & Canvas buttons)
+        if (EventSystem.current != null)
+        {
+            // Check standard pointer ID (-1) and XRI controller pointer IDs (0..5)
+            if (EventSystem.current.IsPointerOverGameObject())
+                return true;
+
+            for (int id = 0; id <= 5; id++)
+            {
+                if (EventSystem.current.IsPointerOverGameObject(id))
+                    return true;
+            }
+        }
+
+        // 2. Check physical/UI collider mask in front of the drawing surface (if assigned)
+        if (uiBlockingMask.value != 0 && rightHandRayOrigin != null)
+        {
+            if (Physics.Raycast(rightHandRayOrigin.position, rightHandRayOrigin.forward, 3f, uiBlockingMask))
+                return true;
+        }
+
+        return false;
+    }
 
     void Update()
     {
+        // Check hardware Undo button on the right controller
+        if (undoAction.action != null && undoAction.action.WasPressedThisFrame())
+        {
+            UndoLastStroke();
+        }
+
         if (triggerAction.action == null || rightHandRayOrigin == null) return;
+
+        // If the user is pointing at the Hand Menu toolbox, hide the drawing dot and don't start new strokes
+        bool pointingAtUI = IsPointerOverHandMenu();
+        if (pointingAtUI)
+        {
+            UpdateAimPointer(false, Vector3.zero, Vector3.up, 0);
+
+            // If a stroke was mid-draw and the user released the trigger while over UI, still finish & send it
+            if (triggerAction.action.WasReleasedThisFrame() && currentLine != null)
+            {
+                SendCompletedStroke(currentAnchor, currentLine);
+                currentLine = null;
+                currentAnchor = null;
+            }
+            return;
+        }
 
         bool isPressed = triggerAction.action.IsPressed();
         bool justPressed = triggerAction.action.WasPressedThisFrame();
 
-        if (justPressed && enableDebugLogs)
-        {
-            Debug.Log("[TagPlacer] 🔫 Trigger pressed!");
-        }
-
         if (Physics.Raycast(rightHandRayOrigin.position, rightHandRayOrigin.forward, out RaycastHit hit, 15f, drawingSurfaceMask))
         {
             Transform anchor = hit.collider.transform.root;
-
-            // Update pointer position right on the exact stroke offset
             UpdateAimPointer(true, hit.point, hit.normal, anchor.gameObject.layer);
 
             if (!wasHittingLastFrame && enableDebugLogs)
@@ -176,21 +304,8 @@ public class TagAnnotationPlacer : MonoBehaviour
                 Debug.Log("[TagPlacer] ⚪ Ray left drawing surface.");
             }
             wasHittingLastFrame = false;
-
-            if (justPressed && enableDebugLogs)
-            {
-                if (Physics.Raycast(rightHandRayOrigin.position, rightHandRayOrigin.forward, out RaycastHit anyHit, 25f))
-                {
-                    Debug.LogWarning($"[TagPlacer] ⚠️ Ray missed DrawingSurfaceMask, but hit '{anyHit.collider.name}' on layer '{LayerMask.LayerToName(anyHit.collider.gameObject.layer)}' at distance {anyHit.distance:F2}m!");
-                }
-                else
-                {
-                    Debug.LogWarning("[TagPlacer] ⚠️ Trigger pressed, and ray hit NOTHING within 25m on any layer! Check Scene view to see where Anchor_Tag_0 and RightHandRayOrigin are pointing.");
-                }
-            }
         }
 
-        // Send the completed stroke ONLY when the draw button is released
         if (triggerAction.action.WasReleasedThisFrame() && currentLine != null)
         {
             if (enableDebugLogs)
@@ -219,11 +334,9 @@ public class TagAnnotationPlacer : MonoBehaviour
         if (!aimPointerInstance.activeSelf)
             aimPointerInstance.SetActive(true);
 
-        // Match the drawing surface layer so AprilTag detector cameras ignore the dot
         if (aimPointerInstance.layer != surfaceLayer)
             aimPointerInstance.layer = surfaceLayer;
 
-        // Place at the exact same 1cm normal offset where ink points spawn
         aimPointerInstance.transform.position = worldHitPoint + worldHitNormal * 0.01f;
         aimPointerInstance.transform.rotation = Quaternion.LookRotation(worldHitNormal);
     }
@@ -232,12 +345,25 @@ public class TagAnnotationPlacer : MonoBehaviour
     {
         currentAnchor = anchor;
         GameObject strokeObj = new GameObject("AnchoredStroke");
-        strokeObj.layer = anchor.gameObject.layer; // Keep strokes hidden from AprilTag detector cameras
+        strokeObj.layer = anchor.gameObject.layer;
         strokeObj.transform.SetParent(anchor, false);
+
+        strokeHistory.Add(strokeObj);
 
         currentLine = strokeObj.AddComponent<LineRenderer>();
         currentLine.useWorldSpace = false;
-        currentLine.material = lineMaterial;
+
+        if (lineMaterial != null)
+        {
+            Material strokeMat = new Material(lineMaterial);
+            if (strokeMat.HasProperty("_BaseColor"))
+                strokeMat.SetColor("_BaseColor", activeDrawColor);
+            strokeMat.color = activeDrawColor;
+            currentLine.material = strokeMat;
+        }
+
+        currentLine.startColor = activeDrawColor;
+        currentLine.endColor = activeDrawColor;
         currentLine.startWidth = 0.015f;
         currentLine.endWidth = 0.015f;
         currentLine.positionCount = 0;
@@ -253,7 +379,6 @@ public class TagAnnotationPlacer : MonoBehaviour
 
     private void AddPointToStroke(Transform anchor, Vector3 worldHitPoint, Vector3 worldHitNormal)
     {
-        // Offset along the curved surface's normal so strokes float 1cm in front of the sphere
         Vector3 worldOffsetPoint = worldHitPoint + worldHitNormal * 0.01f;
         Vector3 localPos = anchor.InverseTransformPoint(worldOffsetPoint);
 
@@ -275,14 +400,10 @@ public class TagAnnotationPlacer : MonoBehaviour
             int.TryParse(anchor.name.Replace("Anchor_Tag_", ""), out tagId);
         }
 
-        Color lineColor = line.material != null && line.material.HasProperty("_BaseColor")
-            ? line.material.GetColor("_BaseColor")
-            : line.startColor;
-
         StrokePayload payload = new StrokePayload
         {
             tagId = tagId,
-            colorHex = "#" + ColorUtility.ToHtmlStringRGBA(lineColor),
+            colorHex = "#" + ColorUtility.ToHtmlStringRGBA(activeDrawColor),
             width = line.startWidth
         };
 
