@@ -4005,7 +4005,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 878045881}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 1878612014}
+        m_TargetAssemblyTypeName: TagAnnotationPlacer, Assembly-CSharp
+        m_MethodName: SelectCircleTool
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &878045881
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -9760,7 +9772,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1792094952}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 1878612014}
+        m_TargetAssemblyTypeName: TagAnnotationPlacer, Assembly-CSharp
+        m_MethodName: SelectSquareTool
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1792094952
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -10159,6 +10183,8 @@ MonoBehaviour:
   lineMaterial: {fileID: 2100000, guid: c57e838afb115fe9190bb308c4b6873e, type: 2}
   drawToolImage: {fileID: 402977895}
   arrowToolImage: {fileID: 1633026243}
+  circleToolImage: {fileID: 878045881}
+  squareToolImage: {fileID: 1792094952}
   defaultToolSprite: {fileID: 136515231479748993, guid: edacaffe4fc3eb5a19e803fa1ad118d9, type: 3}
   activeToolSprite: {fileID: -7901071487900213972, guid: 3c6e9f9ab8ac9d0caa12b609582b306d, type: 3}
   activeToolContentColor: {r: 0.2, g: 0.58, b: 1, a: 1}
@@ -10189,6 +10215,7 @@ MonoBehaviour:
   strokeWidth: 0.015
   arrowHeadLength: 0.08
   arrowHeadAngle: 28
+  circleSegments: 40
   showAimPointer: 1
   pointerDiameter: 0.03
   enableDebugLogs: 1

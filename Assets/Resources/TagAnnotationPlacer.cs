@@ -25,7 +25,9 @@ public class TagAnnotationPlacer : MonoBehaviour
     public enum AnnotationTool
     {
         Draw,
-        Arrow
+        Arrow,
+        Circle,
+        Square
     }
 
     [Header("Draw WebSocket Settings")]
@@ -44,6 +46,8 @@ public class TagAnnotationPlacer : MonoBehaviour
     [Header("Hand Menu Tool Buttons & Sprites")]
     public Image drawToolImage;
     public Image arrowToolImage;
+    public Image circleToolImage;
+    public Image squareToolImage;
     [Tooltip("Sprite used when a tool is NOT selected (e.g. rounded_20_border_dark_0)")]
     public Sprite defaultToolSprite;
     [Tooltip("Sprite used when a tool IS selected (with your custom border)")]
@@ -56,12 +60,14 @@ public class TagAnnotationPlacer : MonoBehaviour
     [Header("Undo Keybind (Right Controller Side / Grip Button)")]
     public InputActionProperty undoAction;
 
-    [Header("Brush & Arrow Settings")]
+    [Header("Brush & Shape Settings")]
     public AnnotationTool activeTool = AnnotationTool.Draw;
     public Color activeDrawColor = Color.red;
     public float strokeWidth = 0.015f;
     public float arrowHeadLength = 0.12f;
     public float arrowHeadAngle = 30f;
+    [Range(24, 96)]
+    public int circleSegments = 48;
 
     [Header("Aim Pointer Settings")]
     public bool showAimPointer = true;
@@ -84,6 +90,14 @@ public class TagAnnotationPlacer : MonoBehaviour
     private GameObject arrowPreviewObj;
     private LineRenderer arrowPreviewShaft;
     private LineRenderer arrowPreviewHead;
+
+    // 2-Click Shape (Circle / Square) state
+    private bool isPlacingShape = false;
+    private Transform shapeAnchor;
+    private Vector3 shapeCorner1Local;
+    private Vector3 shapeCorner1Normal;
+    private GameObject shapePreviewObj;
+    private LineRenderer shapePreviewLine;
 
     private readonly List<GameObject> strokeHistory = new List<GameObject>();
 
@@ -115,12 +129,15 @@ public class TagAnnotationPlacer : MonoBehaviour
 
     // --- PUBLIC UI METHODS FOR TOOL SELECTION ---
 
-    public void SelectDrawTool() => SetActiveTool(AnnotationTool.Draw);
-    public void SelectArrowTool() => SetActiveTool(AnnotationTool.Arrow);
+    public void SelectDrawTool()   => SetActiveTool(AnnotationTool.Draw);
+    public void SelectArrowTool()  => SetActiveTool(AnnotationTool.Arrow);
+    public void SelectCircleTool() => SetActiveTool(AnnotationTool.Circle);
+    public void SelectSquareTool() => SetActiveTool(AnnotationTool.Square);
 
     public void SetActiveTool(AnnotationTool newTool)
     {
         CancelPendingArrow();
+        CancelPendingShape();
         activeTool = newTool;
         RefreshToolVisuals();
 
@@ -130,15 +147,16 @@ public class TagAnnotationPlacer : MonoBehaviour
 
     private void RefreshToolVisuals()
     {
-        UpdateSingleToolVisual(drawToolImage, activeTool == AnnotationTool.Draw);
-        UpdateSingleToolVisual(arrowToolImage, activeTool == AnnotationTool.Arrow);
+        UpdateSingleToolVisual(drawToolImage,   activeTool == AnnotationTool.Draw);
+        UpdateSingleToolVisual(arrowToolImage,  activeTool == AnnotationTool.Arrow);
+        UpdateSingleToolVisual(circleToolImage, activeTool == AnnotationTool.Circle);
+        UpdateSingleToolVisual(squareToolImage, activeTool == AnnotationTool.Square);
     }
 
     private void UpdateSingleToolVisual(Image buttonBgImage, bool isSelected)
     {
         if (buttonBgImage == null) return;
 
-        // 1. Swap background sprite
         if (isSelected && activeToolSprite != null)
             buttonBgImage.sprite = activeToolSprite;
         else if (defaultToolSprite != null)
@@ -146,11 +164,9 @@ public class TagAnnotationPlacer : MonoBehaviour
 
         Color contentColor = isSelected ? activeToolContentColor : idleToolContentColor;
 
-        // Search from the Button root (handles whether buttonBgImage is on Button_draw or a child)
         Button parentBtn = buttonBgImage.GetComponentInParent<Button>();
         Transform searchRoot = parentBtn != null ? parentBtn.transform : buttonBgImage.transform;
 
-        // 2. Recolor all TextMeshPro labels inside the button
         TMP_Text[] labels = searchRoot.GetComponentsInChildren<TMP_Text>(true);
         foreach (TMP_Text label in labels)
         {
@@ -159,7 +175,6 @@ public class TagAnnotationPlacer : MonoBehaviour
             label.SetAllDirty();
         }
 
-        // 3. Recolor child icon Image(s) (skip the background Image itself)
         Image[] childImages = searchRoot.GetComponentsInChildren<Image>(true);
         foreach (Image img in childImages)
         {
@@ -196,6 +211,11 @@ public class TagAnnotationPlacer : MonoBehaviour
             ApplyLineColor(arrowPreviewHead, activeDrawColor);
         }
 
+        if (isPlacingShape && shapePreviewLine != null)
+        {
+            ApplyLineColor(shapePreviewLine, activeDrawColor);
+        }
+
         if (enableDebugLogs)
             Debug.Log($"[TagPlacer] 🎨 Brush color changed to #{ColorUtility.ToHtmlStringRGB(activeDrawColor)}");
     }
@@ -207,6 +227,14 @@ public class TagAnnotationPlacer : MonoBehaviour
             CancelPendingArrow();
             if (enableDebugLogs)
                 Debug.Log("[TagPlacer] ↩️ Cancelled pending arrow placement.");
+            return;
+        }
+
+        if (isPlacingShape)
+        {
+            CancelPendingShape();
+            if (enableDebugLogs)
+                Debug.Log($"[TagPlacer] ↩️ Cancelled pending {activeTool} placement.");
             return;
         }
 
@@ -401,6 +429,10 @@ public class TagAnnotationPlacer : MonoBehaviour
             {
                 HandleArrowTool(anchor, hit.point, hit.normal, justPressed);
             }
+            else if (activeTool == AnnotationTool.Circle || activeTool == AnnotationTool.Square)
+            {
+                HandleShapeTool(anchor, hit.point, hit.normal, justPressed);
+            }
         }
         else
         {
@@ -425,6 +457,218 @@ public class TagAnnotationPlacer : MonoBehaviour
             currentLine = null;
             currentAnchor = null;
         }
+    }
+
+    // --- 2-CLICK CIRCLE & SQUARE (BUILT FROM SCRATCH WITH 3D VECTOR MATH) ---
+
+    private void HandleShapeTool(Transform anchor, Vector3 worldHitPoint, Vector3 worldHitNormal, bool justPressed)
+    {
+        Vector3 inwardNormal = Vector3.Dot(worldHitNormal, rightHandRayOrigin.forward) > 0f
+            ? -worldHitNormal
+            : worldHitNormal;
+
+        Vector3 worldOffsetPoint = worldHitPoint + inwardNormal * 0.01f;
+        Vector3 localHitPos = anchor.InverseTransformPoint(worldOffsetPoint);
+        Vector3 localHitNormal = anchor.InverseTransformDirection(inwardNormal).normalized;
+
+        if (!isPlacingShape)
+        {
+            if (justPressed)
+            {
+                isPlacingShape = true;
+                shapeAnchor = anchor;
+                shapeCorner1Local = localHitPos;
+                shapeCorner1Normal = localHitNormal;
+
+                shapePreviewObj = new GameObject($"{activeTool}Preview");
+                shapePreviewObj.layer = anchor.gameObject.layer;
+                shapePreviewObj.transform.SetParent(anchor, false);
+
+                shapePreviewLine = shapePreviewObj.AddComponent<LineRenderer>();
+                ConfigureLineRenderer(shapePreviewLine);
+                shapePreviewLine.loop = true;
+
+                BuildShapeOnSphere(shapePreviewLine, shapeCorner1Local, shapeCorner1Local, shapeCorner1Normal);
+
+                if (enableDebugLogs)
+                    Debug.Log($"[TagPlacer] 📐 {activeTool} corner 1 placed on '{anchor.name}'. Click opposite corner.");
+            }
+        }
+        else
+        {
+            if (shapeAnchor == anchor && shapePreviewLine != null)
+            {
+                BuildShapeOnSphere(shapePreviewLine, shapeCorner1Local, localHitPos, shapeCorner1Normal);
+            }
+
+            if (justPressed && shapeAnchor == anchor)
+            {
+                if (Vector3.Distance(shapeCorner1Local, localHitPos) < 0.015f)
+                {
+                    CancelPendingShape();
+                    return;
+                }
+
+                string toolName = activeTool == AnnotationTool.Circle ? "circle" : "square";
+                shapePreviewObj.name = activeTool == AnnotationTool.Circle ? "AnchoredCircle" : "AnchoredSquare";
+                strokeHistory.Add(shapePreviewObj);
+
+                SendCompletedStroke(shapeAnchor, shapePreviewLine, toolName);
+
+                if (enableDebugLogs)
+                    Debug.Log($"[TagPlacer] ✅ {activeTool} finalized on '{shapeAnchor.name}'!");
+
+                shapePreviewObj = null;
+                shapePreviewLine = null;
+                shapeAnchor = null;
+                isPlacingShape = false;
+            }
+        }
+    }
+
+    private Vector3 GetSphereCenterLocal(Transform anchor, Vector3 samplePointLocal, Vector3 sampleInwardNormalLocal, out float surfaceRadius)
+    {
+        float baseRadius = 4.0f;
+        if (anchor != null)
+        {
+            CurvedDrawingSurface curved = anchor.GetComponentInChildren<CurvedDrawingSurface>();
+            if (curved != null)
+                baseRadius = curved.sphereRadius;
+        }
+
+        // The drawing surface is a concave bowl wrapping around the user,
+        // so the sphere center lies along +inwardNormal (toward the user), NOT -inwardNormal!
+        // Subtract the 0.01f surface offset so surfaceRadius matches the exact offset shell.
+        surfaceRadius = Mathf.Max(0.5f, baseRadius - 0.01f);
+        return samplePointLocal + sampleInwardNormalLocal.normalized * surfaceRadius;
+    }
+
+    private void BuildShapeOnSphere(LineRenderer lr, Vector3 corner1Local, Vector3 corner2Local, Vector3 corner1Normal)
+    {
+        if (Vector3.Distance(corner1Local, corner2Local) < 0.005f)
+        {
+            lr.positionCount = 2;
+            lr.SetPosition(0, corner1Local);
+            lr.SetPosition(1, corner1Local);
+            return;
+        }
+
+        Vector3 center = GetSphereCenterLocal(shapeAnchor, corner1Local, corner1Normal, out float radius);
+
+        // Unit radial vectors from sphere center to each corner (works at any angle, zero Euler inversions)
+        Vector3 u1 = (corner1Local - center).normalized;
+        Vector3 u2 = (corner2Local - center).normalized;
+
+        // Great-circle midpoint direction between corner 1 and corner 2
+        Vector3 midDir = (u1 + u2).normalized;
+        if (midDir.sqrMagnitude < 0.001f)
+            midDir = u1;
+
+        // Orthonormal tangent basis (right, up) at the midpoint on the sphere
+        // Inward normal toward user is -midDir, so right = Cross(Vector3.up, -midDir) = Cross(midDir, Vector3.up)
+        Vector3 right = Vector3.Cross(midDir, Vector3.up);
+        if (right.sqrMagnitude < 0.001f)
+            right = Vector3.Cross(midDir, Vector3.forward);
+        right.Normalize();
+        Vector3 up = Vector3.Cross(right, midDir).normalized;
+
+        // Decompose corner1 -> corner2 along the great-circle arcs in (right, up)
+        // Project u1 and u2 onto the horizontal (right-midDir) and vertical (up-midDir) planes
+        Vector3 horiz1 = (u1 - up * Vector3.Dot(u1, up)).normalized;
+        Vector3 horiz2 = (u2 - up * Vector3.Dot(u2, up)).normalized;
+
+        Vector3 vert1 = (u1 - right * Vector3.Dot(u1, right)).normalized;
+        Vector3 vert2 = (u2 - right * Vector3.Dot(u2, right)).normalized;
+
+        if (activeTool == AnnotationTool.Square)
+        {
+            // True spherical rectangle:
+            // Top & bottom edges follow horizontal great-circle arcs (Slerp between horiz1 & horiz2, tilted by vert1 / vert2)
+            // Left & right edges follow vertical great-circle arcs (Slerp between vert1 & vert2, tilted by horiz1 / horiz2)
+            Vector3 cBottomLeft  = ProjectOntoSphereGrid(horiz1, vert1, midDir, right, up, center, radius);
+            Vector3 cBottomRight = ProjectOntoSphereGrid(horiz2, vert1, midDir, right, up, center, radius);
+            Vector3 cTopRight    = ProjectOntoSphereGrid(horiz2, vert2, midDir, right, up, center, radius);
+            Vector3 cTopLeft     = ProjectOntoSphereGrid(horiz1, vert2, midDir, right, up, center, radius);
+
+            int edgeSteps = 20;
+            List<Vector3> pts = new List<Vector3>(edgeSteps * 4);
+
+            AddSlerpEdge(pts, cBottomLeft,  cBottomRight, edgeSteps, center, radius);
+            AddSlerpEdge(pts, cBottomRight, cTopRight,    edgeSteps, center, radius);
+            AddSlerpEdge(pts, cTopRight,    cTopLeft,     edgeSteps, center, radius);
+            AddSlerpEdge(pts, cTopLeft,     cBottomLeft,  edgeSteps, center, radius);
+
+            lr.loop = true;
+            lr.positionCount = pts.Count;
+            lr.SetPositions(pts.ToArray());
+        }
+        else // AnnotationTool.Circle
+        {
+            // Spherical ellipse sweeping smoothly between horiz1..horiz2 and vert1..vert2
+            int segs = Mathf.Max(24, circleSegments);
+            Vector3[] pts = new Vector3[segs];
+
+            for (int i = 0; i < segs; i++)
+            {
+                float theta = (float)i / segs * Mathf.PI * 2f;
+                float tx = (Mathf.Cos(theta) + 1f) * 0.5f; // 0..1 between horiz1 and horiz2
+                float ty = (Mathf.Sin(theta) + 1f) * 0.5f; // 0..1 between vert1 and vert2
+
+                Vector3 hDir = Vector3.Slerp(horiz1, horiz2, tx);
+                Vector3 vDir = Vector3.Slerp(vert1, vert2, ty);
+
+                pts[i] = ProjectOntoSphereGrid(hDir, vDir, midDir, right, up, center, radius);
+            }
+
+            lr.loop = true;
+            lr.positionCount = segs;
+            lr.SetPositions(pts);
+        }
+    }
+
+    private Vector3 ProjectOntoSphereGrid(
+        Vector3 horizDir,
+        Vector3 vertDir,
+        Vector3 midDir,
+        Vector3 right,
+        Vector3 up,
+        Vector3 center,
+        float radius)
+    {
+        // Combine horizontal direction component and vertical direction component cleanly in 3D without Euler angles
+        float x = Vector3.Dot(horizDir, right);
+        float y = Vector3.Dot(vertDir, up);
+        float zh = Vector3.Dot(horizDir, midDir);
+        float zv = Vector3.Dot(vertDir, midDir);
+        float z = (zh + zv) * 0.5f;
+
+        Vector3 dir = (right * x + up * y + midDir * z).normalized;
+        return center + dir * radius;
+    }
+
+    private void AddSlerpEdge(List<Vector3> pts, Vector3 startPos, Vector3 endPos, int steps, Vector3 center, float radius)
+    {
+        Vector3 dirA = (startPos - center).normalized;
+        Vector3 dirB = (endPos - center).normalized;
+
+        for (int i = 0; i < steps; i++)
+        {
+            float t = (float)i / steps;
+            Vector3 dir = Vector3.Slerp(dirA, dirB, t).normalized;
+            pts.Add(center + dir * radius);
+        }
+    }
+
+    private void CancelPendingShape()
+    {
+        if (shapePreviewObj != null)
+        {
+            Destroy(shapePreviewObj);
+        }
+        shapePreviewObj = null;
+        shapePreviewLine = null;
+        shapeAnchor = null;
+        isPlacingShape = false;
     }
 
     // --- 2-CLICK ARROW LOGIC (TAIL -> HEAD: -->) ---
@@ -555,18 +799,10 @@ public class TagAnnotationPlacer : MonoBehaviour
             return;
         }
 
-        // Exact tip coordinate shared by both the shaft end and the arrowhead apex
         Vector3 tipPos = endLocal + endNormal * 0.002f;
         Vector3 tailPos = startLocal + startNormal * 0.002f;
 
-        // Build curved shaft from tailPos to tipPos using spherical interpolation around the sphere center
-        float estimatedRadius = 4.0f;
-        if (arrowAnchor != null)
-        {
-            CurvedDrawingSurface curved = arrowAnchor.GetComponentInChildren<CurvedDrawingSurface>();
-            if (curved != null) estimatedRadius = curved.sphereRadius;
-        }
-        Vector3 sphereCenterLocal = tailPos - startNormal * estimatedRadius;
+        Vector3 sphereCenterLocal = GetSphereCenterLocal(arrowAnchor, tailPos, startNormal, out _);
 
         Vector3 v0 = tailPos - sphereCenterLocal;
         Vector3 v1 = tipPos - sphereCenterLocal;
@@ -578,15 +814,12 @@ public class TagAnnotationPlacer : MonoBehaviour
         for (int i = 1; i < segments; i++)
         {
             float t = (float)i / segments;
-            // Slerp interpolates both angle and radius smoothly from v0 to v1 so it never cuts short
             Vector3 p = sphereCenterLocal + Vector3.Slerp(v0, v1, t);
             shaft.SetPosition(i, p);
         }
 
-        // Pin the final shaft vertex directly onto tipPos so tail and head ALWAYS touch
         shaft.SetPosition(segments, tipPos);
 
-        // Fixed-size '>' arrowhead built on the tip's tangent plane
         Vector3 prevPoint = shaft.GetPosition(segments - 1);
         Vector3 forwardDir = Vector3.ProjectOnPlane(tipPos - prevPoint, endNormal).normalized;
         if (forwardDir.sqrMagnitude < 0.001f)
@@ -696,6 +929,11 @@ public class TagAnnotationPlacer : MonoBehaviour
         line.GetPositions(positions);
         payload.localPoints.AddRange(positions);
 
+        if (line.loop && positions.Length > 1)
+        {
+            payload.localPoints.Add(positions[0]);
+        }
+
         string json = JsonUtility.ToJson(payload);
         _ = SendDrawMessageAsync(json);
     }
@@ -770,6 +1008,7 @@ public class TagAnnotationPlacer : MonoBehaviour
     {
         if (aimPointerInstance != null) Destroy(aimPointerInstance);
         if (arrowPreviewObj != null) Destroy(arrowPreviewObj);
+        if (shapePreviewObj != null) Destroy(shapePreviewObj);
         if (cts != null) cts.Cancel();
 
         if (drawSocket != null)
