@@ -1,6 +1,6 @@
 import { file } from "bun";
 
-const PORT = 8080;
+const PORT = 8088;
 const DEADZONE = 0.1;
 const DRAWS_FILE = "./annotations.json";
 

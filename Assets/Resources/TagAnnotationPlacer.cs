@@ -83,7 +83,7 @@ public class TagAnnotationPlacer : MonoBehaviour
             Debug.Log("[TagPlacer] 🔫 Trigger pressed!");
         }
 
-        if (Physics.Raycast(rightHandRayOrigin.position, rightHandRayOrigin.forward, out RaycastHit hit, 10f, drawingSurfaceMask))
+        if (Physics.Raycast(rightHandRayOrigin.position, rightHandRayOrigin.forward, out RaycastHit hit, 15f, drawingSurfaceMask))
         {
             Transform anchor = hit.collider.transform.root;
 
@@ -95,11 +95,11 @@ public class TagAnnotationPlacer : MonoBehaviour
 
             if (justPressed)
             {
-                StartNewStroke(anchor, hit.point);
+                StartNewStroke(anchor, hit.point, hit.normal);
             }
             else if (isPressed && currentLine != null && currentAnchor == anchor)
             {
-                AddPointToStroke(anchor, hit.point);
+                AddPointToStroke(anchor, hit.point, hit.normal);
             }
         }
         else
@@ -112,7 +112,14 @@ public class TagAnnotationPlacer : MonoBehaviour
 
             if (justPressed && enableDebugLogs)
             {
-                Debug.LogWarning("[TagPlacer] ⚠️ Trigger pressed, but ray missed any DrawingSurface collider!");
+                if (Physics.Raycast(rightHandRayOrigin.position, rightHandRayOrigin.forward, out RaycastHit anyHit, 25f))
+                {
+                    Debug.LogWarning($"[TagPlacer] ⚠️ Ray missed DrawingSurfaceMask, but hit '{anyHit.collider.name}' on layer '{LayerMask.LayerToName(anyHit.collider.gameObject.layer)}' at distance {anyHit.distance:F2}m!");
+                }
+                else
+                {
+                    Debug.LogWarning("[TagPlacer] ⚠️ Trigger pressed, and ray hit NOTHING within 25m on any layer! Check Scene view to see where Anchor_Tag_0 and RightHandRayOrigin are pointing.");
+                }
             }
         }
 
@@ -131,10 +138,11 @@ public class TagAnnotationPlacer : MonoBehaviour
         }
     }
 
-    private void StartNewStroke(Transform anchor, Vector3 worldHitPoint)
+    private void StartNewStroke(Transform anchor, Vector3 worldHitPoint, Vector3 worldHitNormal)
     {
         currentAnchor = anchor;
         GameObject strokeObj = new GameObject("AnchoredStroke");
+        strokeObj.layer = anchor.gameObject.layer; // Keep strokes hidden from AprilTag detector cameras
         strokeObj.transform.SetParent(anchor, false);
 
         currentLine = strokeObj.AddComponent<LineRenderer>();
@@ -150,12 +158,14 @@ public class TagAnnotationPlacer : MonoBehaviour
             Debug.Log($"[TagPlacer] ✏️ Started new stroke on '{anchor.name}'");
         }
 
-        AddPointToStroke(anchor, worldHitPoint);
+        AddPointToStroke(anchor, worldHitPoint, worldHitNormal);
     }
 
-    private void AddPointToStroke(Transform anchor, Vector3 worldHitPoint)
+    private void AddPointToStroke(Transform anchor, Vector3 worldHitPoint, Vector3 worldHitNormal)
     {
-        Vector3 localPos = anchor.InverseTransformPoint(worldHitPoint) + new Vector3(0f, 0f, -0.01f);
+        // Offset along the curved surface's normal so strokes float 1cm in front of the sphere
+        Vector3 worldOffsetPoint = worldHitPoint + worldHitNormal * 0.01f;
+        Vector3 localPos = anchor.InverseTransformPoint(worldOffsetPoint);
 
         if (pointCount == 0 || Vector3.Distance(currentLine.GetPosition(pointCount - 1), localPos) > 0.01f)
         {
