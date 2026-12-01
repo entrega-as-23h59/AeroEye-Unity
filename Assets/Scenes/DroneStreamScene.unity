@@ -10185,10 +10185,17 @@ MonoBehaviour:
   arrowToolImage: {fileID: 1633026243}
   circleToolImage: {fileID: 878045881}
   squareToolImage: {fileID: 1792094952}
+  textToolImage: {fileID: 1948963662}
   defaultToolSprite: {fileID: 136515231479748993, guid: edacaffe4fc3eb5a19e803fa1ad118d9, type: 3}
   activeToolSprite: {fileID: -7901071487900213972, guid: 3c6e9f9ab8ac9d0caa12b609582b306d, type: 3}
   activeToolContentColor: {r: 0.2, g: 0.58, b: 1, a: 1}
   idleToolContentColor: {r: 0.1792453, g: 0.1792453, b: 0.1792453, a: 1}
+  textBoxSprite: {fileID: 136515231479748993, guid: edacaffe4fc3eb5a19e803fa1ad118d9, type: 3}
+  textBoxBackgroundColor: {r: 0.1, g: 0.12, b: 0.16, a: 0.9}
+  textBoxFont: {fileID: 0}
+  textFontSize: 36
+  textPaddingPixels: 24
+  textPixelsPerMeter: 1000
   undoAction:
     m_UseReference: 0
     m_Action:
@@ -10671,7 +10678,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1948963662}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 1878612014}
+        m_TargetAssemblyTypeName: TagAnnotationPlacer, Assembly-CSharp
+        m_MethodName: SelectTextTool
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1948963662
 MonoBehaviour:
   m_ObjectHideFlags: 0

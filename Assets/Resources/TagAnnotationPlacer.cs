@@ -18,6 +18,12 @@ public class StrokePayload
     public string colorHex;
     public float width;
     public List<Vector3> localPoints = new List<Vector3>();
+
+    // Optional fields populated for "textbox" annotations
+    public string text;
+    public Vector3 localCenter;
+    public Quaternion localRotation;
+    public Vector2 boxSizeMeters;
 }
 
 public class TagAnnotationPlacer : MonoBehaviour
@@ -27,7 +33,8 @@ public class TagAnnotationPlacer : MonoBehaviour
         Draw,
         Arrow,
         Circle,
-        Square
+        Square,
+        Text
     }
 
     [Header("Draw WebSocket Settings")]
@@ -48,6 +55,7 @@ public class TagAnnotationPlacer : MonoBehaviour
     public Image arrowToolImage;
     public Image circleToolImage;
     public Image squareToolImage;
+    public Image textToolImage;
     [Tooltip("Sprite used when a tool is NOT selected (e.g. rounded_20_border_dark_0)")]
     public Sprite defaultToolSprite;
     [Tooltip("Sprite used when a tool IS selected (with your custom border)")]
@@ -56,6 +64,16 @@ public class TagAnnotationPlacer : MonoBehaviour
     [Header("Active Tool Icon & Text Colors")]
     public Color activeToolContentColor = new Color(0.20f, 0.58f, 1f, 1f);
     public Color idleToolContentColor = new Color(0.25f, 0.25f, 0.25f, 1f);
+
+    [Header("Text Box Tool Settings")]
+    [Tooltip("Assign your 9-sliced rounded background sprite for placed text boxes")]
+    public Sprite textBoxSprite;
+    public Color textBoxBackgroundColor = new Color(0.10f, 0.12f, 0.16f, 0.90f);
+    public TMP_FontAsset textBoxFont;
+    public float textFontSize = 36f;
+    public float textPaddingPixels = 24f;
+    [Tooltip("Pixels per meter for World Space text boxes (higher = crisper text)")]
+    public float textPixelsPerMeter = 1000f;
 
     [Header("Undo Keybind (Right Controller Side / Grip Button)")]
     public InputActionProperty undoAction;
@@ -99,6 +117,16 @@ public class TagAnnotationPlacer : MonoBehaviour
     private GameObject shapePreviewObj;
     private LineRenderer shapePreviewLine;
 
+    // 2-Click Text Box state
+    private bool isPlacingTextBox = false;
+    private Transform textBoxAnchor;
+    private Vector3 textCorner1Local;
+    private Vector3 textCorner1Normal;
+    private TextBoxAnnotation activeTextBoxPreview;
+    private TextBoxAnnotation editingTextBox;
+    private TouchScreenKeyboard systemKeyboard;
+    private string editorTypingBuffer = "";
+
     private readonly List<GameObject> strokeHistory = new List<GameObject>();
 
     private GameObject aimPointerInstance;
@@ -107,6 +135,22 @@ public class TagAnnotationPlacer : MonoBehaviour
     private ClientWebSocket drawSocket;
     private CancellationTokenSource cts;
     private string activeDrawServerUrl;
+
+    private class TextBoxAnnotation
+    {
+        public GameObject rootObj;
+        public Transform anchor;
+        public RectTransform canvasRect;
+        public Image bgImage;
+        public TextMeshProUGUI tmpText;
+        public BoxCollider hitCollider;
+        public Vector3 topCenterLocal;
+        public Vector3 inwardNormalLocal;
+        public Quaternion baseLocalRotation;
+        public float minWidthMeters;
+        public float minHeightMeters;
+        public Color textColor;
+    }
 
     private async void Start()
     {
@@ -133,11 +177,15 @@ public class TagAnnotationPlacer : MonoBehaviour
     public void SelectArrowTool()  => SetActiveTool(AnnotationTool.Arrow);
     public void SelectCircleTool() => SetActiveTool(AnnotationTool.Circle);
     public void SelectSquareTool() => SetActiveTool(AnnotationTool.Square);
+    public void SelectTextTool()   => SetActiveTool(AnnotationTool.Text);
 
     public void SetActiveTool(AnnotationTool newTool)
     {
         CancelPendingArrow();
         CancelPendingShape();
+        CancelPendingTextBox();
+        CloseKeyboardEditing(sendFinalPayload: true);
+
         activeTool = newTool;
         RefreshToolVisuals();
 
@@ -151,6 +199,7 @@ public class TagAnnotationPlacer : MonoBehaviour
         UpdateSingleToolVisual(arrowToolImage,  activeTool == AnnotationTool.Arrow);
         UpdateSingleToolVisual(circleToolImage, activeTool == AnnotationTool.Circle);
         UpdateSingleToolVisual(squareToolImage, activeTool == AnnotationTool.Square);
+        UpdateSingleToolVisual(textToolImage,   activeTool == AnnotationTool.Text);
     }
 
     private void UpdateSingleToolVisual(Image buttonBgImage, bool isSelected)
@@ -216,6 +265,12 @@ public class TagAnnotationPlacer : MonoBehaviour
             ApplyLineColor(shapePreviewLine, activeDrawColor);
         }
 
+        if (editingTextBox != null && editingTextBox.tmpText != null)
+        {
+            editingTextBox.textColor = activeDrawColor;
+            editingTextBox.tmpText.color = activeDrawColor;
+        }
+
         if (enableDebugLogs)
             Debug.Log($"[TagPlacer] 🎨 Brush color changed to #{ColorUtility.ToHtmlStringRGB(activeDrawColor)}");
     }
@@ -225,18 +280,25 @@ public class TagAnnotationPlacer : MonoBehaviour
         if (isPlacingArrow)
         {
             CancelPendingArrow();
-            if (enableDebugLogs)
-                Debug.Log("[TagPlacer] ↩️ Cancelled pending arrow placement.");
+            if (enableDebugLogs) Debug.Log("[TagPlacer] ↩️ Cancelled pending arrow placement.");
             return;
         }
 
         if (isPlacingShape)
         {
             CancelPendingShape();
-            if (enableDebugLogs)
-                Debug.Log($"[TagPlacer] ↩️ Cancelled pending {activeTool} placement.");
+            if (enableDebugLogs) Debug.Log($"[TagPlacer] ↩️ Cancelled pending {activeTool} placement.");
             return;
         }
+
+        if (isPlacingTextBox)
+        {
+            CancelPendingTextBox();
+            if (enableDebugLogs) Debug.Log("[TagPlacer] ↩️ Cancelled pending text box placement.");
+            return;
+        }
+
+        CloseKeyboardEditing(sendFinalPayload: false);
 
         for (int i = strokeHistory.Count - 1; i >= 0; i--)
         {
@@ -379,6 +441,9 @@ public class TagAnnotationPlacer : MonoBehaviour
 
     void Update()
     {
+        // Poll active VR / Editor keyboard input for the currently editing text box
+        UpdateActiveTextBoxKeyboard();
+
         if (undoAction.action != null && undoAction.action.WasPressedThisFrame())
         {
             UndoLastStroke();
@@ -433,6 +498,10 @@ public class TagAnnotationPlacer : MonoBehaviour
             {
                 HandleShapeTool(anchor, hit.point, hit.normal, justPressed);
             }
+            else if (activeTool == AnnotationTool.Text)
+            {
+                HandleTextBoxTool(anchor, hit.point, hit.normal, justPressed);
+            }
         }
         else
         {
@@ -459,7 +528,344 @@ public class TagAnnotationPlacer : MonoBehaviour
         }
     }
 
-    // --- 2-CLICK CIRCLE & SQUARE (BUILT FROM SCRATCH WITH 3D VECTOR MATH) ---
+    // --- 2-CLICK ROUNDED TEXT BOX WITH AUTO VERTICAL EXPANSION ---
+
+    private void HandleTextBoxTool(Transform anchor, Vector3 worldHitPoint, Vector3 worldHitNormal, bool justPressed)
+    {
+        Vector3 inwardNormal = Vector3.Dot(worldHitNormal, rightHandRayOrigin.forward) > 0f
+            ? -worldHitNormal
+            : worldHitNormal;
+
+        // Offset 1.5cm in front of the drawing surface so text boxes sit slightly above strokes without z-fighting
+        Vector3 worldOffsetPoint = worldHitPoint + inwardNormal * 0.015f;
+        Vector3 localHitPos = anchor.InverseTransformPoint(worldOffsetPoint);
+        Vector3 localHitNormal = anchor.InverseTransformDirection(inwardNormal).normalized;
+
+        if (!isPlacingTextBox)
+        {
+            if (justPressed)
+            {
+                // Finish any previously open keyboard session first
+                CloseKeyboardEditing(sendFinalPayload: true);
+
+                isPlacingTextBox = true;
+                textBoxAnchor = anchor;
+                textCorner1Local = localHitPos;
+                textCorner1Normal = localHitNormal;
+
+                activeTextBoxPreview = CreateTextBoxVisual(anchor, "TextBoxPreview");
+                UpdateTextBoxBounds(activeTextBoxPreview, textCorner1Local, textCorner1Local, textCorner1Normal);
+
+                if (enableDebugLogs)
+                    Debug.Log($"[TagPlacer] 📝 TextBox corner 1 placed on '{anchor.name}'. Click opposite corner.");
+            }
+        }
+        else
+        {
+            if (textBoxAnchor == anchor && activeTextBoxPreview != null)
+            {
+                UpdateTextBoxBounds(activeTextBoxPreview, textCorner1Local, localHitPos, textCorner1Normal);
+            }
+
+            if (justPressed && textBoxAnchor == anchor)
+            {
+                if (Vector3.Distance(textCorner1Local, localHitPos) < 0.03f)
+                {
+                    CancelPendingTextBox();
+                    return;
+                }
+
+                activeTextBoxPreview.rootObj.name = "AnchoredTextBox";
+                strokeHistory.Add(activeTextBoxPreview.rootObj);
+
+                TextBoxAnnotation finalizedBox = activeTextBoxPreview;
+                activeTextBoxPreview = null;
+                textBoxAnchor = null;
+                isPlacingTextBox = false;
+
+                // Open VR keyboard immediately so user can type into the new rounded box
+                OpenKeyboardForTextBox(finalizedBox);
+
+                if (enableDebugLogs)
+                    Debug.Log($"[TagPlacer] ✅ TextBox finalized ({finalizedBox.minWidthMeters:F2}m × {finalizedBox.minHeightMeters:F2}m). Keyboard opened.");
+            }
+        }
+    }
+
+    private TextBoxAnnotation CreateTextBoxVisual(Transform anchor, string objName)
+    {
+        GameObject rootObj = new GameObject(objName);
+        rootObj.layer = anchor.gameObject.layer;
+        rootObj.transform.SetParent(anchor, false);
+
+        Canvas canvas = rootObj.AddComponent<Canvas>();
+        canvas.renderMode = RenderMode.WorldSpace;
+
+        RectTransform canvasRect = rootObj.GetComponent<RectTransform>();
+        // Pivot at top-center (0.5, 1.0) so vertical expansion grows downward while top edge stays pinned!
+        canvasRect.pivot = new Vector2(0.5f, 1.0f);
+        canvasRect.localScale = Vector3.one / textPixelsPerMeter;
+
+        // Rounded 9-sliced background Image
+        GameObject bgObj = new GameObject("Background");
+        bgObj.layer = anchor.gameObject.layer;
+        bgObj.transform.SetParent(rootObj.transform, false);
+
+        RectTransform bgRect = bgObj.AddComponent<RectTransform>();
+        bgRect.anchorMin = Vector2.zero;
+        bgRect.anchorMax = Vector2.one;
+        bgRect.offsetMin = Vector2.zero;
+        bgRect.offsetMax = Vector2.zero;
+
+        Image bgImage = bgObj.AddComponent<Image>();
+        bgImage.sprite = textBoxSprite;
+        bgImage.type = Image.Type.Sliced; // Keeps rounded corners crisp at any box width/height
+        bgImage.color = textBoxBackgroundColor;
+
+        // TextMeshProUGUI child with word-wrapping enabled
+        GameObject textObj = new GameObject("Label");
+        textObj.layer = anchor.gameObject.layer;
+        textObj.transform.SetParent(bgObj.transform, false);
+
+        RectTransform textRect = textObj.AddComponent<RectTransform>();
+        textRect.anchorMin = Vector2.zero;
+        textRect.anchorMax = Vector2.one;
+        textRect.offsetMin = new Vector2(textPaddingPixels, textPaddingPixels);
+        textRect.offsetMax = new Vector2(-textPaddingPixels, -textPaddingPixels);
+
+        TextMeshProUGUI tmp = textObj.AddComponent<TextMeshProUGUI>();
+        if (textBoxFont != null) tmp.font = textBoxFont;
+        tmp.fontSize = textFontSize;
+        tmp.color = activeDrawColor;
+        tmp.textWrappingMode = TextWrappingModes.Normal;
+        tmp.overflowMode = TextOverflowModes.Overflow;
+        tmp.alignment = TextAlignmentOptions.TopLeft;
+        tmp.text = "Tap trigger & type...";
+
+        return new TextBoxAnnotation
+        {
+            rootObj = rootObj,
+            anchor = anchor,
+            canvasRect = canvasRect,
+            bgImage = bgImage,
+            tmpText = tmp,
+            textColor = activeDrawColor
+        };
+    }
+
+    private void UpdateTextBoxBounds(TextBoxAnnotation box, Vector3 corner1Local, Vector3 corner2Local, Vector3 corner1Normal)
+    {
+        Vector3 center = GetSphereCenterLocal(box.anchor, corner1Local, corner1Normal, out float radius);
+
+        Vector3 u1 = (corner1Local - center).normalized;
+        Vector3 u2 = (corner2Local - center).normalized;
+        Vector3 midDir = (u1 + u2).normalized;
+        if (midDir.sqrMagnitude < 0.001f) midDir = u1;
+
+        // Inward normal toward the viewer is -midDir
+        Vector3 inwardNorm = -midDir;
+
+        Vector3 right = Vector3.Cross(midDir, Vector3.up);
+        if (right.sqrMagnitude < 0.001f)
+            right = Vector3.Cross(midDir, Vector3.forward);
+        right.Normalize();
+        Vector3 up = Vector3.Cross(right, midDir).normalized;
+
+        // Arc lengths along the sphere between the two opposite corners
+        Vector3 horiz1 = (u1 - up * Vector3.Dot(u1, up)).normalized;
+        Vector3 horiz2 = (u2 - up * Vector3.Dot(u2, up)).normalized;
+        float horizAngleRad = Vector3.Angle(horiz1, horiz2) * Mathf.Deg2Rad;
+        float widthMeters = Mathf.Max(0.08f, horizAngleRad * radius);
+
+        Vector3 vert1 = (u1 - right * Vector3.Dot(u1, right)).normalized;
+        Vector3 vert2 = (u2 - right * Vector3.Dot(u2, right)).normalized;
+        float vertAngleRad = Vector3.Angle(vert1, vert2) * Mathf.Deg2Rad;
+        float heightMeters = Mathf.Max(0.06f, vertAngleRad * radius);
+
+        // Find the top-center edge on the sphere so vertical overflow expands downward cleanly
+        float dot1 = Vector3.Dot(u1, up);
+        float dot2 = Vector3.Dot(u2, up);
+        Vector3 topVertDir = dot1 >= dot2 ? vert1 : vert2;
+        Vector3 topCenterDir = Vector3.Slerp(midDir, topVertDir, 0.5f);
+        // Project topCenterDir to match the exact top latitude and center longitude
+        float topY = Vector3.Dot(topVertDir, up);
+        float topZ = Vector3.Dot(topVertDir, midDir);
+        Vector3 exactTopCenterDir = (up * topY + midDir * topZ).normalized;
+
+        box.topCenterLocal = center + exactTopCenterDir * radius;
+        box.inwardNormalLocal = inwardNorm;
+        // World Space Canvas front face points along -forward, so look along -inwardNorm (= midDir)
+        box.baseLocalRotation = Quaternion.LookRotation(midDir, up);
+        box.minWidthMeters = widthMeters;
+        box.minHeightMeters = heightMeters;
+
+        box.rootObj.transform.localPosition = box.topCenterLocal;
+        box.rootObj.transform.localRotation = box.baseLocalRotation;
+
+        RecalculateTextBoxVerticalFit(box);
+    }
+
+    private void RecalculateTextBoxVerticalFit(TextBoxAnnotation box)
+    {
+        if (box == null || box.canvasRect == null || box.tmpText == null) return;
+
+        float widthPx = box.minWidthMeters * textPixelsPerMeter;
+        float minHeightPx = box.minHeightMeters * textPixelsPerMeter;
+        float innerTextWidthPx = Mathf.Max(20f, widthPx - textPaddingPixels * 2f);
+
+        // Force TMP to calculate wrapped height for the fixed box width
+        box.tmpText.ForceMeshUpdate();
+        Vector2 preferred = box.tmpText.GetPreferredValues(box.tmpText.text, innerTextWidthPx, Mathf.Infinity);
+        float requiredHeightPx = preferred.y + textPaddingPixels * 2f;
+
+        // Expand vertically if text exceeds the user-defined height; never shrink below minHeightPx
+        float finalHeightPx = Mathf.Max(minHeightPx, requiredHeightPx);
+        box.canvasRect.sizeDelta = new Vector2(widthPx, finalHeightPx);
+    }
+
+    private void OpenKeyboardForTextBox(TextBoxAnnotation box)
+    {
+        editingTextBox = box;
+        if (box.tmpText.text == "Tap trigger & type...")
+            box.tmpText.text = "";
+
+        editorTypingBuffer = box.tmpText.text;
+        RecalculateTextBoxVerticalFit(box);
+
+        // Opens the native Meta Quest 3 virtual keyboard on headset
+        systemKeyboard = TouchScreenKeyboard.Open(
+            editorTypingBuffer,
+            TouchScreenKeyboardType.Default,
+            autocorrection: true,
+            multiline: true,
+            secure: false,
+            alert: false,
+            textPlaceholder: "Enter annotation text..."
+        );
+    }
+
+    private void UpdateActiveTextBoxKeyboard()
+    {
+        if (editingTextBox == null) return;
+
+        // 1. Meta Quest 3 native virtual keyboard
+        if (systemKeyboard != null)
+        {
+            if (editingTextBox.tmpText.text != systemKeyboard.text)
+            {
+                editingTextBox.tmpText.text = systemKeyboard.text;
+                RecalculateTextBoxVerticalFit(editingTextBox);
+            }
+
+            if (systemKeyboard.status == TouchScreenKeyboard.Status.Done ||
+                systemKeyboard.status == TouchScreenKeyboard.Status.Canceled ||
+                systemKeyboard.status == TouchScreenKeyboard.Status.LostFocus)
+            {
+                CloseKeyboardEditing(sendFinalPayload: true);
+            }
+            return;
+        }
+
+        // 2. Desktop / Unity Editor physical keyboard fallback so you can test typing without a headset
+#if UNITY_EDITOR
+        if (Keyboard.current != null)
+        {
+            foreach (char c in Input.inputString)
+            {
+                if (c == '\b') // Backspace
+                {
+                    if (editorTypingBuffer.Length > 0)
+                        editorTypingBuffer = editorTypingBuffer.Substring(0, editorTypingBuffer.Length - 1);
+                }
+                else if (c == '\n' || c == '\r') // Enter
+                {
+                    editorTypingBuffer += "\n";
+                }
+                else
+                {
+                    editorTypingBuffer += c;
+                }
+            }
+
+            if (editingTextBox.tmpText.text != editorTypingBuffer)
+            {
+                editingTextBox.tmpText.text = editorTypingBuffer;
+                RecalculateTextBoxVerticalFit(editingTextBox);
+            }
+
+            if (Keyboard.current.escapeKey.wasPressedThisFrame)
+            {
+                CloseKeyboardEditing(sendFinalPayload: true);
+            }
+        }
+#endif
+    }
+
+    private void CloseKeyboardEditing(bool sendFinalPayload)
+    {
+        if (editingTextBox == null) return;
+
+        if (sendFinalPayload)
+        {
+            if (string.IsNullOrWhiteSpace(editingTextBox.tmpText.text))
+            {
+                // Remove empty text boxes cleanly
+                strokeHistory.Remove(editingTextBox.rootObj);
+                Destroy(editingTextBox.rootObj);
+            }
+            else
+            {
+                SendCompletedTextBox(editingTextBox);
+            }
+        }
+
+        systemKeyboard = null;
+        editingTextBox = null;
+    }
+
+    private void CancelPendingTextBox()
+    {
+        if (activeTextBoxPreview != null && activeTextBoxPreview.rootObj != null)
+        {
+            Destroy(activeTextBoxPreview.rootObj);
+        }
+        activeTextBoxPreview = null;
+        textBoxAnchor = null;
+        isPlacingTextBox = false;
+    }
+
+    private void SendCompletedTextBox(TextBoxAnnotation box)
+    {
+        if (box == null || box.anchor == null) return;
+
+        int tagId = ExtractTagId(box.anchor);
+        float finalWidthMeters = box.canvasRect.sizeDelta.x / textPixelsPerMeter;
+        float finalHeightMeters = box.canvasRect.sizeDelta.y / textPixelsPerMeter;
+
+        // Center in local space (accounting for downward vertical expansion from topCenterLocal)
+        Vector3 localDown = box.baseLocalRotation * Vector3.down;
+        Vector3 centerLocal = box.topCenterLocal + localDown * (finalHeightMeters * 0.5f);
+
+        StrokePayload payload = new StrokePayload
+        {
+            tagId = tagId,
+            toolType = "textbox",
+            colorHex = "#" + ColorUtility.ToHtmlStringRGBA(box.textColor),
+            width = strokeWidth,
+            text = box.tmpText.text,
+            localCenter = centerLocal,
+            localRotation = box.baseLocalRotation,
+            boxSizeMeters = new Vector2(finalWidthMeters, finalHeightMeters)
+        };
+
+        string json = JsonUtility.ToJson(payload);
+        _ = SendDrawMessageAsync(json);
+
+        if (enableDebugLogs)
+            Debug.Log($"[TagPlacer] 📤 Sent TextBox '{box.tmpText.text}' ({finalWidthMeters:F2}m × {finalHeightMeters:F2}m)");
+    }
+
+    // --- 2-CLICK CIRCLE & SQUARE (3D VECTOR MATH ON CONCAVE SPHERE) ---
 
     private void HandleShapeTool(Transform anchor, Vector3 worldHitPoint, Vector3 worldHitNormal, bool justPressed)
     {
@@ -536,9 +942,6 @@ public class TagAnnotationPlacer : MonoBehaviour
                 baseRadius = curved.sphereRadius;
         }
 
-        // The drawing surface is a concave bowl wrapping around the user,
-        // so the sphere center lies along +inwardNormal (toward the user), NOT -inwardNormal!
-        // Subtract the 0.01f surface offset so surfaceRadius matches the exact offset shell.
         surfaceRadius = Mathf.Max(0.5f, baseRadius - 0.01f);
         return samplePointLocal + sampleInwardNormalLocal.normalized * surfaceRadius;
     }
@@ -555,25 +958,19 @@ public class TagAnnotationPlacer : MonoBehaviour
 
         Vector3 center = GetSphereCenterLocal(shapeAnchor, corner1Local, corner1Normal, out float radius);
 
-        // Unit radial vectors from sphere center to each corner (works at any angle, zero Euler inversions)
         Vector3 u1 = (corner1Local - center).normalized;
         Vector3 u2 = (corner2Local - center).normalized;
 
-        // Great-circle midpoint direction between corner 1 and corner 2
         Vector3 midDir = (u1 + u2).normalized;
         if (midDir.sqrMagnitude < 0.001f)
             midDir = u1;
 
-        // Orthonormal tangent basis (right, up) at the midpoint on the sphere
-        // Inward normal toward user is -midDir, so right = Cross(Vector3.up, -midDir) = Cross(midDir, Vector3.up)
         Vector3 right = Vector3.Cross(midDir, Vector3.up);
         if (right.sqrMagnitude < 0.001f)
             right = Vector3.Cross(midDir, Vector3.forward);
         right.Normalize();
         Vector3 up = Vector3.Cross(right, midDir).normalized;
 
-        // Decompose corner1 -> corner2 along the great-circle arcs in (right, up)
-        // Project u1 and u2 onto the horizontal (right-midDir) and vertical (up-midDir) planes
         Vector3 horiz1 = (u1 - up * Vector3.Dot(u1, up)).normalized;
         Vector3 horiz2 = (u2 - up * Vector3.Dot(u2, up)).normalized;
 
@@ -582,9 +979,6 @@ public class TagAnnotationPlacer : MonoBehaviour
 
         if (activeTool == AnnotationTool.Square)
         {
-            // True spherical rectangle:
-            // Top & bottom edges follow horizontal great-circle arcs (Slerp between horiz1 & horiz2, tilted by vert1 / vert2)
-            // Left & right edges follow vertical great-circle arcs (Slerp between vert1 & vert2, tilted by horiz1 / horiz2)
             Vector3 cBottomLeft  = ProjectOntoSphereGrid(horiz1, vert1, midDir, right, up, center, radius);
             Vector3 cBottomRight = ProjectOntoSphereGrid(horiz2, vert1, midDir, right, up, center, radius);
             Vector3 cTopRight    = ProjectOntoSphereGrid(horiz2, vert2, midDir, right, up, center, radius);
@@ -604,15 +998,14 @@ public class TagAnnotationPlacer : MonoBehaviour
         }
         else // AnnotationTool.Circle
         {
-            // Spherical ellipse sweeping smoothly between horiz1..horiz2 and vert1..vert2
             int segs = Mathf.Max(24, circleSegments);
             Vector3[] pts = new Vector3[segs];
 
             for (int i = 0; i < segs; i++)
             {
                 float theta = (float)i / segs * Mathf.PI * 2f;
-                float tx = (Mathf.Cos(theta) + 1f) * 0.5f; // 0..1 between horiz1 and horiz2
-                float ty = (Mathf.Sin(theta) + 1f) * 0.5f; // 0..1 between vert1 and vert2
+                float tx = (Mathf.Cos(theta) + 1f) * 0.5f;
+                float ty = (Mathf.Sin(theta) + 1f) * 0.5f;
 
                 Vector3 hDir = Vector3.Slerp(horiz1, horiz2, tx);
                 Vector3 vDir = Vector3.Slerp(vert1, vert2, ty);
@@ -635,7 +1028,6 @@ public class TagAnnotationPlacer : MonoBehaviour
         Vector3 center,
         float radius)
     {
-        // Combine horizontal direction component and vertical direction component cleanly in 3D without Euler angles
         float x = Vector3.Dot(horizDir, right);
         float y = Vector3.Dot(vertDir, up);
         float zh = Vector3.Dot(horizDir, midDir);
@@ -1009,6 +1401,8 @@ public class TagAnnotationPlacer : MonoBehaviour
         if (aimPointerInstance != null) Destroy(aimPointerInstance);
         if (arrowPreviewObj != null) Destroy(arrowPreviewObj);
         if (shapePreviewObj != null) Destroy(shapePreviewObj);
+        if (activeTextBoxPreview != null && activeTextBoxPreview.rootObj != null)
+            Destroy(activeTextBoxPreview.rootObj);
         if (cts != null) cts.Cancel();
 
         if (drawSocket != null)
