@@ -19,7 +19,7 @@ public class StrokePayload
 public class TagAnnotationPlacer : MonoBehaviour
 {
     [Header("Draw WebSocket Settings")]
-    [Tooltip("Fallback Draw WebSocket endpoint (used if SessionTokenReceiver.DrawSocketUrl is empty)")]
+    [Tooltip("Fallback Draw WebSocket endpoint (used if IntentReceiver.DrawSocketUrl is empty)")]
     public string drawServerUrl = "ws://localhost:8080/ws/draw";
 
     [Header("Drawing References")]
@@ -29,6 +29,11 @@ public class TagAnnotationPlacer : MonoBehaviour
     public GameObject markerPrefab;
     public Material lineMaterial;
 
+    [Header("Aim Pointer Settings")]
+    public bool showAimPointer = true;
+    public float pointerDiameter = 0.03f;
+    public Color pointerColor = Color.cyan;
+
     [Header("Debug Logs")]
     public bool enableDebugLogs = true;
 
@@ -36,6 +41,8 @@ public class TagAnnotationPlacer : MonoBehaviour
     private Transform currentAnchor;
     private int pointCount = 0;
     private bool wasHittingLastFrame = false;
+
+    private GameObject aimPointerInstance;
 
     private ClientWebSocket drawSocket;
     private CancellationTokenSource cts;
@@ -50,8 +57,44 @@ public class TagAnnotationPlacer : MonoBehaviour
         if (triggerAction.action == null)
             Debug.LogError("[TagPlacer] ❌ Trigger Action is NOT bound!");
 
+        CreateAimPointer();
+
         activeDrawServerUrl = ResolveDrawServerUrl();
         await ConnectDrawSocket();
+    }
+
+    private void CreateAimPointer()
+    {
+        if (!showAimPointer) return;
+
+        if (markerPrefab != null)
+        {
+            aimPointerInstance = Instantiate(markerPrefab);
+        }
+        else
+        {
+            aimPointerInstance = GameObject.CreatePrimitive(PrimitiveType.Sphere);
+            aimPointerInstance.transform.localScale = Vector3.one * pointerDiameter;
+
+            Renderer rend = aimPointerInstance.GetComponent<Renderer>();
+            if (rend != null)
+            {
+                Shader unlit = Shader.Find("Universal Render Pipeline/Unlit");
+                if (unlit == null) unlit = Shader.Find("Unlit/Color");
+                rend.material = new Material(unlit);
+                rend.material.color = pointerColor;
+            }
+        }
+
+        aimPointerInstance.name = "DrawingAimPointer";
+
+        // Remove any colliders so the pointer never intercepts the drawing raycast
+        foreach (Collider col in aimPointerInstance.GetComponentsInChildren<Collider>())
+        {
+            Destroy(col);
+        }
+
+        aimPointerInstance.SetActive(false);
     }
 
     private string ResolveDrawServerUrl()
@@ -67,7 +110,6 @@ public class TagAnnotationPlacer : MonoBehaviour
         cts = new CancellationTokenSource();
         drawSocket = new ClientWebSocket();
 
-        // Attach the Laravel session token as a Bearer header
         if (!string.IsNullOrEmpty(IntentReceiver.LaravelSessionToken))
         {
             drawSocket.Options.SetRequestHeader(
@@ -107,6 +149,9 @@ public class TagAnnotationPlacer : MonoBehaviour
         {
             Transform anchor = hit.collider.transform.root;
 
+            // Update pointer position right on the exact stroke offset
+            UpdateAimPointer(true, hit.point, hit.normal, anchor.gameObject.layer);
+
             if (!wasHittingLastFrame && enableDebugLogs)
             {
                 Debug.Log($"[TagPlacer] 🟢 Ray HIT surface '{hit.collider.name}' on anchor '{anchor.name}' at {hit.point:F2}");
@@ -124,6 +169,8 @@ public class TagAnnotationPlacer : MonoBehaviour
         }
         else
         {
+            UpdateAimPointer(false, Vector3.zero, Vector3.up, 0);
+
             if (wasHittingLastFrame && enableDebugLogs)
             {
                 Debug.Log("[TagPlacer] ⚪ Ray left drawing surface.");
@@ -156,6 +203,29 @@ public class TagAnnotationPlacer : MonoBehaviour
             currentLine = null;
             currentAnchor = null;
         }
+    }
+
+    private void UpdateAimPointer(bool visible, Vector3 worldHitPoint, Vector3 worldHitNormal, int surfaceLayer)
+    {
+        if (aimPointerInstance == null) return;
+
+        if (!visible)
+        {
+            if (aimPointerInstance.activeSelf)
+                aimPointerInstance.SetActive(false);
+            return;
+        }
+
+        if (!aimPointerInstance.activeSelf)
+            aimPointerInstance.SetActive(true);
+
+        // Match the drawing surface layer so AprilTag detector cameras ignore the dot
+        if (aimPointerInstance.layer != surfaceLayer)
+            aimPointerInstance.layer = surfaceLayer;
+
+        // Place at the exact same 1cm normal offset where ink points spawn
+        aimPointerInstance.transform.position = worldHitPoint + worldHitNormal * 0.01f;
+        aimPointerInstance.transform.rotation = Quaternion.LookRotation(worldHitNormal);
     }
 
     private void StartNewStroke(Transform anchor, Vector3 worldHitPoint, Vector3 worldHitNormal)
@@ -199,7 +269,6 @@ public class TagAnnotationPlacer : MonoBehaviour
     {
         if (line.positionCount == 0) return;
 
-        // Extract tagId from "Anchor_Tag_<ID>"
         int tagId = 0;
         if (anchor.name.StartsWith("Anchor_Tag_"))
         {
@@ -254,6 +323,7 @@ public class TagAnnotationPlacer : MonoBehaviour
 
     private async void OnDestroy()
     {
+        if (aimPointerInstance != null) Destroy(aimPointerInstance);
         if (cts != null) cts.Cancel();
 
         if (drawSocket != null)
