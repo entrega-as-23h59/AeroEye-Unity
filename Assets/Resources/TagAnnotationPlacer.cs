@@ -19,6 +19,7 @@ public class StrokePayload
 public class TagAnnotationPlacer : MonoBehaviour
 {
     [Header("Draw WebSocket Settings")]
+    [Tooltip("Fallback Draw WebSocket endpoint (used if SessionTokenReceiver.DrawSocketUrl is empty)")]
     public string drawServerUrl = "ws://localhost:8080/ws/draw";
 
     [Header("Drawing References")]
@@ -38,6 +39,7 @@ public class TagAnnotationPlacer : MonoBehaviour
 
     private ClientWebSocket drawSocket;
     private CancellationTokenSource cts;
+    private string activeDrawServerUrl;
 
     private async void Start()
     {
@@ -48,7 +50,16 @@ public class TagAnnotationPlacer : MonoBehaviour
         if (triggerAction.action == null)
             Debug.LogError("[TagPlacer] ❌ Trigger Action is NOT bound!");
 
+        activeDrawServerUrl = ResolveDrawServerUrl();
         await ConnectDrawSocket();
+    }
+
+    private string ResolveDrawServerUrl()
+    {
+        if (string.IsNullOrEmpty(IntentReceiver.DrawSocketUrl))
+            return drawServerUrl;
+
+        return IntentReceiver.DrawSocketUrl.TrimEnd('/');
     }
 
     private async Task ConnectDrawSocket()
@@ -56,11 +67,20 @@ public class TagAnnotationPlacer : MonoBehaviour
         cts = new CancellationTokenSource();
         drawSocket = new ClientWebSocket();
 
+        // Attach the Laravel session token as a Bearer header
+        if (!string.IsNullOrEmpty(IntentReceiver.LaravelSessionToken))
+        {
+            drawSocket.Options.SetRequestHeader(
+                "Authorization",
+                $"Bearer {IntentReceiver.LaravelSessionToken}"
+            );
+        }
+
         try
         {
-            await drawSocket.ConnectAsync(new Uri(drawServerUrl), cts.Token);
+            await drawSocket.ConnectAsync(new Uri(activeDrawServerUrl), cts.Token);
             if (enableDebugLogs)
-                Debug.Log($"🟢 [TagPlacer] Connected to Draw WebSocket: {drawServerUrl}");
+                Debug.Log($"🟢 [TagPlacer] Connected to Draw WebSocket: {activeDrawServerUrl}");
         }
         catch (Exception ex)
         {

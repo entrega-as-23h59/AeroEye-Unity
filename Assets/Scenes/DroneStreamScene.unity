@@ -707,6 +707,54 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 80890420}
   m_CullTransparentMesh: 1
+--- !u!1 &85993837
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 85993839}
+  - component: {fileID: 85993838}
+  m_Layer: 0
+  m_Name: IntentManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &85993838
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 85993837}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0c10169051e0a95de90d1bde1b18a245, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::IntentReceiver
+  defaultMovementSocketUrl: ws://aeroeye-socket.redylab.dpdns.org/ws/movement
+  defaultDrawSocketUrl: ws://aeroeye-socket.redylab.dpdns.org/ws/draw
+  defaultVideoWebrtcUrl: http://aeroeye-video.redylab.dpdns.org/test/whep
+  defaultLaravelSessionToken: default-token-from-unity
+--- !u!4 &85993839
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 85993837}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -26.49931, y: -0, z: 3.23258}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &130944846
 GameObject:
   m_ObjectHideFlags: 0
@@ -7890,7 +7938,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 98d1da8ef33c2d0b1a8c6244e8615f09, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LivreStreamReceiver
-  whepUrl: http://localhost:8889/test/whep
+  whepUrl: http://127.0.0.1:8889/test/whep
   targetRenderTexture: {fileID: 8400000, guid: 48ecaeb2a3573ae1b85fccebeb5c9440, type: 2}
   iceGatheringTimeout: 3
   logCodecs: 0
@@ -9930,7 +9978,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c3387ed101c8c1ffe93eb0260e9f4ff8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GrabMovementInput
-  serverUrl: ws://192.168.153.166:8080/ws/movement
+  serverUrl: ws://localhost:8080/ws
   sendRateHz: 30
   leftThumbstick:
     m_UseReference: 1
@@ -11775,3 +11823,4 @@ SceneRoots:
   - {fileID: 1975057548}
   - {fileID: 1659114992}
   - {fileID: 1988765368}
+  - {fileID: 85993839}

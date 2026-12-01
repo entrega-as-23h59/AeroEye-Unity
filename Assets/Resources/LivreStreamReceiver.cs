@@ -9,7 +9,7 @@ using Unity.WebRTC;
 public class LivreStreamReceiver : MonoBehaviour
 {
     [Header("WHEP Server Configuration")]
-    [Tooltip("Target WHEP endpoint from MediaMTX")]
+    [Tooltip("Fallback WHEP endpoint from MediaMTX (used if IntentReceiver.VideoWebrtcUrl is empty)")]
     [SerializeField] private string whepUrl = "http://127.0.0.1:8889/test/whep";
 
     [Header("Target Output")]
@@ -30,6 +30,7 @@ public class LivreStreamReceiver : MonoBehaviour
     private Coroutine webRtcUpdateRoutine;
     private Texture receivedTexture; // native texture owned by the video track, updated automatically
     private string resourceUrl; // Location header returned by the WHEP server (used for DELETE)
+    private string activeWhepUrl;
 
     private void Start()
     {
@@ -38,6 +39,13 @@ public class LivreStreamReceiver : MonoBehaviour
             Debug.LogError("[WHEP] Missing Target RenderTexture! Please assign one in the Inspector.");
             return;
         }
+
+        // Resolve WHEP URL from IntentReceiver (with Inspector fallback)
+        activeWhepUrl = !string.IsNullOrEmpty(IntentReceiver.VideoWebrtcUrl)
+        ? IntentReceiver.VideoWebrtcUrl
+        : whepUrl;
+
+        Debug.Log($"[WHEP] Using endpoint: {activeWhepUrl}");
 
         // Required: pumps WebRTC so video frames are actually delivered.
         // Must be started exactly once.
@@ -54,11 +62,15 @@ public class LivreStreamReceiver : MonoBehaviour
         peerConnection = new RTCPeerConnection(ref config);
 
         peerConnection.OnIceConnectionChange = state =>
-            Debug.Log($"[WebRTC] ICE connection state: {state}");
+
+        Debug.Log($"[WebRTC] ICE connection state: {state}");
+
         peerConnection.OnConnectionStateChange = state =>
-            Debug.Log($"[WebRTC] Connection state: {state}");
+
+        Debug.Log($"[WebRTC] Connection state: {state}");
 
         bool iceGatheringDone = false;
+
         peerConnection.OnIceGatheringStateChange = state =>
         {
             if (state == RTCIceGatheringState.Complete)
@@ -82,8 +94,8 @@ public class LivreStreamReceiver : MonoBehaviour
         }
 
         RTCRtpCodecCapability[] vp8Codecs = capabilities.codecs
-            .Where(c => c.mimeType.Equals("video/VP8", StringComparison.OrdinalIgnoreCase))
-            .ToArray();
+        .Where(c => c.mimeType.Equals("video/VP8", StringComparison.OrdinalIgnoreCase))
+        .ToArray();
 
         if (vp8Codecs.Length == 0)
         {
@@ -108,10 +120,10 @@ public class LivreStreamReceiver : MonoBehaviour
                 // NOT on every frame. The native side keeps updating this same texture,
                 // so we only store it here and copy it into the RenderTexture in Update().
                 videoTrack.OnVideoReceived += (Texture incomingTexture) =>
-                {
-                    Debug.Log($"[WebRTC] Video texture ready: {incomingTexture.width}x{incomingTexture.height}");
-                    receivedTexture = incomingTexture;
-                };
+        {
+            Debug.Log($"[WebRTC] Video texture ready: {incomingTexture.width}x{incomingTexture.height}");
+            receivedTexture = incomingTexture;
+        };
             }
         };
 
@@ -151,18 +163,23 @@ public class LivreStreamReceiver : MonoBehaviour
         Debug.Log($"[WebRTC] Sending offer SDP:\n{offerSdp}");
 
         // 7. POST the offer to the WHEP endpoint
-        using (UnityWebRequest request = new UnityWebRequest(whepUrl, "POST"))
+        using (UnityWebRequest request = new UnityWebRequest(activeWhepUrl, "POST"))
         {
             request.uploadHandler = new UploadHandlerRaw(Encoding.UTF8.GetBytes(offerSdp));
             request.downloadHandler = new DownloadHandlerBuffer();
             request.SetRequestHeader("Content-Type", "application/sdp");
+
+            if (!string.IsNullOrEmpty(IntentReceiver.LaravelSessionToken))
+            {
+                request.SetRequestHeader("Authorization", $"Bearer {IntentReceiver.LaravelSessionToken}");
+            }
 
             yield return request.SendWebRequest();
 
             if (request.result != UnityWebRequest.Result.Success)
             {
                 Debug.LogError(
-                    $"[WHEP] Handshake Failed: {request.error} | Response: {request.downloadHandler.text}");
+                $"[WHEP] Handshake Failed: {request.error} | Response: {request.downloadHandler.text}");
                 yield break;
             }
 
@@ -171,8 +188,8 @@ public class LivreStreamReceiver : MonoBehaviour
             if (!string.IsNullOrEmpty(location))
             {
                 resourceUrl = location.StartsWith("http", StringComparison.OrdinalIgnoreCase)
-                    ? location
-                    : new Uri(new Uri(whepUrl), location).ToString();
+                ? location
+                : new Uri(new Uri(activeWhepUrl), location).ToString();
             }
 
             // 8. Apply the SDP answer
@@ -211,7 +228,13 @@ public class LivreStreamReceiver : MonoBehaviour
         // Tell the server the session is over (best effort)
         if (!string.IsNullOrEmpty(resourceUrl))
         {
-            UnityWebRequest.Delete(resourceUrl).SendWebRequest();
+            var deleteReq = UnityWebRequest.Delete(resourceUrl);
+
+            if (!string.IsNullOrEmpty(IntentReceiver.LaravelSessionToken))
+            {
+                deleteReq.SetRequestHeader("Authorization", $"Bearer {IntentReceiver.LaravelSessionToken}");
+            }
+            deleteReq.SendWebRequest();
         }
 
         receivedTexture = null;

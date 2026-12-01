@@ -21,6 +21,7 @@ public class DroneControlPayload
 public class GrabMovementInput : MonoBehaviour
 {
     [Header("WebSocket Settings")]
+    [Tooltip("Fallback WebSocket endpoint (used if IntentReceiver.MovementSocketUrl is empty)")]
     public string serverUrl = "ws://localhost:8080/ws";
     [Tooltip("Send rate in Hz while moving (e.g., 30 = 30 updates per second)")]
     public float sendRateHz = 30f;
@@ -33,9 +34,15 @@ public class GrabMovementInput : MonoBehaviour
     private CancellationTokenSource cts;
     private bool wasActiveLastFrame = false;
     private float nextSendTime = 0f;
+    private string activeServerUrl;
 
     private async void Start()
     {
+        // Resolve WebSocket URL from SessionTokenReceiver (with Inspector fallback)
+        activeServerUrl = !string.IsNullOrEmpty(IntentReceiver.MovementSocketUrl)
+            ? IntentReceiver.MovementSocketUrl
+            : serverUrl;
+
         await ConnectWebSocket();
     }
 
@@ -44,10 +51,19 @@ public class GrabMovementInput : MonoBehaviour
         cts = new CancellationTokenSource();
         webSocket = new ClientWebSocket();
 
+        // Attach the Laravel session token as a Bearer header
+        if (!string.IsNullOrEmpty(IntentReceiver.LaravelSessionToken))
+        {
+            webSocket.Options.SetRequestHeader(
+                "Authorization",
+                $"Bearer {IntentReceiver.LaravelSessionToken}"
+            );
+        }
+
         try
         {
-            await webSocket.ConnectAsync(new Uri(serverUrl), cts.Token);
-            Debug.Log($"🟢 Connected to WebSocket: {serverUrl}");
+            await webSocket.ConnectAsync(new Uri(activeServerUrl), cts.Token);
+            Debug.Log($"🟢 Connected to WebSocket: {activeServerUrl}");
         }
         catch (Exception ex)
         {
