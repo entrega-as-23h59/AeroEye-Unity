@@ -612,8 +612,8 @@ inline int32_t List_1_get_Item_mDAE09B42049983EFF5F565C2A54C0541A9EC97A9 (List_1
 	((  void (*) (List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A*, int32_t, Il2CppFullySharedGenericAny*, const RuntimeMethod*))List_1_get_Item_m6E4BA37C1FB558E4A62AE4324212E45D09C5C937_gshared)((List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A*)__this, ___0_index, (Il2CppFullySharedGenericAny*)&il2cppRetVal, method);
 	return il2cppRetVal;
 }
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void TrackedPoseDriver_set_deviceType_m8928B93C062C7E11D74488DF75E7E0B975FE2B8B_inline (TrackedPoseDriver_t5A2DEE7957ED76932DB7460383BF09AB1CB4CCCD* __this, int32_t ___0_value, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void TrackedPoseDriver_set_poseSource_mEAA5E3640295ACF067287B196FDDCFD69120CC68_inline (TrackedPoseDriver_t5A2DEE7957ED76932DB7460383BF09AB1CB4CCCD* __this, int32_t ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TrackedPoseDriver_set_deviceType_m8928B93C062C7E11D74488DF75E7E0B975FE2B8B (TrackedPoseDriver_t5A2DEE7957ED76932DB7460383BF09AB1CB4CCCD* __this, int32_t ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TrackedPoseDriver_set_poseSource_mEAA5E3640295ACF067287B196FDDCFD69120CC68 (TrackedPoseDriver_t5A2DEE7957ED76932DB7460383BF09AB1CB4CCCD* __this, int32_t ___0_value, const RuntimeMethod* method) ;
 inline int32_t List_1_get_Count_m7531720607E082DFD1BDAEBC0CF0C8A890C361FD_inline (List_1_t8A06DB5554CD76CE072807DE6EF4198109D84E53* __this, const RuntimeMethod* method)
 {
 	return ((  int32_t (*) (List_1_t8A06DB5554CD76CE072807DE6EF4198109D84E53*, const RuntimeMethod*))List_1_get_Count_mD2ED26ACAF3BAF386FFEA83893BA51DB9FD8BA30_gshared_inline)(__this, method);
@@ -658,7 +658,7 @@ inline void List_1_AddWithResize_mA6DFDBC2B22D6318212C6989A34784BD8303AF33 (List
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 94650
+// Method Definition Index: 95316
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TrackedPoseDriverDataDescription__ctor_m76D45B5826854354DF5D5F3962767B0ED49FD5E7 (TrackedPoseDriverDataDescription_tDD80D37EB4F938007BCE0FAB9705032594E4D9FF* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -667,7 +667,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TrackedPoseDriverDataDescription__ctor_m
 		return;
 	}
 }
-// Method Definition Index: 94651
+// Method Definition Index: 95317
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TrackedPoseDriverDataDescription__cctor_mB66097427DE427D6DAC5B5A68CC2D35E7526BE27 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -912,7 +912,7 @@ IL2CPP_EXTERN_C void PoseData_t67ECD1DA6257206C1935CCD030E1E1EF57E1443A_marshal_
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 94652
+// Method Definition Index: 95318
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t PoseDataSource_GetNodePoseData_m07EE5781C7E0EB625084A340D115C34C47B07B8E (int32_t ___0_node, Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971* ___1_resultPose, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -931,7 +931,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t PoseDataSource_GetNodePoseData_m07EE5
 	memset((&V_1), 0, sizeof(V_1));
 	XRNodeState_t683158812A1D80A6BC73DB97405BB0B795A9111A V_2;
 	memset((&V_2), 0, sizeof(V_2));
-	int32_t V_3 = 0;
+	bool V_3 = false;
+	bool V_4 = false;
+	bool V_5 = false;
+	int32_t V_6 = 0;
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:98>
 		V_0 = 0;
@@ -950,7 +953,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t PoseDataSource_GetNodePoseData_m07EE5
 		auto __finallyBlock = il2cpp::utils::Finally([&]
 		{
 
-FINALLY_0060:
+FINALLY_0077:
 			{
 				Enumerator_Dispose_m45953E5026A133C608DD6B470298999D2733B392((&V_1), Enumerator_Dispose_m45953E5026A133C608DD6B470298999D2733B392_RuntimeMethod_var);
 				return;
@@ -959,10 +962,10 @@ FINALLY_0060:
 		try
 		{
 			{
-				goto IL_0055_1;
+				goto IL_006c_1;
 			}
 
-IL_0019_1:
+IL_001c_1:
 			{
 				//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:100>
 				XRNodeState_t683158812A1D80A6BC73DB97405BB0B795A9111A L_3;
@@ -972,66 +975,76 @@ IL_0019_1:
 				int32_t L_4;
 				L_4 = XRNodeState_get_nodeType_mFC49286B25FF7732CE6CAF231A1DE5C083C13932((&V_2), NULL);
 				int32_t L_5 = ___0_node;
-				if ((!(((uint32_t)L_4) == ((uint32_t)L_5))))
+				V_3 = (bool)((((int32_t)L_4) == ((int32_t)L_5))? 1 : 0);
+				bool L_6 = V_3;
+				if (!L_6)
 				{
-					goto IL_0055_1;
+					goto IL_006b_1;
 				}
 			}
 			{
 				//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:104>
-				Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971* L_6 = ___1_resultPose;
-				Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_7 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&L_6->___position);
-				bool L_8;
-				L_8 = XRNodeState_TryGetPosition_mC17C5DFEEA4062A6D91D7E252DD108829AC4E0A6((&V_2), L_7, NULL);
-				if (!L_8)
+				Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971* L_7 = ___1_resultPose;
+				Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_8 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&L_7->___position);
+				bool L_9;
+				L_9 = XRNodeState_TryGetPosition_mC17C5DFEEA4062A6D91D7E252DD108829AC4E0A6((&V_2), L_8, NULL);
+				V_4 = L_9;
+				bool L_10 = V_4;
+				if (!L_10)
 				{
-					goto IL_003e_1;
+					goto IL_004d_1;
 				}
 			}
 			{
 				//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:106>
-				int32_t L_9 = V_0;
-				V_0 = ((int32_t)((int32_t)L_9|1));
+				int32_t L_11 = V_0;
+				V_0 = ((int32_t)((int32_t)L_11|1));
 			}
 
-IL_003e_1:
+IL_004d_1:
 			{
 				//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:108>
-				Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971* L_10 = ___1_resultPose;
-				Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974* L_11 = (Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974*)(&L_10->___rotation);
-				bool L_12;
-				L_12 = XRNodeState_TryGetRotation_mA7F9597BE3AFE747BF2F95BF491779520FEF7301((&V_2), L_11, NULL);
-				if (!L_12)
+				Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971* L_12 = ___1_resultPose;
+				Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974* L_13 = (Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974*)(&L_12->___rotation);
+				bool L_14;
+				L_14 = XRNodeState_TryGetRotation_mA7F9597BE3AFE747BF2F95BF491779520FEF7301((&V_2), L_13, NULL);
+				V_5 = L_14;
+				bool L_15 = V_5;
+				if (!L_15)
 				{
-					goto IL_0051_1;
+					goto IL_0066_1;
 				}
 			}
 			{
 				//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:110>
-				int32_t L_13 = V_0;
-				V_0 = ((int32_t)((int32_t)L_13|2));
+				int32_t L_16 = V_0;
+				V_0 = ((int32_t)((int32_t)L_16|2));
 			}
 
-IL_0051_1:
+IL_0066_1:
 			{
 				//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:112>
-				int32_t L_14 = V_0;
-				V_3 = L_14;
-				goto IL_007b;
+				int32_t L_17 = V_0;
+				V_6 = L_17;
+				goto IL_0096;
 			}
 
-IL_0055_1:
+IL_006b_1:
+			{
+			}
+
+IL_006c_1:
 			{
 				//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:100>
-				bool L_15;
-				L_15 = Enumerator_MoveNext_m554D09004F3CA1F349AC0B84F21996392C777B32((&V_1), Enumerator_MoveNext_m554D09004F3CA1F349AC0B84F21996392C777B32_RuntimeMethod_var);
-				if (L_15)
+				bool L_18;
+				L_18 = Enumerator_MoveNext_m554D09004F3CA1F349AC0B84F21996392C777B32((&V_1), Enumerator_MoveNext_m554D09004F3CA1F349AC0B84F21996392C777B32_RuntimeMethod_var);
+				if (L_18)
 				{
-					goto IL_0019_1;
+					goto IL_001c_1;
 				}
 			}
 			{
-				goto IL_006e;
+				goto IL_0086;
 			}
 		}
 		catch(Il2CppExceptionWrapper& e)
@@ -1040,27 +1053,28 @@ IL_0055_1:
 		}
 	}
 
-IL_006e:
+IL_0086:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:115>
-		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971* L_16 = ___1_resultPose;
+		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971* L_19 = ___1_resultPose;
 		il2cpp_codegen_runtime_class_init_inline(Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971_il2cpp_TypeInfo_var);
-		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_17;
-		L_17 = Pose_get_identity_m145C7BA9D895CD7F8CCE2483B69764F7A9FEC66E(NULL);
-		*(Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971*)L_16 = L_17;
+		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_20;
+		L_20 = Pose_get_identity_m145C7BA9D895CD7F8CCE2483B69764F7A9FEC66E(NULL);
+		*(Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971*)L_19 = L_20;
 		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:116>
-		int32_t L_18 = V_0;
-		return L_18;
+		int32_t L_21 = V_0;
+		V_6 = L_21;
+		goto IL_0096;
 	}
 
-IL_007b:
+IL_0096:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:117>
-		int32_t L_19 = V_3;
-		return L_19;
+		int32_t L_22 = V_6;
+		return L_22;
 	}
 }
-// Method Definition Index: 94653
+// Method Definition Index: 95319
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PoseDataSource_TryGetDataFromSource_m9CCF52B621C860AB223A2F1B621C99E0106455F1 (int32_t ___0_poseSource, Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971* ___1_resultPose, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1069,6 +1083,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PoseDataSource_TryGetDataFromSource_m9CC
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&PoseDataSource_tF08072CF4DBA9641E6AE6D1DBA1D421DA9C46858_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:126>
 		int32_t L_0 = ___0_poseSource;
@@ -1076,10 +1091,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PoseDataSource_TryGetDataFromSource_m9CC
 		il2cpp_codegen_runtime_class_init_inline(PoseDataSource_tF08072CF4DBA9641E6AE6D1DBA1D421DA9C46858_il2cpp_TypeInfo_var);
 		int32_t L_2;
 		L_2 = PoseDataSource_GetDataFromSource_mD37A9CC706B99D7A2535DEA7CB0D40F7F47B277A(L_0, L_1, NULL);
-		return (bool)((((int32_t)L_2) == ((int32_t)3))? 1 : 0);
+		V_0 = (bool)((((int32_t)L_2) == ((int32_t)3))? 1 : 0);
+		goto IL_000e;
+	}
+
+IL_000e:
+	{
+		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:127>
+		bool L_3 = V_0;
+		return L_3;
 	}
 }
-// Method Definition Index: 94654
+// Method Definition Index: 95320
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t PoseDataSource_GetDataFromSource_mD37A9CC706B99D7A2535DEA7CB0D40F7F47B277A (int32_t ___0_poseSource, Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971* ___1_resultPose, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1094,185 +1117,219 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t PoseDataSource_GetDataFromSource_mD37
 		s_Il2CppMethodInitialized = true;
 	}
 	int32_t V_0 = 0;
+	int32_t V_1 = 0;
+	int32_t V_2 = 0;
+	bool V_3 = false;
+	int32_t V_4 = 0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:137>
 		int32_t L_0 = ___0_poseSource;
-		switch (L_0)
+		V_1 = L_0;
+		int32_t L_1 = V_1;
+		V_0 = L_1;
+		int32_t L_2 = V_0;
+		switch (L_2)
 		{
 			case 0:
 			{
-				goto IL_0049;
+				goto IL_0060;
 			}
 			case 1:
 			{
-				goto IL_0051;
+				goto IL_006c;
 			}
 			case 2:
 			{
-				goto IL_0061;
+				goto IL_0084;
 			}
 			case 3:
 			{
-				goto IL_0059;
+				goto IL_0078;
 			}
 			case 4:
 			{
-				goto IL_0069;
+				goto IL_0090;
 			}
 			case 5:
 			{
-				goto IL_0071;
+				goto IL_009c;
 			}
 			case 6:
 			{
-				goto IL_0079;
+				goto IL_00a8;
 			}
 			case 7:
 			{
-				goto IL_0081;
+				goto IL_00b4;
 			}
 			case 8:
 			{
-				goto IL_0081;
+				goto IL_00b4;
 			}
 			case 9:
 			{
-				goto IL_0081;
+				goto IL_00b4;
 			}
 			case 10:
 			{
-				goto IL_0034;
+				goto IL_0039;
 			}
 		}
 	}
 	{
-		goto IL_0081;
+		goto IL_00b4;
 	}
 
-IL_0034:
+IL_0039:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:141>
-		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971* L_1 = ___1_resultPose;
+		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971* L_3 = ___1_resultPose;
 		il2cpp_codegen_runtime_class_init_inline(PoseDataSource_tF08072CF4DBA9641E6AE6D1DBA1D421DA9C46858_il2cpp_TypeInfo_var);
-		int32_t L_2;
-		L_2 = PoseDataSource_GetNodePoseData_m07EE5781C7E0EB625084A340D115C34C47B07B8E(5, L_1, NULL);
-		V_0 = L_2;
+		int32_t L_4;
+		L_4 = PoseDataSource_GetNodePoseData_m07EE5781C7E0EB625084A340D115C34C47B07B8E(5, L_3, NULL);
+		V_2 = L_4;
 		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:142>
-		int32_t L_3 = V_0;
-		if (L_3)
+		int32_t L_5 = V_2;
+		V_3 = (bool)((((int32_t)L_5) == ((int32_t)0))? 1 : 0);
+		bool L_6 = V_3;
+		if (!L_6)
 		{
-			goto IL_0047;
+			goto IL_0058;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:143>
-		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971* L_4 = ___1_resultPose;
-		il2cpp_codegen_runtime_class_init_inline(PoseDataSource_tF08072CF4DBA9641E6AE6D1DBA1D421DA9C46858_il2cpp_TypeInfo_var);
-		int32_t L_5;
-		L_5 = PoseDataSource_GetNodePoseData_m07EE5781C7E0EB625084A340D115C34C47B07B8E(4, L_4, NULL);
-		return L_5;
-	}
-
-IL_0047:
-	{
-		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:144>
-		int32_t L_6 = V_0;
-		return L_6;
-	}
-
-IL_0049:
-	{
-		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:148>
 		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971* L_7 = ___1_resultPose;
 		il2cpp_codegen_runtime_class_init_inline(PoseDataSource_tF08072CF4DBA9641E6AE6D1DBA1D421DA9C46858_il2cpp_TypeInfo_var);
 		int32_t L_8;
-		L_8 = PoseDataSource_GetNodePoseData_m07EE5781C7E0EB625084A340D115C34C47B07B8E(0, L_7, NULL);
-		return L_8;
+		L_8 = PoseDataSource_GetNodePoseData_m07EE5781C7E0EB625084A340D115C34C47B07B8E(4, L_7, NULL);
+		V_4 = L_8;
+		goto IL_00e8;
 	}
 
-IL_0051:
+IL_0058:
+	{
+		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:144>
+		int32_t L_9 = V_2;
+		V_4 = L_9;
+		goto IL_00e8;
+	}
+
+IL_0060:
+	{
+		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:148>
+		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971* L_10 = ___1_resultPose;
+		il2cpp_codegen_runtime_class_init_inline(PoseDataSource_tF08072CF4DBA9641E6AE6D1DBA1D421DA9C46858_il2cpp_TypeInfo_var);
+		int32_t L_11;
+		L_11 = PoseDataSource_GetNodePoseData_m07EE5781C7E0EB625084A340D115C34C47B07B8E(0, L_10, NULL);
+		V_4 = L_11;
+		goto IL_00e8;
+	}
+
+IL_006c:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:152>
-		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971* L_9 = ___1_resultPose;
+		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971* L_12 = ___1_resultPose;
 		il2cpp_codegen_runtime_class_init_inline(PoseDataSource_tF08072CF4DBA9641E6AE6D1DBA1D421DA9C46858_il2cpp_TypeInfo_var);
-		int32_t L_10;
-		L_10 = PoseDataSource_GetNodePoseData_m07EE5781C7E0EB625084A340D115C34C47B07B8E(1, L_9, NULL);
-		return L_10;
+		int32_t L_13;
+		L_13 = PoseDataSource_GetNodePoseData_m07EE5781C7E0EB625084A340D115C34C47B07B8E(1, L_12, NULL);
+		V_4 = L_13;
+		goto IL_00e8;
 	}
 
-IL_0059:
+IL_0078:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:156>
-		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971* L_11 = ___1_resultPose;
+		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971* L_14 = ___1_resultPose;
 		il2cpp_codegen_runtime_class_init_inline(PoseDataSource_tF08072CF4DBA9641E6AE6D1DBA1D421DA9C46858_il2cpp_TypeInfo_var);
-		int32_t L_12;
-		L_12 = PoseDataSource_GetNodePoseData_m07EE5781C7E0EB625084A340D115C34C47B07B8E(3, L_11, NULL);
-		return L_12;
+		int32_t L_15;
+		L_15 = PoseDataSource_GetNodePoseData_m07EE5781C7E0EB625084A340D115C34C47B07B8E(3, L_14, NULL);
+		V_4 = L_15;
+		goto IL_00e8;
 	}
 
-IL_0061:
+IL_0084:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:160>
-		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971* L_13 = ___1_resultPose;
+		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971* L_16 = ___1_resultPose;
 		il2cpp_codegen_runtime_class_init_inline(PoseDataSource_tF08072CF4DBA9641E6AE6D1DBA1D421DA9C46858_il2cpp_TypeInfo_var);
-		int32_t L_14;
-		L_14 = PoseDataSource_GetNodePoseData_m07EE5781C7E0EB625084A340D115C34C47B07B8E(2, L_13, NULL);
-		return L_14;
+		int32_t L_17;
+		L_17 = PoseDataSource_GetNodePoseData_m07EE5781C7E0EB625084A340D115C34C47B07B8E(2, L_16, NULL);
+		V_4 = L_17;
+		goto IL_00e8;
 	}
 
-IL_0069:
+IL_0090:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:164>
-		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971* L_15 = ___1_resultPose;
+		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971* L_18 = ___1_resultPose;
 		il2cpp_codegen_runtime_class_init_inline(PoseDataSource_tF08072CF4DBA9641E6AE6D1DBA1D421DA9C46858_il2cpp_TypeInfo_var);
-		int32_t L_16;
-		L_16 = PoseDataSource_GetNodePoseData_m07EE5781C7E0EB625084A340D115C34C47B07B8E(4, L_15, NULL);
-		return L_16;
+		int32_t L_19;
+		L_19 = PoseDataSource_GetNodePoseData_m07EE5781C7E0EB625084A340D115C34C47B07B8E(4, L_18, NULL);
+		V_4 = L_19;
+		goto IL_00e8;
 	}
 
-IL_0071:
+IL_009c:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:168>
-		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971* L_17 = ___1_resultPose;
+		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971* L_20 = ___1_resultPose;
 		il2cpp_codegen_runtime_class_init_inline(PoseDataSource_tF08072CF4DBA9641E6AE6D1DBA1D421DA9C46858_il2cpp_TypeInfo_var);
-		int32_t L_18;
-		L_18 = PoseDataSource_GetNodePoseData_m07EE5781C7E0EB625084A340D115C34C47B07B8E(5, L_17, NULL);
-		return L_18;
+		int32_t L_21;
+		L_21 = PoseDataSource_GetNodePoseData_m07EE5781C7E0EB625084A340D115C34C47B07B8E(5, L_20, NULL);
+		V_4 = L_21;
+		goto IL_00e8;
 	}
 
-IL_0079:
+IL_00a8:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:173>
-		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971* L_19 = ___1_resultPose;
+		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971* L_22 = ___1_resultPose;
 		il2cpp_codegen_runtime_class_init_inline(PoseDataSource_tF08072CF4DBA9641E6AE6D1DBA1D421DA9C46858_il2cpp_TypeInfo_var);
-		int32_t L_20;
-		L_20 = PoseDataSource_GetNodePoseData_m07EE5781C7E0EB625084A340D115C34C47B07B8E(2, L_19, NULL);
-		return L_20;
+		int32_t L_23;
+		L_23 = PoseDataSource_GetNodePoseData_m07EE5781C7E0EB625084A340D115C34C47B07B8E(2, L_22, NULL);
+		V_4 = L_23;
+		goto IL_00e8;
 	}
 
-IL_0081:
+IL_00b4:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:177>
-		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_21 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)1);
-		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_22 = L_21;
-		Il2CppFakeBox<int32_t> L_23(TrackedPose_t42F18C811DFF8DB05CD5711439B2FD640800563D_il2cpp_TypeInfo_var, (&___0_poseSource));
-		String_t* L_24;
-		L_24 = Enum_ToString_m946B0B83C4470457D0FF555D862022C72BB55741((Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2*)(&L_23), NULL);
-		NullCheck(L_22);
-		ArrayElementTypeCheck (L_22, L_24);
-		(L_22)->SetAt(static_cast<il2cpp_array_size_t>(0), (RuntimeObject*)L_24);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_24 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)1);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_25 = L_24;
+		Il2CppFakeBox<int32_t> L_26(TrackedPose_t42F18C811DFF8DB05CD5711439B2FD640800563D_il2cpp_TypeInfo_var, (&___0_poseSource));
+		String_t* L_27;
+		L_27 = Enum_ToString_m946B0B83C4470457D0FF555D862022C72BB55741((Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2*)(&L_26), NULL);
+		NullCheck(L_25);
+		ArrayElementTypeCheck (L_25, L_27);
+		(L_25)->SetAt(static_cast<il2cpp_array_size_t>(0), (RuntimeObject*)L_27);
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
-		Debug_LogWarningFormat_mD8224DEBCB6050F4E2BF55151F0C6A29B87DEFBC(_stringLiteral6A11DF976BD5EBFB477A52077A195879735F1FA0, L_22, NULL);
+		Debug_LogWarningFormat_mD8224DEBCB6050F4E2BF55151F0C6A29B87DEFBC(_stringLiteral6A11DF976BD5EBFB477A52077A195879735F1FA0, L_25, NULL);
+		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:178>
+		goto IL_00d8;
+	}
+
+IL_00d8:
+	{
 		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:182>
-		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971* L_25 = ___1_resultPose;
+		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971* L_28 = ___1_resultPose;
 		il2cpp_codegen_runtime_class_init_inline(Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971_il2cpp_TypeInfo_var);
-		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_26;
-		L_26 = Pose_get_identity_m145C7BA9D895CD7F8CCE2483B69764F7A9FEC66E(NULL);
-		*(Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971*)L_25 = L_26;
+		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_29;
+		L_29 = Pose_get_identity_m145C7BA9D895CD7F8CCE2483B69764F7A9FEC66E(NULL);
+		*(Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971*)L_28 = L_29;
 		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:183>
-		return (int32_t)(0);
+		V_4 = 0;
+		goto IL_00e8;
+	}
+
+IL_00e8:
+	{
+		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:184>
+		int32_t L_30 = V_4;
+		return L_30;
 	}
 }
-// Method Definition Index: 94655
+// Method Definition Index: 95321
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PoseDataSource__cctor_m2CA606CD693A292EED74511BED8CEC06870BA3F3 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1300,16 +1357,25 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PoseDataSource__cctor_m2CA606CD693A292EE
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 94656
+// Method Definition Index: 95322
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t TrackedPoseDriver_get_deviceType_m17B7178484ECE7F92482DE4C601BBBD70246B743 (TrackedPoseDriver_t5A2DEE7957ED76932DB7460383BF09AB1CB4CCCD* __this, const RuntimeMethod* method) 
 {
+	int32_t V_0 = 0;
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:283>
 		int32_t L_0 = __this->___m_Device;
-		return L_0;
+		V_0 = L_0;
+		goto IL_000a;
+	}
+
+IL_000a:
+	{
+		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:283>
+		int32_t L_1 = V_0;
+		return L_1;
 	}
 }
-// Method Definition Index: 94657
+// Method Definition Index: 95323
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TrackedPoseDriver_set_deviceType_m8928B93C062C7E11D74488DF75E7E0B975FE2B8B (TrackedPoseDriver_t5A2DEE7957ED76932DB7460383BF09AB1CB4CCCD* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -1320,16 +1386,25 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TrackedPoseDriver_set_deviceType_m8928B9
 		return;
 	}
 }
-// Method Definition Index: 94658
+// Method Definition Index: 95324
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t TrackedPoseDriver_get_poseSource_m9170B150EF9457C39E316C1FE4C94691ECA92106 (TrackedPoseDriver_t5A2DEE7957ED76932DB7460383BF09AB1CB4CCCD* __this, const RuntimeMethod* method) 
 {
+	int32_t V_0 = 0;
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:294>
 		int32_t L_0 = __this->___m_PoseSource;
-		return L_0;
+		V_0 = L_0;
+		goto IL_000a;
+	}
+
+IL_000a:
+	{
+		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:294>
+		int32_t L_1 = V_0;
+		return L_1;
 	}
 }
-// Method Definition Index: 94659
+// Method Definition Index: 95325
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TrackedPoseDriver_set_poseSource_mEAA5E3640295ACF067287B196FDDCFD69120CC68 (TrackedPoseDriver_t5A2DEE7957ED76932DB7460383BF09AB1CB4CCCD* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -1340,7 +1415,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TrackedPoseDriver_set_poseSource_mEAA5E3
 		return;
 	}
 }
-// Method Definition Index: 94660
+// Method Definition Index: 95326
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TrackedPoseDriver_SetPoseSource_m34F8A63205A899E7AE5CAFE116177BB64AC00C13 (TrackedPoseDriver_t5A2DEE7957ED76932DB7460383BF09AB1CB4CCCD* __this, int32_t ___0_deviceType, int32_t ___1_pose, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1353,9 +1428,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TrackedPoseDriver_SetPoseSource_m34F8A63
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TrackedPoseDriverDataDescription_tDD80D37EB4F938007BCE0FAB9705032594E4D9FF_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	PoseData_t67ECD1DA6257206C1935CCD030E1E1EF57E1443A V_0;
-	memset((&V_0), 0, sizeof(V_0));
-	int32_t V_1 = 0;
+	bool V_0 = false;
+	PoseData_t67ECD1DA6257206C1935CCD030E1E1EF57E1443A V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	int32_t V_2 = 0;
+	bool V_3 = false;
+	bool V_4 = false;
+	bool V_5 = false;
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:306>
 		int32_t L_0 = ___0_deviceType;
@@ -1364,89 +1443,115 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TrackedPoseDriver_SetPoseSource_m34F8A63
 		NullCheck(L_1);
 		int32_t L_2;
 		L_2 = List_1_get_Count_m106DB0BABC9DAF77E6EF512EC1804D2A9F2AC526_inline(L_1, List_1_get_Count_m106DB0BABC9DAF77E6EF512EC1804D2A9F2AC526_RuntimeMethod_var);
-		if ((((int32_t)L_0) >= ((int32_t)L_2)))
+		V_0 = (bool)((((int32_t)L_0) < ((int32_t)L_2))? 1 : 0);
+		bool L_3 = V_0;
+		if (!L_3)
 		{
-			goto IL_004e;
+			goto IL_0067;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:308>
 		il2cpp_codegen_runtime_class_init_inline(TrackedPoseDriverDataDescription_tDD80D37EB4F938007BCE0FAB9705032594E4D9FF_il2cpp_TypeInfo_var);
-		List_1_tA8C10B8A593896280D68A4B006217C43F236DE0D* L_3 = ((TrackedPoseDriverDataDescription_tDD80D37EB4F938007BCE0FAB9705032594E4D9FF_StaticFields*)il2cpp_codegen_static_fields_for(TrackedPoseDriverDataDescription_tDD80D37EB4F938007BCE0FAB9705032594E4D9FF_il2cpp_TypeInfo_var))->___DeviceData;
-		int32_t L_4 = ___0_deviceType;
-		NullCheck(L_3);
-		PoseData_t67ECD1DA6257206C1935CCD030E1E1EF57E1443A L_5;
-		L_5 = List_1_get_Item_mABC9A4CBF2AF4A0BFD791A6A90058196B57080DC(L_3, L_4, List_1_get_Item_mABC9A4CBF2AF4A0BFD791A6A90058196B57080DC_RuntimeMethod_var);
-		V_0 = L_5;
+		List_1_tA8C10B8A593896280D68A4B006217C43F236DE0D* L_4 = ((TrackedPoseDriverDataDescription_tDD80D37EB4F938007BCE0FAB9705032594E4D9FF_StaticFields*)il2cpp_codegen_static_fields_for(TrackedPoseDriverDataDescription_tDD80D37EB4F938007BCE0FAB9705032594E4D9FF_il2cpp_TypeInfo_var))->___DeviceData;
+		int32_t L_5 = ___0_deviceType;
+		NullCheck(L_4);
+		PoseData_t67ECD1DA6257206C1935CCD030E1E1EF57E1443A L_6;
+		L_6 = List_1_get_Item_mABC9A4CBF2AF4A0BFD791A6A90058196B57080DC(L_4, L_5, List_1_get_Item_mABC9A4CBF2AF4A0BFD791A6A90058196B57080DC_RuntimeMethod_var);
+		V_1 = L_6;
 		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:309>
-		V_1 = 0;
-		goto IL_0040;
+		V_2 = 0;
+		goto IL_0052;
 	}
 
-IL_001d:
+IL_0023:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:311>
-		PoseData_t67ECD1DA6257206C1935CCD030E1E1EF57E1443A L_6 = V_0;
-		List_1_t8A06DB5554CD76CE072807DE6EF4198109D84E53* L_7 = L_6.___Poses;
-		int32_t L_8 = V_1;
-		NullCheck(L_7);
-		int32_t L_9;
-		L_9 = List_1_get_Item_mDAE09B42049983EFF5F565C2A54C0541A9EC97A9(L_7, L_8, List_1_get_Item_mDAE09B42049983EFF5F565C2A54C0541A9EC97A9_RuntimeMethod_var);
-		int32_t L_10 = ___1_pose;
-		if ((!(((uint32_t)L_9) == ((uint32_t)L_10))))
+		PoseData_t67ECD1DA6257206C1935CCD030E1E1EF57E1443A L_7 = V_1;
+		List_1_t8A06DB5554CD76CE072807DE6EF4198109D84E53* L_8 = L_7.___Poses;
+		int32_t L_9 = V_2;
+		NullCheck(L_8);
+		int32_t L_10;
+		L_10 = List_1_get_Item_mDAE09B42049983EFF5F565C2A54C0541A9EC97A9(L_8, L_9, List_1_get_Item_mDAE09B42049983EFF5F565C2A54C0541A9EC97A9_RuntimeMethod_var);
+		int32_t L_11 = ___1_pose;
+		V_3 = (bool)((((int32_t)L_10) == ((int32_t)L_11))? 1 : 0);
+		bool L_12 = V_3;
+		if (!L_12)
 		{
-			goto IL_003c;
+			goto IL_004d;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:313>
-		int32_t L_11 = ___0_deviceType;
-		TrackedPoseDriver_set_deviceType_m8928B93C062C7E11D74488DF75E7E0B975FE2B8B_inline(__this, L_11, NULL);
+		int32_t L_13 = ___0_deviceType;
+		TrackedPoseDriver_set_deviceType_m8928B93C062C7E11D74488DF75E7E0B975FE2B8B(__this, L_13, NULL);
 		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:314>
-		int32_t L_12 = ___1_pose;
-		TrackedPoseDriver_set_poseSource_mEAA5E3640295ACF067287B196FDDCFD69120CC68_inline(__this, L_12, NULL);
+		int32_t L_14 = ___1_pose;
+		TrackedPoseDriver_set_poseSource_mEAA5E3640295ACF067287B196FDDCFD69120CC68(__this, L_14, NULL);
 		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:315>
-		return (bool)1;
+		V_4 = (bool)1;
+		goto IL_006c;
 	}
 
-IL_003c:
+IL_004d:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:309>
-		int32_t L_13 = V_1;
-		V_1 = ((int32_t)il2cpp_codegen_add(L_13, 1));
+		int32_t L_15 = V_2;
+		V_2 = ((int32_t)il2cpp_codegen_add(L_15, 1));
 	}
 
-IL_0040:
+IL_0052:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:309>
-		int32_t L_14 = V_1;
-		PoseData_t67ECD1DA6257206C1935CCD030E1E1EF57E1443A L_15 = V_0;
-		List_1_t8A06DB5554CD76CE072807DE6EF4198109D84E53* L_16 = L_15.___Poses;
-		NullCheck(L_16);
-		int32_t L_17;
-		L_17 = List_1_get_Count_m7531720607E082DFD1BDAEBC0CF0C8A890C361FD_inline(L_16, List_1_get_Count_m7531720607E082DFD1BDAEBC0CF0C8A890C361FD_RuntimeMethod_var);
-		if ((((int32_t)L_14) < ((int32_t)L_17)))
+		int32_t L_16 = V_2;
+		PoseData_t67ECD1DA6257206C1935CCD030E1E1EF57E1443A L_17 = V_1;
+		List_1_t8A06DB5554CD76CE072807DE6EF4198109D84E53* L_18 = L_17.___Poses;
+		NullCheck(L_18);
+		int32_t L_19;
+		L_19 = List_1_get_Count_m7531720607E082DFD1BDAEBC0CF0C8A890C361FD_inline(L_18, List_1_get_Count_m7531720607E082DFD1BDAEBC0CF0C8A890C361FD_RuntimeMethod_var);
+		V_5 = (bool)((((int32_t)L_16) < ((int32_t)L_19))? 1 : 0);
+		bool L_20 = V_5;
+		if (L_20)
 		{
-			goto IL_001d;
+			goto IL_0023;
 		}
 	}
+	{
+	}
 
-IL_004e:
+IL_0067:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:319>
-		return (bool)0;
+		V_4 = (bool)0;
+		goto IL_006c;
+	}
+
+IL_006c:
+	{
+		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:320>
+		bool L_21 = V_4;
+		return L_21;
 	}
 }
-// Method Definition Index: 94661
+// Method Definition Index: 95327
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR BasePoseProvider_t55E2883DF2C8052200284D64B68471636876FA1D* TrackedPoseDriver_get_poseProviderComponent_m4EEE14236F73AF01BA4FCE900DE6198BA5B71124 (TrackedPoseDriver_t5A2DEE7957ED76932DB7460383BF09AB1CB4CCCD* __this, const RuntimeMethod* method) 
 {
+	BasePoseProvider_t55E2883DF2C8052200284D64B68471636876FA1D* V_0 = NULL;
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:333>
 		BasePoseProvider_t55E2883DF2C8052200284D64B68471636876FA1D* L_0 = __this->___m_PoseProviderComponent;
-		return L_0;
+		V_0 = L_0;
+		goto IL_000a;
+	}
+
+IL_000a:
+	{
+		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:333>
+		BasePoseProvider_t55E2883DF2C8052200284D64B68471636876FA1D* L_1 = V_0;
+		return L_1;
 	}
 }
-// Method Definition Index: 94662
+// Method Definition Index: 95328
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TrackedPoseDriver_set_poseProviderComponent_mE69DED5BA85FA1712F75CCD9217223FA1A0F35EA (TrackedPoseDriver_t5A2DEE7957ED76932DB7460383BF09AB1CB4CCCD* __this, BasePoseProvider_t55E2883DF2C8052200284D64B68471636876FA1D* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -1458,7 +1563,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TrackedPoseDriver_set_poseProviderCompon
 		return;
 	}
 }
-// Method Definition Index: 94663
+// Method Definition Index: 95329
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t TrackedPoseDriver_GetPoseData_m3B8070CB063DE4D7A901AD9715E0016B68AADE6C (TrackedPoseDriver_t5A2DEE7957ED76932DB7460383BF09AB1CB4CCCD* __this, int32_t ___0_device, int32_t ___1_poseSource, Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971* ___2_resultPose, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1468,6 +1573,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t TrackedPoseDriver_GetPoseData_m3B8070
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&PoseDataSource_tF08072CF4DBA9641E6AE6D1DBA1D421DA9C46858_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	int32_t V_0 = 0;
+	int32_t G_B3_0 = 0;
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:339>
 		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:340>
@@ -1478,7 +1585,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t TrackedPoseDriver_GetPoseData_m3B8070
 		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
 		if (L_1)
 		{
-			goto IL_0016;
+			goto IL_0018;
 		}
 	}
 	{
@@ -1487,29 +1594,52 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t TrackedPoseDriver_GetPoseData_m3B8070
 		il2cpp_codegen_runtime_class_init_inline(PoseDataSource_tF08072CF4DBA9641E6AE6D1DBA1D421DA9C46858_il2cpp_TypeInfo_var);
 		int32_t L_4;
 		L_4 = PoseDataSource_GetDataFromSource_mD37A9CC706B99D7A2535DEA7CB0D40F7F47B277A(L_2, L_3, NULL);
-		return L_4;
+		G_B3_0 = L_4;
+		goto IL_0024;
 	}
 
-IL_0016:
+IL_0018:
 	{
 		BasePoseProvider_t55E2883DF2C8052200284D64B68471636876FA1D* L_5 = __this->___m_PoseProviderComponent;
 		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971* L_6 = ___2_resultPose;
 		NullCheck(L_5);
 		int32_t L_7;
 		L_7 = VirtualFuncInvoker1< int32_t, Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971* >::Invoke(4, L_5, L_6);
-		return L_7;
+		G_B3_0 = L_7;
+	}
+
+IL_0024:
+	{
+		V_0 = G_B3_0;
+		goto IL_0027;
+	}
+
+IL_0027:
+	{
+		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:342>
+		int32_t L_8 = V_0;
+		return L_8;
 	}
 }
-// Method Definition Index: 94664
+// Method Definition Index: 95330
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t TrackedPoseDriver_get_trackingType_m33BB19AE09F28F85E9E61022132218F6EB73C3B3 (TrackedPoseDriver_t5A2DEE7957ED76932DB7460383BF09AB1CB4CCCD* __this, const RuntimeMethod* method) 
 {
+	int32_t V_0 = 0;
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:370>
 		int32_t L_0 = __this->___m_TrackingType;
-		return L_0;
+		V_0 = L_0;
+		goto IL_000a;
+	}
+
+IL_000a:
+	{
+		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:370>
+		int32_t L_1 = V_0;
+		return L_1;
 	}
 }
-// Method Definition Index: 94665
+// Method Definition Index: 95331
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TrackedPoseDriver_set_trackingType_mF91C94B07D1761078015D0F74B5ACC663C5932F9 (TrackedPoseDriver_t5A2DEE7957ED76932DB7460383BF09AB1CB4CCCD* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -1520,16 +1650,25 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TrackedPoseDriver_set_trackingType_mF91C
 		return;
 	}
 }
-// Method Definition Index: 94666
+// Method Definition Index: 95332
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t TrackedPoseDriver_get_updateType_m89CCB2F9300BF6F6BA265B5120E03680FBFCF506 (TrackedPoseDriver_t5A2DEE7957ED76932DB7460383BF09AB1CB4CCCD* __this, const RuntimeMethod* method) 
 {
+	int32_t V_0 = 0;
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:402>
 		int32_t L_0 = __this->___m_UpdateType;
-		return L_0;
+		V_0 = L_0;
+		goto IL_000a;
+	}
+
+IL_000a:
+	{
+		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:402>
+		int32_t L_1 = V_0;
+		return L_1;
 	}
 }
-// Method Definition Index: 94667
+// Method Definition Index: 95333
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TrackedPoseDriver_set_updateType_m361300C65C0F5FA68728B8C18096573EBBFBA254 (TrackedPoseDriver_t5A2DEE7957ED76932DB7460383BF09AB1CB4CCCD* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -1540,16 +1679,25 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TrackedPoseDriver_set_updateType_m361300
 		return;
 	}
 }
-// Method Definition Index: 94668
+// Method Definition Index: 95334
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TrackedPoseDriver_get_UseRelativeTransform_m364C0EC379CBD6898EA09712A3245B3D9E69114B (TrackedPoseDriver_t5A2DEE7957ED76932DB7460383BF09AB1CB4CCCD* __this, const RuntimeMethod* method) 
 {
+	bool V_0 = false;
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:413>
 		bool L_0 = __this->___m_UseRelativeTransform;
-		return L_0;
+		V_0 = L_0;
+		goto IL_000a;
+	}
+
+IL_000a:
+	{
+		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:413>
+		bool L_1 = V_0;
+		return L_1;
 	}
 }
-// Method Definition Index: 94669
+// Method Definition Index: 95335
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TrackedPoseDriver_set_UseRelativeTransform_mCFB5B8BCF840C51BD0AA29F4F8CE255A4284BD90 (TrackedPoseDriver_t5A2DEE7957ED76932DB7460383BF09AB1CB4CCCD* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -1560,16 +1708,26 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TrackedPoseDriver_set_UseRelativeTransfo
 		return;
 	}
 }
-// Method Definition Index: 94670
+// Method Definition Index: 95336
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 TrackedPoseDriver_get_originPose_mBE222A120504DAAF230CE41A3A8BAB847FE28D08 (TrackedPoseDriver_t5A2DEE7957ED76932DB7460383BF09AB1CB4CCCD* __this, const RuntimeMethod* method) 
 {
+	Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 V_0;
+	memset((&V_0), 0, sizeof(V_0));
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:430>
 		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_0 = __this->___m_OriginPose;
-		return L_0;
+		V_0 = L_0;
+		goto IL_000a;
+	}
+
+IL_000a:
+	{
+		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:430>
+		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_1 = V_0;
+		return L_1;
 	}
 }
-// Method Definition Index: 94671
+// Method Definition Index: 95337
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TrackedPoseDriver_set_originPose_m2C46FCA44C17A58EF0A9F1479F64D612B8BD3612 (TrackedPoseDriver_t5A2DEE7957ED76932DB7460383BF09AB1CB4CCCD* __this, Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -1580,7 +1738,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TrackedPoseDriver_set_originPose_m2C46FC
 		return;
 	}
 }
-// Method Definition Index: 94672
+// Method Definition Index: 95338
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TrackedPoseDriver_CacheLocalPosition_m8D577E735DA73CDEB6CCAD152E457B141CB7A7D5 (TrackedPoseDriver_t5A2DEE7957ED76932DB7460383BF09AB1CB4CCCD* __this, const RuntimeMethod* method) 
 {
 	{
@@ -1604,7 +1762,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TrackedPoseDriver_CacheLocalPosition_m8D
 		return;
 	}
 }
-// Method Definition Index: 94673
+// Method Definition Index: 95339
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TrackedPoseDriver_ResetToCachedLocalPosition_m7FD46724D2BF37DFD65CEFB2DBD1A6F03BD3A90D (TrackedPoseDriver_t5A2DEE7957ED76932DB7460383BF09AB1CB4CCCD* __this, const RuntimeMethod* method) 
 {
 	{
@@ -1618,7 +1776,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TrackedPoseDriver_ResetToCachedLocalPosi
 		return;
 	}
 }
-// Method Definition Index: 94674
+// Method Definition Index: 95340
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TrackedPoseDriver_Awake_m1939FF8E60FD6C4D91FFCDFE3B861F83BB6C7EEE (TrackedPoseDriver_t5A2DEE7957ED76932DB7460383BF09AB1CB4CCCD* __this, const RuntimeMethod* method) 
 {
 	{
@@ -1628,7 +1786,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TrackedPoseDriver_Awake_m1939FF8E60FD6C4
 		return;
 	}
 }
-// Method Definition Index: 94675
+// Method Definition Index: 95341
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TrackedPoseDriver_OnDestroy_m34A5CEA220217311DF4076BFA69F1013D0F2DAAA (TrackedPoseDriver_t5A2DEE7957ED76932DB7460383BF09AB1CB4CCCD* __this, const RuntimeMethod* method) 
 {
 	{
@@ -1636,7 +1794,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TrackedPoseDriver_OnDestroy_m34A5CEA2202
 		return;
 	}
 }
-// Method Definition Index: 94676
+// Method Definition Index: 95342
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TrackedPoseDriver_OnEnable_m36C815D001B992B28CD69CA2F282EC7660C8E9F7 (TrackedPoseDriver_t5A2DEE7957ED76932DB7460383BF09AB1CB4CCCD* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1656,7 +1814,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TrackedPoseDriver_OnEnable_m36C815D001B9
 		return;
 	}
 }
-// Method Definition Index: 94677
+// Method Definition Index: 95343
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TrackedPoseDriver_OnDisable_mC6EB0D19C5ECC17A8F17DB478C978CAE0280790F (TrackedPoseDriver_t5A2DEE7957ED76932DB7460383BF09AB1CB4CCCD* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1678,105 +1836,148 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TrackedPoseDriver_OnDisable_mC6EB0D19C5E
 		return;
 	}
 }
-// Method Definition Index: 94678
+// Method Definition Index: 95344
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TrackedPoseDriver_FixedUpdate_m43910F40F01F60740C97F82D3157AFAE3587551A (TrackedPoseDriver_t5A2DEE7957ED76932DB7460383BF09AB1CB4CCCD* __this, const RuntimeMethod* method) 
 {
+	bool V_0 = false;
+	int32_t G_B3_0 = 0;
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:499>
 		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:500>
 		int32_t L_0 = __this->___m_UpdateType;
 		if ((((int32_t)L_0) == ((int32_t)1)))
 		{
-			goto IL_0011;
+			goto IL_0015;
 		}
 	}
 	{
 		int32_t L_1 = __this->___m_UpdateType;
-		if (L_1)
-		{
-			goto IL_0017;
-		}
+		G_B3_0 = ((((int32_t)L_1) == ((int32_t)0))? 1 : 0);
+		goto IL_0016;
 	}
 
-IL_0011:
+IL_0015:
+	{
+		G_B3_0 = 1;
+	}
+
+IL_0016:
+	{
+		V_0 = (bool)G_B3_0;
+		bool L_2 = V_0;
+		if (!L_2)
+		{
+			goto IL_0023;
+		}
+	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:502>
 		VirtualActionInvoker0::Invoke(12, __this);
 	}
 
-IL_0017:
+IL_0023:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:504>
 		return;
 	}
 }
-// Method Definition Index: 94679
+// Method Definition Index: 95345
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TrackedPoseDriver_Update_mA2D898B30A3072B68ED650C68DDF8A8461E04CCA (TrackedPoseDriver_t5A2DEE7957ED76932DB7460383BF09AB1CB4CCCD* __this, const RuntimeMethod* method) 
 {
+	bool V_0 = false;
+	int32_t G_B3_0 = 0;
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:511>
 		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:512>
 		int32_t L_0 = __this->___m_UpdateType;
 		if ((((int32_t)L_0) == ((int32_t)1)))
 		{
-			goto IL_0011;
+			goto IL_0015;
 		}
 	}
 	{
 		int32_t L_1 = __this->___m_UpdateType;
-		if (L_1)
-		{
-			goto IL_0017;
-		}
+		G_B3_0 = ((((int32_t)L_1) == ((int32_t)0))? 1 : 0);
+		goto IL_0016;
 	}
 
-IL_0011:
+IL_0015:
+	{
+		G_B3_0 = 1;
+	}
+
+IL_0016:
+	{
+		V_0 = (bool)G_B3_0;
+		bool L_2 = V_0;
+		if (!L_2)
+		{
+			goto IL_0023;
+		}
+	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:514>
 		VirtualActionInvoker0::Invoke(12, __this);
 	}
 
-IL_0017:
+IL_0023:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:516>
 		return;
 	}
 }
-// Method Definition Index: 94680
+// Method Definition Index: 95346
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TrackedPoseDriver_OnBeforeRender_m81B27C3A2FE49926AF76BB1E3332D35C313D2438 (TrackedPoseDriver_t5A2DEE7957ED76932DB7460383BF09AB1CB4CCCD* __this, const RuntimeMethod* method) 
 {
+	bool V_0 = false;
+	int32_t G_B3_0 = 0;
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:527>
 		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:528>
 		int32_t L_0 = __this->___m_UpdateType;
 		if ((((int32_t)L_0) == ((int32_t)2)))
 		{
-			goto IL_0011;
+			goto IL_0015;
 		}
 	}
 	{
 		int32_t L_1 = __this->___m_UpdateType;
-		if (L_1)
-		{
-			goto IL_0017;
-		}
+		G_B3_0 = ((((int32_t)L_1) == ((int32_t)0))? 1 : 0);
+		goto IL_0016;
 	}
 
-IL_0011:
+IL_0015:
+	{
+		G_B3_0 = 1;
+	}
+
+IL_0016:
+	{
+		V_0 = (bool)G_B3_0;
+		bool L_2 = V_0;
+		if (!L_2)
+		{
+			goto IL_0023;
+		}
+	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:530>
 		VirtualActionInvoker0::Invoke(12, __this);
 	}
 
-IL_0017:
+IL_0023:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:532>
 		return;
 	}
 }
-// Method Definition Index: 94681
+// Method Definition Index: 95347
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TrackedPoseDriver_SetLocalTransform_m470407210CD80790C2887973D09AFE97454CC2DF (TrackedPoseDriver_t5A2DEE7957ED76932DB7460383BF09AB1CB4CCCD* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_newPosition, Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___1_newRotation, int32_t ___2_poseFlags, const RuntimeMethod* method) 
 {
+	bool V_0 = false;
+	bool V_1 = false;
+	int32_t G_B4_0 = 0;
+	int32_t G_B10_0 = 0;
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:542>
 		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:543>
@@ -1784,77 +1985,103 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TrackedPoseDriver_SetLocalTransform_m470
 		int32_t L_0 = __this->___m_TrackingType;
 		if (!L_0)
 		{
-			goto IL_0011;
+			goto IL_0012;
 		}
 	}
 	{
 		int32_t L_1 = __this->___m_TrackingType;
 		if ((!(((uint32_t)L_1) == ((uint32_t)1))))
 		{
-			goto IL_0023;
+			goto IL_001a;
 		}
 	}
 
-IL_0011:
+IL_0012:
 	{
 		int32_t L_2 = ___2_poseFlags;
-		if ((((int32_t)((int32_t)((int32_t)L_2&2))) <= ((int32_t)0)))
+		G_B4_0 = ((((int32_t)((int32_t)((int32_t)L_2&2))) > ((int32_t)0))? 1 : 0);
+		goto IL_001b;
+	}
+
+IL_001a:
+	{
+		G_B4_0 = 0;
+	}
+
+IL_001b:
+	{
+		V_0 = (bool)G_B4_0;
+		bool L_3 = V_0;
+		if (!L_3)
 		{
-			goto IL_0023;
+			goto IL_002e;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:546>
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_3;
-		L_3 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
-		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_4 = ___1_newRotation;
-		NullCheck(L_3);
-		Transform_set_localRotation_mAB4A011D134BA58AB780BECC0025CA65F16185FA(L_3, L_4, NULL);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_4;
+		L_4 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_5 = ___1_newRotation;
+		NullCheck(L_4);
+		Transform_set_localRotation_mAB4A011D134BA58AB780BECC0025CA65F16185FA(L_4, L_5, NULL);
 	}
 
-IL_0023:
+IL_002e:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:549>
 		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:550>
 		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:551>
-		int32_t L_5 = __this->___m_TrackingType;
-		if (!L_5)
+		int32_t L_6 = __this->___m_TrackingType;
+		if (!L_6)
 		{
-			goto IL_0034;
+			goto IL_003f;
 		}
 	}
 	{
-		int32_t L_6 = __this->___m_TrackingType;
-		if ((!(((uint32_t)L_6) == ((uint32_t)2))))
+		int32_t L_7 = __this->___m_TrackingType;
+		if ((!(((uint32_t)L_7) == ((uint32_t)2))))
 		{
-			goto IL_0046;
+			goto IL_0047;
 		}
 	}
 
-IL_0034:
+IL_003f:
 	{
-		int32_t L_7 = ___2_poseFlags;
-		if ((((int32_t)((int32_t)((int32_t)L_7&1))) <= ((int32_t)0)))
+		int32_t L_8 = ___2_poseFlags;
+		G_B10_0 = ((((int32_t)((int32_t)((int32_t)L_8&1))) > ((int32_t)0))? 1 : 0);
+		goto IL_0048;
+	}
+
+IL_0047:
+	{
+		G_B10_0 = 0;
+	}
+
+IL_0048:
+	{
+		V_1 = (bool)G_B10_0;
+		bool L_9 = V_1;
+		if (!L_9)
 		{
-			goto IL_0046;
+			goto IL_005b;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:553>
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_8;
-		L_8 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_9 = ___0_newPosition;
-		NullCheck(L_8);
-		Transform_set_localPosition_mDE1C997F7D79C0885210B7732B4BA50EE7D73134(L_8, L_9, NULL);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_10;
+		L_10 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_11 = ___0_newPosition;
+		NullCheck(L_10);
+		Transform_set_localPosition_mDE1C997F7D79C0885210B7732B4BA50EE7D73134(L_10, L_11, NULL);
 	}
 
-IL_0046:
+IL_005b:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:555>
 		return;
 	}
 }
-// Method Definition Index: 94682
+// Method Definition Index: 95348
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 TrackedPoseDriver_TransformPoseByOriginIfNeeded_mA8C3ADCF55349F26E6AC90CC2488217ECC49F1B2 (TrackedPoseDriver_t5A2DEE7957ED76932DB7460383BF09AB1CB4CCCD* __this, Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 ___0_pose, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1863,31 +2090,45 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE797
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
+	Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 V_1;
+	memset((&V_1), 0, sizeof(V_1));
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:564>
 		bool L_0 = __this->___m_UseRelativeTransform;
-		if (!L_0)
+		V_0 = L_0;
+		bool L_1 = V_0;
+		if (!L_1)
 		{
-			goto IL_0016;
+			goto IL_001c;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:566>
-		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_1 = __this->___m_OriginPose;
+		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_2 = __this->___m_OriginPose;
 		il2cpp_codegen_runtime_class_init_inline(Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971_il2cpp_TypeInfo_var);
-		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_2;
-		L_2 = Pose_GetTransformedBy_m8B18A1ED205791F95CDC1D1F2A08A42D6DA02CBF((&___0_pose), L_1, NULL);
-		return L_2;
+		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_3;
+		L_3 = Pose_GetTransformedBy_m8B18A1ED205791F95CDC1D1F2A08A42D6DA02CBF((&___0_pose), L_2, NULL);
+		V_1 = L_3;
+		goto IL_0021;
 	}
 
-IL_0016:
+IL_001c:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:570>
-		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_3 = ___0_pose;
-		return L_3;
+		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_4 = ___0_pose;
+		V_1 = L_4;
+		goto IL_0021;
+	}
+
+IL_0021:
+	{
+		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:572>
+		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_5 = V_1;
+		return L_5;
 	}
 }
-// Method Definition Index: 94683
+// Method Definition Index: 95349
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TrackedPoseDriver_HasStereoCamera_mE463A159FA7B7116C667A01B6197B44B340823CE (TrackedPoseDriver_t5A2DEE7957ED76932DB7460383BF09AB1CB4CCCD* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1898,6 +2139,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TrackedPoseDriver_HasStereoCamera_mE463A
 		s_Il2CppMethodInitialized = true;
 	}
 	Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* V_0 = NULL;
+	bool V_1 = false;
+	int32_t G_B3_0 = 0;
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:576>
 		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_0;
@@ -1910,7 +2153,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TrackedPoseDriver_HasStereoCamera_mE463A
 		L_2 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_1, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
 		if (!L_2)
 		{
-			goto IL_0017;
+			goto IL_0019;
 		}
 	}
 	{
@@ -1918,78 +2161,102 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TrackedPoseDriver_HasStereoCamera_mE463A
 		NullCheck(L_3);
 		bool L_4;
 		L_4 = Camera_get_stereoEnabled_m33F6247051D68E8FFEF9C0EC34C6F4B4B53FC8AF(L_3, NULL);
-		return L_4;
+		G_B3_0 = ((int32_t)(L_4));
+		goto IL_001a;
 	}
 
-IL_0017:
+IL_0019:
 	{
-		return (bool)0;
+		G_B3_0 = 0;
+	}
+
+IL_001a:
+	{
+		V_1 = (bool)G_B3_0;
+		goto IL_001d;
+	}
+
+IL_001d:
+	{
+		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:578>
+		bool L_5 = V_1;
+		return L_5;
 	}
 }
-// Method Definition Index: 94684
+// Method Definition Index: 95350
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TrackedPoseDriver_PerformUpdate_m7ECADDEEA9C6EC284D0EB169605B6BCA34449D97 (TrackedPoseDriver_t5A2DEE7957ED76932DB7460383BF09AB1CB4CCCD* __this, const RuntimeMethod* method) 
 {
 	Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	int32_t V_1 = 0;
-	Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 V_2;
-	memset((&V_2), 0, sizeof(V_2));
+	bool V_2 = false;
+	bool V_3 = false;
+	Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 V_4;
+	memset((&V_4), 0, sizeof(V_4));
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:585>
 		bool L_0;
 		L_0 = Behaviour_get_enabled_mAAC9F15E9EBF552217A5AE2681589CC0BFA300C1(__this, NULL);
-		if (L_0)
+		V_2 = (bool)((((int32_t)L_0) == ((int32_t)0))? 1 : 0);
+		bool L_1 = V_2;
+		if (!L_1)
 		{
-			goto IL_0009;
+			goto IL_0010;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:586>
-		return;
+		goto IL_004e;
 	}
 
-IL_0009:
+IL_0010:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:588>
-		int32_t L_1 = __this->___m_Device;
-		int32_t L_2 = __this->___m_PoseSource;
-		int32_t L_3;
-		L_3 = TrackedPoseDriver_GetPoseData_m3B8070CB063DE4D7A901AD9715E0016B68AADE6C(__this, L_1, L_2, (&V_0), NULL);
-		V_1 = L_3;
+		int32_t L_2 = __this->___m_Device;
+		int32_t L_3 = __this->___m_PoseSource;
+		int32_t L_4;
+		L_4 = TrackedPoseDriver_GetPoseData_m3B8070CB063DE4D7A901AD9715E0016B68AADE6C(__this, L_2, L_3, (&V_0), NULL);
+		V_1 = L_4;
 		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:589>
-		int32_t L_4 = V_1;
-		if (!L_4)
+		int32_t L_5 = V_1;
+		V_3 = (bool)((!(((uint32_t)L_5) <= ((uint32_t)0)))? 1 : 0);
+		bool L_6 = V_3;
+		if (!L_6)
 		{
-			goto IL_003c;
+			goto IL_004e;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:591>
-		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_5 = V_0;
-		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_6;
-		L_6 = TrackedPoseDriver_TransformPoseByOriginIfNeeded_mA8C3ADCF55349F26E6AC90CC2488217ECC49F1B2(__this, L_5, NULL);
-		V_2 = L_6;
+		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_7 = V_0;
+		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_8;
+		L_8 = TrackedPoseDriver_TransformPoseByOriginIfNeeded_mA8C3ADCF55349F26E6AC90CC2488217ECC49F1B2(__this, L_7, NULL);
+		V_4 = L_8;
 		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:592>
-		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_7 = V_2;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_8 = L_7.___position;
-		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_9 = V_2;
-		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_10 = L_9.___rotation;
-		int32_t L_11 = V_1;
-		VirtualActionInvoker3< Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2, Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974, int32_t >::Invoke(11, __this, L_8, L_10, L_11);
+		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_9 = V_4;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_10 = L_9.___position;
+		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_11 = V_4;
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_12 = L_11.___rotation;
+		int32_t L_13 = V_1;
+		VirtualActionInvoker3< Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2, Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974, int32_t >::Invoke(11, __this, L_10, L_12, L_13);
 	}
 
-IL_003c:
+IL_004e:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:594>
 		return;
 	}
 }
-// Method Definition Index: 94685
+// Method Definition Index: 95351
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TrackedPoseDriver__ctor_mCB5636C22D685907A7D30BEA4FF3D5BD2FE5D3F0 (TrackedPoseDriver_t5A2DEE7957ED76932DB7460383BF09AB1CB4CCCD* __this, const RuntimeMethod* method) 
 {
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:288>
 		__this->___m_PoseSource = 2;
+		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:396>
+		__this->___m_UpdateType = 0;
+		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:407>
+		__this->___m_UseRelativeTransform = (bool)0;
 		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
 		return;
 	}
@@ -2034,31 +2301,44 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TrackedPoseDriver__ctor_mCB5636C22D68590
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 94686
+// Method Definition Index: 95352
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t BasePoseProvider_GetPoseFromProvider_m815E60EB1A0C2D449B60F60DDD0D49DCF7E68A69 (BasePoseProvider_t55E2883DF2C8052200284D64B68471636876FA1D* __this, Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971* ___0_output, const RuntimeMethod* method) 
 {
+	bool V_0 = false;
+	int32_t V_1 = 0;
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/BasePoseProvider.cs:23>
 		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971* L_0 = ___0_output;
 		bool L_1;
 		L_1 = VirtualFuncInvoker1< bool, Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971* >::Invoke(5, __this, L_0);
-		if (!L_1)
+		V_0 = L_1;
+		bool L_2 = V_0;
+		if (!L_2)
 		{
-			goto IL_000b;
+			goto IL_0011;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/BasePoseProvider.cs:25>
-		return (int32_t)(3);
+		V_1 = 3;
+		goto IL_0015;
 	}
 
-IL_000b:
+IL_0011:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/BasePoseProvider.cs:28>
-		return (int32_t)(0);
+		V_1 = 0;
+		goto IL_0015;
+	}
+
+IL_0015:
+	{
+		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/BasePoseProvider.cs:29>
+		int32_t L_3 = V_1;
+		return L_3;
 	}
 }
-// Method Definition Index: 94687
+// Method Definition Index: 95353
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BasePoseProvider_TryGetPoseFromProvider_m6961C33D08BB411C9E425EDE5813480319F9BFB0 (BasePoseProvider_t55E2883DF2C8052200284D64B68471636876FA1D* __this, Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971* ___0_output, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2067,6 +2347,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BasePoseProvider_TryGetPoseFromProvider_
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/BasePoseProvider.cs:40>
 		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971* L_0 = ___0_output;
@@ -2075,10 +2356,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BasePoseProvider_TryGetPoseFromProvider_
 		L_1 = Pose_get_identity_m145C7BA9D895CD7F8CCE2483B69764F7A9FEC66E(NULL);
 		*(Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971*)L_0 = L_1;
 		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/BasePoseProvider.cs:41>
-		return (bool)0;
+		V_0 = (bool)0;
+		goto IL_0010;
+	}
+
+IL_0010:
+	{
+		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/BasePoseProvider.cs:42>
+		bool L_2 = V_0;
+		return L_2;
 	}
 }
-// Method Definition Index: 94688
+// Method Definition Index: 95354
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BasePoseProvider__ctor_mB1BA00DFB674FA54CD28933D4335F6162B378020 (BasePoseProvider_t55E2883DF2C8052200284D64B68471636876FA1D* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2090,29 +2379,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BasePoseProvider__ctor_mB1BA00DFB674FA54
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
-// Method Definition Index: 94657
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void TrackedPoseDriver_set_deviceType_m8928B93C062C7E11D74488DF75E7E0B975FE2B8B_inline (TrackedPoseDriver_t5A2DEE7957ED76932DB7460383BF09AB1CB4CCCD* __this, int32_t ___0_value, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:284>
-		int32_t L_0 = ___0_value;
-		__this->___m_Device = L_0;
-		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:284>
-		return;
-	}
-}
-// Method Definition Index: 94659
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void TrackedPoseDriver_set_poseSource_mEAA5E3640295ACF067287B196FDDCFD69120CC68_inline (TrackedPoseDriver_t5A2DEE7957ED76932DB7460383BF09AB1CB4CCCD* __this, int32_t ___0_value, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:295>
-		int32_t L_0 = ___0_value;
-		__this->___m_PoseSource = L_0;
-		//<source_info:./Library/PackageCache/com.unity.xr.legacyinputhelpers@9535ff2c27ac/Runtime/TrackedPoseDriver/TrackedPoseDriver.cs:295>
-		return;
-	}
-}
-// Method Definition Index: 10476
+// Method Definition Index: 10661
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_mD4F3498FBD3BDD3F03CBCFB38041CBAC9C28CAFC_gshared_inline (List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A* __this, Il2CppFullySharedGenericAny ___0_item, const RuntimeMethod* method) 
 {
 	const uint32_t SizeOf_T_t664E2061A913AF1FEE499655BC64F0FDE10D2A5E = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 9));
@@ -2156,7 +2423,7 @@ IL_0034:
 		return;
 	}
 }
-// Method Definition Index: 10525
+// Method Definition Index: 10710
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Enumerator_get_Current_m8B42D4B2DE853B9D11B997120CD0228D4780E394_gshared_inline (Enumerator_tF5AC6CD19D283FBD724440520CEE68FE2602F7AF* __this, Il2CppFullySharedGenericAny* il2cppRetVal, const RuntimeMethod* method) 
 {
 	const uint32_t SizeOf_T_t010616E3077234188F9BB4FAF369F8571BC5F2E1 = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(InitializedTypeInfo(method->klass)->rgctx_data, 2));
@@ -2168,7 +2435,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Enumerator_get_Current_m8B42
 		return;
 	}
 }
-// Method Definition Index: 10466
+// Method Definition Index: 10651
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_mD2ED26ACAF3BAF386FFEA83893BA51DB9FD8BA30_gshared_inline (List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>

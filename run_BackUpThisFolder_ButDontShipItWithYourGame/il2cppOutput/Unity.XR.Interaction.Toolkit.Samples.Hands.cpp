@@ -751,19 +751,23 @@ struct U3CResetRigidbodyRoutineU3Ed__7_tD23442B8D711C17B43ACB603D6C02757C5424B21
 	int32_t ___U3CU3E1__state;
 	RuntimeObject* ___U3CU3E2__current;
 	Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* ___body;
+	ObjectResetPlane_t250386B64E13D2BF74C06B92F37342283E4C392B* ___U3CU3E4__this;
 };
 struct U3CActivateGestureDetectionU3Ed__19_tD8F5D2E8ACB4CDDE7371E0D209478DF18D0E8F99  : public RuntimeObject
 {
 	int32_t ___U3CU3E1__state;
 	RuntimeObject* ___U3CU3E2__current;
 	TeleportHandGesture_tBFB5D3B19CDE6E015D75C50B7679198A8C9879C2* ___U3CU3E4__this;
-	bool ___U3CshapeDetectedU3E5__2;
+	bool ___U3CshapeDetectedU3E5__1;
+	bool ___U3CnewStateU3E5__2;
 };
 struct U3CMaintainTeleportModeU3Ed__20_t025626798B2327AD7FA64288C27B803F87CA9302  : public RuntimeObject
 {
 	int32_t ___U3CU3E1__state;
 	RuntimeObject* ___U3CU3E2__current;
 	TeleportHandGesture_tBFB5D3B19CDE6E015D75C50B7679198A8C9879C2* ___U3CU3E4__this;
+	bool ___U3CshapeDetectedU3E5__1;
+	bool ___U3CinteractorIsSelectingU3E5__2;
 };
 struct U3CDelayedStartU3Ed__8_tC5DAEA8D69F45D22BF3BB23F64B89F128E7353CA  : public RuntimeObject
 {
@@ -782,6 +786,7 @@ struct U3CFadeOutVideoU3Ed__11_t1DD2B9ADED8DDC0AADA9D24E6DC12253DB439276  : publ
 	int32_t ___U3CU3E1__state;
 	RuntimeObject* ___U3CU3E2__current;
 	TutorialVideoPlayer_t49EC23FBAE217C573EEFFBC4FBD94BC36E21FF39* ___U3CU3E4__this;
+	float ___U3CfadeAmountU3E5__1;
 };
 struct U3CHideSliderAfterSecondsU3Ed__18_t08C1D122D5CEB6AA199CDB3EDC2C3714A5160F16  : public RuntimeObject
 {
@@ -1803,14 +1808,6 @@ struct Flags_t2ED4EFE461994B03533B3B524C8C2EA71315AAE6
 {
 	int32_t ___value__;
 };
-struct U3CMaintainJoystickModeU3Ed__23_tED3138443FE1040650151E8057BE56E6EE244ACD  : public RuntimeObject
-{
-	int32_t ___U3CU3E1__state;
-	RuntimeObject* ___U3CU3E2__current;
-	JoystickPinchHandGesture_t41C87F81DB543DAE59E325BB3C0C6057EF1ADEFC* ___U3CU3E4__this;
-	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___U3CinitialHandPosePositionU3E5__2;
-	bool ___U3CrotationProcessingThresholdExceededU3E5__3;
-};
 struct SystemGestureState_t257EC54C81DD6C9DF00092A22CF9B09C5E4FDB23 
 {
 	int32_t ___value__;
@@ -2197,6 +2194,29 @@ struct XRRaycastHit_t87A29A58C1D41AF1B3995B73777A7494B0695780
 	Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 ___m_Pose;
 	float ___m_Distance;
 	int32_t ___m_HitType;
+};
+struct U3CMaintainJoystickModeU3Ed__23_tED3138443FE1040650151E8057BE56E6EE244ACD  : public RuntimeObject
+{
+	int32_t ___U3CU3E1__state;
+	RuntimeObject* ___U3CU3E2__current;
+	JoystickPinchHandGesture_t41C87F81DB543DAE59E325BB3C0C6057EF1ADEFC* ___U3CU3E4__this;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___U3CinitialHandPosePositionU3E5__1;
+	bool ___U3CrotationProcessingThresholdExceededU3E5__2;
+	Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 ___U3CposeU3E5__3;
+	Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___U3CinitialRotationU3E5__4;
+	Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___U3CpalmUpRotationU3E5__5;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___U3CjoystickForwardU3E5__6;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___U3CplaneNormalU3E5__7;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___U3CnavigatorWorldPositionU3E5__8;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___U3CcurrentDeltaU3E5__9;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___U3CprojectedDeltaU3E5__10;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___U3CnormalizedInputValueU3E5__11;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___U3CrotatedInputValueU3E5__12;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___U3CcurrentDeltaU3E5__13;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___U3CprojectedDeltaU3E5__14;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___U3CnormalizedInputValueU3E5__15;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___U3CrotatedInputValueU3E5__16;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___U3CforwardOffsetPositionU3E5__17;
 };
 struct Action_1_t1FB720A83B3555E719F665FB0110E7C51487F3F8  : public MulticastDelegate_t
 {
@@ -4392,7 +4412,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VideoPlayer_Play_m8E99607F39F1D214BDD704
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VideoTimeScrubControl_VideoStop_m6DDC8EB1F357E377F09D7DA96F84A817AA180922 (VideoTimeScrubControl_t4CAB6398CCEA4EF6AC895E16B08B55DE67EBD8A7* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VideoTimeScrubControl_VideoPlay_mE1F839F463E29FCC5D2F750FF3DE5B4048782EAC (VideoTimeScrubControl_t4CAB6398CCEA4EF6AC895E16B08B55DE67EBD8A7* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VideoPlayer_set_frame_mDD1CBF9BD07C3720DC8B1798CE434BAD5B75803B (VideoPlayer_t48EA4A8117B822BC59590150DED9AD46C62F65D3* __this, int64_t ___0_value, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR SliderEvent_t92A82EF6C62E15AF92B640FE2D960E877E8C6555* Slider_get_onValueChanged_m4DA3FD0F8D7BB838F442C07F7796EEE584D0D4F6_inline (Slider_t87EA570E3D6556CABF57456C2F3873FFD86E652F* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SliderEvent_t92A82EF6C62E15AF92B640FE2D960E877E8C6555* Slider_get_onValueChanged_m4DA3FD0F8D7BB838F442C07F7796EEE584D0D4F6 (Slider_t87EA570E3D6556CABF57456C2F3873FFD86E652F* __this, const RuntimeMethod* method) ;
 inline void UnityAction_1__ctor_mF770070D0A4FE93F6E04DA37D2EC60429EA545E5 (UnityAction_1_tAEFA3C1C529F0E1AD7C7C7AFC88822D359E7AC90* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method)
 {
 	((  void (*) (UnityAction_1_tAEFA3C1C529F0E1AD7C7C7AFC88822D359E7AC90*, RuntimeObject*, intptr_t, const RuntimeMethod*))UnityAction_1__ctor_m5CDE58421961A2EE0BCD97B9A4F3602910C2CE29_gshared)(__this, ___0_object, ___1_method, method);
@@ -4783,7 +4803,7 @@ inline void List_1_AddWithResize_mA6DFDBC2B22D6318212C6989A34784BD8303AF33 (List
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 91574
+// Method Definition Index: 92202
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JoystickPinchHandGesture_OnEnable_m5B09B8DB7B35AA1DCFAC480D1F5634FF357BE14F (JoystickPinchHandGesture_t41C87F81DB543DAE59E325BB3C0C6057EF1ADEFC* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4815,7 +4835,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JoystickPinchHandGesture_OnEnable_m5B09B
 		return;
 	}
 }
-// Method Definition Index: 91575
+// Method Definition Index: 92203
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JoystickPinchHandGesture_OnDisable_m5F164FE61E313BC7E2541078044B71E65388C78B (JoystickPinchHandGesture_t41C87F81DB543DAE59E325BB3C0C6057EF1ADEFC* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4840,7 +4860,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JoystickPinchHandGesture_OnDisable_m5F16
 		return;
 	}
 }
-// Method Definition Index: 91576
+// Method Definition Index: 92204
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JoystickPinchHandGesture_StartJoystickPinchGestureTracking_m9B296835E8FB4749C2BF082B35B30660EEE54D2A (JoystickPinchHandGesture_t41C87F81DB543DAE59E325BB3C0C6057EF1ADEFC* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4849,59 +4869,65 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JoystickPinchHandGesture_StartJoystickPi
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
+	bool V_1 = false;
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/JoystickPinchHandGesture.cs:104>
 		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_0 = __this->___m_HoldGestureDetection;
-		if (!L_0)
+		V_0 = (bool)((!(((RuntimeObject*)(Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B*)L_0) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
+		bool L_1 = V_0;
+		if (!L_1)
 		{
-			goto IL_0014;
+			goto IL_001b;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/JoystickPinchHandGesture.cs:105>
-		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_1 = __this->___m_HoldGestureDetection;
-		MonoBehaviour_StopCoroutine_mB0FC91BE84203BD8E360B3FBAE5B958B4C5ED22A(__this, L_1, NULL);
+		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_2 = __this->___m_HoldGestureDetection;
+		MonoBehaviour_StopCoroutine_mB0FC91BE84203BD8E360B3FBAE5B958B4C5ED22A(__this, L_2, NULL);
 	}
 
-IL_0014:
+IL_001b:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/JoystickPinchHandGesture.cs:107>
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_2 = __this->___m_ReticleTransform;
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_3 = __this->___m_ReticleTransform;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		bool L_3;
-		L_3 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_2, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_3)
+		bool L_4;
+		L_4 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_3, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		V_1 = L_4;
+		bool L_5 = V_1;
+		if (!L_5)
 		{
-			goto IL_0038;
+			goto IL_0041;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/JoystickPinchHandGesture.cs:108>
-		XRInteractorLineVisual_t5E2AB7AB814E981F6E309FA420D13DDBCF11D12E* L_4 = __this->___m_XRInteractorLineVisual;
-		NullCheck(L_4);
-		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_5;
-		L_5 = XRInteractorLineVisual_get_reticle_m0D0C8ABBDDC2E345D5C815F6D39DEB42CEE7FC90_inline(L_4, NULL);
-		NullCheck(L_5);
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_6;
-		L_6 = GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56(L_5, NULL);
-		__this->___m_ReticleTransform = L_6;
-		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_ReticleTransform), (void*)L_6);
+		XRInteractorLineVisual_t5E2AB7AB814E981F6E309FA420D13DDBCF11D12E* L_6 = __this->___m_XRInteractorLineVisual;
+		NullCheck(L_6);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_7;
+		L_7 = XRInteractorLineVisual_get_reticle_m0D0C8ABBDDC2E345D5C815F6D39DEB42CEE7FC90_inline(L_6, NULL);
+		NullCheck(L_7);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_8;
+		L_8 = GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56(L_7, NULL);
+		__this->___m_ReticleTransform = L_8;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_ReticleTransform), (void*)L_8);
 	}
 
-IL_0038:
+IL_0041:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/JoystickPinchHandGesture.cs:110>
-		RuntimeObject* L_7;
-		L_7 = JoystickPinchHandGesture_MaintainJoystickMode_m4B172439F0F1EA7CF0396493ECC53FAD2EDC6DCB(__this, NULL);
-		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_8;
-		L_8 = MonoBehaviour_StartCoroutine_m4CAFF732AA28CD3BDC5363B44A863575530EC812(__this, L_7, NULL);
-		__this->___m_HoldGestureDetection = L_8;
-		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_HoldGestureDetection), (void*)L_8);
+		RuntimeObject* L_9;
+		L_9 = JoystickPinchHandGesture_MaintainJoystickMode_m4B172439F0F1EA7CF0396493ECC53FAD2EDC6DCB(__this, NULL);
+		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_10;
+		L_10 = MonoBehaviour_StartCoroutine_m4CAFF732AA28CD3BDC5363B44A863575530EC812(__this, L_9, NULL);
+		__this->___m_HoldGestureDetection = L_10;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_HoldGestureDetection), (void*)L_10);
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/JoystickPinchHandGesture.cs:111>
 		return;
 	}
 }
-// Method Definition Index: 91577
+// Method Definition Index: 92205
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JoystickPinchHandGesture_StopJoystickPinchHandGestureTracking_m91D54412EFEC267A644040E9C6B870D975337E4C (JoystickPinchHandGesture_t41C87F81DB543DAE59E325BB3C0C6057EF1ADEFC* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4934,7 +4960,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JoystickPinchHandGesture_StopJoystickPin
 		return;
 	}
 }
-// Method Definition Index: 91578
+// Method Definition Index: 92206
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JoystickPinchHandGesture_OnJointsUpdated_mB9B4A6BC2F611DCC45F0B9AB0F3B90F7B15C2682 (JoystickPinchHandGesture_t41C87F81DB543DAE59E325BB3C0C6057EF1ADEFC* __this, XRHandJointsUpdatedEventArgs_t23369A3B3D49D837CF21B765B7F0E248F362E31F* ___0_jointEventArgs, const RuntimeMethod* method) 
 {
 	{
@@ -4946,7 +4972,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JoystickPinchHandGesture_OnJointsUpdated
 		return;
 	}
 }
-// Method Definition Index: 91579
+// Method Definition Index: 92207
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JoystickPinchHandGesture_OnSelectEntered_m1F777165BE5F9D35DE7CE5C2E03441843215BCFC (JoystickPinchHandGesture_t41C87F81DB543DAE59E325BB3C0C6057EF1ADEFC* __this, SelectEnterEventArgs_t9220B1E6A9BB5A847C0476949ACE0182430BB938* ___0_args, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4983,7 +5009,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JoystickPinchHandGesture_OnSelectEntered
 		return;
 	}
 }
-// Method Definition Index: 91580
+// Method Definition Index: 92208
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* JoystickPinchHandGesture_MaintainJoystickMode_m4B172439F0F1EA7CF0396493ECC53FAD2EDC6DCB (JoystickPinchHandGesture_t41C87F81DB543DAE59E325BB3C0C6057EF1ADEFC* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5003,7 +5029,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* JoystickPinchHandGesture_Maint
 		return L_1;
 	}
 }
-// Method Definition Index: 91581
+// Method Definition Index: 92209
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JoystickPinchHandGesture__ctor_mB5C3FD8EF4E99C55877EBA92D339F582894620C6 (JoystickPinchHandGesture_t41C87F81DB543DAE59E325BB3C0C6057EF1ADEFC* __this, const RuntimeMethod* method) 
 {
 	{
@@ -5025,7 +5051,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JoystickPinchHandGesture__ctor_mB5C3FD8E
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 91582
+// Method Definition Index: 92210
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CMaintainJoystickModeU3Ed__23__ctor_mFBA76C8A803C80E13928E45127D897F5C2666521 (U3CMaintainJoystickModeU3Ed__23_tED3138443FE1040650151E8057BE56E6EE244ACD* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5036,7 +5062,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CMaintainJoystickModeU3Ed__23__ctor_mF
 		return;
 	}
 }
-// Method Definition Index: 91583
+// Method Definition Index: 92211
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CMaintainJoystickModeU3Ed__23_System_IDisposable_Dispose_m21B918855BE8E5A9FBBD3DDE9E3465558EC57CE6 (U3CMaintainJoystickModeU3Ed__23_tED3138443FE1040650151E8057BE56E6EE244ACD* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5044,7 +5070,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CMaintainJoystickModeU3Ed__23_System_I
 		return;
 	}
 }
-// Method Definition Index: 91584
+// Method Definition Index: 92212
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CMaintainJoystickModeU3Ed__23_MoveNext_mC1A17DEE5A6F5CE67C066DC1BA57C5FDD15B7FF7 (U3CMaintainJoystickModeU3Ed__23_tED3138443FE1040650151E8057BE56E6EE244ACD* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5054,388 +5080,452 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CMaintainJoystickModeU3Ed__23_MoveNext
 		s_Il2CppMethodInitialized = true;
 	}
 	int32_t V_0 = 0;
-	JoystickPinchHandGesture_t41C87F81DB543DAE59E325BB3C0C6057EF1ADEFC* V_1 = NULL;
-	Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 V_2;
+	bool V_1 = false;
+	XRHandJoint_tDB955774276659AFD2294D516FC8A76A51E94783 V_2;
 	memset((&V_2), 0, sizeof(V_2));
-	XRHandJoint_tDB955774276659AFD2294D516FC8A76A51E94783 V_3;
+	Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 V_3;
 	memset((&V_3), 0, sizeof(V_3));
-	Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 V_4;
-	memset((&V_4), 0, sizeof(V_4));
-	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_5;
-	memset((&V_5), 0, sizeof(V_5));
-	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_6;
-	memset((&V_6), 0, sizeof(V_6));
-	Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 V_7;
-	memset((&V_7), 0, sizeof(V_7));
-	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_8;
-	memset((&V_8), 0, sizeof(V_8));
-	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_9;
-	memset((&V_9), 0, sizeof(V_9));
-	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_10;
-	memset((&V_10), 0, sizeof(V_10));
-	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_11;
-	memset((&V_11), 0, sizeof(V_11));
-	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_12;
-	memset((&V_12), 0, sizeof(V_12));
-	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_13;
-	memset((&V_13), 0, sizeof(V_13));
+	bool V_4 = false;
+	bool V_5 = false;
+	bool V_6 = false;
+	int32_t G_B14_0 = 0;
 	{
 		int32_t L_0 = __this->___U3CU3E1__state;
 		V_0 = L_0;
-		JoystickPinchHandGesture_t41C87F81DB543DAE59E325BB3C0C6057EF1ADEFC* L_1 = __this->___U3CU3E4__this;
-		V_1 = L_1;
-		int32_t L_2 = V_0;
-		if (!L_2)
+		int32_t L_1 = V_0;
+		if (!L_1)
 		{
-			goto IL_001a;
+			goto IL_0012;
 		}
 	}
 	{
-		int32_t L_3 = V_0;
-		if ((((int32_t)L_3) == ((int32_t)1)))
+		goto IL_000c;
+	}
+
+IL_000c:
+	{
+		int32_t L_2 = V_0;
+		if ((((int32_t)L_2) == ((int32_t)1)))
 		{
-			goto IL_02b1;
+			goto IL_0014;
 		}
 	}
+	{
+		goto IL_0019;
+	}
+
+IL_0012:
+	{
+		goto IL_001b;
+	}
+
+IL_0014:
+	{
+		goto IL_04c7;
+	}
+
+IL_0019:
 	{
 		return (bool)0;
 	}
 
-IL_001a:
+IL_001b:
 	{
 		__this->___U3CU3E1__state = (-1);
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/JoystickPinchHandGesture.cs:151>
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4;
-		L_4 = Vector3_get_zero_m0C1249C3F25B1C70EAD3CC8B31259975A457AE39_inline(NULL);
-		__this->___U3CinitialHandPosePositionU3E5__2 = L_4;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3;
+		L_3 = Vector3_get_zero_m0C1249C3F25B1C70EAD3CC8B31259975A457AE39_inline(NULL);
+		__this->___U3CinitialHandPosePositionU3E5__1 = L_3;
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/JoystickPinchHandGesture.cs:152>
-		__this->___U3CrotationProcessingThresholdExceededU3E5__3 = (bool)0;
-		goto IL_02b8;
+		__this->___U3CrotationProcessingThresholdExceededU3E5__2 = (bool)0;
+		goto IL_04db;
 	}
 
-IL_0038:
+IL_003a:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/JoystickPinchHandGesture.cs:159>
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/JoystickPinchHandGesture.cs:160>
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/JoystickPinchHandGesture.cs:161>
-		JoystickPinchHandGesture_t41C87F81DB543DAE59E325BB3C0C6057EF1ADEFC* L_5 = V_1;
-		NullCheck(L_5);
-		XRHandJointsUpdatedEventArgs_t23369A3B3D49D837CF21B765B7F0E248F362E31F* L_6 = L_5->___m_LatestHandData;
-		if (!L_6)
+		JoystickPinchHandGesture_t41C87F81DB543DAE59E325BB3C0C6057EF1ADEFC* L_4 = __this->___U3CU3E4__this;
+		NullCheck(L_4);
+		XRHandJointsUpdatedEventArgs_t23369A3B3D49D837CF21B765B7F0E248F362E31F* L_5 = L_4->___m_LatestHandData;
+		if (!L_5)
 		{
-			goto IL_02a1;
+			goto IL_00b3;
 		}
 	}
 	{
-		JoystickPinchHandGesture_t41C87F81DB543DAE59E325BB3C0C6057EF1ADEFC* L_7 = V_1;
+		JoystickPinchHandGesture_t41C87F81DB543DAE59E325BB3C0C6057EF1ADEFC* L_6 = __this->___U3CU3E4__this;
+		NullCheck(L_6);
+		XRHandJointsUpdatedEventArgs_t23369A3B3D49D837CF21B765B7F0E248F362E31F* L_7 = L_6->___m_LatestHandData;
 		NullCheck(L_7);
-		XRHandJointsUpdatedEventArgs_t23369A3B3D49D837CF21B765B7F0E248F362E31F* L_8 = L_7->___m_LatestHandData;
+		XRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C* L_8;
+		L_8 = XRHandJointsUpdatedEventArgs_get_subsystem_m51DF184364282BEFE4D25FA886A5FAB30B8ABD1D_inline(L_7, NULL);
 		NullCheck(L_8);
-		XRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C* L_9;
-		L_9 = XRHandJointsUpdatedEventArgs_get_subsystem_m51DF184364282BEFE4D25FA886A5FAB30B8ABD1D_inline(L_8, NULL);
-		NullCheck(L_9);
-		bool L_10;
-		L_10 = SubsystemWithProvider_get_running_m6BF31FC3BDA38C56C0F60FEA37767A4151B22C44_inline(L_9, NULL);
-		if (!L_10)
+		bool L_9;
+		L_9 = SubsystemWithProvider_get_running_m6BF31FC3BDA38C56C0F60FEA37767A4151B22C44_inline(L_8, NULL);
+		if (!L_9)
 		{
-			goto IL_02a1;
+			goto IL_00b3;
 		}
 	}
 	{
-		JoystickPinchHandGesture_t41C87F81DB543DAE59E325BB3C0C6057EF1ADEFC* L_11 = V_1;
+		JoystickPinchHandGesture_t41C87F81DB543DAE59E325BB3C0C6057EF1ADEFC* L_10 = __this->___U3CU3E4__this;
+		NullCheck(L_10);
+		XRHandJointsUpdatedEventArgs_t23369A3B3D49D837CF21B765B7F0E248F362E31F* L_11 = L_10->___m_LatestHandData;
 		NullCheck(L_11);
-		XRHandJointsUpdatedEventArgs_t23369A3B3D49D837CF21B765B7F0E248F362E31F* L_12 = L_11->___m_LatestHandData;
-		NullCheck(L_12);
-		XRHand_t42370E2B19E7613E9C8FFA4A4B749C91FF021471* L_13 = (XRHand_t42370E2B19E7613E9C8FFA4A4B749C91FF021471*)(&L_12->___hand);
-		bool L_14;
-		L_14 = XRHand_get_isTracked_mDFC9D4FDE271E2DC90D5459B1A6EA304F97B7428_inline(L_13, NULL);
-		if (!L_14)
+		XRHand_t42370E2B19E7613E9C8FFA4A4B749C91FF021471* L_12 = (XRHand_t42370E2B19E7613E9C8FFA4A4B749C91FF021471*)(&L_11->___hand);
+		bool L_13;
+		L_13 = XRHand_get_isTracked_mDFC9D4FDE271E2DC90D5459B1A6EA304F97B7428_inline(L_12, NULL);
+		if (!L_13)
 		{
-			goto IL_02a1;
+			goto IL_00b3;
 		}
 	}
 	{
-		JoystickPinchHandGesture_t41C87F81DB543DAE59E325BB3C0C6057EF1ADEFC* L_15 = V_1;
-		NullCheck(L_15);
-		int32_t L_16 = L_15->___m_JoystickAttachInputJointID;
-		if (!L_16)
+		JoystickPinchHandGesture_t41C87F81DB543DAE59E325BB3C0C6057EF1ADEFC* L_14 = __this->___U3CU3E4__this;
+		NullCheck(L_14);
+		int32_t L_15 = L_14->___m_JoystickAttachInputJointID;
+		if (!L_15)
 		{
-			goto IL_02a1;
+			goto IL_00b3;
 		}
 	}
 	{
-		JoystickPinchHandGesture_t41C87F81DB543DAE59E325BB3C0C6057EF1ADEFC* L_17 = V_1;
+		JoystickPinchHandGesture_t41C87F81DB543DAE59E325BB3C0C6057EF1ADEFC* L_16 = __this->___U3CU3E4__this;
+		NullCheck(L_16);
+		XRHandJointsUpdatedEventArgs_t23369A3B3D49D837CF21B765B7F0E248F362E31F* L_17 = L_16->___m_LatestHandData;
 		NullCheck(L_17);
-		XRHandJointsUpdatedEventArgs_t23369A3B3D49D837CF21B765B7F0E248F362E31F* L_18 = L_17->___m_LatestHandData;
-		NullCheck(L_18);
-		XRHand_t42370E2B19E7613E9C8FFA4A4B749C91FF021471* L_19 = (XRHand_t42370E2B19E7613E9C8FFA4A4B749C91FF021471*)(&L_18->___hand);
-		JoystickPinchHandGesture_t41C87F81DB543DAE59E325BB3C0C6057EF1ADEFC* L_20 = V_1;
-		NullCheck(L_20);
-		int32_t L_21 = L_20->___m_JoystickAttachInputJointID;
-		XRHandJoint_tDB955774276659AFD2294D516FC8A76A51E94783 L_22;
-		L_22 = XRHand_GetJoint_mDD5E7D4F45C9701AF8911EA4394F258CB5E68035(L_19, L_21, NULL);
-		V_3 = L_22;
+		XRHand_t42370E2B19E7613E9C8FFA4A4B749C91FF021471* L_18 = (XRHand_t42370E2B19E7613E9C8FFA4A4B749C91FF021471*)(&L_17->___hand);
+		JoystickPinchHandGesture_t41C87F81DB543DAE59E325BB3C0C6057EF1ADEFC* L_19 = __this->___U3CU3E4__this;
+		NullCheck(L_19);
+		int32_t L_20 = L_19->___m_JoystickAttachInputJointID;
+		XRHandJoint_tDB955774276659AFD2294D516FC8A76A51E94783 L_21;
+		L_21 = XRHand_GetJoint_mDD5E7D4F45C9701AF8911EA4394F258CB5E68035(L_18, L_20, NULL);
+		V_2 = L_21;
+		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971* L_22 = (Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971*)(&__this->___U3CposeU3E5__3);
 		bool L_23;
-		L_23 = XRHandJoint_TryGetPose_m1AA1E69E7753E1CC4E64F8649751BF7D30CE113E((&V_3), (&V_2), NULL);
-		if (!L_23)
+		L_23 = XRHandJoint_TryGetPose_m1AA1E69E7753E1CC4E64F8649751BF7D30CE113E((&V_2), L_22, NULL);
+		G_B14_0 = ((int32_t)(L_23));
+		goto IL_00b4;
+	}
+
+IL_00b3:
+	{
+		G_B14_0 = 0;
+	}
+
+IL_00b4:
+	{
+		V_1 = (bool)G_B14_0;
+		bool L_24 = V_1;
+		if (!L_24)
 		{
-			goto IL_02a1;
+			goto IL_04b7;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/JoystickPinchHandGesture.cs:164>
-		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_24 = V_2;
-		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_25 = L_24.___rotation;
+		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971* L_25 = (Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971*)(&__this->___U3CposeU3E5__3);
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_26 = L_25->___rotation;
+		__this->___U3CinitialRotationU3E5__4 = L_26;
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/JoystickPinchHandGesture.cs:167>
-		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_26;
-		L_26 = Quaternion_Inverse_mD9C060AC626A7B406F4984AC98F8358DC89EF512_inline(L_25, NULL);
-		V_4 = L_26;
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_27 = __this->___U3CinitialRotationU3E5__4;
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_28;
+		L_28 = Quaternion_Inverse_mD9C060AC626A7B406F4984AC98F8358DC89EF512_inline(L_27, NULL);
+		__this->___U3CpalmUpRotationU3E5__5 = L_28;
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/JoystickPinchHandGesture.cs:168>
-		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_27 = V_4;
-		(&V_2)->___rotation = L_27;
+		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971* L_29 = (Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971*)(&__this->___U3CposeU3E5__3);
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_30 = __this->___U3CpalmUpRotationU3E5__5;
+		L_29->___rotation = L_30;
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/JoystickPinchHandGesture.cs:170>
-		JoystickPinchHandGesture_t41C87F81DB543DAE59E325BB3C0C6057EF1ADEFC* L_28 = V_1;
-		NullCheck(L_28);
-		XRHandJointsUpdatedEventArgs_t23369A3B3D49D837CF21B765B7F0E248F362E31F* L_29 = L_28->___m_LatestHandData;
-		NullCheck(L_29);
-		XRHand_t42370E2B19E7613E9C8FFA4A4B749C91FF021471* L_30 = (XRHand_t42370E2B19E7613E9C8FFA4A4B749C91FF021471*)(&L_29->___hand);
-		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_31;
-		L_31 = XRHand_get_rootPose_m4F34E7F55AEBFD2FF7491364ADB00B27BF86F1A5_inline(L_30, NULL);
-		V_7 = L_31;
+		JoystickPinchHandGesture_t41C87F81DB543DAE59E325BB3C0C6057EF1ADEFC* L_31 = __this->___U3CU3E4__this;
+		NullCheck(L_31);
+		XRHandJointsUpdatedEventArgs_t23369A3B3D49D837CF21B765B7F0E248F362E31F* L_32 = L_31->___m_LatestHandData;
+		NullCheck(L_32);
+		XRHand_t42370E2B19E7613E9C8FFA4A4B749C91FF021471* L_33 = (XRHand_t42370E2B19E7613E9C8FFA4A4B749C91FF021471*)(&L_32->___hand);
+		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_34;
+		L_34 = XRHand_get_rootPose_m4F34E7F55AEBFD2FF7491364ADB00B27BF86F1A5_inline(L_33, NULL);
+		V_3 = L_34;
 		il2cpp_codegen_runtime_class_init_inline(Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971_il2cpp_TypeInfo_var);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_32;
-		L_32 = Pose_get_forward_m510527153754B6C2B2CDFDEE25D7168E3C82372A((&V_7), NULL);
-		V_5 = L_32;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_35;
+		L_35 = Pose_get_forward_m510527153754B6C2B2CDFDEE25D7168E3C82372A((&V_3), NULL);
+		__this->___U3CjoystickForwardU3E5__6 = L_35;
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/JoystickPinchHandGesture.cs:171>
-		(&V_5)->___y = (0.0f);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_36 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___U3CjoystickForwardU3E5__6);
+		L_36->___y = (0.0f);
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/JoystickPinchHandGesture.cs:173>
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_33;
-		L_33 = Vector3_get_up_m128AF3FDC820BF59D5DE86D973E7DE3F20C3AEBA_inline(NULL);
-		V_6 = L_33;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_37;
+		L_37 = Vector3_get_up_m128AF3FDC820BF59D5DE86D973E7DE3F20C3AEBA_inline(NULL);
+		__this->___U3CplaneNormalU3E5__7 = L_37;
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/JoystickPinchHandGesture.cs:174>
-		JoystickPinchHandGesture_t41C87F81DB543DAE59E325BB3C0C6057EF1ADEFC* L_34 = V_1;
-		NullCheck(L_34);
-		bool L_35 = L_34->___m_JoystickCenterSet;
-		if (L_35)
+		JoystickPinchHandGesture_t41C87F81DB543DAE59E325BB3C0C6057EF1ADEFC* L_38 = __this->___U3CU3E4__this;
+		NullCheck(L_38);
+		bool L_39 = L_38->___m_JoystickCenterSet;
+		V_4 = (bool)((((int32_t)L_39) == ((int32_t)0))? 1 : 0);
+		bool L_40 = V_4;
+		if (!L_40)
 		{
-			goto IL_0194;
+			goto IL_02a8;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/JoystickPinchHandGesture.cs:176>
-		JoystickPinchHandGesture_t41C87F81DB543DAE59E325BB3C0C6057EF1ADEFC* L_36 = V_1;
-		NullCheck(L_36);
-		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971* L_37 = (Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971*)(&L_36->___m_CenterInTrackingSpace);
-		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_38 = V_2;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_39 = L_38.___position;
-		L_37->___position = L_39;
+		JoystickPinchHandGesture_t41C87F81DB543DAE59E325BB3C0C6057EF1ADEFC* L_41 = __this->___U3CU3E4__this;
+		NullCheck(L_41);
+		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971* L_42 = (Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971*)(&L_41->___m_CenterInTrackingSpace);
+		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971* L_43 = (Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971*)(&__this->___U3CposeU3E5__3);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_44 = L_43->___position;
+		L_42->___position = L_44;
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/JoystickPinchHandGesture.cs:177>
-		JoystickPinchHandGesture_t41C87F81DB543DAE59E325BB3C0C6057EF1ADEFC* L_40 = V_1;
-		NullCheck(L_40);
-		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971* L_41 = (Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971*)(&L_40->___m_CenterInTrackingSpace);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_42 = V_5;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_43 = V_6;
-		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_44;
-		L_44 = Quaternion_LookRotation_mFB02EDC8F733774DFAC3BEA4B4BB265A228F8307_inline(L_42, L_43, NULL);
-		L_41->___rotation = L_44;
-		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/JoystickPinchHandGesture.cs:178>
-		JoystickPinchHandGesture_t41C87F81DB543DAE59E325BB3C0C6057EF1ADEFC* L_45 = V_1;
+		JoystickPinchHandGesture_t41C87F81DB543DAE59E325BB3C0C6057EF1ADEFC* L_45 = __this->___U3CU3E4__this;
 		NullCheck(L_45);
-		L_45->___m_JoystickCenterSet = (bool)1;
+		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971* L_46 = (Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971*)(&L_45->___m_CenterInTrackingSpace);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_47 = __this->___U3CjoystickForwardU3E5__6;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_48 = __this->___U3CplaneNormalU3E5__7;
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_49;
+		L_49 = Quaternion_LookRotation_mFB02EDC8F733774DFAC3BEA4B4BB265A228F8307_inline(L_47, L_48, NULL);
+		L_46->___rotation = L_49;
+		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/JoystickPinchHandGesture.cs:178>
+		JoystickPinchHandGesture_t41C87F81DB543DAE59E325BB3C0C6057EF1ADEFC* L_50 = __this->___U3CU3E4__this;
+		NullCheck(L_50);
+		L_50->___m_JoystickCenterSet = (bool)1;
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/JoystickPinchHandGesture.cs:180>
-		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_46 = V_2;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_47 = L_46.___position;
-		__this->___U3CinitialHandPosePositionU3E5__2 = L_47;
+		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971* L_51 = (Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971*)(&__this->___U3CposeU3E5__3);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_52 = L_51->___position;
+		__this->___U3CinitialHandPosePositionU3E5__1 = L_52;
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/JoystickPinchHandGesture.cs:182>
-		JoystickPinchHandGesture_t41C87F81DB543DAE59E325BB3C0C6057EF1ADEFC* L_48 = V_1;
-		NullCheck(L_48);
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_49 = L_48->___m_XROrigin;
-		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_50 = V_2;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_51 = L_50.___position;
-		NullCheck(L_49);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_52;
-		L_52 = Transform_TransformPoint_m05BFF013DB830D7BFE44A007703694AE1062EE44(L_49, L_51, NULL);
-		V_8 = L_52;
-		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/JoystickPinchHandGesture.cs:183>
-		JoystickPinchHandGesture_t41C87F81DB543DAE59E325BB3C0C6057EF1ADEFC* L_53 = V_1;
+		JoystickPinchHandGesture_t41C87F81DB543DAE59E325BB3C0C6057EF1ADEFC* L_53 = __this->___U3CU3E4__this;
 		NullCheck(L_53);
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_54 = L_53->___m_NavigatorUI;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_55 = V_8;
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_54 = L_53->___m_XROrigin;
+		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971* L_55 = (Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971*)(&__this->___U3CposeU3E5__3);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_56 = L_55->___position;
 		NullCheck(L_54);
-		Transform_set_position_mA1A817124BB41B685043DED2A9BA48CDF37C4156(L_54, L_55, NULL);
-		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/JoystickPinchHandGesture.cs:185>
-		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_56 = V_2;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_57 = L_56.___position;
-		JoystickPinchHandGesture_t41C87F81DB543DAE59E325BB3C0C6057EF1ADEFC* L_58 = V_1;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_57;
+		L_57 = Transform_TransformPoint_m05BFF013DB830D7BFE44A007703694AE1062EE44(L_54, L_56, NULL);
+		__this->___U3CnavigatorWorldPositionU3E5__8 = L_57;
+		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/JoystickPinchHandGesture.cs:183>
+		JoystickPinchHandGesture_t41C87F81DB543DAE59E325BB3C0C6057EF1ADEFC* L_58 = __this->___U3CU3E4__this;
 		NullCheck(L_58);
-		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971* L_59 = (Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971*)(&L_58->___m_CenterInTrackingSpace);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_60 = L_59->___position;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_61;
-		L_61 = Vector3_op_Subtraction_mE42023FF80067CB44A1D4A27EB7CF2B24CABB828_inline(L_57, L_60, NULL);
-		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/JoystickPinchHandGesture.cs:186>
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_62 = V_6;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_63;
-		L_63 = Vector3_ProjectOnPlane_m68FB895F6E9FCC45676BB8B95857D091C0D78794_inline(L_61, L_62, NULL);
-		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/JoystickPinchHandGesture.cs:187>
-		JoystickPinchHandGesture_t41C87F81DB543DAE59E325BB3C0C6057EF1ADEFC* L_64 = V_1;
-		NullCheck(L_64);
-		float L_65 = L_64->___m_Radius;
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_59 = L_58->___m_NavigatorUI;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_60 = __this->___U3CnavigatorWorldPositionU3E5__8;
+		NullCheck(L_59);
+		Transform_set_position_mA1A817124BB41B685043DED2A9BA48CDF37C4156(L_59, L_60, NULL);
+		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/JoystickPinchHandGesture.cs:185>
+		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971* L_61 = (Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971*)(&__this->___U3CposeU3E5__3);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_62 = L_61->___position;
+		JoystickPinchHandGesture_t41C87F81DB543DAE59E325BB3C0C6057EF1ADEFC* L_63 = __this->___U3CU3E4__this;
+		NullCheck(L_63);
+		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971* L_64 = (Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971*)(&L_63->___m_CenterInTrackingSpace);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_65 = L_64->___position;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_66;
-		L_66 = Vector3_op_Division_mCC6BB24E372AB96B8380D1678446EF6A8BAE13BB_inline(L_63, L_65, NULL);
-		V_9 = L_66;
+		L_66 = Vector3_op_Subtraction_mE42023FF80067CB44A1D4A27EB7CF2B24CABB828_inline(L_62, L_65, NULL);
+		__this->___U3CcurrentDeltaU3E5__9 = L_66;
+		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/JoystickPinchHandGesture.cs:186>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_67 = __this->___U3CcurrentDeltaU3E5__9;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_68 = __this->___U3CplaneNormalU3E5__7;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_69;
+		L_69 = Vector3_ProjectOnPlane_m68FB895F6E9FCC45676BB8B95857D091C0D78794_inline(L_67, L_68, NULL);
+		__this->___U3CprojectedDeltaU3E5__10 = L_69;
+		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/JoystickPinchHandGesture.cs:187>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_70 = __this->___U3CprojectedDeltaU3E5__10;
+		JoystickPinchHandGesture_t41C87F81DB543DAE59E325BB3C0C6057EF1ADEFC* L_71 = __this->___U3CU3E4__this;
+		NullCheck(L_71);
+		float L_72 = L_71->___m_Radius;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_73;
+		L_73 = Vector3_op_Division_mCC6BB24E372AB96B8380D1678446EF6A8BAE13BB_inline(L_70, L_72, NULL);
+		__this->___U3CnormalizedInputValueU3E5__11 = L_73;
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/JoystickPinchHandGesture.cs:188>
-		JoystickPinchHandGesture_t41C87F81DB543DAE59E325BB3C0C6057EF1ADEFC* L_67 = V_1;
-		NullCheck(L_67);
-		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971* L_68 = (Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971*)(&L_67->___m_CenterInTrackingSpace);
-		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_69 = L_68->___rotation;
-		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_70;
-		L_70 = Quaternion_Inverse_mD9C060AC626A7B406F4984AC98F8358DC89EF512_inline(L_69, NULL);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_71 = V_9;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_72;
-		L_72 = Quaternion_op_Multiply_mE1EBA73F9173432B50F8F17CE8190C5A7986FB8C(L_70, L_71, NULL);
-		V_10 = L_72;
+		JoystickPinchHandGesture_t41C87F81DB543DAE59E325BB3C0C6057EF1ADEFC* L_74 = __this->___U3CU3E4__this;
+		NullCheck(L_74);
+		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971* L_75 = (Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971*)(&L_74->___m_CenterInTrackingSpace);
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_76 = L_75->___rotation;
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_77;
+		L_77 = Quaternion_Inverse_mD9C060AC626A7B406F4984AC98F8358DC89EF512_inline(L_76, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_78 = __this->___U3CnormalizedInputValueU3E5__11;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_79;
+		L_79 = Quaternion_op_Multiply_mE1EBA73F9173432B50F8F17CE8190C5A7986FB8C(L_77, L_78, NULL);
+		__this->___U3CrotatedInputValueU3E5__12 = L_79;
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/JoystickPinchHandGesture.cs:191>
-		JoystickPinchHandGesture_t41C87F81DB543DAE59E325BB3C0C6057EF1ADEFC* L_73 = V_1;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_74 = V_10;
-		NullCheck(L_73);
-		L_73->___m_SmoothedRotationCurrent = L_74;
-		goto IL_02a1;
+		JoystickPinchHandGesture_t41C87F81DB543DAE59E325BB3C0C6057EF1ADEFC* L_80 = __this->___U3CU3E4__this;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_81 = __this->___U3CrotatedInputValueU3E5__12;
+		NullCheck(L_80);
+		L_80->___m_SmoothedRotationCurrent = L_81;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_82 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___U3CnavigatorWorldPositionU3E5__8);
+		il2cpp_codegen_initobj(L_82, sizeof(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_83 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___U3CcurrentDeltaU3E5__9);
+		il2cpp_codegen_initobj(L_83, sizeof(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_84 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___U3CprojectedDeltaU3E5__10);
+		il2cpp_codegen_initobj(L_84, sizeof(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_85 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___U3CnormalizedInputValueU3E5__11);
+		il2cpp_codegen_initobj(L_85, sizeof(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_86 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___U3CrotatedInputValueU3E5__12);
+		il2cpp_codegen_initobj(L_86, sizeof(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2));
+		goto IL_0486;
 	}
 
-IL_0194:
+IL_02a8:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/JoystickPinchHandGesture.cs:193>
-		bool L_75 = __this->___U3CrotationProcessingThresholdExceededU3E5__3;
-		if (!L_75)
+		bool L_87 = __this->___U3CrotationProcessingThresholdExceededU3E5__2;
+		V_5 = L_87;
+		bool L_88 = V_5;
+		if (!L_88)
 		{
-			goto IL_027e;
+			goto IL_045c;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/JoystickPinchHandGesture.cs:195>
-		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_76 = V_2;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_77 = L_76.___position;
-		JoystickPinchHandGesture_t41C87F81DB543DAE59E325BB3C0C6057EF1ADEFC* L_78 = V_1;
-		NullCheck(L_78);
-		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971* L_79 = (Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971*)(&L_78->___m_CenterInTrackingSpace);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_80 = L_79->___position;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_81;
-		L_81 = Vector3_op_Subtraction_mE42023FF80067CB44A1D4A27EB7CF2B24CABB828_inline(L_77, L_80, NULL);
+		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971* L_89 = (Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971*)(&__this->___U3CposeU3E5__3);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_90 = L_89->___position;
+		JoystickPinchHandGesture_t41C87F81DB543DAE59E325BB3C0C6057EF1ADEFC* L_91 = __this->___U3CU3E4__this;
+		NullCheck(L_91);
+		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971* L_92 = (Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971*)(&L_91->___m_CenterInTrackingSpace);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_93 = L_92->___position;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_94;
+		L_94 = Vector3_op_Subtraction_mE42023FF80067CB44A1D4A27EB7CF2B24CABB828_inline(L_90, L_93, NULL);
+		__this->___U3CcurrentDeltaU3E5__13 = L_94;
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/JoystickPinchHandGesture.cs:196>
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_82 = V_6;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_83;
-		L_83 = Vector3_ProjectOnPlane_m68FB895F6E9FCC45676BB8B95857D091C0D78794_inline(L_81, L_82, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_95 = __this->___U3CcurrentDeltaU3E5__13;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_96 = __this->___U3CplaneNormalU3E5__7;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_97;
+		L_97 = Vector3_ProjectOnPlane_m68FB895F6E9FCC45676BB8B95857D091C0D78794_inline(L_95, L_96, NULL);
+		__this->___U3CprojectedDeltaU3E5__14 = L_97;
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/JoystickPinchHandGesture.cs:197>
-		JoystickPinchHandGesture_t41C87F81DB543DAE59E325BB3C0C6057EF1ADEFC* L_84 = V_1;
-		NullCheck(L_84);
-		float L_85 = L_84->___m_Radius;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_86;
-		L_86 = Vector3_op_Division_mCC6BB24E372AB96B8380D1678446EF6A8BAE13BB_inline(L_83, L_85, NULL);
-		V_11 = L_86;
-		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/JoystickPinchHandGesture.cs:198>
-		JoystickPinchHandGesture_t41C87F81DB543DAE59E325BB3C0C6057EF1ADEFC* L_87 = V_1;
-		NullCheck(L_87);
-		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971* L_88 = (Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971*)(&L_87->___m_CenterInTrackingSpace);
-		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_89 = L_88->___rotation;
-		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_90;
-		L_90 = Quaternion_Inverse_mD9C060AC626A7B406F4984AC98F8358DC89EF512_inline(L_89, NULL);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_91 = V_11;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_92;
-		L_92 = Quaternion_op_Multiply_mE1EBA73F9173432B50F8F17CE8190C5A7986FB8C(L_90, L_91, NULL);
-		V_12 = L_92;
-		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/JoystickPinchHandGesture.cs:200>
-		JoystickPinchHandGesture_t41C87F81DB543DAE59E325BB3C0C6057EF1ADEFC* L_93 = V_1;
-		JoystickPinchHandGesture_t41C87F81DB543DAE59E325BB3C0C6057EF1ADEFC* L_94 = V_1;
-		NullCheck(L_94);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_95 = L_94->___m_SmoothedRotationCurrent;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_96 = V_12;
-		JoystickPinchHandGesture_t41C87F81DB543DAE59E325BB3C0C6057EF1ADEFC* L_97 = V_1;
-		NullCheck(L_97);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_98 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&L_97->___m_SmoothedRotationVelocity);
-		JoystickPinchHandGesture_t41C87F81DB543DAE59E325BB3C0C6057EF1ADEFC* L_99 = V_1;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_98 = __this->___U3CprojectedDeltaU3E5__14;
+		JoystickPinchHandGesture_t41C87F81DB543DAE59E325BB3C0C6057EF1ADEFC* L_99 = __this->___U3CU3E4__this;
 		NullCheck(L_99);
-		float L_100 = L_99->___m_RotationSmoothingValue;
+		float L_100 = L_99->___m_Radius;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_101;
-		L_101 = Vector3_SmoothDamp_mF673AC30464B7DF671A0556140EB6E9DD75827ED_inline(L_95, L_96, L_98, L_100, NULL);
-		NullCheck(L_93);
-		L_93->___m_SmoothedRotationCurrent = L_101;
-		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/JoystickPinchHandGesture.cs:202>
-		JoystickPinchHandGesture_t41C87F81DB543DAE59E325BB3C0C6057EF1ADEFC* L_102 = V_1;
+		L_101 = Vector3_op_Division_mCC6BB24E372AB96B8380D1678446EF6A8BAE13BB_inline(L_98, L_100, NULL);
+		__this->___U3CnormalizedInputValueU3E5__15 = L_101;
+		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/JoystickPinchHandGesture.cs:198>
+		JoystickPinchHandGesture_t41C87F81DB543DAE59E325BB3C0C6057EF1ADEFC* L_102 = __this->___U3CU3E4__this;
 		NullCheck(L_102);
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_103 = L_102->___m_ReticleTransform;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_104;
-		L_104 = Vector3_get_forward_mAA55A7034304DF8B2152EAD49AE779FC4CA2EB4A_inline(NULL);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_105;
-		L_105 = Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline(L_104, (0.5f), NULL);
-		NullCheck(L_103);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_106;
-		L_106 = Transform_TransformPoint_m05BFF013DB830D7BFE44A007703694AE1062EE44(L_103, L_105, NULL);
-		V_13 = L_106;
-		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/JoystickPinchHandGesture.cs:203>
-		JoystickPinchHandGesture_t41C87F81DB543DAE59E325BB3C0C6057EF1ADEFC* L_107 = V_1;
-		NullCheck(L_107);
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_108 = L_107->___m_AttachTransformRotationTarget;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_109 = V_13;
-		NullCheck(L_108);
-		Transform_set_position_mA1A817124BB41B685043DED2A9BA48CDF37C4156(L_108, L_109, NULL);
-		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/JoystickPinchHandGesture.cs:204>
-		JoystickPinchHandGesture_t41C87F81DB543DAE59E325BB3C0C6057EF1ADEFC* L_110 = V_1;
-		NullCheck(L_110);
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_111 = L_110->___m_AttachTransformRotationTarget;
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_112 = L_111;
+		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971* L_103 = (Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971*)(&L_102->___m_CenterInTrackingSpace);
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_104 = L_103->___rotation;
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_105;
+		L_105 = Quaternion_Inverse_mD9C060AC626A7B406F4984AC98F8358DC89EF512_inline(L_104, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_106 = __this->___U3CnormalizedInputValueU3E5__15;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_107;
+		L_107 = Quaternion_op_Multiply_mE1EBA73F9173432B50F8F17CE8190C5A7986FB8C(L_105, L_106, NULL);
+		__this->___U3CrotatedInputValueU3E5__16 = L_107;
+		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/JoystickPinchHandGesture.cs:200>
+		JoystickPinchHandGesture_t41C87F81DB543DAE59E325BB3C0C6057EF1ADEFC* L_108 = __this->___U3CU3E4__this;
+		JoystickPinchHandGesture_t41C87F81DB543DAE59E325BB3C0C6057EF1ADEFC* L_109 = __this->___U3CU3E4__this;
+		NullCheck(L_109);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_110 = L_109->___m_SmoothedRotationCurrent;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_111 = __this->___U3CrotatedInputValueU3E5__16;
+		JoystickPinchHandGesture_t41C87F81DB543DAE59E325BB3C0C6057EF1ADEFC* L_112 = __this->___U3CU3E4__this;
 		NullCheck(L_112);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_113;
-		L_113 = Transform_get_localPosition_mA9C86B990DF0685EA1061A120218993FDCC60A95(L_112, NULL);
-		JoystickPinchHandGesture_t41C87F81DB543DAE59E325BB3C0C6057EF1ADEFC* L_114 = V_1;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_113 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&L_112->___m_SmoothedRotationVelocity);
+		JoystickPinchHandGesture_t41C87F81DB543DAE59E325BB3C0C6057EF1ADEFC* L_114 = __this->___U3CU3E4__this;
 		NullCheck(L_114);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_115 = L_114->___m_SmoothedRotationCurrent;
+		float L_115 = L_114->___m_RotationSmoothingValue;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_116;
-		L_116 = Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline(L_115, (0.5f), NULL);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_117;
-		L_117 = Vector3_op_Subtraction_mE42023FF80067CB44A1D4A27EB7CF2B24CABB828_inline(L_113, L_116, NULL);
-		NullCheck(L_112);
-		Transform_set_localPosition_mDE1C997F7D79C0885210B7732B4BA50EE7D73134(L_112, L_117, NULL);
-		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/JoystickPinchHandGesture.cs:206>
-		JoystickPinchHandGesture_t41C87F81DB543DAE59E325BB3C0C6057EF1ADEFC* L_118 = V_1;
+		L_116 = Vector3_SmoothDamp_mF673AC30464B7DF671A0556140EB6E9DD75827ED_inline(L_110, L_111, L_113, L_115, NULL);
+		NullCheck(L_108);
+		L_108->___m_SmoothedRotationCurrent = L_116;
+		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/JoystickPinchHandGesture.cs:202>
+		JoystickPinchHandGesture_t41C87F81DB543DAE59E325BB3C0C6057EF1ADEFC* L_117 = __this->___U3CU3E4__this;
+		NullCheck(L_117);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_118 = L_117->___m_ReticleTransform;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_119;
+		L_119 = Vector3_get_forward_mAA55A7034304DF8B2152EAD49AE779FC4CA2EB4A_inline(NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_120;
+		L_120 = Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline(L_119, (0.5f), NULL);
 		NullCheck(L_118);
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_119 = L_118->___m_AttachTransformForRotation;
-		JoystickPinchHandGesture_t41C87F81DB543DAE59E325BB3C0C6057EF1ADEFC* L_120 = V_1;
-		NullCheck(L_120);
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_121 = L_120->___m_AttachTransformRotationTarget;
-		NullCheck(L_121);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_122;
-		L_122 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_121, NULL);
-		NullCheck(L_119);
-		Transform_LookAt_mFEF7353E4CAEB85D5F7CEEF9276C3B8D6E314C6C(L_119, L_122, NULL);
-		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/JoystickPinchHandGesture.cs:207>
-		JoystickPinchHandGesture_t41C87F81DB543DAE59E325BB3C0C6057EF1ADEFC* L_123 = V_1;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_121;
+		L_121 = Transform_TransformPoint_m05BFF013DB830D7BFE44A007703694AE1062EE44(L_118, L_120, NULL);
+		__this->___U3CforwardOffsetPositionU3E5__17 = L_121;
+		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/JoystickPinchHandGesture.cs:203>
+		JoystickPinchHandGesture_t41C87F81DB543DAE59E325BB3C0C6057EF1ADEFC* L_122 = __this->___U3CU3E4__this;
+		NullCheck(L_122);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_123 = L_122->___m_AttachTransformRotationTarget;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_124 = __this->___U3CforwardOffsetPositionU3E5__17;
 		NullCheck(L_123);
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_124 = L_123->___m_NavigatorUI;
-		JoystickPinchHandGesture_t41C87F81DB543DAE59E325BB3C0C6057EF1ADEFC* L_125 = V_1;
+		Transform_set_position_mA1A817124BB41B685043DED2A9BA48CDF37C4156(L_123, L_124, NULL);
+		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/JoystickPinchHandGesture.cs:204>
+		JoystickPinchHandGesture_t41C87F81DB543DAE59E325BB3C0C6057EF1ADEFC* L_125 = __this->___U3CU3E4__this;
 		NullCheck(L_125);
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_126 = L_125->___m_AttachTransformForRotation;
-		NullCheck(L_126);
-		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_127;
-		L_127 = Transform_get_rotation_m32AF40CA0D50C797DA639A696F8EAEC7524C179C(L_126, NULL);
-		NullCheck(L_124);
-		Transform_set_rotation_m61340DE74726CF0F9946743A727C4D444397331D(L_124, L_127, NULL);
-		goto IL_02a1;
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_126 = L_125->___m_AttachTransformRotationTarget;
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_127 = L_126;
+		NullCheck(L_127);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_128;
+		L_128 = Transform_get_localPosition_mA9C86B990DF0685EA1061A120218993FDCC60A95(L_127, NULL);
+		JoystickPinchHandGesture_t41C87F81DB543DAE59E325BB3C0C6057EF1ADEFC* L_129 = __this->___U3CU3E4__this;
+		NullCheck(L_129);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_130 = L_129->___m_SmoothedRotationCurrent;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_131;
+		L_131 = Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline(L_130, (0.5f), NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_132;
+		L_132 = Vector3_op_Subtraction_mE42023FF80067CB44A1D4A27EB7CF2B24CABB828_inline(L_128, L_131, NULL);
+		NullCheck(L_127);
+		Transform_set_localPosition_mDE1C997F7D79C0885210B7732B4BA50EE7D73134(L_127, L_132, NULL);
+		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/JoystickPinchHandGesture.cs:206>
+		JoystickPinchHandGesture_t41C87F81DB543DAE59E325BB3C0C6057EF1ADEFC* L_133 = __this->___U3CU3E4__this;
+		NullCheck(L_133);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_134 = L_133->___m_AttachTransformForRotation;
+		JoystickPinchHandGesture_t41C87F81DB543DAE59E325BB3C0C6057EF1ADEFC* L_135 = __this->___U3CU3E4__this;
+		NullCheck(L_135);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_136 = L_135->___m_AttachTransformRotationTarget;
+		NullCheck(L_136);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_137;
+		L_137 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_136, NULL);
+		NullCheck(L_134);
+		Transform_LookAt_mFEF7353E4CAEB85D5F7CEEF9276C3B8D6E314C6C(L_134, L_137, NULL);
+		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/JoystickPinchHandGesture.cs:207>
+		JoystickPinchHandGesture_t41C87F81DB543DAE59E325BB3C0C6057EF1ADEFC* L_138 = __this->___U3CU3E4__this;
+		NullCheck(L_138);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_139 = L_138->___m_NavigatorUI;
+		JoystickPinchHandGesture_t41C87F81DB543DAE59E325BB3C0C6057EF1ADEFC* L_140 = __this->___U3CU3E4__this;
+		NullCheck(L_140);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_141 = L_140->___m_AttachTransformForRotation;
+		NullCheck(L_141);
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_142;
+		L_142 = Transform_get_rotation_m32AF40CA0D50C797DA639A696F8EAEC7524C179C(L_141, NULL);
+		NullCheck(L_139);
+		Transform_set_rotation_m61340DE74726CF0F9946743A727C4D444397331D(L_139, L_142, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_143 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___U3CcurrentDeltaU3E5__13);
+		il2cpp_codegen_initobj(L_143, sizeof(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_144 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___U3CprojectedDeltaU3E5__14);
+		il2cpp_codegen_initobj(L_144, sizeof(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_145 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___U3CnormalizedInputValueU3E5__15);
+		il2cpp_codegen_initobj(L_145, sizeof(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_146 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___U3CrotatedInputValueU3E5__16);
+		il2cpp_codegen_initobj(L_146, sizeof(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_147 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___U3CforwardOffsetPositionU3E5__17);
+		il2cpp_codegen_initobj(L_147, sizeof(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2));
+		goto IL_0486;
 	}
 
-IL_027e:
+IL_045c:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/JoystickPinchHandGesture.cs:213>
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_128 = __this->___U3CinitialHandPosePositionU3E5__2;
-		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_129 = V_2;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_130 = L_129.___position;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_131;
-		L_131 = Vector3_op_Subtraction_mE42023FF80067CB44A1D4A27EB7CF2B24CABB828_inline(L_128, L_130, NULL);
-		float L_132;
-		L_132 = Vector3_SqrMagnitude_m5ED73273031577902F1BED4CA9C5A0E786A680D1_inline(L_131, NULL);
-		__this->___U3CrotationProcessingThresholdExceededU3E5__3 = (bool)((((float)L_132) > ((float)(0.000150000007f)))? 1 : 0);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_148 = __this->___U3CinitialHandPosePositionU3E5__1;
+		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971* L_149 = (Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971*)(&__this->___U3CposeU3E5__3);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_150 = L_149->___position;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_151;
+		L_151 = Vector3_op_Subtraction_mE42023FF80067CB44A1D4A27EB7CF2B24CABB828_inline(L_148, L_150, NULL);
+		float L_152;
+		L_152 = Vector3_SqrMagnitude_m5ED73273031577902F1BED4CA9C5A0E786A680D1_inline(L_151, NULL);
+		__this->___U3CrotationProcessingThresholdExceededU3E5__2 = (bool)((((float)L_152) > ((float)(0.000150000007f)))? 1 : 0);
 	}
 
-IL_02a1:
+IL_0486:
+	{
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974* L_153 = (Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974*)(&__this->___U3CinitialRotationU3E5__4);
+		il2cpp_codegen_initobj(L_153, sizeof(Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974));
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974* L_154 = (Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974*)(&__this->___U3CpalmUpRotationU3E5__5);
+		il2cpp_codegen_initobj(L_154, sizeof(Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_155 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___U3CjoystickForwardU3E5__6);
+		il2cpp_codegen_initobj(L_155, sizeof(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_156 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___U3CplaneNormalU3E5__7);
+		il2cpp_codegen_initobj(L_156, sizeof(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2));
+	}
+
+IL_04b7:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/JoystickPinchHandGesture.cs:217>
 		__this->___U3CU3E2__current = NULL;
@@ -5444,21 +5534,25 @@ IL_02a1:
 		return (bool)1;
 	}
 
-IL_02b1:
+IL_04c7:
 	{
 		__this->___U3CU3E1__state = (-1);
+		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971* L_157 = (Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971*)(&__this->___U3CposeU3E5__3);
+		il2cpp_codegen_initobj(L_157, sizeof(Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971));
 	}
 
-IL_02b8:
+IL_04db:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/JoystickPinchHandGesture.cs:154>
-		JoystickPinchHandGesture_t41C87F81DB543DAE59E325BB3C0C6057EF1ADEFC* L_133 = V_1;
-		NullCheck(L_133);
-		bool L_134;
-		L_134 = Behaviour_get_isActiveAndEnabled_mEB4ECCE9761A7016BC619557CEFEA1A30D3BF28A(L_133, NULL);
-		if (L_134)
+		JoystickPinchHandGesture_t41C87F81DB543DAE59E325BB3C0C6057EF1ADEFC* L_158 = __this->___U3CU3E4__this;
+		NullCheck(L_158);
+		bool L_159;
+		L_159 = Behaviour_get_isActiveAndEnabled_mEB4ECCE9761A7016BC619557CEFEA1A30D3BF28A(L_158, NULL);
+		V_6 = L_159;
+		bool L_160 = V_6;
+		if (L_160)
 		{
-			goto IL_0038;
+			goto IL_003a;
 		}
 	}
 	{
@@ -5466,7 +5560,7 @@ IL_02b8:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 91585
+// Method Definition Index: 92213
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CMaintainJoystickModeU3Ed__23_System_Collections_Generic_IEnumeratorU3CSystem_ObjectU3E_get_Current_m06FC1831A413E6C5A834FB52E4CB38853DA9CB6F (U3CMaintainJoystickModeU3Ed__23_tED3138443FE1040650151E8057BE56E6EE244ACD* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5475,7 +5569,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CMaintainJoystickModeU3Ed__2
 		return L_0;
 	}
 }
-// Method Definition Index: 91586
+// Method Definition Index: 92214
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CMaintainJoystickModeU3Ed__23_System_Collections_IEnumerator_Reset_mF97244C232DD2B2C9BE5E284CEB812BD1D9B702E (U3CMaintainJoystickModeU3Ed__23_tED3138443FE1040650151E8057BE56E6EE244ACD* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5485,7 +5579,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CMaintainJoystickModeU3Ed__23_System_C
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&U3CMaintainJoystickModeU3Ed__23_System_Collections_IEnumerator_Reset_mF97244C232DD2B2C9BE5E284CEB812BD1D9B702E_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 91587
+// Method Definition Index: 92215
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CMaintainJoystickModeU3Ed__23_System_Collections_IEnumerator_get_Current_m26326F138FCA0D0713921CD0361F2D8BD56A4179 (U3CMaintainJoystickModeU3Ed__23_tED3138443FE1040650151E8057BE56E6EE244ACD* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5502,7 +5596,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CMaintainJoystickModeU3Ed__2
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 91588
+// Method Definition Index: 92216
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TeleportHandGesture_Awake_mA824564682ECB93C2BB1E0C0190A9C9B4A4DB839 (TeleportHandGesture_tBFB5D3B19CDE6E015D75C50B7679198A8C9879C2* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5515,6 +5609,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TeleportHandGesture_Awake_mA824564682ECB
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral7D4BB49AD5CE1842F23CE4BA8E6247B612FC0F25);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/TeleportHandGesture.cs:80>
 		XRRayInteractor_tDB7FC857A50F0B25DE4CEC0EE930242BB7380649* L_0 = __this->___m_TeleportInteractor;
@@ -5524,9 +5619,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TeleportHandGesture_Awake_mA824564682ECB
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_2;
 		L_2 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_1, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_2)
+		V_0 = L_2;
+		bool L_3 = V_0;
+		if (!L_3)
 		{
-			goto IL_001d;
+			goto IL_0023;
 		}
 	}
 	{
@@ -5535,31 +5632,31 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TeleportHandGesture_Awake_mA824564682ECB
 		Debug_LogWarning_m33EF1B897E0C7C6FF538989610BFAFFEF4628CA9(_stringLiteral35643F74544A9C52A3F43C213E4F450B94E1E9BD, NULL);
 	}
 
-IL_001d:
+IL_0023:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/TeleportHandGesture.cs:85>
-		XRRayInteractor_tDB7FC857A50F0B25DE4CEC0EE930242BB7380649* L_3 = __this->___m_TeleportInteractor;
-		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_4 = (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*)il2cpp_codegen_object_new(GameObject_t76FEDD663AB33C991A9C9A23129337651094216F_il2cpp_TypeInfo_var);
-		GameObject__ctor_m37D512B05D292F954792225E6C6EEE95293A9B88(L_4, _stringLiteral7D4BB49AD5CE1842F23CE4BA8E6247B612FC0F25, NULL);
+		XRRayInteractor_tDB7FC857A50F0B25DE4CEC0EE930242BB7380649* L_4 = __this->___m_TeleportInteractor;
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_5 = (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*)il2cpp_codegen_object_new(GameObject_t76FEDD663AB33C991A9C9A23129337651094216F_il2cpp_TypeInfo_var);
+		GameObject__ctor_m37D512B05D292F954792225E6C6EEE95293A9B88(L_5, _stringLiteral7D4BB49AD5CE1842F23CE4BA8E6247B612FC0F25, NULL);
+		NullCheck(L_5);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_6;
+		L_6 = GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56(L_5, NULL);
 		NullCheck(L_4);
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_5;
-		L_5 = GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56(L_4, NULL);
-		NullCheck(L_3);
-		XRRayInteractor_set_rotateReferenceFrame_mE42BF3694D4CF15AEBB678A756F3E75EBD210F72_inline(L_3, L_5, NULL);
+		XRRayInteractor_set_rotateReferenceFrame_mE42BF3694D4CF15AEBB678A756F3E75EBD210F72_inline(L_4, L_6, NULL);
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/TeleportHandGesture.cs:86>
-		XRRayInteractor_tDB7FC857A50F0B25DE4CEC0EE930242BB7380649* L_6 = __this->___m_TeleportInteractor;
-		NullCheck(L_6);
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_7;
-		L_7 = XRRayInteractor_get_rotateReferenceFrame_mE6074C2D35AC2B3A9D855F270C0339389D42F138_inline(L_6, NULL);
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_8;
-		L_8 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		XRRayInteractor_tDB7FC857A50F0B25DE4CEC0EE930242BB7380649* L_7 = __this->___m_TeleportInteractor;
 		NullCheck(L_7);
-		Transform_SetParent_m9BDD7B7476714B2D7919B10BDC22CE75C0A0A195(L_7, L_8, (bool)0, NULL);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_8;
+		L_8 = XRRayInteractor_get_rotateReferenceFrame_mE6074C2D35AC2B3A9D855F270C0339389D42F138_inline(L_7, NULL);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_9;
+		L_9 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		NullCheck(L_8);
+		Transform_SetParent_m9BDD7B7476714B2D7919B10BDC22CE75C0A0A195(L_8, L_9, (bool)0, NULL);
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/TeleportHandGesture.cs:87>
 		return;
 	}
 }
-// Method Definition Index: 91589
+// Method Definition Index: 92217
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TeleportHandGesture_OnEnable_mA386550B261CEA353137E941EC04C7C4E2A93EF6 (TeleportHandGesture_tBFB5D3B19CDE6E015D75C50B7679198A8C9879C2* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5576,7 +5673,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TeleportHandGesture_OnEnable_mA386550B26
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UnityEvent_1_AddListener_mB662756036996A6B6F83F6492CE9E26797AF9602_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	XROrigin_t5E534A6D886991AF3C1C64127E19A3A510009CFE* V_0 = NULL;
+	bool V_0 = false;
+	XROrigin_t5E534A6D886991AF3C1C64127E19A3A510009CFE* V_1 = NULL;
 	TeleportHandGesture_tBFB5D3B19CDE6E015D75C50B7679198A8C9879C2* G_B3_0 = NULL;
 	TeleportHandGesture_tBFB5D3B19CDE6E015D75C50B7679198A8C9879C2* G_B2_0 = NULL;
 	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* G_B4_0 = NULL;
@@ -5587,85 +5685,87 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TeleportHandGesture_OnEnable_mA386550B26
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_1)
+		V_0 = L_1;
+		bool L_2 = V_0;
+		if (!L_2)
 		{
-			goto IL_0026;
+			goto IL_0029;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/TeleportHandGesture.cs:92>
 		il2cpp_codegen_runtime_class_init_inline(ComponentLocatorUtility_1_t18CFAD811BFA29BCAFEA994BFA21BD6C627A4D50_il2cpp_TypeInfo_var);
-		bool L_2;
-		L_2 = ComponentLocatorUtility_1_TryFindComponent_m127D13812E395C39DAF8A1382CB691C0CC885E58((&V_0), ComponentLocatorUtility_1_TryFindComponent_m127D13812E395C39DAF8A1382CB691C0CC885E58_RuntimeMethod_var);
-		if (L_2)
+		bool L_3;
+		L_3 = ComponentLocatorUtility_1_TryFindComponent_m127D13812E395C39DAF8A1382CB691C0CC885E58((&V_1), ComponentLocatorUtility_1_TryFindComponent_m127D13812E395C39DAF8A1382CB691C0CC885E58_RuntimeMethod_var);
+		if (L_3)
 		{
 			G_B3_0 = __this;
-			goto IL_001b;
+			goto IL_001e;
 		}
 		G_B2_0 = __this;
 	}
 	{
 		G_B4_0 = ((Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1*)(NULL));
 		G_B4_1 = G_B2_0;
-		goto IL_0021;
+		goto IL_0024;
 	}
 
-IL_001b:
+IL_001e:
 	{
-		XROrigin_t5E534A6D886991AF3C1C64127E19A3A510009CFE* L_3 = V_0;
-		NullCheck(L_3);
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_4;
-		L_4 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_3, NULL);
-		G_B4_0 = L_4;
+		XROrigin_t5E534A6D886991AF3C1C64127E19A3A510009CFE* L_4 = V_1;
+		NullCheck(L_4);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_5;
+		L_5 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_4, NULL);
+		G_B4_0 = L_5;
 		G_B4_1 = G_B3_0;
 	}
 
-IL_0021:
+IL_0024:
 	{
 		NullCheck(G_B4_1);
 		G_B4_1->___m_HandTrackingOrigin = G_B4_0;
 		Il2CppCodeGenWriteBarrier((void**)(&G_B4_1->___m_HandTrackingOrigin), (void*)G_B4_0);
 	}
 
-IL_0026:
+IL_0029:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/TeleportHandGesture.cs:94>
-		RuntimeObject* L_5;
-		L_5 = TeleportHandGesture_ActivateGestureDetection_mCCBEBB7D5A7BF5AF7ACE941D1EED9C281D2C805E(__this, NULL);
-		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_6;
-		L_6 = MonoBehaviour_StartCoroutine_m4CAFF732AA28CD3BDC5363B44A863575530EC812(__this, L_5, NULL);
-		__this->___m_ActivateGestureDetection = L_6;
-		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_ActivateGestureDetection), (void*)L_6);
+		RuntimeObject* L_6;
+		L_6 = TeleportHandGesture_ActivateGestureDetection_mCCBEBB7D5A7BF5AF7ACE941D1EED9C281D2C805E(__this, NULL);
+		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_7;
+		L_7 = MonoBehaviour_StartCoroutine_m4CAFF732AA28CD3BDC5363B44A863575530EC812(__this, L_6, NULL);
+		__this->___m_ActivateGestureDetection = L_7;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_ActivateGestureDetection), (void*)L_7);
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/TeleportHandGesture.cs:96>
-		XRRayInteractor_tDB7FC857A50F0B25DE4CEC0EE930242BB7380649* L_7 = __this->___m_TeleportInteractor;
-		NullCheck(L_7);
-		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_8;
-		L_8 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_7, NULL);
+		XRRayInteractor_tDB7FC857A50F0B25DE4CEC0EE930242BB7380649* L_8 = __this->___m_TeleportInteractor;
 		NullCheck(L_8);
-		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_8, (bool)0, NULL);
-		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/TeleportHandGesture.cs:97>
-		XRRayInteractor_tDB7FC857A50F0B25DE4CEC0EE930242BB7380649* L_9 = __this->___m_TeleportInteractor;
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_9;
+		L_9 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_8, NULL);
 		NullCheck(L_9);
-		SelectEnterEvent_tBA2614C8C25D8794D5804C4F66195D74E64FC5D0* L_10;
-		L_10 = XRBaseInteractor_get_selectEntered_mC85EF4187B4575CF00CE7E0957DE5D0E11FAA524_inline(L_9, NULL);
-		UnityAction_1_t6D7C8D94300AACA6B0CFB2228AA5572CFBF0531B* L_11 = (UnityAction_1_t6D7C8D94300AACA6B0CFB2228AA5572CFBF0531B*)il2cpp_codegen_object_new(UnityAction_1_t6D7C8D94300AACA6B0CFB2228AA5572CFBF0531B_il2cpp_TypeInfo_var);
-		UnityAction_1__ctor_mEE39E1A87376378311B4931978E8E07E589E9A24(L_11, __this, (intptr_t)((void*)TeleportHandGesture_OnTeleportSelectEntered_m22F3ED45C9CDC23B41F8CB812EFF325E861D36A7_RuntimeMethod_var), NULL);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_9, (bool)0, NULL);
+		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/TeleportHandGesture.cs:97>
+		XRRayInteractor_tDB7FC857A50F0B25DE4CEC0EE930242BB7380649* L_10 = __this->___m_TeleportInteractor;
 		NullCheck(L_10);
-		UnityEvent_1_AddListener_mAE71681FB0832FD7DBA813E5ADDBA574EA32EED2(L_10, L_11, UnityEvent_1_AddListener_mAE71681FB0832FD7DBA813E5ADDBA574EA32EED2_RuntimeMethod_var);
+		SelectEnterEvent_tBA2614C8C25D8794D5804C4F66195D74E64FC5D0* L_11;
+		L_11 = XRBaseInteractor_get_selectEntered_mC85EF4187B4575CF00CE7E0957DE5D0E11FAA524_inline(L_10, NULL);
+		UnityAction_1_t6D7C8D94300AACA6B0CFB2228AA5572CFBF0531B* L_12 = (UnityAction_1_t6D7C8D94300AACA6B0CFB2228AA5572CFBF0531B*)il2cpp_codegen_object_new(UnityAction_1_t6D7C8D94300AACA6B0CFB2228AA5572CFBF0531B_il2cpp_TypeInfo_var);
+		UnityAction_1__ctor_mEE39E1A87376378311B4931978E8E07E589E9A24(L_12, __this, (intptr_t)((void*)TeleportHandGesture_OnTeleportSelectEntered_m22F3ED45C9CDC23B41F8CB812EFF325E861D36A7_RuntimeMethod_var), NULL);
+		NullCheck(L_11);
+		UnityEvent_1_AddListener_mAE71681FB0832FD7DBA813E5ADDBA574EA32EED2(L_11, L_12, UnityEvent_1_AddListener_mAE71681FB0832FD7DBA813E5ADDBA574EA32EED2_RuntimeMethod_var);
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/TeleportHandGesture.cs:98>
-		XRRayInteractor_tDB7FC857A50F0B25DE4CEC0EE930242BB7380649* L_12 = __this->___m_TeleportInteractor;
-		NullCheck(L_12);
-		SelectExitEvent_t15DC0A39F9657BA9E6BAE6250D8D64C9671201F6* L_13;
-		L_13 = XRBaseInteractor_get_selectExited_m680D2E90A7CAA747EB07AAE7427A287E7D49A370_inline(L_12, NULL);
-		UnityAction_1_tD4A8B5CFDB30ABDE869D801066212B20B4D61D6E* L_14 = (UnityAction_1_tD4A8B5CFDB30ABDE869D801066212B20B4D61D6E*)il2cpp_codegen_object_new(UnityAction_1_tD4A8B5CFDB30ABDE869D801066212B20B4D61D6E_il2cpp_TypeInfo_var);
-		UnityAction_1__ctor_mD74501F5FCCC37863163D5E7155B6C8B9B366C40(L_14, __this, (intptr_t)((void*)TeleportHandGesture_OnTeleportSelectExited_m91047716E80EF453DDBA43E5AD4EC5F46C214965_RuntimeMethod_var), NULL);
+		XRRayInteractor_tDB7FC857A50F0B25DE4CEC0EE930242BB7380649* L_13 = __this->___m_TeleportInteractor;
 		NullCheck(L_13);
-		UnityEvent_1_AddListener_mB662756036996A6B6F83F6492CE9E26797AF9602(L_13, L_14, UnityEvent_1_AddListener_mB662756036996A6B6F83F6492CE9E26797AF9602_RuntimeMethod_var);
+		SelectExitEvent_t15DC0A39F9657BA9E6BAE6250D8D64C9671201F6* L_14;
+		L_14 = XRBaseInteractor_get_selectExited_m680D2E90A7CAA747EB07AAE7427A287E7D49A370_inline(L_13, NULL);
+		UnityAction_1_tD4A8B5CFDB30ABDE869D801066212B20B4D61D6E* L_15 = (UnityAction_1_tD4A8B5CFDB30ABDE869D801066212B20B4D61D6E*)il2cpp_codegen_object_new(UnityAction_1_tD4A8B5CFDB30ABDE869D801066212B20B4D61D6E_il2cpp_TypeInfo_var);
+		UnityAction_1__ctor_mD74501F5FCCC37863163D5E7155B6C8B9B366C40(L_15, __this, (intptr_t)((void*)TeleportHandGesture_OnTeleportSelectExited_m91047716E80EF453DDBA43E5AD4EC5F46C214965_RuntimeMethod_var), NULL);
+		NullCheck(L_14);
+		UnityEvent_1_AddListener_mB662756036996A6B6F83F6492CE9E26797AF9602(L_14, L_15, UnityEvent_1_AddListener_mB662756036996A6B6F83F6492CE9E26797AF9602_RuntimeMethod_var);
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/TeleportHandGesture.cs:99>
 		return;
 	}
 }
-// Method Definition Index: 91590
+// Method Definition Index: 92218
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TeleportHandGesture_OnDisable_mFFD85219C6CC06372524868B8ADE8A94BDC1AD36 (TeleportHandGesture_tBFB5D3B19CDE6E015D75C50B7679198A8C9879C2* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5702,7 +5802,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TeleportHandGesture_OnDisable_mFFD85219C
 		return;
 	}
 }
-// Method Definition Index: 91591
+// Method Definition Index: 92219
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TeleportHandGesture_OnActivateDetected_m610AFDC69345EF0C38E17DD20CDA8E8E11478DA2 (TeleportHandGesture_tBFB5D3B19CDE6E015D75C50B7679198A8C9879C2* __this, const RuntimeMethod* method) 
 {
 	{
@@ -5731,48 +5831,51 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TeleportHandGesture_OnActivateDetected_m
 		return;
 	}
 }
-// Method Definition Index: 91592
+// Method Definition Index: 92220
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TeleportHandGesture_OnCancelDetected_m972879C986139BAEC79D65E24D15965E05A673A8 (TeleportHandGesture_tBFB5D3B19CDE6E015D75C50B7679198A8C9879C2* __this, const RuntimeMethod* method) 
 {
+	bool V_0 = false;
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/TeleportHandGesture.cs:120>
 		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_0 = __this->___m_HoldGestureDetection;
-		if (!L_0)
+		V_0 = (bool)((!(((RuntimeObject*)(Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B*)L_0) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
+		bool L_1 = V_0;
+		if (!L_1)
 		{
-			goto IL_0043;
+			goto IL_004e;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/TeleportHandGesture.cs:122>
-		XRRayInteractor_tDB7FC857A50F0B25DE4CEC0EE930242BB7380649* L_1 = __this->___m_TeleportInteractor;
-		NullCheck(L_1);
-		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_2;
-		L_2 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_1, NULL);
+		XRRayInteractor_tDB7FC857A50F0B25DE4CEC0EE930242BB7380649* L_2 = __this->___m_TeleportInteractor;
 		NullCheck(L_2);
-		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_2, (bool)0, NULL);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_3;
+		L_3 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_2, NULL);
+		NullCheck(L_3);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_3, (bool)0, NULL);
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/TeleportHandGesture.cs:123>
-		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_3 = __this->___m_HoldGestureDetection;
-		MonoBehaviour_StopCoroutine_mB0FC91BE84203BD8E360B3FBAE5B958B4C5ED22A(__this, L_3, NULL);
+		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_4 = __this->___m_HoldGestureDetection;
+		MonoBehaviour_StopCoroutine_mB0FC91BE84203BD8E360B3FBAE5B958B4C5ED22A(__this, L_4, NULL);
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/TeleportHandGesture.cs:124>
-		RuntimeObject* L_4;
-		L_4 = TeleportHandGesture_ActivateGestureDetection_mCCBEBB7D5A7BF5AF7ACE941D1EED9C281D2C805E(__this, NULL);
-		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_5;
-		L_5 = MonoBehaviour_StartCoroutine_m4CAFF732AA28CD3BDC5363B44A863575530EC812(__this, L_4, NULL);
-		__this->___m_ActivateGestureDetection = L_5;
-		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_ActivateGestureDetection), (void*)L_5);
+		RuntimeObject* L_5;
+		L_5 = TeleportHandGesture_ActivateGestureDetection_mCCBEBB7D5A7BF5AF7ACE941D1EED9C281D2C805E(__this, NULL);
+		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_6;
+		L_6 = MonoBehaviour_StartCoroutine_m4CAFF732AA28CD3BDC5363B44A863575530EC812(__this, L_5, NULL);
+		__this->___m_ActivateGestureDetection = L_6;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_ActivateGestureDetection), (void*)L_6);
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/TeleportHandGesture.cs:126>
-		NearFarInteractor_t43B1C14C2D72CB717E3624B0759E265F5D215E9C* L_6 = __this->___m_NearFarInteractor;
-		NullCheck(L_6);
-		Behaviour_set_enabled_mF1DCFE60EB09E0529FE9476CA804A3AA2D72B16A(L_6, (bool)1, NULL);
+		NearFarInteractor_t43B1C14C2D72CB717E3624B0759E265F5D215E9C* L_7 = __this->___m_NearFarInteractor;
+		NullCheck(L_7);
+		Behaviour_set_enabled_mF1DCFE60EB09E0529FE9476CA804A3AA2D72B16A(L_7, (bool)1, NULL);
 	}
 
-IL_0043:
+IL_004e:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/TeleportHandGesture.cs:128>
 		return;
 	}
 }
-// Method Definition Index: 91593
+// Method Definition Index: 92221
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TeleportHandGesture_OnTeleportSelectEntered_m22F3ED45C9CDC23B41F8CB812EFF325E861D36A7 (TeleportHandGesture_tBFB5D3B19CDE6E015D75C50B7679198A8C9879C2* __this, SelectEnterEventArgs_t9220B1E6A9BB5A847C0476949ACE0182430BB938* ___0_eventArgs, const RuntimeMethod* method) 
 {
 	{
@@ -5784,7 +5887,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TeleportHandGesture_OnTeleportSelectEnte
 		return;
 	}
 }
-// Method Definition Index: 91594
+// Method Definition Index: 92222
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TeleportHandGesture_OnTeleportSelectExited_m91047716E80EF453DDBA43E5AD4EC5F46C214965 (TeleportHandGesture_tBFB5D3B19CDE6E015D75C50B7679198A8C9879C2* __this, SelectExitEventArgs_t56125CE0360D37AC0B50EB6066B5AB5957EF559A* ___0_eventArgs, const RuntimeMethod* method) 
 {
 	{
@@ -5796,7 +5899,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TeleportHandGesture_OnTeleportSelectExit
 		return;
 	}
 }
-// Method Definition Index: 91595
+// Method Definition Index: 92223
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TeleportHandGesture_OnJointsUpdated_m3671F2E5A0FAF1B308677449AEBE7644FB0FD7E5 (TeleportHandGesture_tBFB5D3B19CDE6E015D75C50B7679198A8C9879C2* __this, XRHandJointsUpdatedEventArgs_t23369A3B3D49D837CF21B765B7F0E248F362E31F* ___0_jointEventArgs, const RuntimeMethod* method) 
 {
 	{
@@ -5808,7 +5911,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TeleportHandGesture_OnJointsUpdated_m367
 		return;
 	}
 }
-// Method Definition Index: 91596
+// Method Definition Index: 92224
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* TeleportHandGesture_ActivateGestureDetection_mCCBEBB7D5A7BF5AF7ACE941D1EED9C281D2C805E (TeleportHandGesture_tBFB5D3B19CDE6E015D75C50B7679198A8C9879C2* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5828,7 +5931,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* TeleportHandGesture_ActivateGe
 		return L_1;
 	}
 }
-// Method Definition Index: 91597
+// Method Definition Index: 92225
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* TeleportHandGesture_MaintainTeleportMode_m0BFF9EC186482D45A356B8EFD47310688DABD6FC (TeleportHandGesture_tBFB5D3B19CDE6E015D75C50B7679198A8C9879C2* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5848,7 +5951,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* TeleportHandGesture_MaintainTe
 		return L_1;
 	}
 }
-// Method Definition Index: 91598
+// Method Definition Index: 92226
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TeleportHandGesture__ctor_mDBD49AA473D604D40E0C65236F654A6D6FAF63BE (TeleportHandGesture_tBFB5D3B19CDE6E015D75C50B7679198A8C9879C2* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5865,7 +5968,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TeleportHandGesture__ctor_mDBD49AA473D60
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 91599
+// Method Definition Index: 92227
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CActivateGestureDetectionU3Ed__19__ctor_m0266B20975679AEC1FF6BFCCBCAA41D8117CA325 (U3CActivateGestureDetectionU3Ed__19_tD8F5D2E8ACB4CDDE7371E0D209478DF18D0E8F99* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5876,7 +5979,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CActivateGestureDetectionU3Ed__19__cto
 		return;
 	}
 }
-// Method Definition Index: 91600
+// Method Definition Index: 92228
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CActivateGestureDetectionU3Ed__19_System_IDisposable_Dispose_m68E3310AEDF4D6F32DE11A60AED85CBFDCD8D166 (U3CActivateGestureDetectionU3Ed__19_tD8F5D2E8ACB4CDDE7371E0D209478DF18D0E8F99* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5884,106 +5987,139 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CActivateGestureDetectionU3Ed__19_Syst
 		return;
 	}
 }
-// Method Definition Index: 91601
+// Method Definition Index: 92229
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CActivateGestureDetectionU3Ed__19_MoveNext_m8B95DD96E9D9A8C67FA91BD0AFA77D046E1EF35B (U3CActivateGestureDetectionU3Ed__19_tD8F5D2E8ACB4CDDE7371E0D209478DF18D0E8F99* __this, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
-	TeleportHandGesture_tBFB5D3B19CDE6E015D75C50B7679198A8C9879C2* V_1 = NULL;
+	bool V_1 = false;
 	bool V_2 = false;
+	bool V_3 = false;
+	int32_t G_B12_0 = 0;
 	{
 		int32_t L_0 = __this->___U3CU3E1__state;
 		V_0 = L_0;
-		TeleportHandGesture_tBFB5D3B19CDE6E015D75C50B7679198A8C9879C2* L_1 = __this->___U3CU3E4__this;
-		V_1 = L_1;
-		int32_t L_2 = V_0;
-		if (!L_2)
+		int32_t L_1 = V_0;
+		if (!L_1)
 		{
-			goto IL_001a;
+			goto IL_0012;
 		}
 	}
 	{
-		int32_t L_3 = V_0;
-		if ((((int32_t)L_3) == ((int32_t)1)))
+		goto IL_000c;
+	}
+
+IL_000c:
+	{
+		int32_t L_2 = V_0;
+		if ((((int32_t)L_2) == ((int32_t)1)))
 		{
-			goto IL_00c3;
+			goto IL_0014;
 		}
 	}
+	{
+		goto IL_0019;
+	}
+
+IL_0012:
+	{
+		goto IL_001b;
+	}
+
+IL_0014:
+	{
+		goto IL_0119;
+	}
+
+IL_0019:
 	{
 		return (bool)0;
 	}
 
-IL_001a:
+IL_001b:
 	{
 		__this->___U3CU3E1__state = (-1);
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/TeleportHandGesture.cs:155>
-		__this->___U3CshapeDetectedU3E5__2 = (bool)0;
-		goto IL_00ca;
+		__this->___U3CshapeDetectedU3E5__1 = (bool)0;
+		goto IL_0121;
 	}
 
-IL_002d:
+IL_002f:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/TeleportHandGesture.cs:161>
-		TeleportHandGesture_tBFB5D3B19CDE6E015D75C50B7679198A8C9879C2* L_4 = V_1;
-		NullCheck(L_4);
-		XRHandJointsUpdatedEventArgs_t23369A3B3D49D837CF21B765B7F0E248F362E31F* L_5 = L_4->___m_LatestHandData;
-		if (!L_5)
+		TeleportHandGesture_tBFB5D3B19CDE6E015D75C50B7679198A8C9879C2* L_3 = __this->___U3CU3E4__this;
+		NullCheck(L_3);
+		XRHandJointsUpdatedEventArgs_t23369A3B3D49D837CF21B765B7F0E248F362E31F* L_4 = L_3->___m_LatestHandData;
+		if (!L_4)
 		{
-			goto IL_00b3;
+			goto IL_006b;
 		}
 	}
 	{
-		TeleportHandGesture_tBFB5D3B19CDE6E015D75C50B7679198A8C9879C2* L_6 = V_1;
+		TeleportHandGesture_tBFB5D3B19CDE6E015D75C50B7679198A8C9879C2* L_5 = __this->___U3CU3E4__this;
+		NullCheck(L_5);
+		XRHandJointsUpdatedEventArgs_t23369A3B3D49D837CF21B765B7F0E248F362E31F* L_6 = L_5->___m_LatestHandData;
 		NullCheck(L_6);
-		XRHandJointsUpdatedEventArgs_t23369A3B3D49D837CF21B765B7F0E248F362E31F* L_7 = L_6->___m_LatestHandData;
+		XRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C* L_7;
+		L_7 = XRHandJointsUpdatedEventArgs_get_subsystem_m51DF184364282BEFE4D25FA886A5FAB30B8ABD1D_inline(L_6, NULL);
 		NullCheck(L_7);
-		XRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C* L_8;
-		L_8 = XRHandJointsUpdatedEventArgs_get_subsystem_m51DF184364282BEFE4D25FA886A5FAB30B8ABD1D_inline(L_7, NULL);
-		NullCheck(L_8);
-		bool L_9;
-		L_9 = SubsystemWithProvider_get_running_m6BF31FC3BDA38C56C0F60FEA37767A4151B22C44_inline(L_8, NULL);
-		if (!L_9)
+		bool L_8;
+		L_8 = SubsystemWithProvider_get_running_m6BF31FC3BDA38C56C0F60FEA37767A4151B22C44_inline(L_7, NULL);
+		if (!L_8)
 		{
-			goto IL_00b3;
+			goto IL_006b;
 		}
 	}
 	{
-		TeleportHandGesture_tBFB5D3B19CDE6E015D75C50B7679198A8C9879C2* L_10 = V_1;
+		TeleportHandGesture_tBFB5D3B19CDE6E015D75C50B7679198A8C9879C2* L_9 = __this->___U3CU3E4__this;
+		NullCheck(L_9);
+		XRHandJointsUpdatedEventArgs_t23369A3B3D49D837CF21B765B7F0E248F362E31F* L_10 = L_9->___m_LatestHandData;
 		NullCheck(L_10);
-		XRHandJointsUpdatedEventArgs_t23369A3B3D49D837CF21B765B7F0E248F362E31F* L_11 = L_10->___m_LatestHandData;
-		NullCheck(L_11);
-		XRHand_t42370E2B19E7613E9C8FFA4A4B749C91FF021471* L_12 = (XRHand_t42370E2B19E7613E9C8FFA4A4B749C91FF021471*)(&L_11->___hand);
-		bool L_13;
-		L_13 = XRHand_get_isTracked_mDFC9D4FDE271E2DC90D5459B1A6EA304F97B7428_inline(L_12, NULL);
+		XRHand_t42370E2B19E7613E9C8FFA4A4B749C91FF021471* L_11 = (XRHand_t42370E2B19E7613E9C8FFA4A4B749C91FF021471*)(&L_10->___hand);
+		bool L_12;
+		L_12 = XRHand_get_isTracked_mDFC9D4FDE271E2DC90D5459B1A6EA304F97B7428_inline(L_11, NULL);
+		G_B12_0 = ((int32_t)(L_12));
+		goto IL_006c;
+	}
+
+IL_006b:
+	{
+		G_B12_0 = 0;
+	}
+
+IL_006c:
+	{
+		V_1 = (bool)G_B12_0;
+		bool L_13 = V_1;
 		if (!L_13)
 		{
-			goto IL_00b3;
+			goto IL_0109;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/TeleportHandGesture.cs:163>
-		TeleportHandGesture_tBFB5D3B19CDE6E015D75C50B7679198A8C9879C2* L_14 = V_1;
+		TeleportHandGesture_tBFB5D3B19CDE6E015D75C50B7679198A8C9879C2* L_14 = __this->___U3CU3E4__this;
 		NullCheck(L_14);
 		XRHandShape_t225192C9F2E1371524B2C53C203421368A1C45B0* L_15 = L_14->___m_ActivateHandShape;
-		TeleportHandGesture_tBFB5D3B19CDE6E015D75C50B7679198A8C9879C2* L_16 = V_1;
+		TeleportHandGesture_tBFB5D3B19CDE6E015D75C50B7679198A8C9879C2* L_16 = __this->___U3CU3E4__this;
 		NullCheck(L_16);
 		XRHandJointsUpdatedEventArgs_t23369A3B3D49D837CF21B765B7F0E248F362E31F* L_17 = L_16->___m_LatestHandData;
 		NullCheck(L_15);
 		bool L_18;
 		L_18 = XRHandShape_CheckConditions_mFF777819E243AC4554B9044649725B8D8BA073BD(L_15, L_17, NULL);
-		V_2 = L_18;
+		__this->___U3CnewStateU3E5__2 = L_18;
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/TeleportHandGesture.cs:164>
-		bool L_19 = V_2;
-		TeleportHandGesture_tBFB5D3B19CDE6E015D75C50B7679198A8C9879C2* L_20 = V_1;
+		bool L_19 = __this->___U3CnewStateU3E5__2;
+		TeleportHandGesture_tBFB5D3B19CDE6E015D75C50B7679198A8C9879C2* L_20 = __this->___U3CU3E4__this;
 		NullCheck(L_20);
 		XRHandRelativeOrientation_tED6CB53B17DB9FC245E0DD142F75883E9B52A580* L_21 = L_20->___m_ActivateHandOrientation;
-		TeleportHandGesture_tBFB5D3B19CDE6E015D75C50B7679198A8C9879C2* L_22 = V_1;
+		TeleportHandGesture_tBFB5D3B19CDE6E015D75C50B7679198A8C9879C2* L_22 = __this->___U3CU3E4__this;
 		NullCheck(L_22);
 		XRHandJointsUpdatedEventArgs_t23369A3B3D49D837CF21B765B7F0E248F362E31F* L_23 = L_22->___m_LatestHandData;
 		NullCheck(L_23);
 		XRHand_t42370E2B19E7613E9C8FFA4A4B749C91FF021471* L_24 = (XRHand_t42370E2B19E7613E9C8FFA4A4B749C91FF021471*)(&L_23->___hand);
 		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_25;
 		L_25 = XRHand_get_rootPose_m4F34E7F55AEBFD2FF7491364ADB00B27BF86F1A5_inline(L_24, NULL);
-		TeleportHandGesture_tBFB5D3B19CDE6E015D75C50B7679198A8C9879C2* L_26 = V_1;
+		TeleportHandGesture_tBFB5D3B19CDE6E015D75C50B7679198A8C9879C2* L_26 = __this->___U3CU3E4__this;
 		NullCheck(L_26);
 		XRHandJointsUpdatedEventArgs_t23369A3B3D49D837CF21B765B7F0E248F362E31F* L_27 = L_26->___m_LatestHandData;
 		NullCheck(L_27);
@@ -5993,30 +6129,32 @@ IL_002d:
 		NullCheck(L_21);
 		bool L_30;
 		L_30 = XRHandRelativeOrientation_CheckConditions_m9F50DCF7D3FCEE4EC77E4520F80637052FF7A526(L_21, L_25, L_29, NULL);
-		V_2 = (bool)((int32_t)((int32_t)L_19&(int32_t)L_30));
+		__this->___U3CnewStateU3E5__2 = (bool)((int32_t)((int32_t)L_19&(int32_t)L_30));
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/TeleportHandGesture.cs:165>
-		bool L_31 = __this->___U3CshapeDetectedU3E5__2;
-		bool L_32 = V_2;
-		if (!((int32_t)(((((int32_t)L_31) == ((int32_t)0))? 1 : 0)&(int32_t)L_32)))
+		bool L_31 = __this->___U3CshapeDetectedU3E5__1;
+		bool L_32 = __this->___U3CnewStateU3E5__2;
+		V_2 = (bool)((int32_t)(((((int32_t)L_31) == ((int32_t)0))? 1 : 0)&(int32_t)L_32));
+		bool L_33 = V_2;
+		if (!L_33)
 		{
-			goto IL_00ac;
+			goto IL_00fc;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/TeleportHandGesture.cs:166>
-		TeleportHandGesture_tBFB5D3B19CDE6E015D75C50B7679198A8C9879C2* L_33 = V_1;
-		NullCheck(L_33);
-		TeleportHandGesture_OnActivateDetected_m610AFDC69345EF0C38E17DD20CDA8E8E11478DA2(L_33, NULL);
+		TeleportHandGesture_tBFB5D3B19CDE6E015D75C50B7679198A8C9879C2* L_34 = __this->___U3CU3E4__this;
+		NullCheck(L_34);
+		TeleportHandGesture_OnActivateDetected_m610AFDC69345EF0C38E17DD20CDA8E8E11478DA2(L_34, NULL);
 	}
 
-IL_00ac:
+IL_00fc:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/TeleportHandGesture.cs:168>
-		bool L_34 = V_2;
-		__this->___U3CshapeDetectedU3E5__2 = L_34;
+		bool L_35 = __this->___U3CnewStateU3E5__2;
+		__this->___U3CshapeDetectedU3E5__1 = L_35;
 	}
 
-IL_00b3:
+IL_0109:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/TeleportHandGesture.cs:171>
 		__this->___U3CU3E2__current = NULL;
@@ -6025,21 +6163,23 @@ IL_00b3:
 		return (bool)1;
 	}
 
-IL_00c3:
+IL_0119:
 	{
 		__this->___U3CU3E1__state = (-1);
 	}
 
-IL_00ca:
+IL_0121:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/TeleportHandGesture.cs:156>
-		TeleportHandGesture_tBFB5D3B19CDE6E015D75C50B7679198A8C9879C2* L_35 = V_1;
-		NullCheck(L_35);
-		bool L_36;
-		L_36 = Behaviour_get_isActiveAndEnabled_mEB4ECCE9761A7016BC619557CEFEA1A30D3BF28A(L_35, NULL);
-		if (L_36)
+		TeleportHandGesture_tBFB5D3B19CDE6E015D75C50B7679198A8C9879C2* L_36 = __this->___U3CU3E4__this;
+		NullCheck(L_36);
+		bool L_37;
+		L_37 = Behaviour_get_isActiveAndEnabled_mEB4ECCE9761A7016BC619557CEFEA1A30D3BF28A(L_36, NULL);
+		V_3 = L_37;
+		bool L_38 = V_3;
+		if (L_38)
 		{
-			goto IL_002d;
+			goto IL_002f;
 		}
 	}
 	{
@@ -6047,7 +6187,7 @@ IL_00ca:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 91602
+// Method Definition Index: 92230
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CActivateGestureDetectionU3Ed__19_System_Collections_Generic_IEnumeratorU3CSystem_ObjectU3E_get_Current_m4F7395E1592898AC478833FFBEDF615B2501B630 (U3CActivateGestureDetectionU3Ed__19_tD8F5D2E8ACB4CDDE7371E0D209478DF18D0E8F99* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6056,7 +6196,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CActivateGestureDetectionU3E
 		return L_0;
 	}
 }
-// Method Definition Index: 91603
+// Method Definition Index: 92231
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CActivateGestureDetectionU3Ed__19_System_Collections_IEnumerator_Reset_m014FF7D5F0BDAFCC47CC965057837EEC59929EF0 (U3CActivateGestureDetectionU3Ed__19_tD8F5D2E8ACB4CDDE7371E0D209478DF18D0E8F99* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6066,7 +6206,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CActivateGestureDetectionU3Ed__19_Syst
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&U3CActivateGestureDetectionU3Ed__19_System_Collections_IEnumerator_Reset_m014FF7D5F0BDAFCC47CC965057837EEC59929EF0_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 91604
+// Method Definition Index: 92232
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CActivateGestureDetectionU3Ed__19_System_Collections_IEnumerator_get_Current_mFAA32A59C852B24C55D3889F193DDE3C8307DFE6 (U3CActivateGestureDetectionU3Ed__19_tD8F5D2E8ACB4CDDE7371E0D209478DF18D0E8F99* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6083,7 +6223,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CActivateGestureDetectionU3E
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 91605
+// Method Definition Index: 92233
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CMaintainTeleportModeU3Ed__20__ctor_m981CBFBAAB850797562C1016D701E58A23EDE4EF (U3CMaintainTeleportModeU3Ed__20_t025626798B2327AD7FA64288C27B803F87CA9302* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6094,7 +6234,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CMaintainTeleportModeU3Ed__20__ctor_m9
 		return;
 	}
 }
-// Method Definition Index: 91606
+// Method Definition Index: 92234
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CMaintainTeleportModeU3Ed__20_System_IDisposable_Dispose_m1F3A1EDA817E36E34AA2867592784AD7236CAD4E (U3CMaintainTeleportModeU3Ed__20_t025626798B2327AD7FA64288C27B803F87CA9302* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6102,123 +6242,160 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CMaintainTeleportModeU3Ed__20_System_I
 		return;
 	}
 }
-// Method Definition Index: 91607
+// Method Definition Index: 92235
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CMaintainTeleportModeU3Ed__20_MoveNext_m8DFDBBCA2DBA2E05B3BBA11893E56143E69E1A8E (U3CMaintainTeleportModeU3Ed__20_t025626798B2327AD7FA64288C27B803F87CA9302* __this, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
-	TeleportHandGesture_tBFB5D3B19CDE6E015D75C50B7679198A8C9879C2* V_1 = NULL;
+	bool V_1 = false;
 	bool V_2 = false;
+	bool V_3 = false;
+	int32_t G_B12_0 = 0;
 	{
 		int32_t L_0 = __this->___U3CU3E1__state;
 		V_0 = L_0;
-		TeleportHandGesture_tBFB5D3B19CDE6E015D75C50B7679198A8C9879C2* L_1 = __this->___U3CU3E4__this;
-		V_1 = L_1;
-		int32_t L_2 = V_0;
-		if (!L_2)
+		int32_t L_1 = V_0;
+		if (!L_1)
 		{
-			goto IL_0017;
+			goto IL_0012;
 		}
 	}
 	{
-		int32_t L_3 = V_0;
-		if ((((int32_t)L_3) == ((int32_t)1)))
+		goto IL_000c;
+	}
+
+IL_000c:
+	{
+		int32_t L_2 = V_0;
+		if ((((int32_t)L_2) == ((int32_t)1)))
 		{
-			goto IL_0090;
+			goto IL_0014;
 		}
 	}
+	{
+		goto IL_0019;
+	}
+
+IL_0012:
+	{
+		goto IL_001b;
+	}
+
+IL_0014:
+	{
+		goto IL_00e2;
+	}
+
+IL_0019:
 	{
 		return (bool)0;
 	}
 
-IL_0017:
+IL_001b:
 	{
 		__this->___U3CU3E1__state = (-1);
-		goto IL_0097;
+		goto IL_00ea;
 	}
 
-IL_0020:
+IL_0028:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/TeleportHandGesture.cs:186>
-		TeleportHandGesture_tBFB5D3B19CDE6E015D75C50B7679198A8C9879C2* L_4 = V_1;
-		NullCheck(L_4);
-		XRHandJointsUpdatedEventArgs_t23369A3B3D49D837CF21B765B7F0E248F362E31F* L_5 = L_4->___m_LatestHandData;
-		if (!L_5)
+		TeleportHandGesture_tBFB5D3B19CDE6E015D75C50B7679198A8C9879C2* L_3 = __this->___U3CU3E4__this;
+		NullCheck(L_3);
+		XRHandJointsUpdatedEventArgs_t23369A3B3D49D837CF21B765B7F0E248F362E31F* L_4 = L_3->___m_LatestHandData;
+		if (!L_4)
 		{
-			goto IL_0080;
+			goto IL_0064;
 		}
 	}
 	{
-		TeleportHandGesture_tBFB5D3B19CDE6E015D75C50B7679198A8C9879C2* L_6 = V_1;
+		TeleportHandGesture_tBFB5D3B19CDE6E015D75C50B7679198A8C9879C2* L_5 = __this->___U3CU3E4__this;
+		NullCheck(L_5);
+		XRHandJointsUpdatedEventArgs_t23369A3B3D49D837CF21B765B7F0E248F362E31F* L_6 = L_5->___m_LatestHandData;
 		NullCheck(L_6);
-		XRHandJointsUpdatedEventArgs_t23369A3B3D49D837CF21B765B7F0E248F362E31F* L_7 = L_6->___m_LatestHandData;
+		XRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C* L_7;
+		L_7 = XRHandJointsUpdatedEventArgs_get_subsystem_m51DF184364282BEFE4D25FA886A5FAB30B8ABD1D_inline(L_6, NULL);
 		NullCheck(L_7);
-		XRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C* L_8;
-		L_8 = XRHandJointsUpdatedEventArgs_get_subsystem_m51DF184364282BEFE4D25FA886A5FAB30B8ABD1D_inline(L_7, NULL);
-		NullCheck(L_8);
-		bool L_9;
-		L_9 = SubsystemWithProvider_get_running_m6BF31FC3BDA38C56C0F60FEA37767A4151B22C44_inline(L_8, NULL);
-		if (!L_9)
+		bool L_8;
+		L_8 = SubsystemWithProvider_get_running_m6BF31FC3BDA38C56C0F60FEA37767A4151B22C44_inline(L_7, NULL);
+		if (!L_8)
 		{
-			goto IL_0080;
+			goto IL_0064;
 		}
 	}
 	{
-		TeleportHandGesture_tBFB5D3B19CDE6E015D75C50B7679198A8C9879C2* L_10 = V_1;
+		TeleportHandGesture_tBFB5D3B19CDE6E015D75C50B7679198A8C9879C2* L_9 = __this->___U3CU3E4__this;
+		NullCheck(L_9);
+		XRHandJointsUpdatedEventArgs_t23369A3B3D49D837CF21B765B7F0E248F362E31F* L_10 = L_9->___m_LatestHandData;
 		NullCheck(L_10);
-		XRHandJointsUpdatedEventArgs_t23369A3B3D49D837CF21B765B7F0E248F362E31F* L_11 = L_10->___m_LatestHandData;
-		NullCheck(L_11);
-		XRHand_t42370E2B19E7613E9C8FFA4A4B749C91FF021471* L_12 = (XRHand_t42370E2B19E7613E9C8FFA4A4B749C91FF021471*)(&L_11->___hand);
-		bool L_13;
-		L_13 = XRHand_get_isTracked_mDFC9D4FDE271E2DC90D5459B1A6EA304F97B7428_inline(L_12, NULL);
+		XRHand_t42370E2B19E7613E9C8FFA4A4B749C91FF021471* L_11 = (XRHand_t42370E2B19E7613E9C8FFA4A4B749C91FF021471*)(&L_10->___hand);
+		bool L_12;
+		L_12 = XRHand_get_isTracked_mDFC9D4FDE271E2DC90D5459B1A6EA304F97B7428_inline(L_11, NULL);
+		G_B12_0 = ((int32_t)(L_12));
+		goto IL_0065;
+	}
+
+IL_0064:
+	{
+		G_B12_0 = 0;
+	}
+
+IL_0065:
+	{
+		V_1 = (bool)G_B12_0;
+		bool L_13 = V_1;
 		if (!L_13)
 		{
-			goto IL_0080;
+			goto IL_00d2;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/TeleportHandGesture.cs:188>
-		TeleportHandGesture_tBFB5D3B19CDE6E015D75C50B7679198A8C9879C2* L_14 = V_1;
+		TeleportHandGesture_tBFB5D3B19CDE6E015D75C50B7679198A8C9879C2* L_14 = __this->___U3CU3E4__this;
 		NullCheck(L_14);
 		XRHandShape_t225192C9F2E1371524B2C53C203421368A1C45B0* L_15 = L_14->___m_CancelHandShape;
-		TeleportHandGesture_tBFB5D3B19CDE6E015D75C50B7679198A8C9879C2* L_16 = V_1;
+		TeleportHandGesture_tBFB5D3B19CDE6E015D75C50B7679198A8C9879C2* L_16 = __this->___U3CU3E4__this;
 		NullCheck(L_16);
 		XRHandJointsUpdatedEventArgs_t23369A3B3D49D837CF21B765B7F0E248F362E31F* L_17 = L_16->___m_LatestHandData;
 		NullCheck(L_15);
 		bool L_18;
 		L_18 = XRHandShape_CheckConditions_mFF777819E243AC4554B9044649725B8D8BA073BD(L_15, L_17, NULL);
+		__this->___U3CshapeDetectedU3E5__1 = L_18;
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/TeleportHandGesture.cs:189>
-		if (!L_18)
+		bool L_19 = __this->___U3CshapeDetectedU3E5__1;
+		V_2 = L_19;
+		bool L_20 = V_2;
+		if (!L_20)
 		{
-			goto IL_0065;
+			goto IL_00a1;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/TeleportHandGesture.cs:190>
-		TeleportHandGesture_tBFB5D3B19CDE6E015D75C50B7679198A8C9879C2* L_19 = V_1;
-		NullCheck(L_19);
-		TeleportHandGesture_OnCancelDetected_m972879C986139BAEC79D65E24D15965E05A673A8(L_19, NULL);
+		TeleportHandGesture_tBFB5D3B19CDE6E015D75C50B7679198A8C9879C2* L_21 = __this->___U3CU3E4__this;
+		NullCheck(L_21);
+		TeleportHandGesture_OnCancelDetected_m972879C986139BAEC79D65E24D15965E05A673A8(L_21, NULL);
 	}
 
-IL_0065:
+IL_00a1:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/TeleportHandGesture.cs:193>
-		TeleportHandGesture_tBFB5D3B19CDE6E015D75C50B7679198A8C9879C2* L_20 = V_1;
-		NullCheck(L_20);
-		XRRayInteractor_tDB7FC857A50F0B25DE4CEC0EE930242BB7380649* L_21 = L_20->___m_TeleportInteractor;
-		NullCheck(L_21);
-		bool L_22;
-		L_22 = XRBaseInteractor_get_hasSelection_m8BC5C4AF35F35DDD0785F3B66243FA381B0726D6_inline(L_21, NULL);
-		V_2 = L_22;
-		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/TeleportHandGesture.cs:194>
-		TeleportHandGesture_tBFB5D3B19CDE6E015D75C50B7679198A8C9879C2* L_23 = V_1;
+		TeleportHandGesture_tBFB5D3B19CDE6E015D75C50B7679198A8C9879C2* L_22 = __this->___U3CU3E4__this;
+		NullCheck(L_22);
+		XRRayInteractor_tDB7FC857A50F0B25DE4CEC0EE930242BB7380649* L_23 = L_22->___m_TeleportInteractor;
 		NullCheck(L_23);
-		TrackedPoseDriver_t779D5EAD0B11F253C64256301D08963E951CEA98* L_24 = L_23->___m_TrackedPoseDriver;
-		bool L_25 = V_2;
-		NullCheck(L_24);
-		Behaviour_set_enabled_mF1DCFE60EB09E0529FE9476CA804A3AA2D72B16A(L_24, (bool)((((int32_t)L_25) == ((int32_t)0))? 1 : 0), NULL);
+		bool L_24;
+		L_24 = XRBaseInteractor_get_hasSelection_m8BC5C4AF35F35DDD0785F3B66243FA381B0726D6_inline(L_23, NULL);
+		__this->___U3CinteractorIsSelectingU3E5__2 = L_24;
+		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/TeleportHandGesture.cs:194>
+		TeleportHandGesture_tBFB5D3B19CDE6E015D75C50B7679198A8C9879C2* L_25 = __this->___U3CU3E4__this;
+		NullCheck(L_25);
+		TrackedPoseDriver_t779D5EAD0B11F253C64256301D08963E951CEA98* L_26 = L_25->___m_TrackedPoseDriver;
+		bool L_27 = __this->___U3CinteractorIsSelectingU3E5__2;
+		NullCheck(L_26);
+		Behaviour_set_enabled_mF1DCFE60EB09E0529FE9476CA804A3AA2D72B16A(L_26, (bool)((((int32_t)L_27) == ((int32_t)0))? 1 : 0), NULL);
 	}
 
-IL_0080:
+IL_00d2:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/TeleportHandGesture.cs:197>
 		__this->___U3CU3E2__current = NULL;
@@ -6227,21 +6404,23 @@ IL_0080:
 		return (bool)1;
 	}
 
-IL_0090:
+IL_00e2:
 	{
 		__this->___U3CU3E1__state = (-1);
 	}
 
-IL_0097:
+IL_00ea:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/TeleportHandGesture.cs:181>
-		TeleportHandGesture_tBFB5D3B19CDE6E015D75C50B7679198A8C9879C2* L_26 = V_1;
-		NullCheck(L_26);
-		bool L_27;
-		L_27 = Behaviour_get_isActiveAndEnabled_mEB4ECCE9761A7016BC619557CEFEA1A30D3BF28A(L_26, NULL);
-		if (L_27)
+		TeleportHandGesture_tBFB5D3B19CDE6E015D75C50B7679198A8C9879C2* L_28 = __this->___U3CU3E4__this;
+		NullCheck(L_28);
+		bool L_29;
+		L_29 = Behaviour_get_isActiveAndEnabled_mEB4ECCE9761A7016BC619557CEFEA1A30D3BF28A(L_28, NULL);
+		V_3 = L_29;
+		bool L_30 = V_3;
+		if (L_30)
 		{
-			goto IL_0020;
+			goto IL_0028;
 		}
 	}
 	{
@@ -6249,7 +6428,7 @@ IL_0097:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 91608
+// Method Definition Index: 92236
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CMaintainTeleportModeU3Ed__20_System_Collections_Generic_IEnumeratorU3CSystem_ObjectU3E_get_Current_m6985128BDDA27BBF63F25B2389F24155827A6988 (U3CMaintainTeleportModeU3Ed__20_t025626798B2327AD7FA64288C27B803F87CA9302* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6258,7 +6437,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CMaintainTeleportModeU3Ed__2
 		return L_0;
 	}
 }
-// Method Definition Index: 91609
+// Method Definition Index: 92237
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CMaintainTeleportModeU3Ed__20_System_Collections_IEnumerator_Reset_m4FBAE4FC12F8BB49E86054B591E0E5497CD5D14C (U3CMaintainTeleportModeU3Ed__20_t025626798B2327AD7FA64288C27B803F87CA9302* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6268,7 +6447,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CMaintainTeleportModeU3Ed__20_System_C
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&U3CMaintainTeleportModeU3Ed__20_System_Collections_IEnumerator_Reset_m4FBAE4FC12F8BB49E86054B591E0E5497CD5D14C_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 91610
+// Method Definition Index: 92238
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CMaintainTeleportModeU3Ed__20_System_Collections_IEnumerator_get_Current_mB0E14252059398B2612C8B6CDB8B05A3D165B99F (U3CMaintainTeleportModeU3Ed__20_t025626798B2327AD7FA64288C27B803F87CA9302* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6285,7 +6464,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CMaintainTeleportModeU3Ed__2
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 91611
+// Method Definition Index: 92239
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CalloutGazeController_Start_m796C925CA286FD47F1588E1514BE58ED1948EB2D (CalloutGazeController_tBE0B9959CACA783C33379F50213AF94886A15B80* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6294,62 +6473,72 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CalloutGazeController_Start_m796C925CA28
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/CalloutGazeController.cs:74>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0 = __this->___m_GazeTransform;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A(L_0, NULL);
-		if (L_1)
+		V_0 = (bool)((((int32_t)L_1) == ((int32_t)0))? 1 : 0);
+		bool L_2 = V_0;
+		if (!L_2)
 		{
-			goto IL_001d;
+			goto IL_0023;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/CalloutGazeController.cs:75>
-		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_2;
-		L_2 = Camera_get_main_m52C992F18E05355ABB9EEB64A4BF2215E12762DF(NULL);
-		NullCheck(L_2);
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_3;
-		L_3 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_2, NULL);
-		__this->___m_GazeTransform = L_3;
-		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_GazeTransform), (void*)L_3);
+		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_3;
+		L_3 = Camera_get_main_m52C992F18E05355ABB9EEB64A4BF2215E12762DF(NULL);
+		NullCheck(L_3);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_4;
+		L_4 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_3, NULL);
+		__this->___m_GazeTransform = L_4;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_GazeTransform), (void*)L_4);
 	}
 
-IL_001d:
+IL_0023:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/CalloutGazeController.cs:76>
 		return;
 	}
 }
-// Method Definition Index: 91612
+// Method Definition Index: 92240
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CalloutGazeController_Update_mEB73F62CD1C3539FF9B6F25FE7FF9BF4649D3287 (CalloutGazeController_tBE0B9959CACA783C33379F50213AF94886A15B80* __this, const RuntimeMethod* method) 
 {
+	bool V_0 = false;
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/CalloutGazeController.cs:80>
 		CalloutGazeController_CheckLargeMovement_mEA3A65E5B00B33F1078DE14CEF3862725712F1B9(__this, NULL);
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/CalloutGazeController.cs:82>
 		float L_0 = __this->___m_LargeMovementCoolDown;
 		float L_1 = __this->___m_LargeMovementCoolDownTime;
-		if ((!(((float)L_0) < ((float)L_1))))
+		V_0 = (bool)((((float)L_0) < ((float)L_1))? 1 : 0);
+		bool L_2 = V_0;
+		if (!L_2)
 		{
-			goto IL_0015;
+			goto IL_001c;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/CalloutGazeController.cs:83>
-		return;
+		goto IL_0023;
 	}
 
-IL_0015:
+IL_001c:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/CalloutGazeController.cs:85>
 		CalloutGazeController_CheckFacing_m54D0BEA6B76F2BC05FD375DAD554B587082E53C9(__this, NULL);
+	}
+
+IL_0023:
+	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/CalloutGazeController.cs:86>
 		return;
 	}
 }
-// Method Definition Index: 91613
+// Method Definition Index: 92241
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CalloutGazeController_CheckFacing_m54D0BEA6B76F2BC05FD375DAD554B587082E53C9 (CalloutGazeController_tBE0B9959CACA783C33379F50213AF94886A15B80* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6359,59 +6548,78 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CalloutGazeController_CheckFacing_m54D0B
 		s_Il2CppMethodInitialized = true;
 	}
 	float V_0 = 0.0f;
-	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_1;
-	memset((&V_1), 0, sizeof(V_1));
+	bool V_1 = false;
+	bool V_2 = false;
+	float V_3 = 0.0f;
+	bool V_4 = false;
+	bool V_5 = false;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_6;
+	memset((&V_6), 0, sizeof(V_6));
+	bool V_7 = false;
+	bool V_8 = false;
+	int32_t G_B11_0 = 0;
+	int32_t G_B16_0 = 0;
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/CalloutGazeController.cs:90>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0 = __this->___m_GazeTransform;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A(L_0, NULL);
-		if (L_1)
+		V_1 = (bool)((((int32_t)L_1) == ((int32_t)0))? 1 : 0);
+		bool L_2 = V_1;
+		if (!L_2)
 		{
-			goto IL_000e;
+			goto IL_0018;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/CalloutGazeController.cs:91>
-		return;
+		goto IL_00dd;
 	}
 
-IL_000e:
+IL_0018:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/CalloutGazeController.cs:93>
-		bool L_2 = __this->___m_UseDistanceThreshold;
-		if (!L_2)
+		bool L_3 = __this->___m_UseDistanceThreshold;
+		V_2 = L_3;
+		bool L_4 = V_2;
+		if (!L_4)
 		{
-			goto IL_0048;
+			goto IL_0065;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/CalloutGazeController.cs:95>
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_3 = __this->___m_GazeTransform;
-		NullCheck(L_3);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4;
-		L_4 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_3, NULL);
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_5;
-		L_5 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_5 = __this->___m_GazeTransform;
 		NullCheck(L_5);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6;
 		L_6 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_5, NULL);
-		float L_7;
-		L_7 = Vector3_Distance_m2314DB9B8BD01157E013DF87BEA557375C7F9FF9_inline(L_4, L_6, NULL);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_7;
+		L_7 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		NullCheck(L_7);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_8;
+		L_8 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_7, NULL);
+		float L_9;
+		L_9 = Vector3_Distance_m2314DB9B8BD01157E013DF87BEA557375C7F9FF9_inline(L_6, L_8, NULL);
+		V_3 = L_9;
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/CalloutGazeController.cs:96>
-		float L_8 = __this->___m_MaxDistanceThreshold;
-		if ((!(((float)L_7) > ((float)L_8))))
+		float L_10 = V_3;
+		float L_11 = __this->___m_MaxDistanceThreshold;
+		V_4 = (bool)((((float)L_10) > ((float)L_11))? 1 : 0);
+		bool L_12 = V_4;
+		if (!L_12)
 		{
-			goto IL_0048;
+			goto IL_0064;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/CalloutGazeController.cs:98>
-		bool L_9 = __this->___m_IsFacing;
-		if (!L_9)
+		bool L_13 = __this->___m_IsFacing;
+		V_5 = L_13;
+		bool L_14 = V_5;
+		if (!L_14)
 		{
-			goto IL_0047;
+			goto IL_0062;
 		}
 	}
 	{
@@ -6419,72 +6627,102 @@ IL_000e:
 		CalloutGazeController_FacingExited_mA7A94816E0DF6DCB846E46FAF0BB4C9B96DDF1C1(__this, NULL);
 	}
 
-IL_0047:
+IL_0062:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/CalloutGazeController.cs:101>
-		return;
+		goto IL_00dd;
 	}
 
-IL_0048:
+IL_0064:
+	{
+	}
+
+IL_0065:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/CalloutGazeController.cs:105>
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_10 = __this->___m_GazeTransform;
-		NullCheck(L_10);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_11;
-		L_11 = Transform_get_forward_mFCFACF7165FDAB21E80E384C494DF278386CEE2F(L_10, NULL);
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_12;
-		L_12 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
-		NullCheck(L_12);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_13;
-		L_13 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_12, NULL);
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_14 = __this->___m_GazeTransform;
-		NullCheck(L_14);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_15;
-		L_15 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_14, NULL);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_15 = __this->___m_GazeTransform;
+		NullCheck(L_15);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_16;
-		L_16 = Vector3_op_Subtraction_mE42023FF80067CB44A1D4A27EB7CF2B24CABB828_inline(L_13, L_15, NULL);
-		V_1 = L_16;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_17;
-		L_17 = Vector3_get_normalized_m736BBF65D5CDA7A18414370D15B4DFCC1E466F07_inline((&V_1), NULL);
-		float L_18;
-		L_18 = Vector3_Dot_mBB86BB940AA0A32FA7D3C02AC42E5BC7095A5D52_inline(L_11, L_17, NULL);
-		V_0 = L_18;
+		L_16 = Transform_get_forward_mFCFACF7165FDAB21E80E384C494DF278386CEE2F(L_15, NULL);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_17;
+		L_17 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		NullCheck(L_17);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_18;
+		L_18 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_17, NULL);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_19 = __this->___m_GazeTransform;
+		NullCheck(L_19);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_20;
+		L_20 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_19, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_21;
+		L_21 = Vector3_op_Subtraction_mE42023FF80067CB44A1D4A27EB7CF2B24CABB828_inline(L_18, L_20, NULL);
+		V_6 = L_21;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_22;
+		L_22 = Vector3_get_normalized_m736BBF65D5CDA7A18414370D15B4DFCC1E466F07_inline((&V_6), NULL);
+		float L_23;
+		L_23 = Vector3_Dot_mBB86BB940AA0A32FA7D3C02AC42E5BC7095A5D52_inline(L_16, L_22, NULL);
+		V_0 = L_23;
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/CalloutGazeController.cs:106>
-		float L_19 = V_0;
-		float L_20 = __this->___m_FacingThreshold;
-		if ((!(((float)L_19) > ((float)L_20))))
+		float L_24 = V_0;
+		float L_25 = __this->___m_FacingThreshold;
+		if ((!(((float)L_24) > ((float)L_25))))
 		{
-			goto IL_0094;
+			goto IL_00ae;
 		}
 	}
 	{
-		bool L_21 = __this->___m_IsFacing;
-		if (L_21)
+		bool L_26 = __this->___m_IsFacing;
+		G_B11_0 = ((((int32_t)L_26) == ((int32_t)0))? 1 : 0);
+		goto IL_00af;
+	}
+
+IL_00ae:
+	{
+		G_B11_0 = 0;
+	}
+
+IL_00af:
+	{
+		V_7 = (bool)G_B11_0;
+		bool L_27 = V_7;
+		if (!L_27)
 		{
-			goto IL_0094;
+			goto IL_00be;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/CalloutGazeController.cs:107>
 		CalloutGazeController_FacingEntered_m3D4F439599D447974ADB449541B02170EFAD82F1(__this, NULL);
-		return;
+		goto IL_00dd;
 	}
 
-IL_0094:
+IL_00be:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/CalloutGazeController.cs:108>
-		float L_22 = V_0;
-		float L_23 = __this->___m_FacingThreshold;
-		if ((!(((float)L_22) < ((float)L_23))))
+		float L_28 = V_0;
+		float L_29 = __this->___m_FacingThreshold;
+		if ((!(((float)L_28) < ((float)L_29))))
 		{
-			goto IL_00ab;
+			goto IL_00cf;
 		}
 	}
 	{
-		bool L_24 = __this->___m_IsFacing;
-		if (!L_24)
+		bool L_30 = __this->___m_IsFacing;
+		G_B16_0 = ((int32_t)(L_30));
+		goto IL_00d0;
+	}
+
+IL_00cf:
+	{
+		G_B16_0 = 0;
+	}
+
+IL_00d0:
+	{
+		V_8 = (bool)G_B16_0;
+		bool L_31 = V_8;
+		if (!L_31)
 		{
-			goto IL_00ab;
+			goto IL_00dd;
 		}
 	}
 	{
@@ -6492,17 +6730,19 @@ IL_0094:
 		CalloutGazeController_FacingExited_mA7A94816E0DF6DCB846E46FAF0BB4C9B96DDF1C1(__this, NULL);
 	}
 
-IL_00ab:
+IL_00dd:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/CalloutGazeController.cs:110>
 		return;
 	}
 }
-// Method Definition Index: 91614
+// Method Definition Index: 92242
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CalloutGazeController_CheckLargeMovement_mEA3A65E5B00B33F1078DE14CEF3862725712F1B9 (CalloutGazeController_tBE0B9959CACA783C33379F50213AF94886A15B80* __this, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
 	memset((&V_0), 0, sizeof(V_0));
+	float V_1 = 0.0f;
+	bool V_2 = false;
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/CalloutGazeController.cs:115>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0;
@@ -6518,11 +6758,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CalloutGazeController_CheckLargeMovement
 		L_4 = Vector3_Distance_m2314DB9B8BD01157E013DF87BEA557375C7F9FF9_inline(L_2, L_3, NULL);
 		float L_5;
 		L_5 = fabsf(L_4);
+		V_1 = L_5;
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/CalloutGazeController.cs:117>
-		float L_6 = __this->___m_LargeMovementDistanceThreshold;
-		if ((!(((float)L_5) > ((float)L_6))))
+		float L_6 = V_1;
+		float L_7 = __this->___m_LargeMovementDistanceThreshold;
+		V_2 = (bool)((((float)L_6) > ((float)L_7))? 1 : 0);
+		bool L_8 = V_2;
+		if (!L_8)
 		{
-			goto IL_0036;
+			goto IL_0040;
 		}
 	}
 	{
@@ -6532,21 +6776,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CalloutGazeController_CheckLargeMovement
 		CalloutGazeController_FacingExited_mA7A94816E0DF6DCB846E46FAF0BB4C9B96DDF1C1(__this, NULL);
 	}
 
-IL_0036:
+IL_0040:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/CalloutGazeController.cs:123>
-		float L_7 = __this->___m_LargeMovementCoolDown;
-		float L_8;
-		L_8 = Time_get_deltaTime_mC3195000401F0FD167DD2F948FD2BC58330D0865(NULL);
-		__this->___m_LargeMovementCoolDown = ((float)il2cpp_codegen_add(L_7, L_8));
+		float L_9 = __this->___m_LargeMovementCoolDown;
+		float L_10;
+		L_10 = Time_get_deltaTime_mC3195000401F0FD167DD2F948FD2BC58330D0865(NULL);
+		__this->___m_LargeMovementCoolDown = ((float)il2cpp_codegen_add(L_9, L_10));
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/CalloutGazeController.cs:124>
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_9 = V_0;
-		__this->___m_LastPosition = L_9;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_11 = V_0;
+		__this->___m_LastPosition = L_11;
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/CalloutGazeController.cs:125>
 		return;
 	}
 }
-// Method Definition Index: 91615
+// Method Definition Index: 92243
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CalloutGazeController_FacingEntered_m3D4F439599D447974ADB449541B02170EFAD82F1 (CalloutGazeController_tBE0B9959CACA783C33379F50213AF94886A15B80* __this, const RuntimeMethod* method) 
 {
 	{
@@ -6560,7 +6804,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CalloutGazeController_FacingEntered_m3D4
 		return;
 	}
 }
-// Method Definition Index: 91616
+// Method Definition Index: 92244
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CalloutGazeController_FacingExited_mA7A94816E0DF6DCB846E46FAF0BB4C9B96DDF1C1 (CalloutGazeController_tBE0B9959CACA783C33379F50213AF94886A15B80* __this, const RuntimeMethod* method) 
 {
 	{
@@ -6574,12 +6818,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CalloutGazeController_FacingExited_mA7A9
 		return;
 	}
 }
-// Method Definition Index: 91617
+// Method Definition Index: 92245
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CalloutGazeController_CheckPointerExit_mC2296F7F1114AAD231CEF9911353D80CA5BEA6C7 (CalloutGazeController_tBE0B9959CACA783C33379F50213AF94886A15B80* __this, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
-	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_1;
-	memset((&V_1), 0, sizeof(V_1));
+	float V_1 = 0.0f;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_2;
+	memset((&V_2), 0, sizeof(V_2));
+	bool V_3 = false;
+	int32_t G_B4_0 = 0;
+	int32_t G_B6_0 = 0;
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/CalloutGazeController.cs:144>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0 = __this->___m_GazeTransform;
@@ -6597,11 +6845,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CalloutGazeController_CheckPointerExit_m
 		L_5 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_4, NULL);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6;
 		L_6 = Vector3_op_Subtraction_mE42023FF80067CB44A1D4A27EB7CF2B24CABB828_inline(L_3, L_5, NULL);
-		V_1 = L_6;
+		V_2 = L_6;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_7;
-		L_7 = Vector3_get_normalized_m736BBF65D5CDA7A18414370D15B4DFCC1E466F07_inline((&V_1), NULL);
+		L_7 = Vector3_get_normalized_m736BBF65D5CDA7A18414370D15B4DFCC1E466F07_inline((&V_2), NULL);
 		float L_8;
 		L_8 = Vector3_Dot_mBB86BB940AA0A32FA7D3C02AC42E5BC7095A5D52_inline(L_1, L_7, NULL);
+		V_0 = L_8;
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/CalloutGazeController.cs:145>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_9 = __this->___m_GazeTransform;
 		NullCheck(L_9);
@@ -6614,43 +6863,66 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CalloutGazeController_CheckPointerExit_m
 		L_12 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_11, NULL);
 		float L_13;
 		L_13 = Vector3_Distance_m2314DB9B8BD01157E013DF87BEA557375C7F9FF9_inline(L_10, L_12, NULL);
-		V_0 = L_13;
+		V_1 = L_13;
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/CalloutGazeController.cs:146>
-		float L_14 = __this->___m_FacingThreshold;
-		if ((((float)L_8) < ((float)L_14)))
+		float L_14 = V_0;
+		float L_15 = __this->___m_FacingThreshold;
+		if ((((float)L_14) < ((float)L_15)))
 		{
-			goto IL_0068;
+			goto IL_0070;
 		}
 	}
 	{
-		bool L_15 = __this->___m_UseDistanceThreshold;
-		if (!L_15)
+		bool L_16 = __this->___m_UseDistanceThreshold;
+		if (!L_16)
 		{
-			goto IL_006e;
+			goto IL_006d;
 		}
 	}
 	{
-		float L_16 = V_0;
-		float L_17 = __this->___m_MaxDistanceThreshold;
-		if ((!(((float)L_16) > ((float)L_17))))
-		{
-			goto IL_006e;
-		}
+		float L_17 = V_1;
+		float L_18 = __this->___m_MaxDistanceThreshold;
+		G_B4_0 = ((((float)L_17) > ((float)L_18))? 1 : 0);
+		goto IL_006e;
 	}
 
-IL_0068:
+IL_006d:
+	{
+		G_B4_0 = 0;
+	}
+
+IL_006e:
+	{
+		G_B6_0 = G_B4_0;
+		goto IL_0071;
+	}
+
+IL_0070:
+	{
+		G_B6_0 = 1;
+	}
+
+IL_0071:
+	{
+		V_3 = (bool)G_B6_0;
+		bool L_19 = V_3;
+		if (!L_19)
+		{
+			goto IL_007c;
+		}
+	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/CalloutGazeController.cs:147>
 		CalloutGazeController_FacingExited_mA7A94816E0DF6DCB846E46FAF0BB4C9B96DDF1C1(__this, NULL);
 	}
 
-IL_006e:
+IL_007c:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/CalloutGazeController.cs:148>
 		return;
 	}
 }
-// Method Definition Index: 91618
+// Method Definition Index: 92246
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CalloutGazeController__ctor_mCC494CA59C774CAE45443F1F0B5B8E1A2532A5B8 (CalloutGazeController_tBE0B9959CACA783C33379F50213AF94886A15B80* __this, const RuntimeMethod* method) 
 {
 	{
@@ -6660,6 +6932,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CalloutGazeController__ctor_mCC494CA59C7
 		__this->___m_LargeMovementDistanceThreshold = (0.0500000007f);
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/CalloutGazeController.cs:52>
 		__this->___m_LargeMovementCoolDownTime = (0.25f);
+		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/CalloutGazeController.cs:59>
+		__this->___m_UseDistanceThreshold = (bool)0;
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/CalloutGazeController.cs:66>
 		__this->___m_MaxDistanceThreshold = (10.0f);
 		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
@@ -6674,7 +6948,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CalloutGazeController__ctor_mCC494CA59C7
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 91619
+// Method Definition Index: 92247
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ResetVideoOnLoop_Start_m9A57913EE36C8A1F5429CECE1EC69F9899BE2077 (ResetVideoOnLoop_tCFEF99D58CD2E7768ECB0E8E84E86AA9073ADDA8* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6695,7 +6969,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ResetVideoOnLoop_Start_m9A57913EE36C8A1F
 		return;
 	}
 }
-// Method Definition Index: 91620
+// Method Definition Index: 92248
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ResetVideoOnLoop_OnDestroy_mB14002AAFB3E2CD09ABDAD87043467F577F18B06 (ResetVideoOnLoop_tCFEF99D58CD2E7768ECB0E8E84E86AA9073ADDA8* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6716,7 +6990,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ResetVideoOnLoop_OnDestroy_mB14002AAFB3E
 		return;
 	}
 }
-// Method Definition Index: 91621
+// Method Definition Index: 92249
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ResetVideoOnLoop_OnLoopPointReached_m3E675408430C96654E0E33D214EA6524A6B09AAE (ResetVideoOnLoop_tCFEF99D58CD2E7768ECB0E8E84E86AA9073ADDA8* __this, VideoPlayer_t48EA4A8117B822BC59590150DED9AD46C62F65D3* ___0_source, const RuntimeMethod* method) 
 {
 	{
@@ -6732,7 +7006,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ResetVideoOnLoop_OnLoopPointReached_m3E6
 		return;
 	}
 }
-// Method Definition Index: 91622
+// Method Definition Index: 92250
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ResetVideoOnLoop__ctor_m4069D62D6BBD02549A6BDEF7DC26253220C12CE9 (ResetVideoOnLoop_tCFEF99D58CD2E7768ECB0E8E84E86AA9073ADDA8* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6749,7 +7023,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ResetVideoOnLoop__ctor_m4069D62D6BBD0254
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 91623
+// Method Definition Index: 92251
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TutorialVideoPlayer_Start_m9FA5EE1EBA9273CBEB6CD0DA3ED29722AFD8A17F (TutorialVideoPlayer_t49EC23FBAE217C573EEFFBC4FBD94BC36E21FF39* __this, const RuntimeMethod* method) 
 {
 	{
@@ -6776,7 +7050,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TutorialVideoPlayer_Start_m9FA5EE1EBA927
 		return;
 	}
 }
-// Method Definition Index: 91624
+// Method Definition Index: 92252
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* TutorialVideoPlayer_DelayedStart_m5D9BC0AB53BD9B025A55B1BEB56B20E677DECD17 (TutorialVideoPlayer_t49EC23FBAE217C573EEFFBC4FBD94BC36E21FF39* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6796,57 +7070,67 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* TutorialVideoPlayer_DelayedSta
 		return L_1;
 	}
 }
-// Method Definition Index: 91625
+// Method Definition Index: 92253
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TutorialVideoPlayer_HideTutorial_m6C26581D5F48C9E5D6EF7E957D562A617F5EDA60 (TutorialVideoPlayer_t49EC23FBAE217C573EEFFBC4FBD94BC36E21FF39* __this, const RuntimeMethod* method) 
 {
+	bool V_0 = false;
+	bool V_1 = false;
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/TutorialVideoPlayer.cs:71>
 		RuntimeObject* L_0 = __this->___m_FadeEnumerator;
-		if (!L_0)
+		V_0 = (bool)((!(((RuntimeObject*)(RuntimeObject*)L_0) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
+		bool L_1 = V_0;
+		if (!L_1)
 		{
-			goto IL_0014;
+			goto IL_001b;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/TutorialVideoPlayer.cs:72>
-		RuntimeObject* L_1 = __this->___m_FadeEnumerator;
-		MonoBehaviour_StopCoroutine_mF9E93B82091E804595BE13AA29F9AB7517F7E04A(__this, L_1, NULL);
+		RuntimeObject* L_2 = __this->___m_FadeEnumerator;
+		MonoBehaviour_StopCoroutine_mF9E93B82091E804595BE13AA29F9AB7517F7E04A(__this, L_2, NULL);
 	}
 
-IL_0014:
+IL_001b:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/TutorialVideoPlayer.cs:74>
-		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_2;
-		L_2 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(__this, NULL);
-		NullCheck(L_2);
-		bool L_3;
-		L_3 = GameObject_get_activeInHierarchy_m49250F4F168DCC5388D5BE4F6A5681386907B109(L_2, NULL);
-		if (L_3)
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_3;
+		L_3 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(__this, NULL);
+		NullCheck(L_3);
+		bool L_4;
+		L_4 = GameObject_get_activeInHierarchy_m49250F4F168DCC5388D5BE4F6A5681386907B109(L_3, NULL);
+		V_1 = (bool)((((int32_t)L_4) == ((int32_t)0))? 1 : 0);
+		bool L_5 = V_1;
+		if (!L_5)
 		{
-			goto IL_0022;
+			goto IL_002f;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/TutorialVideoPlayer.cs:75>
-		return;
+		goto IL_0048;
 	}
 
-IL_0022:
+IL_002f:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/TutorialVideoPlayer.cs:77>
-		RuntimeObject* L_4;
-		L_4 = TutorialVideoPlayer_FadeOutVideo_m309AE44F335C32A39849B08C7E23399EECBA225A(__this, NULL);
-		__this->___m_FadeEnumerator = L_4;
-		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_FadeEnumerator), (void*)L_4);
+		RuntimeObject* L_6;
+		L_6 = TutorialVideoPlayer_FadeOutVideo_m309AE44F335C32A39849B08C7E23399EECBA225A(__this, NULL);
+		__this->___m_FadeEnumerator = L_6;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_FadeEnumerator), (void*)L_6);
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/TutorialVideoPlayer.cs:78>
-		RuntimeObject* L_5 = __this->___m_FadeEnumerator;
-		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_6;
-		L_6 = MonoBehaviour_StartCoroutine_m4CAFF732AA28CD3BDC5363B44A863575530EC812(__this, L_5, NULL);
+		RuntimeObject* L_7 = __this->___m_FadeEnumerator;
+		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_8;
+		L_8 = MonoBehaviour_StartCoroutine_m4CAFF732AA28CD3BDC5363B44A863575530EC812(__this, L_7, NULL);
+	}
+
+IL_0048:
+	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/TutorialVideoPlayer.cs:79>
 		return;
 	}
 }
-// Method Definition Index: 91626
+// Method Definition Index: 92254
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* TutorialVideoPlayer_FadeInVideo_mE4A4EA49A88D233DAB9AE3C23222114E53597418 (TutorialVideoPlayer_t49EC23FBAE217C573EEFFBC4FBD94BC36E21FF39* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6866,7 +7150,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* TutorialVideoPlayer_FadeInVide
 		return L_1;
 	}
 }
-// Method Definition Index: 91627
+// Method Definition Index: 92255
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* TutorialVideoPlayer_FadeOutVideo_m309AE44F335C32A39849B08C7E23399EECBA225A (TutorialVideoPlayer_t49EC23FBAE217C573EEFFBC4FBD94BC36E21FF39* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6886,7 +7170,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* TutorialVideoPlayer_FadeOutVid
 		return L_1;
 	}
 }
-// Method Definition Index: 91628
+// Method Definition Index: 92256
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TutorialVideoPlayer__ctor_m46CB7D4D47507A561766581A13B1D821FDF22AA0 (TutorialVideoPlayer_t49EC23FBAE217C573EEFFBC4FBD94BC36E21FF39* __this, const RuntimeMethod* method) 
 {
 	{
@@ -6904,7 +7188,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TutorialVideoPlayer__ctor_m46CB7D4D47507
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 91629
+// Method Definition Index: 92257
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CDelayedStartU3Ed__8__ctor_m985601F18696CB229AE5C19C4FD07FF7E58CB8FF (U3CDelayedStartU3Ed__8_tC5DAEA8D69F45D22BF3BB23F64B89F128E7353CA* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6915,7 +7199,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CDelayedStartU3Ed__8__ctor_m985601F186
 		return;
 	}
 }
-// Method Definition Index: 91630
+// Method Definition Index: 92258
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CDelayedStartU3Ed__8_System_IDisposable_Dispose_m1D960C43196DFEF47548EC653D70BD1E19440107 (U3CDelayedStartU3Ed__8_tC5DAEA8D69F45D22BF3BB23F64B89F128E7353CA* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6923,7 +7207,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CDelayedStartU3Ed__8_System_IDisposabl
 		return;
 	}
 }
-// Method Definition Index: 91631
+// Method Definition Index: 92259
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CDelayedStartU3Ed__8_MoveNext_m5A7739D7D4EBB54EEBC8302D736F17C96840F2CA (U3CDelayedStartU3Ed__8_tC5DAEA8D69F45D22BF3BB23F64B89F128E7353CA* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6933,58 +7217,75 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CDelayedStartU3Ed__8_MoveNext_m5A7739D
 		s_Il2CppMethodInitialized = true;
 	}
 	int32_t V_0 = 0;
-	TutorialVideoPlayer_t49EC23FBAE217C573EEFFBC4FBD94BC36E21FF39* V_1 = NULL;
 	{
 		int32_t L_0 = __this->___U3CU3E1__state;
 		V_0 = L_0;
-		TutorialVideoPlayer_t49EC23FBAE217C573EEFFBC4FBD94BC36E21FF39* L_1 = __this->___U3CU3E4__this;
-		V_1 = L_1;
-		int32_t L_2 = V_0;
-		if (!L_2)
+		int32_t L_1 = V_0;
+		if (!L_1)
 		{
-			goto IL_0017;
+			goto IL_0012;
 		}
 	}
 	{
-		int32_t L_3 = V_0;
-		if ((((int32_t)L_3) == ((int32_t)1)))
+		goto IL_000c;
+	}
+
+IL_000c:
+	{
+		int32_t L_2 = V_0;
+		if ((((int32_t)L_2) == ((int32_t)1)))
 		{
-			goto IL_0037;
+			goto IL_0014;
 		}
 	}
+	{
+		goto IL_0016;
+	}
+
+IL_0012:
+	{
+		goto IL_0018;
+	}
+
+IL_0014:
+	{
+		goto IL_0039;
+	}
+
+IL_0016:
 	{
 		return (bool)0;
 	}
 
-IL_0017:
+IL_0018:
 	{
 		__this->___U3CU3E1__state = (-1);
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/TutorialVideoPlayer.cs:61>
-		WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3* L_4 = (WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3*)il2cpp_codegen_object_new(WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3_il2cpp_TypeInfo_var);
-		WaitForSeconds__ctor_m579F95BADEDBAB4B3A7E302C6EE3995926EF2EFC(L_4, (1.5f), NULL);
-		__this->___U3CU3E2__current = L_4;
-		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E2__current), (void*)L_4);
+		WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3* L_3 = (WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3*)il2cpp_codegen_object_new(WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3_il2cpp_TypeInfo_var);
+		WaitForSeconds__ctor_m579F95BADEDBAB4B3A7E302C6EE3995926EF2EFC(L_3, (1.5f), NULL);
+		__this->___U3CU3E2__current = L_3;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E2__current), (void*)L_3);
 		__this->___U3CU3E1__state = 1;
 		return (bool)1;
 	}
 
-IL_0037:
+IL_0039:
 	{
 		__this->___U3CU3E1__state = (-1);
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/TutorialVideoPlayer.cs:63>
-		TutorialVideoPlayer_t49EC23FBAE217C573EEFFBC4FBD94BC36E21FF39* L_5 = V_1;
-		TutorialVideoPlayer_t49EC23FBAE217C573EEFFBC4FBD94BC36E21FF39* L_6 = V_1;
-		NullCheck(L_6);
-		RuntimeObject* L_7;
-		L_7 = TutorialVideoPlayer_FadeInVideo_mE4A4EA49A88D233DAB9AE3C23222114E53597418(L_6, NULL);
+		TutorialVideoPlayer_t49EC23FBAE217C573EEFFBC4FBD94BC36E21FF39* L_4 = __this->___U3CU3E4__this;
+		TutorialVideoPlayer_t49EC23FBAE217C573EEFFBC4FBD94BC36E21FF39* L_5 = __this->___U3CU3E4__this;
 		NullCheck(L_5);
-		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_8;
-		L_8 = MonoBehaviour_StartCoroutine_m4CAFF732AA28CD3BDC5363B44A863575530EC812(L_5, L_7, NULL);
+		RuntimeObject* L_6;
+		L_6 = TutorialVideoPlayer_FadeInVideo_mE4A4EA49A88D233DAB9AE3C23222114E53597418(L_5, NULL);
+		NullCheck(L_4);
+		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_7;
+		L_7 = MonoBehaviour_StartCoroutine_m4CAFF732AA28CD3BDC5363B44A863575530EC812(L_4, L_6, NULL);
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/TutorialVideoPlayer.cs:64>
 		return (bool)0;
 	}
 }
-// Method Definition Index: 91632
+// Method Definition Index: 92260
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CDelayedStartU3Ed__8_System_Collections_Generic_IEnumeratorU3CSystem_ObjectU3E_get_Current_m5682674266D8C0EC2346662FEFF030373639BFAB (U3CDelayedStartU3Ed__8_tC5DAEA8D69F45D22BF3BB23F64B89F128E7353CA* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6993,7 +7294,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CDelayedStartU3Ed__8_System_
 		return L_0;
 	}
 }
-// Method Definition Index: 91633
+// Method Definition Index: 92261
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CDelayedStartU3Ed__8_System_Collections_IEnumerator_Reset_m0FD3EFD81DC21B1CA02CB2C3B07BC53FFB2E4DA3 (U3CDelayedStartU3Ed__8_tC5DAEA8D69F45D22BF3BB23F64B89F128E7353CA* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7003,7 +7304,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CDelayedStartU3Ed__8_System_Collection
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&U3CDelayedStartU3Ed__8_System_Collections_IEnumerator_Reset_m0FD3EFD81DC21B1CA02CB2C3B07BC53FFB2E4DA3_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 91634
+// Method Definition Index: 92262
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CDelayedStartU3Ed__8_System_Collections_IEnumerator_get_Current_mBB841F1200BB31710518DF03B199A8991266F5A5 (U3CDelayedStartU3Ed__8_tC5DAEA8D69F45D22BF3BB23F64B89F128E7353CA* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7020,7 +7321,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CDelayedStartU3Ed__8_System_
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 91635
+// Method Definition Index: 92263
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CFadeInVideoU3Ed__10__ctor_m5F8D1F2FA820203A9816BA7A35F1BD50E7BED960 (U3CFadeInVideoU3Ed__10_tE2DFD6E6D22BA03FD767132B7DFBACE01F8E6EF6* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7031,7 +7332,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CFadeInVideoU3Ed__10__ctor_m5F8D1F2FA8
 		return;
 	}
 }
-// Method Definition Index: 91636
+// Method Definition Index: 92264
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CFadeInVideoU3Ed__10_System_IDisposable_Dispose_m887512038941335BEBE5F68A245CCCBD7E175365 (U3CFadeInVideoU3Ed__10_tE2DFD6E6D22BA03FD767132B7DFBACE01F8E6EF6* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7039,74 +7340,92 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CFadeInVideoU3Ed__10_System_IDisposabl
 		return;
 	}
 }
-// Method Definition Index: 91637
+// Method Definition Index: 92265
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CFadeInVideoU3Ed__10_MoveNext_mBE8EB333A4BEB332D486D598F4102BDE154810E0 (U3CFadeInVideoU3Ed__10_tE2DFD6E6D22BA03FD767132B7DFBACE01F8E6EF6* __this, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
-	TutorialVideoPlayer_t49EC23FBAE217C573EEFFBC4FBD94BC36E21FF39* V_1 = NULL;
+	bool V_1 = false;
 	{
 		int32_t L_0 = __this->___U3CU3E1__state;
 		V_0 = L_0;
-		TutorialVideoPlayer_t49EC23FBAE217C573EEFFBC4FBD94BC36E21FF39* L_1 = __this->___U3CU3E4__this;
-		V_1 = L_1;
-		int32_t L_2 = V_0;
-		if (!L_2)
+		int32_t L_1 = V_0;
+		if (!L_1)
 		{
-			goto IL_0017;
+			goto IL_0012;
 		}
 	}
 	{
-		int32_t L_3 = V_0;
-		if ((((int32_t)L_3) == ((int32_t)1)))
+		goto IL_000c;
+	}
+
+IL_000c:
+	{
+		int32_t L_2 = V_0;
+		if ((((int32_t)L_2) == ((int32_t)1)))
 		{
-			goto IL_007d;
+			goto IL_0014;
 		}
 	}
+	{
+		goto IL_0019;
+	}
+
+IL_0012:
+	{
+		goto IL_001b;
+	}
+
+IL_0014:
+	{
+		goto IL_0099;
+	}
+
+IL_0019:
 	{
 		return (bool)0;
 	}
 
-IL_0017:
+IL_001b:
 	{
 		__this->___U3CU3E1__state = (-1);
-		goto IL_0084;
+		goto IL_00a1;
 	}
 
-IL_0020:
+IL_0025:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/TutorialVideoPlayer.cs:85>
-		TutorialVideoPlayer_t49EC23FBAE217C573EEFFBC4FBD94BC36E21FF39* L_4 = V_1;
-		NullCheck(L_4);
-		CanvasGroup_t048C1461B14628CFAEBE6E7353093ADB04EBC094* L_5 = L_4->___m_VideoFadeGroup;
-		CanvasGroup_t048C1461B14628CFAEBE6E7353093ADB04EBC094* L_6 = L_5;
-		NullCheck(L_6);
+		TutorialVideoPlayer_t49EC23FBAE217C573EEFFBC4FBD94BC36E21FF39* L_3 = __this->___U3CU3E4__this;
+		NullCheck(L_3);
+		CanvasGroup_t048C1461B14628CFAEBE6E7353093ADB04EBC094* L_4 = L_3->___m_VideoFadeGroup;
+		CanvasGroup_t048C1461B14628CFAEBE6E7353093ADB04EBC094* L_5 = L_4;
+		NullCheck(L_5);
+		float L_6;
+		L_6 = CanvasGroup_get_alpha_mBFEA193D2886B27CC53B31F90F7A1659B67ED6DF(L_5, NULL);
 		float L_7;
-		L_7 = CanvasGroup_get_alpha_mBFEA193D2886B27CC53B31F90F7A1659B67ED6DF(L_6, NULL);
-		float L_8;
-		L_8 = Time_get_deltaTime_mC3195000401F0FD167DD2F948FD2BC58330D0865(NULL);
-		TutorialVideoPlayer_t49EC23FBAE217C573EEFFBC4FBD94BC36E21FF39* L_9 = V_1;
-		NullCheck(L_9);
-		float L_10 = L_9->___m_FadeSpeedVideo;
-		NullCheck(L_6);
-		CanvasGroup_set_alpha_m5C06839316D948BB4F75ED72C87FA1F1A20C333F(L_6, ((float)il2cpp_codegen_add(L_7, ((float)il2cpp_codegen_multiply(L_8, L_10)))), NULL);
+		L_7 = Time_get_deltaTime_mC3195000401F0FD167DD2F948FD2BC58330D0865(NULL);
+		TutorialVideoPlayer_t49EC23FBAE217C573EEFFBC4FBD94BC36E21FF39* L_8 = __this->___U3CU3E4__this;
+		NullCheck(L_8);
+		float L_9 = L_8->___m_FadeSpeedVideo;
+		NullCheck(L_5);
+		CanvasGroup_set_alpha_m5C06839316D948BB4F75ED72C87FA1F1A20C333F(L_5, ((float)il2cpp_codegen_add(L_6, ((float)il2cpp_codegen_multiply(L_7, L_9)))), NULL);
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/TutorialVideoPlayer.cs:86>
-		TutorialVideoPlayer_t49EC23FBAE217C573EEFFBC4FBD94BC36E21FF39* L_11 = V_1;
+		TutorialVideoPlayer_t49EC23FBAE217C573EEFFBC4FBD94BC36E21FF39* L_10 = __this->___U3CU3E4__this;
+		NullCheck(L_10);
+		RawImage_tFF12F7DB574FBDC1863CF607C7A12A5D9F8D6179* L_11 = L_10->___m_VideoImage;
 		NullCheck(L_11);
-		RawImage_tFF12F7DB574FBDC1863CF607C7A12A5D9F8D6179* L_12 = L_11->___m_VideoImage;
-		NullCheck(L_12);
-		Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_13;
-		L_13 = VirtualFuncInvoker0< Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* >::Invoke(32, L_12);
-		TutorialVideoPlayer_t49EC23FBAE217C573EEFFBC4FBD94BC36E21FF39* L_14 = V_1;
-		NullCheck(L_14);
-		CanvasGroup_t048C1461B14628CFAEBE6E7353093ADB04EBC094* L_15 = L_14->___m_VideoFadeGroup;
-		NullCheck(L_15);
-		float L_16;
-		L_16 = CanvasGroup_get_alpha_mBFEA193D2886B27CC53B31F90F7A1659B67ED6DF(L_15, NULL);
-		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_17;
-		memset((&L_17), 0, sizeof(L_17));
-		Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_inline((&L_17), (1.0f), (1.0f), (1.0f), L_16, NULL);
+		Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_12;
+		L_12 = VirtualFuncInvoker0< Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* >::Invoke(32, L_11);
+		TutorialVideoPlayer_t49EC23FBAE217C573EEFFBC4FBD94BC36E21FF39* L_13 = __this->___U3CU3E4__this;
 		NullCheck(L_13);
-		Material_set_color_m5C32DEBB215FF9EE35E7B575297D8C2F29CC2A2D(L_13, L_17, NULL);
+		CanvasGroup_t048C1461B14628CFAEBE6E7353093ADB04EBC094* L_14 = L_13->___m_VideoFadeGroup;
+		NullCheck(L_14);
+		float L_15;
+		L_15 = CanvasGroup_get_alpha_mBFEA193D2886B27CC53B31F90F7A1659B67ED6DF(L_14, NULL);
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_16;
+		memset((&L_16), 0, sizeof(L_16));
+		Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_inline((&L_16), (1.0f), (1.0f), (1.0f), L_15, NULL);
+		NullCheck(L_12);
+		Material_set_color_m5C32DEBB215FF9EE35E7B575297D8C2F29CC2A2D(L_12, L_16, NULL);
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/TutorialVideoPlayer.cs:87>
 		__this->___U3CU3E2__current = NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E2__current), (void*)NULL);
@@ -7114,23 +7433,25 @@ IL_0020:
 		return (bool)1;
 	}
 
-IL_007d:
+IL_0099:
 	{
 		__this->___U3CU3E1__state = (-1);
 	}
 
-IL_0084:
+IL_00a1:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/TutorialVideoPlayer.cs:83>
-		TutorialVideoPlayer_t49EC23FBAE217C573EEFFBC4FBD94BC36E21FF39* L_18 = V_1;
+		TutorialVideoPlayer_t49EC23FBAE217C573EEFFBC4FBD94BC36E21FF39* L_17 = __this->___U3CU3E4__this;
+		NullCheck(L_17);
+		CanvasGroup_t048C1461B14628CFAEBE6E7353093ADB04EBC094* L_18 = L_17->___m_VideoFadeGroup;
 		NullCheck(L_18);
-		CanvasGroup_t048C1461B14628CFAEBE6E7353093ADB04EBC094* L_19 = L_18->___m_VideoFadeGroup;
-		NullCheck(L_19);
-		float L_20;
-		L_20 = CanvasGroup_get_alpha_mBFEA193D2886B27CC53B31F90F7A1659B67ED6DF(L_19, NULL);
-		if ((((float)L_20) < ((float)(1.0f))))
+		float L_19;
+		L_19 = CanvasGroup_get_alpha_mBFEA193D2886B27CC53B31F90F7A1659B67ED6DF(L_18, NULL);
+		V_1 = (bool)((((float)L_19) < ((float)(1.0f)))? 1 : 0);
+		bool L_20 = V_1;
+		if (L_20)
 		{
-			goto IL_0020;
+			goto IL_0025;
 		}
 	}
 	{
@@ -7138,7 +7459,7 @@ IL_0084:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 91638
+// Method Definition Index: 92266
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CFadeInVideoU3Ed__10_System_Collections_Generic_IEnumeratorU3CSystem_ObjectU3E_get_Current_m9211B1BFD6156F29AA7D079F20662E33D4CD7895 (U3CFadeInVideoU3Ed__10_tE2DFD6E6D22BA03FD767132B7DFBACE01F8E6EF6* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7147,7 +7468,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CFadeInVideoU3Ed__10_System_
 		return L_0;
 	}
 }
-// Method Definition Index: 91639
+// Method Definition Index: 92267
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CFadeInVideoU3Ed__10_System_Collections_IEnumerator_Reset_mD2B9D44E622686E11DC326DAFC895A5253DA6B48 (U3CFadeInVideoU3Ed__10_tE2DFD6E6D22BA03FD767132B7DFBACE01F8E6EF6* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7157,7 +7478,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CFadeInVideoU3Ed__10_System_Collection
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&U3CFadeInVideoU3Ed__10_System_Collections_IEnumerator_Reset_mD2B9D44E622686E11DC326DAFC895A5253DA6B48_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 91640
+// Method Definition Index: 92268
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CFadeInVideoU3Ed__10_System_Collections_IEnumerator_get_Current_m34F5400CFAE11B39CC3DD8F2A11A7A94494210C4 (U3CFadeInVideoU3Ed__10_tE2DFD6E6D22BA03FD767132B7DFBACE01F8E6EF6* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7174,7 +7495,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CFadeInVideoU3Ed__10_System_
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 91641
+// Method Definition Index: 92269
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CFadeOutVideoU3Ed__11__ctor_m89126DF765C72E93BD64B65DD652B9D6A67832AA (U3CFadeOutVideoU3Ed__11_t1DD2B9ADED8DDC0AADA9D24E6DC12253DB439276* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7185,7 +7506,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CFadeOutVideoU3Ed__11__ctor_m89126DF76
 		return;
 	}
 }
-// Method Definition Index: 91642
+// Method Definition Index: 92270
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CFadeOutVideoU3Ed__11_System_IDisposable_Dispose_mAA190E0E77603219D5923159ADD40F01B4A33747 (U3CFadeOutVideoU3Ed__11_t1DD2B9ADED8DDC0AADA9D24E6DC12253DB439276* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7193,78 +7514,95 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CFadeOutVideoU3Ed__11_System_IDisposab
 		return;
 	}
 }
-// Method Definition Index: 91643
+// Method Definition Index: 92271
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CFadeOutVideoU3Ed__11_MoveNext_m1F31AD6AADB5B3F59533F8984263EBFAC763D843 (U3CFadeOutVideoU3Ed__11_t1DD2B9ADED8DDC0AADA9D24E6DC12253DB439276* __this, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
-	TutorialVideoPlayer_t49EC23FBAE217C573EEFFBC4FBD94BC36E21FF39* V_1 = NULL;
-	float V_2 = 0.0f;
+	bool V_1 = false;
 	{
 		int32_t L_0 = __this->___U3CU3E1__state;
 		V_0 = L_0;
-		TutorialVideoPlayer_t49EC23FBAE217C573EEFFBC4FBD94BC36E21FF39* L_1 = __this->___U3CU3E4__this;
-		V_1 = L_1;
-		int32_t L_2 = V_0;
-		if (!L_2)
+		int32_t L_1 = V_0;
+		if (!L_1)
 		{
-			goto IL_0017;
+			goto IL_0012;
 		}
 	}
 	{
-		int32_t L_3 = V_0;
-		if ((((int32_t)L_3) == ((int32_t)1)))
+		goto IL_000c;
+	}
+
+IL_000c:
+	{
+		int32_t L_2 = V_0;
+		if ((((int32_t)L_2) == ((int32_t)1)))
 		{
-			goto IL_007f;
+			goto IL_0014;
 		}
 	}
+	{
+		goto IL_0019;
+	}
+
+IL_0012:
+	{
+		goto IL_001b;
+	}
+
+IL_0014:
+	{
+		goto IL_00a8;
+	}
+
+IL_0019:
 	{
 		return (bool)0;
 	}
 
-IL_0017:
+IL_001b:
 	{
 		__this->___U3CU3E1__state = (-1);
-		goto IL_0086;
+		goto IL_00b0;
 	}
 
-IL_0020:
+IL_0028:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/TutorialVideoPlayer.cs:95>
-		float L_4;
-		L_4 = Time_get_deltaTime_mC3195000401F0FD167DD2F948FD2BC58330D0865(NULL);
-		TutorialVideoPlayer_t49EC23FBAE217C573EEFFBC4FBD94BC36E21FF39* L_5 = V_1;
-		NullCheck(L_5);
-		float L_6 = L_5->___m_FadeSpeedVideo;
-		V_2 = ((float)il2cpp_codegen_multiply(L_4, L_6));
+		float L_3;
+		L_3 = Time_get_deltaTime_mC3195000401F0FD167DD2F948FD2BC58330D0865(NULL);
+		TutorialVideoPlayer_t49EC23FBAE217C573EEFFBC4FBD94BC36E21FF39* L_4 = __this->___U3CU3E4__this;
+		NullCheck(L_4);
+		float L_5 = L_4->___m_FadeSpeedVideo;
+		__this->___U3CfadeAmountU3E5__1 = ((float)il2cpp_codegen_multiply(L_3, L_5));
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/TutorialVideoPlayer.cs:96>
-		TutorialVideoPlayer_t49EC23FBAE217C573EEFFBC4FBD94BC36E21FF39* L_7 = V_1;
-		NullCheck(L_7);
-		CanvasGroup_t048C1461B14628CFAEBE6E7353093ADB04EBC094* L_8 = L_7->___m_VideoFadeGroup;
-		CanvasGroup_t048C1461B14628CFAEBE6E7353093ADB04EBC094* L_9 = L_8;
-		NullCheck(L_9);
-		float L_10;
-		L_10 = CanvasGroup_get_alpha_mBFEA193D2886B27CC53B31F90F7A1659B67ED6DF(L_9, NULL);
-		float L_11 = V_2;
-		NullCheck(L_9);
-		CanvasGroup_set_alpha_m5C06839316D948BB4F75ED72C87FA1F1A20C333F(L_9, ((float)il2cpp_codegen_subtract(L_10, L_11)), NULL);
+		TutorialVideoPlayer_t49EC23FBAE217C573EEFFBC4FBD94BC36E21FF39* L_6 = __this->___U3CU3E4__this;
+		NullCheck(L_6);
+		CanvasGroup_t048C1461B14628CFAEBE6E7353093ADB04EBC094* L_7 = L_6->___m_VideoFadeGroup;
+		CanvasGroup_t048C1461B14628CFAEBE6E7353093ADB04EBC094* L_8 = L_7;
+		NullCheck(L_8);
+		float L_9;
+		L_9 = CanvasGroup_get_alpha_mBFEA193D2886B27CC53B31F90F7A1659B67ED6DF(L_8, NULL);
+		float L_10 = __this->___U3CfadeAmountU3E5__1;
+		NullCheck(L_8);
+		CanvasGroup_set_alpha_m5C06839316D948BB4F75ED72C87FA1F1A20C333F(L_8, ((float)il2cpp_codegen_subtract(L_9, L_10)), NULL);
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/TutorialVideoPlayer.cs:97>
-		TutorialVideoPlayer_t49EC23FBAE217C573EEFFBC4FBD94BC36E21FF39* L_12 = V_1;
+		TutorialVideoPlayer_t49EC23FBAE217C573EEFFBC4FBD94BC36E21FF39* L_11 = __this->___U3CU3E4__this;
+		NullCheck(L_11);
+		RawImage_tFF12F7DB574FBDC1863CF607C7A12A5D9F8D6179* L_12 = L_11->___m_VideoImage;
 		NullCheck(L_12);
-		RawImage_tFF12F7DB574FBDC1863CF607C7A12A5D9F8D6179* L_13 = L_12->___m_VideoImage;
-		NullCheck(L_13);
-		Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_14;
-		L_14 = VirtualFuncInvoker0< Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* >::Invoke(32, L_13);
-		TutorialVideoPlayer_t49EC23FBAE217C573EEFFBC4FBD94BC36E21FF39* L_15 = V_1;
-		NullCheck(L_15);
-		CanvasGroup_t048C1461B14628CFAEBE6E7353093ADB04EBC094* L_16 = L_15->___m_VideoFadeGroup;
-		NullCheck(L_16);
-		float L_17;
-		L_17 = CanvasGroup_get_alpha_mBFEA193D2886B27CC53B31F90F7A1659B67ED6DF(L_16, NULL);
-		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_18;
-		memset((&L_18), 0, sizeof(L_18));
-		Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_inline((&L_18), (1.0f), (1.0f), (1.0f), L_17, NULL);
+		Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_13;
+		L_13 = VirtualFuncInvoker0< Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* >::Invoke(32, L_12);
+		TutorialVideoPlayer_t49EC23FBAE217C573EEFFBC4FBD94BC36E21FF39* L_14 = __this->___U3CU3E4__this;
 		NullCheck(L_14);
-		Material_set_color_m5C32DEBB215FF9EE35E7B575297D8C2F29CC2A2D(L_14, L_18, NULL);
+		CanvasGroup_t048C1461B14628CFAEBE6E7353093ADB04EBC094* L_15 = L_14->___m_VideoFadeGroup;
+		NullCheck(L_15);
+		float L_16;
+		L_16 = CanvasGroup_get_alpha_mBFEA193D2886B27CC53B31F90F7A1659B67ED6DF(L_15, NULL);
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_17;
+		memset((&L_17), 0, sizeof(L_17));
+		Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_inline((&L_17), (1.0f), (1.0f), (1.0f), L_16, NULL);
+		NullCheck(L_13);
+		Material_set_color_m5C32DEBB215FF9EE35E7B575297D8C2F29CC2A2D(L_13, L_17, NULL);
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/TutorialVideoPlayer.cs:99>
 		__this->___U3CU3E2__current = NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E2__current), (void*)NULL);
@@ -7272,28 +7610,30 @@ IL_0020:
 		return (bool)1;
 	}
 
-IL_007f:
+IL_00a8:
 	{
 		__this->___U3CU3E1__state = (-1);
 	}
 
-IL_0086:
+IL_00b0:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/TutorialVideoPlayer.cs:93>
-		TutorialVideoPlayer_t49EC23FBAE217C573EEFFBC4FBD94BC36E21FF39* L_19 = V_1;
+		TutorialVideoPlayer_t49EC23FBAE217C573EEFFBC4FBD94BC36E21FF39* L_18 = __this->___U3CU3E4__this;
+		NullCheck(L_18);
+		CanvasGroup_t048C1461B14628CFAEBE6E7353093ADB04EBC094* L_19 = L_18->___m_VideoFadeGroup;
 		NullCheck(L_19);
-		CanvasGroup_t048C1461B14628CFAEBE6E7353093ADB04EBC094* L_20 = L_19->___m_VideoFadeGroup;
-		NullCheck(L_20);
-		float L_21;
-		L_21 = CanvasGroup_get_alpha_mBFEA193D2886B27CC53B31F90F7A1659B67ED6DF(L_20, NULL);
-		if ((((float)L_21) > ((float)(0.0f))))
+		float L_20;
+		L_20 = CanvasGroup_get_alpha_mBFEA193D2886B27CC53B31F90F7A1659B67ED6DF(L_19, NULL);
+		V_1 = (bool)((((float)L_20) > ((float)(0.0f)))? 1 : 0);
+		bool L_21 = V_1;
+		if (L_21)
 		{
-			goto IL_0020;
+			goto IL_0028;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/TutorialVideoPlayer.cs:102>
-		TutorialVideoPlayer_t49EC23FBAE217C573EEFFBC4FBD94BC36E21FF39* L_22 = V_1;
+		TutorialVideoPlayer_t49EC23FBAE217C573EEFFBC4FBD94BC36E21FF39* L_22 = __this->___U3CU3E4__this;
 		NullCheck(L_22);
 		VideoPlayer_t48EA4A8117B822BC59590150DED9AD46C62F65D3* L_23 = L_22->___m_VideoPlayer;
 		NullCheck(L_23);
@@ -7302,7 +7642,7 @@ IL_0086:
 		NullCheck(L_24);
 		RenderTexture_Release_mE7399D6187A0E38945D2913D0FFB41247143AB1E(L_24, NULL);
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/TutorialVideoPlayer.cs:104>
-		TutorialVideoPlayer_t49EC23FBAE217C573EEFFBC4FBD94BC36E21FF39* L_25 = V_1;
+		TutorialVideoPlayer_t49EC23FBAE217C573EEFFBC4FBD94BC36E21FF39* L_25 = __this->___U3CU3E4__this;
 		NullCheck(L_25);
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_26 = L_25->___m_UIContainer;
 		NullCheck(L_26);
@@ -7311,7 +7651,7 @@ IL_0086:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 91644
+// Method Definition Index: 92272
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CFadeOutVideoU3Ed__11_System_Collections_Generic_IEnumeratorU3CSystem_ObjectU3E_get_Current_mD19C803E8C612CED975CD174E5413DDDCCFD5241 (U3CFadeOutVideoU3Ed__11_t1DD2B9ADED8DDC0AADA9D24E6DC12253DB439276* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7320,7 +7660,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CFadeOutVideoU3Ed__11_System
 		return L_0;
 	}
 }
-// Method Definition Index: 91645
+// Method Definition Index: 92273
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CFadeOutVideoU3Ed__11_System_Collections_IEnumerator_Reset_m51F6BA35F335A6E964C90865DB435EBD8C8D613A (U3CFadeOutVideoU3Ed__11_t1DD2B9ADED8DDC0AADA9D24E6DC12253DB439276* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7330,7 +7670,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CFadeOutVideoU3Ed__11_System_Collectio
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&U3CFadeOutVideoU3Ed__11_System_Collections_IEnumerator_Reset_m51F6BA35F335A6E964C90865DB435EBD8C8D613A_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 91646
+// Method Definition Index: 92274
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CFadeOutVideoU3Ed__11_System_Collections_IEnumerator_get_Current_mD687946C40089B98A13000BAC6002DB9A44A92F6 (U3CFadeOutVideoU3Ed__11_t1DD2B9ADED8DDC0AADA9D24E6DC12253DB439276* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7347,7 +7687,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CFadeOutVideoU3Ed__11_System
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 91647
+// Method Definition Index: 92275
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIComponentToggler_Start_m4CF917E9670ACB889DD66DB456214209EE0A7004 (UIComponentToggler_tFDACB54ACC50F2031C1DE0D8422E219884E6CAF8* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7363,6 +7703,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIComponentToggler_Start_m4CF917E9670ACB
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
+	bool V_1 = false;
+	bool V_2 = false;
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/UIComponentToggler.cs:78>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0;
@@ -7374,70 +7717,76 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIComponentToggler_Start_m4CF917E9670ACB
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_2;
 		L_2 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_1, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_2)
+		V_0 = L_2;
+		bool L_3 = V_0;
+		if (!L_3)
 		{
-			goto IL_002a;
+			goto IL_002d;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/UIComponentToggler.cs:81>
-		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_3;
-		L_3 = Camera_get_main_m52C992F18E05355ABB9EEB64A4BF2215E12762DF(NULL);
-		NullCheck(L_3);
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_4;
-		L_4 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_3, NULL);
-		((CalloutGazeController_tBE0B9959CACA783C33379F50213AF94886A15B80*)__this)->___m_GazeTransform = L_4;
-		Il2CppCodeGenWriteBarrier((void**)(&((CalloutGazeController_tBE0B9959CACA783C33379F50213AF94886A15B80*)__this)->___m_GazeTransform), (void*)L_4);
+		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_4;
+		L_4 = Camera_get_main_m52C992F18E05355ABB9EEB64A4BF2215E12762DF(NULL);
+		NullCheck(L_4);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_5;
+		L_5 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_4, NULL);
+		((CalloutGazeController_tBE0B9959CACA783C33379F50213AF94886A15B80*)__this)->___m_GazeTransform = L_5;
+		Il2CppCodeGenWriteBarrier((void**)(&((CalloutGazeController_tBE0B9959CACA783C33379F50213AF94886A15B80*)__this)->___m_GazeTransform), (void*)L_5);
 	}
 
-IL_002a:
+IL_002d:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/UIComponentToggler.cs:83>
-		CanvasGroup_t048C1461B14628CFAEBE6E7353093ADB04EBC094* L_5 = __this->___m_CanvasGroup;
+		CanvasGroup_t048C1461B14628CFAEBE6E7353093ADB04EBC094* L_6 = __this->___m_CanvasGroup;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		bool L_6;
-		L_6 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_5, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_6)
+		bool L_7;
+		L_7 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_6, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		V_1 = L_7;
+		bool L_8 = V_1;
+		if (!L_8)
 		{
-			goto IL_0044;
+			goto IL_0049;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/UIComponentToggler.cs:84>
-		CanvasGroup_t048C1461B14628CFAEBE6E7353093ADB04EBC094* L_7;
-		L_7 = Component_GetComponentInChildren_TisCanvasGroup_t048C1461B14628CFAEBE6E7353093ADB04EBC094_m86725BDDF52C87CB68D38FBA0D5AA860A64EB634(__this, Component_GetComponentInChildren_TisCanvasGroup_t048C1461B14628CFAEBE6E7353093ADB04EBC094_m86725BDDF52C87CB68D38FBA0D5AA860A64EB634_RuntimeMethod_var);
-		__this->___m_CanvasGroup = L_7;
-		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_CanvasGroup), (void*)L_7);
+		CanvasGroup_t048C1461B14628CFAEBE6E7353093ADB04EBC094* L_9;
+		L_9 = Component_GetComponentInChildren_TisCanvasGroup_t048C1461B14628CFAEBE6E7353093ADB04EBC094_m86725BDDF52C87CB68D38FBA0D5AA860A64EB634(__this, Component_GetComponentInChildren_TisCanvasGroup_t048C1461B14628CFAEBE6E7353093ADB04EBC094_m86725BDDF52C87CB68D38FBA0D5AA860A64EB634_RuntimeMethod_var);
+		__this->___m_CanvasGroup = L_9;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_CanvasGroup), (void*)L_9);
 	}
 
-IL_0044:
+IL_0049:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/UIComponentToggler.cs:86>
 		((CalloutGazeController_tBE0B9959CACA783C33379F50213AF94886A15B80*)__this)->___m_FacingThreshold = (0.980000019f);
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/UIComponentToggler.cs:87>
-		UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977* L_8 = ((CalloutGazeController_tBE0B9959CACA783C33379F50213AF94886A15B80*)__this)->___m_FacingEntered;
-		UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7* L_9 = (UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7*)il2cpp_codegen_object_new(UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7_il2cpp_TypeInfo_var);
-		UnityAction__ctor_mC53E20D6B66E0D5688CD81B88DBB34F5A58B7131(L_9, __this, (intptr_t)((void*)UIComponentToggler_U3CStartU3Eb__14_0_m01255C0F4813441F1050006575C7B0FC286CB817_RuntimeMethod_var), NULL);
-		NullCheck(L_8);
-		UnityEvent_AddListener_m8AA4287C16628486B41DA41CA5E7A856A706D302(L_8, L_9, NULL);
-		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/UIComponentToggler.cs:88>
-		UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977* L_10 = ((CalloutGazeController_tBE0B9959CACA783C33379F50213AF94886A15B80*)__this)->___m_FacingExited;
+		UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977* L_10 = ((CalloutGazeController_tBE0B9959CACA783C33379F50213AF94886A15B80*)__this)->___m_FacingEntered;
 		UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7* L_11 = (UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7*)il2cpp_codegen_object_new(UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7_il2cpp_TypeInfo_var);
-		UnityAction__ctor_mC53E20D6B66E0D5688CD81B88DBB34F5A58B7131(L_11, __this, (intptr_t)((void*)UIComponentToggler_U3CStartU3Eb__14_1_m5691B8AB0A88D6152FFBA624FAD15EE44CE3DD25_RuntimeMethod_var), NULL);
+		UnityAction__ctor_mC53E20D6B66E0D5688CD81B88DBB34F5A58B7131(L_11, __this, (intptr_t)((void*)UIComponentToggler_U3CStartU3Eb__14_0_m01255C0F4813441F1050006575C7B0FC286CB817_RuntimeMethod_var), NULL);
 		NullCheck(L_10);
 		UnityEvent_AddListener_m8AA4287C16628486B41DA41CA5E7A856A706D302(L_10, L_11, NULL);
-		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/UIComponentToggler.cs:90>
-		FloatTweenableVariable_t19D1F16FBA79A41A8234F4F6C1D7DB51EAC07D48* L_12 = __this->___m_FloatFadeTweenableVariable;
-		Action_1_t310F18CB4338A2740CA701F160C62E2C3198E66A* L_13 = (Action_1_t310F18CB4338A2740CA701F160C62E2C3198E66A*)il2cpp_codegen_object_new(Action_1_t310F18CB4338A2740CA701F160C62E2C3198E66A_il2cpp_TypeInfo_var);
-		Action_1__ctor_m770CD2F8BB65F2EDA5128CA2F96D71C35B23E859(L_13, __this, (intptr_t)((void*)UIComponentToggler_UpdateFade_m988DD0D10E2F2A08F4398E3394A4AD52B01520D1_RuntimeMethod_var), NULL);
+		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/UIComponentToggler.cs:88>
+		UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977* L_12 = ((CalloutGazeController_tBE0B9959CACA783C33379F50213AF94886A15B80*)__this)->___m_FacingExited;
+		UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7* L_13 = (UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7*)il2cpp_codegen_object_new(UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7_il2cpp_TypeInfo_var);
+		UnityAction__ctor_mC53E20D6B66E0D5688CD81B88DBB34F5A58B7131(L_13, __this, (intptr_t)((void*)UIComponentToggler_U3CStartU3Eb__14_1_m5691B8AB0A88D6152FFBA624FAD15EE44CE3DD25_RuntimeMethod_var), NULL);
 		NullCheck(L_12);
-		RuntimeObject* L_14;
-		L_14 = BindableVariableBase_1_Subscribe_m51C1D8B9E6F2F7B55B07D4E5DF6C43DCAF237CFD(L_12, L_13, BindableVariableBase_1_Subscribe_m51C1D8B9E6F2F7B55B07D4E5DF6C43DCAF237CFD_RuntimeMethod_var);
+		UnityEvent_AddListener_m8AA4287C16628486B41DA41CA5E7A856A706D302(L_12, L_13, NULL);
+		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/UIComponentToggler.cs:90>
+		FloatTweenableVariable_t19D1F16FBA79A41A8234F4F6C1D7DB51EAC07D48* L_14 = __this->___m_FloatFadeTweenableVariable;
+		Action_1_t310F18CB4338A2740CA701F160C62E2C3198E66A* L_15 = (Action_1_t310F18CB4338A2740CA701F160C62E2C3198E66A*)il2cpp_codegen_object_new(Action_1_t310F18CB4338A2740CA701F160C62E2C3198E66A_il2cpp_TypeInfo_var);
+		Action_1__ctor_m770CD2F8BB65F2EDA5128CA2F96D71C35B23E859(L_15, __this, (intptr_t)((void*)UIComponentToggler_UpdateFade_m988DD0D10E2F2A08F4398E3394A4AD52B01520D1_RuntimeMethod_var), NULL);
+		NullCheck(L_14);
+		RuntimeObject* L_16;
+		L_16 = BindableVariableBase_1_Subscribe_m51C1D8B9E6F2F7B55B07D4E5DF6C43DCAF237CFD(L_14, L_15, BindableVariableBase_1_Subscribe_m51C1D8B9E6F2F7B55B07D4E5DF6C43DCAF237CFD_RuntimeMethod_var);
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/UIComponentToggler.cs:92>
-		bool L_15 = __this->___m_StartHidden;
-		if (!L_15)
+		bool L_17 = __this->___m_StartHidden;
+		V_2 = L_17;
+		bool L_18 = V_2;
+		if (!L_18)
 		{
-			goto IL_00a4;
+			goto IL_00ae;
 		}
 	}
 	{
@@ -7445,17 +7794,20 @@ IL_0044:
 		UIComponentToggler_ToggleFade_m73B0EA6088B76BC19295E0F78E6E6DEFF94899E2(__this, (bool)1, NULL);
 	}
 
-IL_00a4:
+IL_00ae:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/UIComponentToggler.cs:94>
 		return;
 	}
 }
-// Method Definition Index: 91648
+// Method Definition Index: 92276
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIComponentToggler_Update_m1A1777046EBB521EC429DCF6DE34C5BDE7AA36FD (UIComponentToggler_tFDACB54ACC50F2031C1DE0D8422E219884E6CAF8* __this, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
-	float V_1 = 0.0f;
+	bool V_1 = false;
+	float V_2 = 0.0f;
+	bool V_3 = false;
+	bool V_4 = false;
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/UIComponentToggler.cs:98>
 		CalloutGazeController_Update_mEB73F62CD1C3539FF9B6F25FE7FF9BF4649D3287(__this, NULL);
@@ -7473,42 +7825,46 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIComponentToggler_Update_m1A1777046EBB5
 		V_0 = L_4;
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/UIComponentToggler.cs:102>
 		bool L_5 = __this->___m_InRange;
-		if (!L_5)
+		V_1 = L_5;
+		bool L_6 = V_1;
+		if (!L_6)
 		{
-			goto IL_00a5;
+			goto IL_00b6;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/UIComponentToggler.cs:104>
-		float L_6 = V_0;
-		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_7 = (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7*)(&__this->___m_MinMaxThresholdDistance);
-		float L_8 = L_7->___x;
-		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_9 = (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7*)(&__this->___m_MinMaxThresholdDistance);
-		float L_10 = L_9->___y;
-		float L_11;
-		L_11 = Mathf_Clamp_mEB9AEA827D27D20FCC787F7375156AF46BB12BBF_inline(L_6, L_8, L_10, NULL);
-		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_12 = (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7*)(&__this->___m_MinMaxThresholdDistance);
-		float L_13 = L_12->___x;
-		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_14 = (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7*)(&__this->___m_MinMaxThresholdDistance);
-		float L_15 = L_14->___y;
-		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_16 = (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7*)(&__this->___m_MinMaxThresholdDistance);
-		float L_17 = L_16->___x;
-		V_1 = ((float)(((float)il2cpp_codegen_subtract(L_11, L_13))/((float)il2cpp_codegen_subtract(L_15, L_17))));
+		float L_7 = V_0;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_8 = (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7*)(&__this->___m_MinMaxThresholdDistance);
+		float L_9 = L_8->___x;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_10 = (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7*)(&__this->___m_MinMaxThresholdDistance);
+		float L_11 = L_10->___y;
+		float L_12;
+		L_12 = Mathf_Clamp_mEB9AEA827D27D20FCC787F7375156AF46BB12BBF_inline(L_7, L_9, L_11, NULL);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_13 = (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7*)(&__this->___m_MinMaxThresholdDistance);
+		float L_14 = L_13->___x;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_15 = (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7*)(&__this->___m_MinMaxThresholdDistance);
+		float L_16 = L_15->___y;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_17 = (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7*)(&__this->___m_MinMaxThresholdDistance);
+		float L_18 = L_17->___x;
+		V_2 = ((float)(((float)il2cpp_codegen_subtract(L_12, L_14))/((float)il2cpp_codegen_subtract(L_16, L_18))));
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/UIComponentToggler.cs:105>
-		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_18 = (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7*)(&__this->___m_MinMaxFacingThreshold);
-		float L_19 = L_18->___x;
-		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_20 = (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7*)(&__this->___m_MinMaxFacingThreshold);
-		float L_21 = L_20->___y;
-		float L_22 = V_1;
-		float L_23;
-		L_23 = Mathf_Lerp_m47EF2FFB7647BD0A1FDC26DC03E28B19812139B5_inline(L_19, L_21, L_22, NULL);
-		((CalloutGazeController_tBE0B9959CACA783C33379F50213AF94886A15B80*)__this)->___m_FacingThreshold = L_23;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_19 = (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7*)(&__this->___m_MinMaxFacingThreshold);
+		float L_20 = L_19->___x;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_21 = (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7*)(&__this->___m_MinMaxFacingThreshold);
+		float L_22 = L_21->___y;
+		float L_23 = V_2;
+		float L_24;
+		L_24 = Mathf_Lerp_m47EF2FFB7647BD0A1FDC26DC03E28B19812139B5_inline(L_20, L_22, L_23, NULL);
+		((CalloutGazeController_tBE0B9959CACA783C33379F50213AF94886A15B80*)__this)->___m_FacingThreshold = L_24;
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/UIComponentToggler.cs:107>
-		float L_24 = V_0;
-		float L_25 = __this->___m_MaxRenderingDistance;
-		if ((!(((float)L_24) > ((float)L_25))))
+		float L_25 = V_0;
+		float L_26 = __this->___m_MaxRenderingDistance;
+		V_3 = (bool)((((float)L_25) > ((float)L_26))? 1 : 0);
+		bool L_27 = V_3;
+		if (!L_27)
 		{
-			goto IL_00b5;
+			goto IL_00b3;
 		}
 	}
 	{
@@ -7516,17 +7872,23 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIComponentToggler_Update_m1A1777046EBB5
 		__this->___m_InRange = (bool)0;
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/UIComponentToggler.cs:110>
 		UIComponentToggler_ToggleFade_m73B0EA6088B76BC19295E0F78E6E6DEFF94899E2(__this, (bool)1, NULL);
-		return;
 	}
 
-IL_00a5:
+IL_00b3:
+	{
+		goto IL_00d1;
+	}
+
+IL_00b6:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/UIComponentToggler.cs:115>
-		float L_26 = V_0;
-		float L_27 = __this->___m_MaxRenderingDistance;
-		if ((!(((float)L_26) <= ((float)L_27))))
+		float L_28 = V_0;
+		float L_29 = __this->___m_MaxRenderingDistance;
+		V_4 = (bool)((((int32_t)((!(((float)L_28) <= ((float)L_29)))? 1 : 0)) == ((int32_t)0))? 1 : 0);
+		bool L_30 = V_4;
+		if (!L_30)
 		{
-			goto IL_00b5;
+			goto IL_00d0;
 		}
 	}
 	{
@@ -7534,13 +7896,17 @@ IL_00a5:
 		__this->___m_InRange = (bool)1;
 	}
 
-IL_00b5:
+IL_00d0:
+	{
+	}
+
+IL_00d1:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/UIComponentToggler.cs:118>
 		return;
 	}
 }
-// Method Definition Index: 91649
+// Method Definition Index: 92277
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIComponentToggler_OnDestroy_mC69E0F5BE6B1AC5A84296BA9B40566532BF241A0 (UIComponentToggler_tFDACB54ACC50F2031C1DE0D8422E219884E6CAF8* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7568,7 +7934,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIComponentToggler_OnDestroy_mC69E0F5BE6
 		return;
 	}
 }
-// Method Definition Index: 91650
+// Method Definition Index: 92278
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIComponentToggler_FindRendererReferences_m36F14DAF30762B16C274F0C76732423EF685D3A2 (UIComponentToggler_tFDACB54ACC50F2031C1DE0D8422E219884E6CAF8* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7593,13 +7959,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIComponentToggler_FindRendererReference
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_tE6BB71ABF15905EFA2BE92C38A2716547AEADB19_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	List_1_t2147F3FC8B4F16EE577CAF4E40F9D9A684B4CBBD* V_0 = NULL;
-	Enumerator_t15AF13FA75565F9629796CC258747D11849767F6 V_1;
-	memset((&V_1), 0, sizeof(V_1));
-	Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* V_2 = NULL;
-	Enumerator_t49D6ECBFDDDC1BA91A5DD7237D4E50D086FFF101 V_3;
-	memset((&V_3), 0, sizeof(V_3));
-	TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9* V_4 = NULL;
+	List_1_tE6BB71ABF15905EFA2BE92C38A2716547AEADB19* V_0 = NULL;
+	List_1_t2147F3FC8B4F16EE577CAF4E40F9D9A684B4CBBD* V_1 = NULL;
+	Enumerator_t15AF13FA75565F9629796CC258747D11849767F6 V_2;
+	memset((&V_2), 0, sizeof(V_2));
+	Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* V_3 = NULL;
+	Enumerator_t49D6ECBFDDDC1BA91A5DD7237D4E50D086FFF101 V_4;
+	memset((&V_4), 0, sizeof(V_4));
+	TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9* V_5 = NULL;
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/UIComponentToggler.cs:129>
 		List_1_tCB9190A56C65FD59CE07C6A0EA71F30067A43D81* L_0 = (List_1_tCB9190A56C65FD59CE07C6A0EA71F30067A43D81*)il2cpp_codegen_object_new(List_1_tCB9190A56C65FD59CE07C6A0EA71F30067A43D81_il2cpp_TypeInfo_var);
@@ -7611,59 +7978,61 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIComponentToggler_FindRendererReference
 		L_1 = Component_GetComponentsInChildren_TisImage_tBC1D03F63BF71132E9A5E472B8742F172A011E7E_m755CF1DB6A65043AC21E6F3153B9060B358DCC64(__this, Component_GetComponentsInChildren_TisImage_tBC1D03F63BF71132E9A5E472B8742F172A011E7E_m755CF1DB6A65043AC21E6F3153B9060B358DCC64_RuntimeMethod_var);
 		List_1_tE6BB71ABF15905EFA2BE92C38A2716547AEADB19* L_2 = (List_1_tE6BB71ABF15905EFA2BE92C38A2716547AEADB19*)il2cpp_codegen_object_new(List_1_tE6BB71ABF15905EFA2BE92C38A2716547AEADB19_il2cpp_TypeInfo_var);
 		List_1__ctor_mFBA9C960EE3AF4C0B807D8E23929DD041F92BBC2(L_2, (RuntimeObject*)L_1, List_1__ctor_mFBA9C960EE3AF4C0B807D8E23929DD041F92BBC2_RuntimeMethod_var);
+		V_0 = L_2;
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/UIComponentToggler.cs:131>
 		TMP_TextU5BU5D_t12384CBAF397196B9A7886087BDC8C19D800C24F* L_3;
 		L_3 = Component_GetComponentsInChildren_TisTMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_m9602BEDD61DAE879DC75DA3EDA7B17CB4BE691DC(__this, Component_GetComponentsInChildren_TisTMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_m9602BEDD61DAE879DC75DA3EDA7B17CB4BE691DC_RuntimeMethod_var);
 		List_1_t2147F3FC8B4F16EE577CAF4E40F9D9A684B4CBBD* L_4 = (List_1_t2147F3FC8B4F16EE577CAF4E40F9D9A684B4CBBD*)il2cpp_codegen_object_new(List_1_t2147F3FC8B4F16EE577CAF4E40F9D9A684B4CBBD_il2cpp_TypeInfo_var);
 		List_1__ctor_mB283F3DF7E6C5837A05961214DE09A280ABEC601(L_4, (RuntimeObject*)L_3, List_1__ctor_mB283F3DF7E6C5837A05961214DE09A280ABEC601_RuntimeMethod_var);
-		V_0 = L_4;
+		V_1 = L_4;
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/UIComponentToggler.cs:133>
-		NullCheck(L_2);
-		Enumerator_t15AF13FA75565F9629796CC258747D11849767F6 L_5;
-		L_5 = List_1_GetEnumerator_mC26F173E4FD0CB1BAAA38CAA2D028E5976076141(L_2, List_1_GetEnumerator_mC26F173E4FD0CB1BAAA38CAA2D028E5976076141_RuntimeMethod_var);
-		V_1 = L_5;
+		List_1_tE6BB71ABF15905EFA2BE92C38A2716547AEADB19* L_5 = V_0;
+		NullCheck(L_5);
+		Enumerator_t15AF13FA75565F9629796CC258747D11849767F6 L_6;
+		L_6 = List_1_GetEnumerator_mC26F173E4FD0CB1BAAA38CAA2D028E5976076141(L_5, List_1_GetEnumerator_mC26F173E4FD0CB1BAAA38CAA2D028E5976076141_RuntimeMethod_var);
+		V_2 = L_6;
 	}
 	{
 		auto __finallyBlock = il2cpp::utils::Finally([&]
 		{
 
-FINALLY_0049:
+FINALLY_0050:
 			{
-				Enumerator_Dispose_m45822E4B1A37F736297A1E4E82C187675E4570F4((&V_1), Enumerator_Dispose_m45822E4B1A37F736297A1E4E82C187675E4570F4_RuntimeMethod_var);
+				Enumerator_Dispose_m45822E4B1A37F736297A1E4E82C187675E4570F4((&V_2), Enumerator_Dispose_m45822E4B1A37F736297A1E4E82C187675E4570F4_RuntimeMethod_var);
 				return;
 			}
 		});
 		try
 		{
 			{
-				goto IL_003e_1;
+				goto IL_0045_1;
 			}
 
-IL_002a_1:
+IL_002e_1:
 			{
 				//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/UIComponentToggler.cs:133>
-				Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_6;
-				L_6 = Enumerator_get_Current_mC846CF3F39E06E087C213979336CCD0B7CEC2912_inline((&V_1), Enumerator_get_Current_mC846CF3F39E06E087C213979336CCD0B7CEC2912_RuntimeMethod_var);
-				V_2 = L_6;
+				Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_7;
+				L_7 = Enumerator_get_Current_mC846CF3F39E06E087C213979336CCD0B7CEC2912_inline((&V_2), Enumerator_get_Current_mC846CF3F39E06E087C213979336CCD0B7CEC2912_RuntimeMethod_var);
+				V_3 = L_7;
 				//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/UIComponentToggler.cs:135>
-				List_1_tCB9190A56C65FD59CE07C6A0EA71F30067A43D81* L_7 = __this->___m_ComponentsToToggle;
-				Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_8 = V_2;
-				NullCheck(L_7);
-				List_1_Add_m0D16ECB497C9DF4D43F0E90CDB7987F5CB7CA446_inline(L_7, L_8, List_1_Add_m0D16ECB497C9DF4D43F0E90CDB7987F5CB7CA446_RuntimeMethod_var);
+				List_1_tCB9190A56C65FD59CE07C6A0EA71F30067A43D81* L_8 = __this->___m_ComponentsToToggle;
+				Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_9 = V_3;
+				NullCheck(L_8);
+				List_1_Add_m0D16ECB497C9DF4D43F0E90CDB7987F5CB7CA446_inline(L_8, L_9, List_1_Add_m0D16ECB497C9DF4D43F0E90CDB7987F5CB7CA446_RuntimeMethod_var);
 			}
 
-IL_003e_1:
+IL_0045_1:
 			{
 				//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/UIComponentToggler.cs:133>
-				bool L_9;
-				L_9 = Enumerator_MoveNext_mEBF1AD15094FDCFB5E08A44EA323DA7A924C782C((&V_1), Enumerator_MoveNext_mEBF1AD15094FDCFB5E08A44EA323DA7A924C782C_RuntimeMethod_var);
-				if (L_9)
+				bool L_10;
+				L_10 = Enumerator_MoveNext_mEBF1AD15094FDCFB5E08A44EA323DA7A924C782C((&V_2), Enumerator_MoveNext_mEBF1AD15094FDCFB5E08A44EA323DA7A924C782C_RuntimeMethod_var);
+				if (L_10)
 				{
-					goto IL_002a_1;
+					goto IL_002e_1;
 				}
 			}
 			{
-				goto IL_0057;
+				goto IL_005f;
 			}
 		}
 		catch(Il2CppExceptionWrapper& e)
@@ -7672,56 +8041,56 @@ IL_003e_1:
 		}
 	}
 
-IL_0057:
+IL_005f:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/UIComponentToggler.cs:138>
-		List_1_t2147F3FC8B4F16EE577CAF4E40F9D9A684B4CBBD* L_10 = V_0;
-		NullCheck(L_10);
-		Enumerator_t49D6ECBFDDDC1BA91A5DD7237D4E50D086FFF101 L_11;
-		L_11 = List_1_GetEnumerator_m488CF05C1B93CCC42A8FCC74DFC6CE1DAD75A469(L_10, List_1_GetEnumerator_m488CF05C1B93CCC42A8FCC74DFC6CE1DAD75A469_RuntimeMethod_var);
-		V_3 = L_11;
+		List_1_t2147F3FC8B4F16EE577CAF4E40F9D9A684B4CBBD* L_11 = V_1;
+		NullCheck(L_11);
+		Enumerator_t49D6ECBFDDDC1BA91A5DD7237D4E50D086FFF101 L_12;
+		L_12 = List_1_GetEnumerator_m488CF05C1B93CCC42A8FCC74DFC6CE1DAD75A469(L_11, List_1_GetEnumerator_m488CF05C1B93CCC42A8FCC74DFC6CE1DAD75A469_RuntimeMethod_var);
+		V_4 = L_12;
 	}
 	{
 		auto __finallyBlock = il2cpp::utils::Finally([&]
 		{
 
-FINALLY_0081:
+FINALLY_008e:
 			{
-				Enumerator_Dispose_m813F95736661B303D7FFB9F4343D665F49453168((&V_3), Enumerator_Dispose_m813F95736661B303D7FFB9F4343D665F49453168_RuntimeMethod_var);
+				Enumerator_Dispose_m813F95736661B303D7FFB9F4343D665F49453168((&V_4), Enumerator_Dispose_m813F95736661B303D7FFB9F4343D665F49453168_RuntimeMethod_var);
 				return;
 			}
 		});
 		try
 		{
 			{
-				goto IL_0076_1;
+				goto IL_0083_1;
 			}
 
-IL_0060_1:
+IL_006a_1:
 			{
 				//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/UIComponentToggler.cs:138>
-				TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9* L_12;
-				L_12 = Enumerator_get_Current_mE957197B5596FD07137729A90CD0126086365D4D_inline((&V_3), Enumerator_get_Current_mE957197B5596FD07137729A90CD0126086365D4D_RuntimeMethod_var);
-				V_4 = L_12;
+				TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9* L_13;
+				L_13 = Enumerator_get_Current_mE957197B5596FD07137729A90CD0126086365D4D_inline((&V_4), Enumerator_get_Current_mE957197B5596FD07137729A90CD0126086365D4D_RuntimeMethod_var);
+				V_5 = L_13;
 				//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/UIComponentToggler.cs:140>
-				List_1_tCB9190A56C65FD59CE07C6A0EA71F30067A43D81* L_13 = __this->___m_ComponentsToToggle;
-				TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9* L_14 = V_4;
-				NullCheck(L_13);
-				List_1_Add_m0D16ECB497C9DF4D43F0E90CDB7987F5CB7CA446_inline(L_13, L_14, List_1_Add_m0D16ECB497C9DF4D43F0E90CDB7987F5CB7CA446_RuntimeMethod_var);
+				List_1_tCB9190A56C65FD59CE07C6A0EA71F30067A43D81* L_14 = __this->___m_ComponentsToToggle;
+				TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9* L_15 = V_5;
+				NullCheck(L_14);
+				List_1_Add_m0D16ECB497C9DF4D43F0E90CDB7987F5CB7CA446_inline(L_14, L_15, List_1_Add_m0D16ECB497C9DF4D43F0E90CDB7987F5CB7CA446_RuntimeMethod_var);
 			}
 
-IL_0076_1:
+IL_0083_1:
 			{
 				//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/UIComponentToggler.cs:138>
-				bool L_15;
-				L_15 = Enumerator_MoveNext_mDEC29D2CA29E42CF404E58B503606CB054CE746B((&V_3), Enumerator_MoveNext_mDEC29D2CA29E42CF404E58B503606CB054CE746B_RuntimeMethod_var);
-				if (L_15)
+				bool L_16;
+				L_16 = Enumerator_MoveNext_mDEC29D2CA29E42CF404E58B503606CB054CE746B((&V_4), Enumerator_MoveNext_mDEC29D2CA29E42CF404E58B503606CB054CE746B_RuntimeMethod_var);
+				if (L_16)
 				{
-					goto IL_0060_1;
+					goto IL_006a_1;
 				}
 			}
 			{
-				goto IL_008f;
+				goto IL_009d;
 			}
 		}
 		catch(Il2CppExceptionWrapper& e)
@@ -7730,13 +8099,13 @@ IL_0076_1:
 		}
 	}
 
-IL_008f:
+IL_009d:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/UIComponentToggler.cs:142>
 		return;
 	}
 }
-// Method Definition Index: 91651
+// Method Definition Index: 92279
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIComponentToggler_ToggleFade_m0DEB11FA5819F6B6DD9903F4A0A3F70E2D257AD5 (UIComponentToggler_tFDACB54ACC50F2031C1DE0D8422E219884E6CAF8* __this, const RuntimeMethod* method) 
 {
 	{
@@ -7747,7 +8116,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIComponentToggler_ToggleFade_m0DEB11FA5
 		return;
 	}
 }
-// Method Definition Index: 91652
+// Method Definition Index: 92280
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIComponentToggler_ToggleFade_m73B0EA6088B76BC19295E0F78E6E6DEFF94899E2 (UIComponentToggler_tFDACB54ACC50F2031C1DE0D8422E219884E6CAF8* __this, bool ___0_toggle, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7759,6 +8128,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIComponentToggler_ToggleFade_m73B0EA608
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UIComponentToggler_CompleteFade_mDD42DA5D191063E2D515B43F3A5A32AE79F2090E_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
+	bool V_1 = false;
 	float G_B6_0 = 0.0f;
 	FloatTweenableVariable_t19D1F16FBA79A41A8234F4F6C1D7DB51EAC07D48* G_B6_1 = NULL;
 	UIComponentToggler_tFDACB54ACC50F2031C1DE0D8422E219884E6CAF8* G_B6_2 = NULL;
@@ -7778,9 +8149,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIComponentToggler_ToggleFade_m73B0EA608
 		__this->___m_Hidden = L_0;
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/UIComponentToggler.cs:153>
 		bool L_1 = __this->___m_Hidden;
-		if (L_1)
+		V_0 = (bool)((((int32_t)L_1) == ((int32_t)0))? 1 : 0);
+		bool L_2 = V_0;
+		if (!L_2)
 		{
-			goto IL_0016;
+			goto IL_001d;
 		}
 	}
 	{
@@ -7788,40 +8161,42 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIComponentToggler_ToggleFade_m73B0EA608
 		UIComponentToggler_ToggleComponents_m2E7E6068B6A824B0C209D3EE47D1B01420BD38CA(__this, (bool)1, NULL);
 	}
 
-IL_0016:
+IL_001d:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/UIComponentToggler.cs:156>
-		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_2 = __this->___m_FadeRoutine;
-		if (!L_2)
+		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_3 = __this->___m_FadeRoutine;
+		V_1 = (bool)((!(((RuntimeObject*)(Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B*)L_3) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
+		bool L_4 = V_1;
+		if (!L_4)
 		{
-			goto IL_002a;
+			goto IL_0037;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/UIComponentToggler.cs:157>
-		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_3 = __this->___m_FadeRoutine;
-		MonoBehaviour_StopCoroutine_mB0FC91BE84203BD8E360B3FBAE5B958B4C5ED22A(__this, L_3, NULL);
+		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_5 = __this->___m_FadeRoutine;
+		MonoBehaviour_StopCoroutine_mB0FC91BE84203BD8E360B3FBAE5B958B4C5ED22A(__this, L_5, NULL);
 	}
 
-IL_002a:
+IL_0037:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/UIComponentToggler.cs:159>
-		FloatTweenableVariable_t19D1F16FBA79A41A8234F4F6C1D7DB51EAC07D48* L_4 = __this->___m_FloatFadeTweenableVariable;
-		FloatTweenableVariable_t19D1F16FBA79A41A8234F4F6C1D7DB51EAC07D48* L_5 = __this->___m_FloatFadeTweenableVariable;
-		NullCheck(L_5);
-		float L_6;
-		L_6 = TweenableVariableAsyncBase_1_get_Value_m5DAFDAB70CA05D176B1C3158F7485F8162F3E8FC(L_5, TweenableVariableAsyncBase_1_get_Value_m5DAFDAB70CA05D176B1C3158F7485F8162F3E8FC_RuntimeMethod_var);
-		bool L_7 = __this->___m_Hidden;
-		if (L_7)
+		FloatTweenableVariable_t19D1F16FBA79A41A8234F4F6C1D7DB51EAC07D48* L_6 = __this->___m_FloatFadeTweenableVariable;
+		FloatTweenableVariable_t19D1F16FBA79A41A8234F4F6C1D7DB51EAC07D48* L_7 = __this->___m_FloatFadeTweenableVariable;
+		NullCheck(L_7);
+		float L_8;
+		L_8 = TweenableVariableAsyncBase_1_get_Value_m5DAFDAB70CA05D176B1C3158F7485F8162F3E8FC(L_7, TweenableVariableAsyncBase_1_get_Value_m5DAFDAB70CA05D176B1C3158F7485F8162F3E8FC_RuntimeMethod_var);
+		bool L_9 = __this->___m_Hidden;
+		if (L_9)
 		{
-			G_B6_0 = L_6;
-			G_B6_1 = L_4;
+			G_B6_0 = L_8;
+			G_B6_1 = L_6;
 			G_B6_2 = __this;
 			G_B6_3 = __this;
-			goto IL_004c;
+			goto IL_0059;
 		}
-		G_B5_0 = L_6;
-		G_B5_1 = L_4;
+		G_B5_0 = L_8;
+		G_B5_1 = L_6;
 		G_B5_2 = __this;
 		G_B5_3 = __this;
 	}
@@ -7831,10 +8206,10 @@ IL_002a:
 		G_B7_2 = G_B5_1;
 		G_B7_3 = G_B5_2;
 		G_B7_4 = G_B5_3;
-		goto IL_0051;
+		goto IL_005e;
 	}
 
-IL_004c:
+IL_0059:
 	{
 		G_B7_0 = (0.0f);
 		G_B7_1 = G_B6_0;
@@ -7843,25 +8218,25 @@ IL_004c:
 		G_B7_4 = G_B6_3;
 	}
 
-IL_0051:
+IL_005e:
 	{
-		float L_8 = __this->___m_FadeDuration;
-		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_9 = (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)il2cpp_codegen_object_new(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
-		Action__ctor_mBDC7B0B4A3F583B64C2896F01BDED360772F67DC(L_9, __this, (intptr_t)((void*)UIComponentToggler_CompleteFade_mDD42DA5D191063E2D515B43F3A5A32AE79F2090E_RuntimeMethod_var), NULL);
+		float L_10 = __this->___m_FadeDuration;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_11 = (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)il2cpp_codegen_object_new(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
+		Action__ctor_mBDC7B0B4A3F583B64C2896F01BDED360772F67DC(L_11, __this, (intptr_t)((void*)UIComponentToggler_CompleteFade_mDD42DA5D191063E2D515B43F3A5A32AE79F2090E_RuntimeMethod_var), NULL);
 		NullCheck(G_B7_2);
-		RuntimeObject* L_10;
-		L_10 = TweenableVariableBase_1_PlaySequence_m386673E959A984E1904995806BF534EB09FD7BF4(G_B7_2, G_B7_1, G_B7_0, L_8, L_9, TweenableVariableBase_1_PlaySequence_m386673E959A984E1904995806BF534EB09FD7BF4_RuntimeMethod_var);
+		RuntimeObject* L_12;
+		L_12 = TweenableVariableBase_1_PlaySequence_m386673E959A984E1904995806BF534EB09FD7BF4(G_B7_2, G_B7_1, G_B7_0, L_10, L_11, TweenableVariableBase_1_PlaySequence_m386673E959A984E1904995806BF534EB09FD7BF4_RuntimeMethod_var);
 		NullCheck(G_B7_3);
-		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_11;
-		L_11 = MonoBehaviour_StartCoroutine_m4CAFF732AA28CD3BDC5363B44A863575530EC812(G_B7_3, L_10, NULL);
+		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_13;
+		L_13 = MonoBehaviour_StartCoroutine_m4CAFF732AA28CD3BDC5363B44A863575530EC812(G_B7_3, L_12, NULL);
 		NullCheck(G_B7_4);
-		G_B7_4->___m_FadeRoutine = L_11;
-		Il2CppCodeGenWriteBarrier((void**)(&G_B7_4->___m_FadeRoutine), (void*)L_11);
+		G_B7_4->___m_FadeRoutine = L_13;
+		Il2CppCodeGenWriteBarrier((void**)(&G_B7_4->___m_FadeRoutine), (void*)L_13);
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/UIComponentToggler.cs:160>
 		return;
 	}
 }
-// Method Definition Index: 91653
+// Method Definition Index: 92281
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIComponentToggler_ToggleComponents_m2E7E6068B6A824B0C209D3EE47D1B01420BD38CA (UIComponentToggler_tFDACB54ACC50F2031C1DE0D8422E219884E6CAF8* __this, bool ___0_show, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7877,9 +8252,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIComponentToggler_ToggleComponents_m2E7
 	Enumerator_t07C2E5693B034463FB920742E4CC32D19677F76F V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71* V_1 = NULL;
-	GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* V_2 = NULL;
-	int32_t V_3 = 0;
-	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* V_4 = NULL;
+	bool V_2 = false;
+	GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* V_3 = NULL;
+	int32_t V_4 = 0;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* V_5 = NULL;
+	bool V_6 = false;
+	bool V_7 = false;
+	bool V_8 = false;
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/UIComponentToggler.cs:164>
 		List_1_tCB9190A56C65FD59CE07C6A0EA71F30067A43D81* L_0 = __this->___m_ComponentsToToggle;
@@ -7892,7 +8271,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIComponentToggler_ToggleComponents_m2E7
 		auto __finallyBlock = il2cpp::utils::Finally([&]
 		{
 
-FINALLY_0031:
+FINALLY_0038:
 			{
 				Enumerator_Dispose_mA18455211C51A1DBF839683A9A405FFB3E51EE32((&V_0), Enumerator_Dispose_mA18455211C51A1DBF839683A9A405FFB3E51EE32_RuntimeMethod_var);
 				return;
@@ -7901,10 +8280,10 @@ FINALLY_0031:
 		try
 		{
 			{
-				goto IL_0026_1;
+				goto IL_002d_1;
 			}
 
-IL_000e_1:
+IL_0010_1:
 			{
 				//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/UIComponentToggler.cs:164>
 				MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71* L_2;
@@ -7915,31 +8294,37 @@ IL_000e_1:
 				il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 				bool L_4;
 				L_4 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_3, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-				if (!L_4)
+				V_2 = L_4;
+				bool L_5 = V_2;
+				if (!L_5)
 				{
-					goto IL_0026_1;
+					goto IL_002c_1;
 				}
 			}
 			{
 				//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/UIComponentToggler.cs:167>
-				MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71* L_5 = V_1;
-				bool L_6 = ___0_show;
-				NullCheck(L_5);
-				Behaviour_set_enabled_mF1DCFE60EB09E0529FE9476CA804A3AA2D72B16A(L_5, L_6, NULL);
+				MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71* L_6 = V_1;
+				bool L_7 = ___0_show;
+				NullCheck(L_6);
+				Behaviour_set_enabled_mF1DCFE60EB09E0529FE9476CA804A3AA2D72B16A(L_6, L_7, NULL);
 			}
 
-IL_0026_1:
+IL_002c_1:
+			{
+			}
+
+IL_002d_1:
 			{
 				//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/UIComponentToggler.cs:164>
-				bool L_7;
-				L_7 = Enumerator_MoveNext_m7F890D387B8294FF405777D929F894DF8863409F((&V_0), Enumerator_MoveNext_m7F890D387B8294FF405777D929F894DF8863409F_RuntimeMethod_var);
-				if (L_7)
+				bool L_8;
+				L_8 = Enumerator_MoveNext_m7F890D387B8294FF405777D929F894DF8863409F((&V_0), Enumerator_MoveNext_m7F890D387B8294FF405777D929F894DF8863409F_RuntimeMethod_var);
+				if (L_8)
 				{
-					goto IL_000e_1;
+					goto IL_0010_1;
 				}
 			}
 			{
-				goto IL_003f;
+				goto IL_0047;
 			}
 		}
 		catch(Il2CppExceptionWrapper& e)
@@ -7948,96 +8333,106 @@ IL_0026_1:
 		}
 	}
 
-IL_003f:
+IL_0047:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/UIComponentToggler.cs:170>
-		GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* L_8 = __this->___m_ObjectsToToggle;
-		V_2 = L_8;
-		V_3 = 0;
-		goto IL_0065;
+		GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* L_9 = __this->___m_ObjectsToToggle;
+		V_3 = L_9;
+		V_4 = 0;
+		goto IL_0079;
 	}
 
-IL_004a:
+IL_0054:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/UIComponentToggler.cs:170>
-		GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* L_9 = V_2;
-		int32_t L_10 = V_3;
-		NullCheck(L_9);
-		int32_t L_11 = L_10;
-		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_12 = (L_9)->GetAt(static_cast<il2cpp_array_size_t>(L_11));
-		V_4 = L_12;
+		GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* L_10 = V_3;
+		int32_t L_11 = V_4;
+		NullCheck(L_10);
+		int32_t L_12 = L_11;
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_13 = (L_10)->GetAt(static_cast<il2cpp_array_size_t>(L_12));
+		V_5 = L_13;
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/UIComponentToggler.cs:172>
-		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_13 = V_4;
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_14 = V_5;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		bool L_14;
-		L_14 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_13, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_14)
+		bool L_15;
+		L_15 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_14, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		V_6 = L_15;
+		bool L_16 = V_6;
+		if (!L_16)
 		{
-			goto IL_0061;
+			goto IL_0072;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/UIComponentToggler.cs:173>
-		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_15 = V_4;
-		bool L_16 = ___0_show;
-		NullCheck(L_15);
-		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_15, L_16, NULL);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_17 = V_5;
+		bool L_18 = ___0_show;
+		NullCheck(L_17);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_17, L_18, NULL);
 	}
 
-IL_0061:
+IL_0072:
 	{
-		int32_t L_17 = V_3;
-		V_3 = ((int32_t)il2cpp_codegen_add(L_17, 1));
+		int32_t L_19 = V_4;
+		V_4 = ((int32_t)il2cpp_codegen_add(L_19, 1));
 	}
 
-IL_0065:
+IL_0079:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/UIComponentToggler.cs:170>
-		int32_t L_18 = V_3;
-		GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* L_19 = V_2;
-		NullCheck(L_19);
-		if ((((int32_t)L_18) < ((int32_t)((int32_t)(((RuntimeArray*)L_19)->max_length)))))
+		int32_t L_20 = V_4;
+		GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* L_21 = V_3;
+		NullCheck(L_21);
+		if ((((int32_t)L_20) < ((int32_t)((int32_t)(((RuntimeArray*)L_21)->max_length)))))
 		{
-			goto IL_004a;
+			goto IL_0054;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/UIComponentToggler.cs:176>
-		bool L_20 = __this->___m_DisableCanvasGroupObject;
-		if (!L_20)
+		bool L_22 = __this->___m_DisableCanvasGroupObject;
+		V_7 = L_22;
+		bool L_23 = V_7;
+		if (!L_23)
 		{
-			goto IL_0092;
+			goto IL_00b2;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/UIComponentToggler.cs:178>
-		CanvasGroup_t048C1461B14628CFAEBE6E7353093ADB04EBC094* L_21 = __this->___m_CanvasGroup;
+		CanvasGroup_t048C1461B14628CFAEBE6E7353093ADB04EBC094* L_24 = __this->___m_CanvasGroup;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		bool L_22;
-		L_22 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_21, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_22)
+		bool L_25;
+		L_25 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_24, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		V_8 = L_25;
+		bool L_26 = V_8;
+		if (!L_26)
 		{
-			goto IL_0092;
+			goto IL_00b1;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/UIComponentToggler.cs:179>
-		CanvasGroup_t048C1461B14628CFAEBE6E7353093ADB04EBC094* L_23 = __this->___m_CanvasGroup;
-		NullCheck(L_23);
-		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_24;
-		L_24 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_23, NULL);
-		bool L_25 = ___0_show;
-		NullCheck(L_24);
-		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_24, L_25, NULL);
+		CanvasGroup_t048C1461B14628CFAEBE6E7353093ADB04EBC094* L_27 = __this->___m_CanvasGroup;
+		NullCheck(L_27);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_28;
+		L_28 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_27, NULL);
+		bool L_29 = ___0_show;
+		NullCheck(L_28);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_28, L_29, NULL);
 	}
 
-IL_0092:
+IL_00b1:
+	{
+	}
+
+IL_00b2:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/UIComponentToggler.cs:181>
 		return;
 	}
 }
-// Method Definition Index: 91654
+// Method Definition Index: 92282
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIComponentToggler_UpdateFade_m988DD0D10E2F2A08F4398E3394A4AD52B01520D1 (UIComponentToggler_tFDACB54ACC50F2031C1DE0D8422E219884E6CAF8* __this, float ___0_fadeAmount, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8046,32 +8441,35 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIComponentToggler_UpdateFade_m988DD0D10
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/UIComponentToggler.cs:185>
 		CanvasGroup_t048C1461B14628CFAEBE6E7353093ADB04EBC094* L_0 = __this->___m_CanvasGroup;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_1)
+		V_0 = L_1;
+		bool L_2 = V_0;
+		if (!L_2)
 		{
-			goto IL_001a;
+			goto IL_001e;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/UIComponentToggler.cs:186>
-		CanvasGroup_t048C1461B14628CFAEBE6E7353093ADB04EBC094* L_2 = __this->___m_CanvasGroup;
-		float L_3 = ___0_fadeAmount;
-		NullCheck(L_2);
-		CanvasGroup_set_alpha_m5C06839316D948BB4F75ED72C87FA1F1A20C333F(L_2, L_3, NULL);
+		CanvasGroup_t048C1461B14628CFAEBE6E7353093ADB04EBC094* L_3 = __this->___m_CanvasGroup;
+		float L_4 = ___0_fadeAmount;
+		NullCheck(L_3);
+		CanvasGroup_set_alpha_m5C06839316D948BB4F75ED72C87FA1F1A20C333F(L_3, L_4, NULL);
 	}
 
-IL_001a:
+IL_001e:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/UIComponentToggler.cs:187>
 		return;
 	}
 }
-// Method Definition Index: 91655
+// Method Definition Index: 92283
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIComponentToggler_CompleteFade_mDD42DA5D191063E2D515B43F3A5A32AE79F2090E (UIComponentToggler_tFDACB54ACC50F2031C1DE0D8422E219884E6CAF8* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8080,15 +8478,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIComponentToggler_CompleteFade_mDD42DA5
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TweenableVariableAsyncBase_1_get_Value_m5DAFDAB70CA05D176B1C3158F7485F8162F3E8FC_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/UIComponentToggler.cs:191>
 		FloatTweenableVariable_t19D1F16FBA79A41A8234F4F6C1D7DB51EAC07D48* L_0 = __this->___m_FloatFadeTweenableVariable;
 		NullCheck(L_0);
 		float L_1;
 		L_1 = TweenableVariableAsyncBase_1_get_Value_m5DAFDAB70CA05D176B1C3158F7485F8162F3E8FC(L_0, TweenableVariableAsyncBase_1_get_Value_m5DAFDAB70CA05D176B1C3158F7485F8162F3E8FC_RuntimeMethod_var);
-		if ((!(((float)L_1) <= ((float)(0.0f)))))
+		V_0 = (bool)((((int32_t)((!(((float)L_1) <= ((float)(0.0f))))? 1 : 0)) == ((int32_t)0))? 1 : 0);
+		bool L_2 = V_0;
+		if (!L_2)
 		{
-			goto IL_0019;
+			goto IL_0022;
 		}
 	}
 	{
@@ -8096,40 +8497,47 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIComponentToggler_CompleteFade_mDD42DA5
 		UIComponentToggler_ToggleComponents_m2E7E6068B6A824B0C209D3EE47D1B01420BD38CA(__this, (bool)0, NULL);
 	}
 
-IL_0019:
+IL_0022:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/UIComponentToggler.cs:193>
 		return;
 	}
 }
-// Method Definition Index: 91656
+// Method Definition Index: 92284
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIComponentToggler_ToggleShow_m1B7518BF8460ABF0B13F64610DEF4C1964387E6A (UIComponentToggler_tFDACB54ACC50F2031C1DE0D8422E219884E6CAF8* __this, bool ___0_show, const RuntimeMethod* method) 
 {
+	bool V_0 = false;
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/UIComponentToggler.cs:201>
 		bool L_0 = ___0_show;
-		if (!L_0)
+		V_0 = L_0;
+		bool L_1 = V_0;
+		if (!L_1)
 		{
-			goto IL_000f;
+			goto IL_0014;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/UIComponentToggler.cs:202>
-		UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977* L_1 = ((CalloutGazeController_tBE0B9959CACA783C33379F50213AF94886A15B80*)__this)->___m_FacingEntered;
-		NullCheck(L_1);
-		UnityEvent_Invoke_mFBF80D59B03C30C5FE6A06F897D954ACADE061D2(L_1, NULL);
-		return;
+		UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977* L_2 = ((CalloutGazeController_tBE0B9959CACA783C33379F50213AF94886A15B80*)__this)->___m_FacingEntered;
+		NullCheck(L_2);
+		UnityEvent_Invoke_mFBF80D59B03C30C5FE6A06F897D954ACADE061D2(L_2, NULL);
+		goto IL_001b;
 	}
 
-IL_000f:
+IL_0014:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/UIComponentToggler.cs:204>
 		CalloutGazeController_CheckPointerExit_mC2296F7F1114AAD231CEF9911353D80CA5BEA6C7(__this, NULL);
+	}
+
+IL_001b:
+	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/UIComponentToggler.cs:205>
 		return;
 	}
 }
-// Method Definition Index: 91657
+// Method Definition Index: 92285
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIComponentToggler__ctor_m5F5978BE863C5D211BA5C3A9D8E65EE8B2DA3FB4 (UIComponentToggler_tFDACB54ACC50F2031C1DE0D8422E219884E6CAF8* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8155,16 +8563,22 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIComponentToggler__ctor_m5F5978BE863C5D
 		__this->___m_MaxRenderingDistance = (15.0f);
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/UIComponentToggler.cs:60>
 		__this->___m_StartHidden = (bool)1;
+		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/UIComponentToggler.cs:66>
+		__this->___m_DisableCanvasGroupObject = (bool)0;
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/UIComponentToggler.cs:69>
 		FloatTweenableVariable_t19D1F16FBA79A41A8234F4F6C1D7DB51EAC07D48* L_2 = (FloatTweenableVariable_t19D1F16FBA79A41A8234F4F6C1D7DB51EAC07D48*)il2cpp_codegen_object_new(FloatTweenableVariable_t19D1F16FBA79A41A8234F4F6C1D7DB51EAC07D48_il2cpp_TypeInfo_var);
 		FloatTweenableVariable__ctor_mE8A1546D61397EB6D999B82E247996198FB2E776(L_2, NULL);
 		__this->___m_FloatFadeTweenableVariable = L_2;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_FloatFadeTweenableVariable), (void*)L_2);
+		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/UIComponentToggler.cs:71>
+		__this->___m_Hidden = (bool)0;
+		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/UIComponentToggler.cs:72>
+		__this->___m_InRange = (bool)0;
 		CalloutGazeController__ctor_mCC494CA59C774CAE45443F1F0B5B8E1A2532A5B8(__this, NULL);
 		return;
 	}
 }
-// Method Definition Index: 91658
+// Method Definition Index: 92286
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIComponentToggler_U3CStartU3Eb__14_0_m01255C0F4813441F1050006575C7B0FC286CB817 (UIComponentToggler_tFDACB54ACC50F2031C1DE0D8422E219884E6CAF8* __this, const RuntimeMethod* method) 
 {
 	{
@@ -8174,7 +8588,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIComponentToggler_U3CStartU3Eb__14_0_m0
 		return;
 	}
 }
-// Method Definition Index: 91659
+// Method Definition Index: 92287
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIComponentToggler_U3CStartU3Eb__14_1_m5691B8AB0A88D6152FFBA624FAD15EE44CE3DD25 (UIComponentToggler_tFDACB54ACC50F2031C1DE0D8422E219884E6CAF8* __this, const RuntimeMethod* method) 
 {
 	{
@@ -8184,7 +8598,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIComponentToggler_U3CStartU3Eb__14_1_m5
 		return;
 	}
 }
-// Method Definition Index: 91660
+// Method Definition Index: 92288
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIComponentToggler_U3COnDestroyU3Eb__16_0_mD1C165264DA18D4FD71ACEE362997F8625488422 (UIComponentToggler_tFDACB54ACC50F2031C1DE0D8422E219884E6CAF8* __this, const RuntimeMethod* method) 
 {
 	{
@@ -8194,7 +8608,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIComponentToggler_U3COnDestroyU3Eb__16_
 		return;
 	}
 }
-// Method Definition Index: 91661
+// Method Definition Index: 92289
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIComponentToggler_U3COnDestroyU3Eb__16_1_m666467C13947493ED057553F50AE11256B1E545A (UIComponentToggler_tFDACB54ACC50F2031C1DE0D8422E219884E6CAF8* __this, const RuntimeMethod* method) 
 {
 	{
@@ -8212,7 +8626,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIComponentToggler_U3COnDestroyU3Eb__16_
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 91662
+// Method Definition Index: 92290
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VideoPlayerRenderTexture_Start_m0DE27F2A045492C177E9F9BEAE439DF56427C962 (VideoPlayerRenderTexture_t2C90D317CC3826A0E570C09C954DD426AC22F169* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8265,7 +8679,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VideoPlayerRenderTexture_Start_m0DE27F2A
 		return;
 	}
 }
-// Method Definition Index: 91663
+// Method Definition Index: 92291
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VideoPlayerRenderTexture__ctor_m603F4DF26A42D33CF096A987CA80CFD6AFE0C806 (VideoPlayerRenderTexture_t2C90D317CC3826A0E570C09C954DD426AC22F169* __this, const RuntimeMethod* method) 
 {
 	{
@@ -8285,7 +8699,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VideoPlayerRenderTexture__ctor_m603F4DF2
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 91664
+// Method Definition Index: 92292
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VideoTimeScrubControl_Start_mE6374887D3F26803A4092FAAABD436B8289060F8 (VideoTimeScrubControl_t4CAB6398CCEA4EF6AC895E16B08B55DE67EBD8A7* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8295,6 +8709,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VideoTimeScrubControl_Start_mE6374887D3F
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
+	bool V_1 = false;
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/VideoTimeScrubControl.cs:52>
 		VideoPlayer_t48EA4A8117B822BC59590150DED9AD46C62F65D3* L_0;
@@ -8306,57 +8722,61 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VideoTimeScrubControl_Start_mE6374887D3F
 		NullCheck(L_1);
 		bool L_2;
 		L_2 = VideoPlayer_get_playOnAwake_m0BB4406F24AE9E15C9C8400D9732D80642213EC3(L_1, NULL);
-		if (L_2)
+		V_0 = (bool)((((int32_t)L_2) == ((int32_t)0))? 1 : 0);
+		bool L_3 = V_0;
+		if (!L_3)
 		{
-			goto IL_0038;
+			goto IL_0043;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/VideoTimeScrubControl.cs:55>
-		VideoPlayer_t48EA4A8117B822BC59590150DED9AD46C62F65D3* L_3 = __this->___m_VideoPlayer;
-		NullCheck(L_3);
-		VideoPlayer_set_playOnAwake_m658E574E0109125AD1754D61FE81DD7BB02411A0(L_3, (bool)1, NULL);
-		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/VideoTimeScrubControl.cs:56>
 		VideoPlayer_t48EA4A8117B822BC59590150DED9AD46C62F65D3* L_4 = __this->___m_VideoPlayer;
 		NullCheck(L_4);
-		VideoPlayer_Play_m8E99607F39F1D214BDD704F3E130DD2418787ACE(L_4, NULL);
+		VideoPlayer_set_playOnAwake_m658E574E0109125AD1754D61FE81DD7BB02411A0(L_4, (bool)1, NULL);
+		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/VideoTimeScrubControl.cs:56>
+		VideoPlayer_t48EA4A8117B822BC59590150DED9AD46C62F65D3* L_5 = __this->___m_VideoPlayer;
+		NullCheck(L_5);
+		VideoPlayer_Play_m8E99607F39F1D214BDD704F3E130DD2418787ACE(L_5, NULL);
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/VideoTimeScrubControl.cs:57>
 		VideoTimeScrubControl_VideoStop_m6DDC8EB1F357E377F09D7DA96F84A817AA180922(__this, NULL);
-		goto IL_003e;
+		goto IL_004c;
 	}
 
-IL_0038:
+IL_0043:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/VideoTimeScrubControl.cs:61>
 		VideoTimeScrubControl_VideoPlay_mE1F839F463E29FCC5D2F750FF3DE5B4048782EAC(__this, NULL);
 	}
 
-IL_003e:
+IL_004c:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/VideoTimeScrubControl.cs:64>
-		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_5 = __this->___m_ButtonPlayOrPause;
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_6 = __this->___m_ButtonPlayOrPause;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		bool L_6;
-		L_6 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_5, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_6)
+		bool L_7;
+		L_7 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_6, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		V_1 = L_7;
+		bool L_8 = V_1;
+		if (!L_8)
 		{
-			goto IL_0058;
+			goto IL_0069;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/VideoTimeScrubControl.cs:65>
-		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_7 = __this->___m_ButtonPlayOrPause;
-		NullCheck(L_7);
-		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_7, (bool)0, NULL);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_9 = __this->___m_ButtonPlayOrPause;
+		NullCheck(L_9);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_9, (bool)0, NULL);
 	}
 
-IL_0058:
+IL_0069:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/VideoTimeScrubControl.cs:66>
 		return;
 	}
 }
-// Method Definition Index: 91665
+// Method Definition Index: 92293
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VideoTimeScrubControl_OnEnable_m8CD5F67A4D22F51BEC05A9090BB50307B3290B18 (VideoTimeScrubControl_t4CAB6398CCEA4EF6AC895E16B08B55DE67EBD8A7* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8368,99 +8788,114 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VideoTimeScrubControl_OnEnable_m8CD5F67A
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&VideoTimeScrubControl_OnSliderValueChange_m56536DE57BBDAB734D888A8B17A99F4C37E6AAFB_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
+	bool V_1 = false;
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/VideoTimeScrubControl.cs:70>
 		VideoPlayer_t48EA4A8117B822BC59590150DED9AD46C62F65D3* L_0 = __this->___m_VideoPlayer;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_1)
+		V_0 = L_1;
+		bool L_2 = V_0;
+		if (!L_2)
 		{
-			goto IL_0021;
+			goto IL_0028;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/VideoTimeScrubControl.cs:72>
-		VideoPlayer_t48EA4A8117B822BC59590150DED9AD46C62F65D3* L_2 = __this->___m_VideoPlayer;
-		NullCheck(L_2);
-		VideoPlayer_set_frame_mDD1CBF9BD07C3720DC8B1798CE434BAD5B75803B(L_2, ((int64_t)0), NULL);
+		VideoPlayer_t48EA4A8117B822BC59590150DED9AD46C62F65D3* L_3 = __this->___m_VideoPlayer;
+		NullCheck(L_3);
+		VideoPlayer_set_frame_mDD1CBF9BD07C3720DC8B1798CE434BAD5B75803B(L_3, ((int64_t)0), NULL);
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/VideoTimeScrubControl.cs:73>
 		VideoTimeScrubControl_VideoPlay_mE1F839F463E29FCC5D2F750FF3DE5B4048782EAC(__this, NULL);
 	}
 
-IL_0021:
+IL_0028:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/VideoTimeScrubControl.cs:76>
-		Slider_t87EA570E3D6556CABF57456C2F3873FFD86E652F* L_3 = __this->___m_Slider;
-		NullCheck(L_3);
-		VirtualActionInvoker1< float >::Invoke(47, L_3, (0.0f));
-		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/VideoTimeScrubControl.cs:77>
 		Slider_t87EA570E3D6556CABF57456C2F3873FFD86E652F* L_4 = __this->___m_Slider;
 		NullCheck(L_4);
-		SliderEvent_t92A82EF6C62E15AF92B640FE2D960E877E8C6555* L_5;
-		L_5 = Slider_get_onValueChanged_m4DA3FD0F8D7BB838F442C07F7796EEE584D0D4F6_inline(L_4, NULL);
-		UnityAction_1_tAEFA3C1C529F0E1AD7C7C7AFC88822D359E7AC90* L_6 = (UnityAction_1_tAEFA3C1C529F0E1AD7C7C7AFC88822D359E7AC90*)il2cpp_codegen_object_new(UnityAction_1_tAEFA3C1C529F0E1AD7C7C7AFC88822D359E7AC90_il2cpp_TypeInfo_var);
-		UnityAction_1__ctor_mF770070D0A4FE93F6E04DA37D2EC60429EA545E5(L_6, __this, (intptr_t)((void*)VideoTimeScrubControl_OnSliderValueChange_m56536DE57BBDAB734D888A8B17A99F4C37E6AAFB_RuntimeMethod_var), NULL);
+		VirtualActionInvoker1< float >::Invoke(47, L_4, (0.0f));
+		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/VideoTimeScrubControl.cs:77>
+		Slider_t87EA570E3D6556CABF57456C2F3873FFD86E652F* L_5 = __this->___m_Slider;
 		NullCheck(L_5);
-		UnityEvent_1_AddListener_m44E396BC4484BD75427FDD8CBE0B533CCAD8C1EC(L_5, L_6, UnityEvent_1_AddListener_m44E396BC4484BD75427FDD8CBE0B533CCAD8C1EC_RuntimeMethod_var);
+		SliderEvent_t92A82EF6C62E15AF92B640FE2D960E877E8C6555* L_6;
+		L_6 = Slider_get_onValueChanged_m4DA3FD0F8D7BB838F442C07F7796EEE584D0D4F6(L_5, NULL);
+		UnityAction_1_tAEFA3C1C529F0E1AD7C7C7AFC88822D359E7AC90* L_7 = (UnityAction_1_tAEFA3C1C529F0E1AD7C7C7AFC88822D359E7AC90*)il2cpp_codegen_object_new(UnityAction_1_tAEFA3C1C529F0E1AD7C7C7AFC88822D359E7AC90_il2cpp_TypeInfo_var);
+		UnityAction_1__ctor_mF770070D0A4FE93F6E04DA37D2EC60429EA545E5(L_7, __this, (intptr_t)((void*)VideoTimeScrubControl_OnSliderValueChange_m56536DE57BBDAB734D888A8B17A99F4C37E6AAFB_RuntimeMethod_var), NULL);
+		NullCheck(L_6);
+		UnityEvent_1_AddListener_m44E396BC4484BD75427FDD8CBE0B533CCAD8C1EC(L_6, L_7, UnityEvent_1_AddListener_m44E396BC4484BD75427FDD8CBE0B533CCAD8C1EC_RuntimeMethod_var);
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/VideoTimeScrubControl.cs:78>
-		Slider_t87EA570E3D6556CABF57456C2F3873FFD86E652F* L_7 = __this->___m_Slider;
-		NullCheck(L_7);
-		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_8;
-		L_8 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_7, NULL);
+		Slider_t87EA570E3D6556CABF57456C2F3873FFD86E652F* L_8 = __this->___m_Slider;
 		NullCheck(L_8);
-		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_8, (bool)1, NULL);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_9;
+		L_9 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_8, NULL);
+		NullCheck(L_9);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_9, (bool)1, NULL);
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/VideoTimeScrubControl.cs:79>
-		bool L_9 = __this->___m_HideSliderAfterFewSeconds;
-		if (!L_9)
+		bool L_10 = __this->___m_HideSliderAfterFewSeconds;
+		V_1 = L_10;
+		bool L_11 = V_1;
+		if (!L_11)
 		{
-			goto IL_0078;
+			goto IL_0084;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/VideoTimeScrubControl.cs:80>
-		RuntimeObject* L_10;
-		L_10 = VideoTimeScrubControl_HideSliderAfterSeconds_mB2F96C60ABEE165EFF7F88BC473D5E262017784F(__this, (1.0f), NULL);
-		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_11;
-		L_11 = MonoBehaviour_StartCoroutine_m4CAFF732AA28CD3BDC5363B44A863575530EC812(__this, L_10, NULL);
+		RuntimeObject* L_12;
+		L_12 = VideoTimeScrubControl_HideSliderAfterSeconds_mB2F96C60ABEE165EFF7F88BC473D5E262017784F(__this, (1.0f), NULL);
+		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_13;
+		L_13 = MonoBehaviour_StartCoroutine_m4CAFF732AA28CD3BDC5363B44A863575530EC812(__this, L_12, NULL);
 	}
 
-IL_0078:
+IL_0084:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/VideoTimeScrubControl.cs:81>
 		return;
 	}
 }
-// Method Definition Index: 91666
+// Method Definition Index: 92294
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VideoTimeScrubControl_Update_mC42F9E87AB867649F0543F1C255E80B30B357C29 (VideoTimeScrubControl_t4CAB6398CCEA4EF6AC895E16B08B55DE67EBD8A7* __this, const RuntimeMethod* method) 
 {
-	float V_0 = 0.0f;
+	bool V_0 = false;
+	bool V_1 = false;
+	bool V_2 = false;
+	bool V_3 = false;
+	float V_4 = 0.0f;
+	int32_t G_B7_0 = 0;
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/VideoTimeScrubControl.cs:85>
 		bool L_0 = __this->___m_VideoJumpPending;
-		if (!L_0)
+		V_0 = L_0;
+		bool L_1 = V_0;
+		if (!L_1)
 		{
-			goto IL_0032;
+			goto IL_003c;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/VideoTimeScrubControl.cs:88>
-		int64_t L_1 = __this->___m_LastFrameBeforeScrub;
-		VideoPlayer_t48EA4A8117B822BC59590150DED9AD46C62F65D3* L_2 = __this->___m_VideoPlayer;
-		NullCheck(L_2);
-		int64_t L_3;
-		L_3 = VideoPlayer_get_frame_m57EC801B265F40B3D4AB73BE1F1C42EB6B77988A(L_2, NULL);
-		if ((!(((uint64_t)L_1) == ((uint64_t)L_3))))
+		int64_t L_2 = __this->___m_LastFrameBeforeScrub;
+		VideoPlayer_t48EA4A8117B822BC59590150DED9AD46C62F65D3* L_3 = __this->___m_VideoPlayer;
+		NullCheck(L_3);
+		int64_t L_4;
+		L_4 = VideoPlayer_get_frame_m57EC801B265F40B3D4AB73BE1F1C42EB6B77988A(L_3, NULL);
+		V_1 = (bool)((((int64_t)L_2) == ((int64_t)L_4))? 1 : 0);
+		bool L_5 = V_1;
+		if (!L_5)
 		{
-			goto IL_001c;
+			goto IL_0025;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/VideoTimeScrubControl.cs:89>
-		return;
+		goto IL_0095;
 	}
 
-IL_001c:
+IL_0025:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/VideoTimeScrubControl.cs:92>
 		__this->___m_LastFrameBeforeScrub = ((int64_t)(std::numeric_limits<int64_t>::min)());
@@ -8468,58 +8903,77 @@ IL_001c:
 		__this->___m_VideoJumpPending = (bool)0;
 	}
 
-IL_0032:
+IL_003c:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/VideoTimeScrubControl.cs:96>
-		bool L_4 = __this->___m_IsDragging;
-		if (L_4)
+		bool L_6 = __this->___m_IsDragging;
+		if (L_6)
 		{
-			goto IL_0078;
+			goto IL_004f;
 		}
 	}
 	{
-		bool L_5 = __this->___m_VideoJumpPending;
-		if (L_5)
+		bool L_7 = __this->___m_VideoJumpPending;
+		G_B7_0 = ((((int32_t)L_7) == ((int32_t)0))? 1 : 0);
+		goto IL_0050;
+	}
+
+IL_004f:
+	{
+		G_B7_0 = 0;
+	}
+
+IL_0050:
+	{
+		V_2 = (bool)G_B7_0;
+		bool L_8 = V_2;
+		if (!L_8)
 		{
-			goto IL_0078;
+			goto IL_0095;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/VideoTimeScrubControl.cs:98>
-		VideoPlayer_t48EA4A8117B822BC59590150DED9AD46C62F65D3* L_6 = __this->___m_VideoPlayer;
-		NullCheck(L_6);
-		uint64_t L_7;
-		L_7 = VideoPlayer_get_frameCount_m23BB0591824D2B1F554775F63D950429C27142F7(L_6, NULL);
-		if ((!(((uint64_t)L_7) > ((uint64_t)((int64_t)0)))))
+		VideoPlayer_t48EA4A8117B822BC59590150DED9AD46C62F65D3* L_9 = __this->___m_VideoPlayer;
+		NullCheck(L_9);
+		uint64_t L_10;
+		L_10 = VideoPlayer_get_frameCount_m23BB0591824D2B1F554775F63D950429C27142F7(L_9, NULL);
+		V_3 = (bool)((!(((uint64_t)L_10) <= ((uint64_t)((int64_t)0))))? 1 : 0);
+		bool L_11 = V_3;
+		if (!L_11)
 		{
-			goto IL_0078;
+			goto IL_0094;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/VideoTimeScrubControl.cs:100>
-		VideoPlayer_t48EA4A8117B822BC59590150DED9AD46C62F65D3* L_8 = __this->___m_VideoPlayer;
-		NullCheck(L_8);
-		int64_t L_9;
-		L_9 = VideoPlayer_get_frame_m57EC801B265F40B3D4AB73BE1F1C42EB6B77988A(L_8, NULL);
-		VideoPlayer_t48EA4A8117B822BC59590150DED9AD46C62F65D3* L_10 = __this->___m_VideoPlayer;
-		NullCheck(L_10);
-		uint64_t L_11;
-		L_11 = VideoPlayer_get_frameCount_m23BB0591824D2B1F554775F63D950429C27142F7(L_10, NULL);
-		V_0 = ((float)(((float)L_9)/((float)((double)(uint64_t)L_11))));
-		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/VideoTimeScrubControl.cs:101>
-		Slider_t87EA570E3D6556CABF57456C2F3873FFD86E652F* L_12 = __this->___m_Slider;
-		float L_13 = V_0;
+		VideoPlayer_t48EA4A8117B822BC59590150DED9AD46C62F65D3* L_12 = __this->___m_VideoPlayer;
 		NullCheck(L_12);
-		VirtualActionInvoker1< float >::Invoke(47, L_12, L_13);
+		int64_t L_13;
+		L_13 = VideoPlayer_get_frame_m57EC801B265F40B3D4AB73BE1F1C42EB6B77988A(L_12, NULL);
+		VideoPlayer_t48EA4A8117B822BC59590150DED9AD46C62F65D3* L_14 = __this->___m_VideoPlayer;
+		NullCheck(L_14);
+		uint64_t L_15;
+		L_15 = VideoPlayer_get_frameCount_m23BB0591824D2B1F554775F63D950429C27142F7(L_14, NULL);
+		V_4 = ((float)(((float)L_13)/((float)((double)(uint64_t)L_15))));
+		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/VideoTimeScrubControl.cs:101>
+		Slider_t87EA570E3D6556CABF57456C2F3873FFD86E652F* L_16 = __this->___m_Slider;
+		float L_17 = V_4;
+		NullCheck(L_16);
+		VirtualActionInvoker1< float >::Invoke(47, L_16, L_17);
 	}
 
-IL_0078:
+IL_0094:
+	{
+	}
+
+IL_0095:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/VideoTimeScrubControl.cs:104>
 		return;
 	}
 }
-// Method Definition Index: 91667
+// Method Definition Index: 92295
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VideoTimeScrubControl_OnPointerDown_m31075B852C0D2312746696771CCC951AF07D3D5C (VideoTimeScrubControl_t4CAB6398CCEA4EF6AC895E16B08B55DE67EBD8A7* __this, const RuntimeMethod* method) 
 {
 	{
@@ -8533,7 +8987,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VideoTimeScrubControl_OnPointerDown_m310
 		return;
 	}
 }
-// Method Definition Index: 91668
+// Method Definition Index: 92296
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VideoTimeScrubControl_OnRelease_m2E55A87062D58C752CCFACE6611750C700B76B63 (VideoTimeScrubControl_t4CAB6398CCEA4EF6AC895E16B08B55DE67EBD8A7* __this, const RuntimeMethod* method) 
 {
 	{
@@ -8547,7 +9001,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VideoTimeScrubControl_OnRelease_m2E55A87
 		return;
 	}
 }
-// Method Definition Index: 91669
+// Method Definition Index: 92297
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VideoTimeScrubControl_OnSliderValueChange_m56536DE57BBDAB734D888A8B17A99F4C37E6AAFB (VideoTimeScrubControl_t4CAB6398CCEA4EF6AC895E16B08B55DE67EBD8A7* __this, float ___0_sliderValue, const RuntimeMethod* method) 
 {
 	{
@@ -8557,7 +9011,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VideoTimeScrubControl_OnSliderValueChang
 		return;
 	}
 }
-// Method Definition Index: 91670
+// Method Definition Index: 92298
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* VideoTimeScrubControl_HideSliderAfterSeconds_mB2F96C60ABEE165EFF7F88BC473D5E262017784F (VideoTimeScrubControl_t4CAB6398CCEA4EF6AC895E16B08B55DE67EBD8A7* __this, float ___0_duration, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8581,7 +9035,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* VideoTimeScrubControl_HideSlid
 		return L_2;
 	}
 }
-// Method Definition Index: 91671
+// Method Definition Index: 92299
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VideoTimeScrubControl_OnDrag_m06C901B56931844E05ADB8C0680FF6DB6DC6B6E8 (VideoTimeScrubControl_t4CAB6398CCEA4EF6AC895E16B08B55DE67EBD8A7* __this, const RuntimeMethod* method) 
 {
 	{
@@ -8593,7 +9047,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VideoTimeScrubControl_OnDrag_m06C901B569
 		return;
 	}
 }
-// Method Definition Index: 91672
+// Method Definition Index: 92300
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VideoTimeScrubControl_VideoJump_m399BCC2A2CD155627894A1AF5AF99CCDBF8BA1D5 (VideoTimeScrubControl_t4CAB6398CCEA4EF6AC895E16B08B55DE67EBD8A7* __this, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
@@ -8625,32 +9079,39 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VideoTimeScrubControl_VideoJump_m399BCC2
 		return;
 	}
 }
-// Method Definition Index: 91673
+// Method Definition Index: 92301
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VideoTimeScrubControl_PlayOrPauseVideo_m35BBA914C3D76E8E147F02380EF2A4D558EF9E97 (VideoTimeScrubControl_t4CAB6398CCEA4EF6AC895E16B08B55DE67EBD8A7* __this, const RuntimeMethod* method) 
 {
+	bool V_0 = false;
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/VideoTimeScrubControl.cs:147>
 		bool L_0 = __this->___m_VideoIsPlaying;
-		if (!L_0)
+		V_0 = L_0;
+		bool L_1 = V_0;
+		if (!L_1)
 		{
-			goto IL_000f;
+			goto IL_0016;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/VideoTimeScrubControl.cs:149>
 		VideoTimeScrubControl_VideoStop_m6DDC8EB1F357E377F09D7DA96F84A817AA180922(__this, NULL);
-		return;
+		goto IL_001f;
 	}
 
-IL_000f:
+IL_0016:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/VideoTimeScrubControl.cs:153>
 		VideoTimeScrubControl_VideoPlay_mE1F839F463E29FCC5D2F750FF3DE5B4048782EAC(__this, NULL);
+	}
+
+IL_001f:
+	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/VideoTimeScrubControl.cs:155>
 		return;
 	}
 }
-// Method Definition Index: 91674
+// Method Definition Index: 92302
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VideoTimeScrubControl_UpdateVideoTimeText_mAF0113116C4354042CAB47580A10157CC5D97BCC (VideoTimeScrubControl_t4CAB6398CCEA4EF6AC895E16B08B55DE67EBD8A7* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8662,12 +9123,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VideoTimeScrubControl_UpdateVideoTimeTex
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral8F8BFCFC439A636B20C06C334A493AB7004843ED);
 		s_Il2CppMethodInitialized = true;
 	}
-	TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A V_0;
-	memset((&V_0), 0, sizeof(V_0));
+	bool V_0 = false;
 	TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A V_1;
 	memset((&V_1), 0, sizeof(V_1));
-	String_t* V_2 = NULL;
+	TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A V_2;
+	memset((&V_2), 0, sizeof(V_2));
 	String_t* V_3 = NULL;
+	String_t* V_4 = NULL;
+	int32_t G_B3_0 = 0;
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/VideoTimeScrubControl.cs:159>
 		VideoPlayer_t48EA4A8117B822BC59590150DED9AD46C62F65D3* L_0 = __this->___m_VideoPlayer;
@@ -8676,7 +9139,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VideoTimeScrubControl_UpdateVideoTimeTex
 		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
 		if (!L_1)
 		{
-			goto IL_009e;
+			goto IL_001d;
 		}
 	}
 	{
@@ -8684,76 +9147,89 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VideoTimeScrubControl_UpdateVideoTimeTex
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_3;
 		L_3 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_2, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_3)
+		G_B3_0 = ((int32_t)(L_3));
+		goto IL_001e;
+	}
+
+IL_001d:
+	{
+		G_B3_0 = 0;
+	}
+
+IL_001e:
+	{
+		V_0 = (bool)G_B3_0;
+		bool L_4 = V_0;
+		if (!L_4)
 		{
-			goto IL_009e;
+			goto IL_00a9;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/VideoTimeScrubControl.cs:161>
-		VideoPlayer_t48EA4A8117B822BC59590150DED9AD46C62F65D3* L_4 = __this->___m_VideoPlayer;
-		NullCheck(L_4);
-		double L_5;
-		L_5 = VideoPlayer_get_time_mEDEA9BEF22122704F3EC6F4F521A9F2DC4C0CF48(L_4, NULL);
+		VideoPlayer_t48EA4A8117B822BC59590150DED9AD46C62F65D3* L_5 = __this->___m_VideoPlayer;
+		NullCheck(L_5);
+		double L_6;
+		L_6 = VideoPlayer_get_time_mEDEA9BEF22122704F3EC6F4F521A9F2DC4C0CF48(L_5, NULL);
 		il2cpp_codegen_runtime_class_init_inline(TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A_il2cpp_TypeInfo_var);
-		TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A L_6;
-		L_6 = TimeSpan_FromSeconds_m4401B50C0CA831134068595C6AF2F1CA92AAF80F(L_5, NULL);
-		V_0 = L_6;
+		TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A L_7;
+		L_7 = TimeSpan_FromSeconds_m4401B50C0CA831134068595C6AF2F1CA92AAF80F(L_6, NULL);
+		V_1 = L_7;
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/VideoTimeScrubControl.cs:162>
-		VideoPlayer_t48EA4A8117B822BC59590150DED9AD46C62F65D3* L_7 = __this->___m_VideoPlayer;
-		NullCheck(L_7);
-		double L_8;
-		L_8 = VideoPlayer_get_length_mA0D8C06DB63C48CF5100068387CF0AFC2A0F093E(L_7, NULL);
-		TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A L_9;
-		L_9 = TimeSpan_FromSeconds_m4401B50C0CA831134068595C6AF2F1CA92AAF80F(L_8, NULL);
-		V_1 = L_9;
+		VideoPlayer_t48EA4A8117B822BC59590150DED9AD46C62F65D3* L_8 = __this->___m_VideoPlayer;
+		NullCheck(L_8);
+		double L_9;
+		L_9 = VideoPlayer_get_length_mA0D8C06DB63C48CF5100068387CF0AFC2A0F093E(L_8, NULL);
+		TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A L_10;
+		L_10 = TimeSpan_FromSeconds_m4401B50C0CA831134068595C6AF2F1CA92AAF80F(L_9, NULL);
+		V_2 = L_10;
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/VideoTimeScrubControl.cs:163>
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/VideoTimeScrubControl.cs:164>
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/VideoTimeScrubControl.cs:165>
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/VideoTimeScrubControl.cs:166>
-		int32_t L_10;
-		L_10 = TimeSpan_get_Minutes_m93E37D01CD6DA2DE5B35609D740D322E270B678F((&V_0), NULL);
-		int32_t L_11 = L_10;
-		RuntimeObject* L_12 = Box(il2cpp_defaults.int32_class, &L_11);
-		int32_t L_13;
-		L_13 = TimeSpan_get_Seconds_m8CA21613DC31BD025C5D30D41BAD0ED50827578B((&V_0), NULL);
-		int32_t L_14 = L_13;
-		RuntimeObject* L_15 = Box(il2cpp_defaults.int32_class, &L_14);
-		String_t* L_16;
-		L_16 = String_Format_mFB7DA489BD99F4670881FF50EC017BFB0A5C0987(_stringLiteral525F5C8DBE02A4413AF96F338A4166104DA95AE4, L_12, L_15, NULL);
-		V_2 = L_16;
+		int32_t L_11;
+		L_11 = TimeSpan_get_Minutes_m93E37D01CD6DA2DE5B35609D740D322E270B678F((&V_1), NULL);
+		int32_t L_12 = L_11;
+		RuntimeObject* L_13 = Box(il2cpp_defaults.int32_class, &L_12);
+		int32_t L_14;
+		L_14 = TimeSpan_get_Seconds_m8CA21613DC31BD025C5D30D41BAD0ED50827578B((&V_1), NULL);
+		int32_t L_15 = L_14;
+		RuntimeObject* L_16 = Box(il2cpp_defaults.int32_class, &L_15);
+		String_t* L_17;
+		L_17 = String_Format_mFB7DA489BD99F4670881FF50EC017BFB0A5C0987(_stringLiteral525F5C8DBE02A4413AF96F338A4166104DA95AE4, L_13, L_16, NULL);
+		V_3 = L_17;
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/VideoTimeScrubControl.cs:168>
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/VideoTimeScrubControl.cs:169>
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/VideoTimeScrubControl.cs:170>
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/VideoTimeScrubControl.cs:171>
-		int32_t L_17;
-		L_17 = TimeSpan_get_Minutes_m93E37D01CD6DA2DE5B35609D740D322E270B678F((&V_1), NULL);
-		int32_t L_18 = L_17;
-		RuntimeObject* L_19 = Box(il2cpp_defaults.int32_class, &L_18);
-		int32_t L_20;
-		L_20 = TimeSpan_get_Seconds_m8CA21613DC31BD025C5D30D41BAD0ED50827578B((&V_1), NULL);
-		int32_t L_21 = L_20;
-		RuntimeObject* L_22 = Box(il2cpp_defaults.int32_class, &L_21);
-		String_t* L_23;
-		L_23 = String_Format_mFB7DA489BD99F4670881FF50EC017BFB0A5C0987(_stringLiteral525F5C8DBE02A4413AF96F338A4166104DA95AE4, L_19, L_22, NULL);
-		V_3 = L_23;
+		int32_t L_18;
+		L_18 = TimeSpan_get_Minutes_m93E37D01CD6DA2DE5B35609D740D322E270B678F((&V_2), NULL);
+		int32_t L_19 = L_18;
+		RuntimeObject* L_20 = Box(il2cpp_defaults.int32_class, &L_19);
+		int32_t L_21;
+		L_21 = TimeSpan_get_Seconds_m8CA21613DC31BD025C5D30D41BAD0ED50827578B((&V_2), NULL);
+		int32_t L_22 = L_21;
+		RuntimeObject* L_23 = Box(il2cpp_defaults.int32_class, &L_22);
+		String_t* L_24;
+		L_24 = String_Format_mFB7DA489BD99F4670881FF50EC017BFB0A5C0987(_stringLiteral525F5C8DBE02A4413AF96F338A4166104DA95AE4, L_20, L_23, NULL);
+		V_4 = L_24;
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/VideoTimeScrubControl.cs:172>
-		TextMeshProUGUI_t101091AF4B578BB534C92E9D1EEAF0611636D957* L_24 = __this->___m_VideoTimeText;
-		String_t* L_25 = V_2;
+		TextMeshProUGUI_t101091AF4B578BB534C92E9D1EEAF0611636D957* L_25 = __this->___m_VideoTimeText;
 		String_t* L_26 = V_3;
-		String_t* L_27;
-		L_27 = String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B(L_25, _stringLiteral8F8BFCFC439A636B20C06C334A493AB7004843ED, L_26, NULL);
-		NullCheck(L_24);
-		TMP_Text_SetText_m5DCA387D68F6109E1B86327384B249B6900BFDE2(L_24, L_27, NULL);
+		String_t* L_27 = V_4;
+		String_t* L_28;
+		L_28 = String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B(L_26, _stringLiteral8F8BFCFC439A636B20C06C334A493AB7004843ED, L_27, NULL);
+		NullCheck(L_25);
+		TMP_Text_SetText_m5DCA387D68F6109E1B86327384B249B6900BFDE2(L_25, L_28, NULL);
 	}
 
-IL_009e:
+IL_00a9:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/VideoTimeScrubControl.cs:174>
 		return;
 	}
 }
-// Method Definition Index: 91675
+// Method Definition Index: 92303
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VideoTimeScrubControl_VideoStop_m6DDC8EB1F357E377F09D7DA96F84A817AA180922 (VideoTimeScrubControl_t4CAB6398CCEA4EF6AC895E16B08B55DE67EBD8A7* __this, const RuntimeMethod* method) 
 {
 	{
@@ -8776,7 +9252,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VideoTimeScrubControl_VideoStop_m6DDC8EB
 		return;
 	}
 }
-// Method Definition Index: 91676
+// Method Definition Index: 92304
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VideoTimeScrubControl_VideoPlay_mE1F839F463E29FCC5D2F750FF3DE5B4048782EAC (VideoTimeScrubControl_t4CAB6398CCEA4EF6AC895E16B08B55DE67EBD8A7* __this, const RuntimeMethod* method) 
 {
 	{
@@ -8799,7 +9275,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VideoTimeScrubControl_VideoPlay_mE1F839F
 		return;
 	}
 }
-// Method Definition Index: 91677
+// Method Definition Index: 92305
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VideoTimeScrubControl__ctor_m4366205BE1199A8DCF9C1E06ECD2ADE847DCCD96 (VideoTimeScrubControl_t4CAB6398CCEA4EF6AC895E16B08B55DE67EBD8A7* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -8816,7 +9292,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VideoTimeScrubControl__ctor_m4366205BE11
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 91678
+// Method Definition Index: 92306
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CHideSliderAfterSecondsU3Ed__18__ctor_mE2A3B673DD793E8F6A855E20A4E29C8B6D0150F5 (U3CHideSliderAfterSecondsU3Ed__18_t08C1D122D5CEB6AA199CDB3EDC2C3714A5160F16* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -8827,7 +9303,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CHideSliderAfterSecondsU3Ed__18__ctor_
 		return;
 	}
 }
-// Method Definition Index: 91679
+// Method Definition Index: 92307
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CHideSliderAfterSecondsU3Ed__18_System_IDisposable_Dispose_m72DEF338D615CEEC3704F9E1D7C4845D3E4B869F (U3CHideSliderAfterSecondsU3Ed__18_t08C1D122D5CEB6AA199CDB3EDC2C3714A5160F16* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -8835,7 +9311,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CHideSliderAfterSecondsU3Ed__18_System
 		return;
 	}
 }
-// Method Definition Index: 91680
+// Method Definition Index: 92308
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CHideSliderAfterSecondsU3Ed__18_MoveNext_m141DD80860DC3D3AC8BADCCE7781A585016F9B30 (U3CHideSliderAfterSecondsU3Ed__18_t08C1D122D5CEB6AA199CDB3EDC2C3714A5160F16* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8845,59 +9321,76 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CHideSliderAfterSecondsU3Ed__18_MoveNe
 		s_Il2CppMethodInitialized = true;
 	}
 	int32_t V_0 = 0;
-	VideoTimeScrubControl_t4CAB6398CCEA4EF6AC895E16B08B55DE67EBD8A7* V_1 = NULL;
 	{
 		int32_t L_0 = __this->___U3CU3E1__state;
 		V_0 = L_0;
-		VideoTimeScrubControl_t4CAB6398CCEA4EF6AC895E16B08B55DE67EBD8A7* L_1 = __this->___U3CU3E4__this;
-		V_1 = L_1;
-		int32_t L_2 = V_0;
-		if (!L_2)
+		int32_t L_1 = V_0;
+		if (!L_1)
 		{
-			goto IL_0017;
+			goto IL_0012;
 		}
 	}
 	{
-		int32_t L_3 = V_0;
-		if ((((int32_t)L_3) == ((int32_t)1)))
+		goto IL_000c;
+	}
+
+IL_000c:
+	{
+		int32_t L_2 = V_0;
+		if ((((int32_t)L_2) == ((int32_t)1)))
 		{
-			goto IL_0038;
+			goto IL_0014;
 		}
 	}
+	{
+		goto IL_0016;
+	}
+
+IL_0012:
+	{
+		goto IL_0018;
+	}
+
+IL_0014:
+	{
+		goto IL_003a;
+	}
+
+IL_0016:
 	{
 		return (bool)0;
 	}
 
-IL_0017:
+IL_0018:
 	{
 		__this->___U3CU3E1__state = (-1);
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/VideoTimeScrubControl.cs:127>
-		float L_4 = __this->___duration;
-		WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3* L_5 = (WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3*)il2cpp_codegen_object_new(WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3_il2cpp_TypeInfo_var);
-		WaitForSeconds__ctor_m579F95BADEDBAB4B3A7E302C6EE3995926EF2EFC(L_5, L_4, NULL);
-		__this->___U3CU3E2__current = L_5;
-		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E2__current), (void*)L_5);
+		float L_3 = __this->___duration;
+		WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3* L_4 = (WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3*)il2cpp_codegen_object_new(WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3_il2cpp_TypeInfo_var);
+		WaitForSeconds__ctor_m579F95BADEDBAB4B3A7E302C6EE3995926EF2EFC(L_4, L_3, NULL);
+		__this->___U3CU3E2__current = L_4;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E2__current), (void*)L_4);
 		__this->___U3CU3E1__state = 1;
 		return (bool)1;
 	}
 
-IL_0038:
+IL_003a:
 	{
 		__this->___U3CU3E1__state = (-1);
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/VideoTimeScrubControl.cs:128>
-		VideoTimeScrubControl_t4CAB6398CCEA4EF6AC895E16B08B55DE67EBD8A7* L_6 = V_1;
+		VideoTimeScrubControl_t4CAB6398CCEA4EF6AC895E16B08B55DE67EBD8A7* L_5 = __this->___U3CU3E4__this;
+		NullCheck(L_5);
+		Slider_t87EA570E3D6556CABF57456C2F3873FFD86E652F* L_6 = L_5->___m_Slider;
 		NullCheck(L_6);
-		Slider_t87EA570E3D6556CABF57456C2F3873FFD86E652F* L_7 = L_6->___m_Slider;
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_7;
+		L_7 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_6, NULL);
 		NullCheck(L_7);
-		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_8;
-		L_8 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_7, NULL);
-		NullCheck(L_8);
-		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_8, (bool)0, NULL);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_7, (bool)0, NULL);
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/UI/VideoTimeScrubControl.cs:129>
 		return (bool)0;
 	}
 }
-// Method Definition Index: 91681
+// Method Definition Index: 92309
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CHideSliderAfterSecondsU3Ed__18_System_Collections_Generic_IEnumeratorU3CSystem_ObjectU3E_get_Current_m9873D87A8C42DEC397212030E3224612DD776B7C (U3CHideSliderAfterSecondsU3Ed__18_t08C1D122D5CEB6AA199CDB3EDC2C3714A5160F16* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -8906,7 +9399,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CHideSliderAfterSecondsU3Ed_
 		return L_0;
 	}
 }
-// Method Definition Index: 91682
+// Method Definition Index: 92310
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CHideSliderAfterSecondsU3Ed__18_System_Collections_IEnumerator_Reset_mF9087C7C3EB5A6F10AA5B62282342448C373FCE5 (U3CHideSliderAfterSecondsU3Ed__18_t08C1D122D5CEB6AA199CDB3EDC2C3714A5160F16* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -8916,7 +9409,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CHideSliderAfterSecondsU3Ed__18_System
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&U3CHideSliderAfterSecondsU3Ed__18_System_Collections_IEnumerator_Reset_mF9087C7C3EB5A6F10AA5B62282342448C373FCE5_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 91683
+// Method Definition Index: 92311
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CHideSliderAfterSecondsU3Ed__18_System_Collections_IEnumerator_get_Current_m2611073F3601410F966B9419BD772CD11A1EC4D6 (U3CHideSliderAfterSecondsU3Ed__18_t08C1D122D5CEB6AA199CDB3EDC2C3714A5160F16* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -8933,7 +9426,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CHideSliderAfterSecondsU3Ed_
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 91684
+// Method Definition Index: 92312
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnchorVisuals_Start_m301BD03D94DB43C5C67C1F13737C69E79080F261 (AnchorVisuals_tADD311F15E7D134BECD65013C79781A7365182BE* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8944,61 +9437,67 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnchorVisuals_Start_m301BD03D94DB43C5C67
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Vector3TweenableVariable_t0DF651B487F89825D0D459293C4A862C62C0EBD5_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	String_t* V_0 = NULL;
+	bool V_0 = false;
+	Animation_t6593B06C39E3B139808B19F2C719C860F3F61040* V_1 = NULL;
+	String_t* V_2 = NULL;
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/Utilities/AnchorVisuals.cs:56>
 		Animation_t6593B06C39E3B139808B19F2C719C860F3F61040* L_0 = __this->___m_FadeAnimation;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_1)
+		V_0 = L_1;
+		bool L_2 = V_0;
+		if (!L_2)
 		{
-			goto IL_0035;
+			goto IL_003d;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/Utilities/AnchorVisuals.cs:58>
-		Animation_t6593B06C39E3B139808B19F2C719C860F3F61040* L_2 = __this->___m_FadeAnimation;
-		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/Utilities/AnchorVisuals.cs:59>
 		Animation_t6593B06C39E3B139808B19F2C719C860F3F61040* L_3 = __this->___m_FadeAnimation;
-		NullCheck(L_3);
-		AnimationClip_t00BD2F131D308A4AD2C6B0BF66644FC25FECE712* L_4;
-		L_4 = Animation_get_clip_m6041709D3BC8EA54D2D65B9560D2B4E51F78BD51(L_3, NULL);
+		V_1 = L_3;
+		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/Utilities/AnchorVisuals.cs:59>
+		Animation_t6593B06C39E3B139808B19F2C719C860F3F61040* L_4 = __this->___m_FadeAnimation;
 		NullCheck(L_4);
-		String_t* L_5;
-		L_5 = Object_get_name_mAC2F6B897CF1303BA4249B4CB55271AFACBB6392(L_4, NULL);
-		V_0 = L_5;
+		AnimationClip_t00BD2F131D308A4AD2C6B0BF66644FC25FECE712* L_5;
+		L_5 = Animation_get_clip_m6041709D3BC8EA54D2D65B9560D2B4E51F78BD51(L_4, NULL);
+		NullCheck(L_5);
+		String_t* L_6;
+		L_6 = Object_get_name_mAC2F6B897CF1303BA4249B4CB55271AFACBB6392(L_5, NULL);
+		V_2 = L_6;
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/Utilities/AnchorVisuals.cs:60>
-		String_t* L_6 = V_0;
-		NullCheck(L_2);
-		AnimationState_tC704F25A20169025B6CFDC2F00DC84152B5B73CE* L_7;
-		L_7 = Animation_get_Item_m60997A8CDE7F415FC55FBB0D6D3F28339C4B32E8(L_2, L_6, NULL);
+		Animation_t6593B06C39E3B139808B19F2C719C860F3F61040* L_7 = V_1;
+		String_t* L_8 = V_2;
 		NullCheck(L_7);
-		AnimationState_set_normalizedTime_m80C40785819379D8B3DD64D22E88338921ED5085(L_7, (1.0f), NULL);
+		AnimationState_tC704F25A20169025B6CFDC2F00DC84152B5B73CE* L_9;
+		L_9 = Animation_get_Item_m60997A8CDE7F415FC55FBB0D6D3F28339C4B32E8(L_7, L_8, NULL);
+		NullCheck(L_9);
+		AnimationState_set_normalizedTime_m80C40785819379D8B3DD64D22E88338921ED5085(L_9, (1.0f), NULL);
 	}
 
-IL_0035:
+IL_003d:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/Utilities/AnchorVisuals.cs:64>
-		Vector3TweenableVariable_t0DF651B487F89825D0D459293C4A862C62C0EBD5* L_8 = (Vector3TweenableVariable_t0DF651B487F89825D0D459293C4A862C62C0EBD5*)il2cpp_codegen_object_new(Vector3TweenableVariable_t0DF651B487F89825D0D459293C4A862C62C0EBD5_il2cpp_TypeInfo_var);
-		Vector3TweenableVariable__ctor_m22723734B74E394A833F2EEA06F910E45A91F042(L_8, NULL);
-		Vector3TweenableVariable_t0DF651B487F89825D0D459293C4A862C62C0EBD5* L_9 = L_8;
-		AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354* L_10 = __this->___m_AnimationCurve;
-		NullCheck(L_9);
-		TweenableVariableBase_1_set_animationCurve_m0E008F68494A793C1A326D8E31D7AC63C268D3D0(L_9, L_10, TweenableVariableBase_1_set_animationCurve_m0E008F68494A793C1A326D8E31D7AC63C268D3D0_RuntimeMethod_var);
-		__this->___m_ArrowHeight = L_9;
-		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_ArrowHeight), (void*)L_9);
-		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/Utilities/AnchorVisuals.cs:66>
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_11 = __this->___m_Arrow;
+		Vector3TweenableVariable_t0DF651B487F89825D0D459293C4A862C62C0EBD5* L_10 = (Vector3TweenableVariable_t0DF651B487F89825D0D459293C4A862C62C0EBD5*)il2cpp_codegen_object_new(Vector3TweenableVariable_t0DF651B487F89825D0D459293C4A862C62C0EBD5_il2cpp_TypeInfo_var);
+		Vector3TweenableVariable__ctor_m22723734B74E394A833F2EEA06F910E45A91F042(L_10, NULL);
+		Vector3TweenableVariable_t0DF651B487F89825D0D459293C4A862C62C0EBD5* L_11 = L_10;
+		AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354* L_12 = __this->___m_AnimationCurve;
 		NullCheck(L_11);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_12;
-		L_12 = Transform_get_localScale_m804A002A53A645CDFCD15BB0F37209162720363F(L_11, NULL);
-		__this->___m_InitialArrowScale = L_12;
+		TweenableVariableBase_1_set_animationCurve_m0E008F68494A793C1A326D8E31D7AC63C268D3D0(L_11, L_12, TweenableVariableBase_1_set_animationCurve_m0E008F68494A793C1A326D8E31D7AC63C268D3D0_RuntimeMethod_var);
+		__this->___m_ArrowHeight = L_11;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_ArrowHeight), (void*)L_11);
+		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/Utilities/AnchorVisuals.cs:66>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_13 = __this->___m_Arrow;
+		NullCheck(L_13);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_14;
+		L_14 = Transform_get_localScale_m804A002A53A645CDFCD15BB0F37209162720363F(L_13, NULL);
+		__this->___m_InitialArrowScale = L_14;
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/Utilities/AnchorVisuals.cs:67>
 		return;
 	}
 }
-// Method Definition Index: 91685
+// Method Definition Index: 92313
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnchorVisuals_Update_mF41FB8FADF4C4FE0B09E274F661076C8F47CEECF (AnchorVisuals_tADD311F15E7D134BECD65013C79781A7365182BE* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9022,7 +9521,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnchorVisuals_Update_mF41FB8FADF4C4FE0B0
 		return;
 	}
 }
-// Method Definition Index: 91686
+// Method Definition Index: 92314
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnchorVisuals_OnAnchorEnter_m17C3E37E7A43B33CDD7685D2280CAEBBB0A14F37 (AnchorVisuals_tADD311F15E7D134BECD65013C79781A7365182BE* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9034,7 +9533,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnchorVisuals_OnAnchorEnter_m17C3E37E7A4
 	}
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
 	memset((&V_0), 0, sizeof(V_0));
-	String_t* V_1 = NULL;
+	bool V_1 = false;
+	Animation_t6593B06C39E3B139808B19F2C719C860F3F61040* V_2 = NULL;
+	String_t* V_3 = NULL;
+	bool V_4 = false;
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/Utilities/AnchorVisuals.cs:79>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0 = __this->___m_Arrow;
@@ -9046,94 +9548,100 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnchorVisuals_OnAnchorEnter_m17C3E37E7A4
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_3;
 		L_3 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_2, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_3)
+		V_1 = L_3;
+		bool L_4 = V_1;
+		if (!L_4)
 		{
-			goto IL_005e;
+			goto IL_0068;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/Utilities/AnchorVisuals.cs:83>
-		Animation_t6593B06C39E3B139808B19F2C719C860F3F61040* L_4 = __this->___m_FadeAnimation;
-		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/Utilities/AnchorVisuals.cs:84>
 		Animation_t6593B06C39E3B139808B19F2C719C860F3F61040* L_5 = __this->___m_FadeAnimation;
-		NullCheck(L_5);
-		AnimationClip_t00BD2F131D308A4AD2C6B0BF66644FC25FECE712* L_6;
-		L_6 = Animation_get_clip_m6041709D3BC8EA54D2D65B9560D2B4E51F78BD51(L_5, NULL);
+		V_2 = L_5;
+		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/Utilities/AnchorVisuals.cs:84>
+		Animation_t6593B06C39E3B139808B19F2C719C860F3F61040* L_6 = __this->___m_FadeAnimation;
 		NullCheck(L_6);
-		String_t* L_7;
-		L_7 = Object_get_name_mAC2F6B897CF1303BA4249B4CB55271AFACBB6392(L_6, NULL);
-		V_1 = L_7;
+		AnimationClip_t00BD2F131D308A4AD2C6B0BF66644FC25FECE712* L_7;
+		L_7 = Animation_get_clip_m6041709D3BC8EA54D2D65B9560D2B4E51F78BD51(L_6, NULL);
+		NullCheck(L_7);
+		String_t* L_8;
+		L_8 = Object_get_name_mAC2F6B897CF1303BA4249B4CB55271AFACBB6392(L_7, NULL);
+		V_3 = L_8;
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/Utilities/AnchorVisuals.cs:85>
-		Animation_t6593B06C39E3B139808B19F2C719C860F3F61040* L_8 = L_4;
-		String_t* L_9 = V_1;
-		NullCheck(L_8);
-		AnimationState_tC704F25A20169025B6CFDC2F00DC84152B5B73CE* L_10;
-		L_10 = Animation_get_Item_m60997A8CDE7F415FC55FBB0D6D3F28339C4B32E8(L_8, L_9, NULL);
-		NullCheck(L_10);
-		AnimationState_set_normalizedTime_m80C40785819379D8B3DD64D22E88338921ED5085(L_10, (0.0f), NULL);
+		Animation_t6593B06C39E3B139808B19F2C719C860F3F61040* L_9 = V_2;
+		String_t* L_10 = V_3;
+		NullCheck(L_9);
+		AnimationState_tC704F25A20169025B6CFDC2F00DC84152B5B73CE* L_11;
+		L_11 = Animation_get_Item_m60997A8CDE7F415FC55FBB0D6D3F28339C4B32E8(L_9, L_10, NULL);
+		NullCheck(L_11);
+		AnimationState_set_normalizedTime_m80C40785819379D8B3DD64D22E88338921ED5085(L_11, (0.0f), NULL);
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/Utilities/AnchorVisuals.cs:86>
-		Animation_t6593B06C39E3B139808B19F2C719C860F3F61040* L_11 = L_8;
-		String_t* L_12 = V_1;
-		NullCheck(L_11);
-		AnimationState_tC704F25A20169025B6CFDC2F00DC84152B5B73CE* L_13;
-		L_13 = Animation_get_Item_m60997A8CDE7F415FC55FBB0D6D3F28339C4B32E8(L_11, L_12, NULL);
-		NullCheck(L_13);
-		AnimationState_set_speed_m9FADB34E8FA313E07ABF8F90B6F4179D2DAF9E7D(L_13, (1.0f), NULL);
+		Animation_t6593B06C39E3B139808B19F2C719C860F3F61040* L_12 = V_2;
+		String_t* L_13 = V_3;
+		NullCheck(L_12);
+		AnimationState_tC704F25A20169025B6CFDC2F00DC84152B5B73CE* L_14;
+		L_14 = Animation_get_Item_m60997A8CDE7F415FC55FBB0D6D3F28339C4B32E8(L_12, L_13, NULL);
+		NullCheck(L_14);
+		AnimationState_set_speed_m9FADB34E8FA313E07ABF8F90B6F4179D2DAF9E7D(L_14, (1.0f), NULL);
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/Utilities/AnchorVisuals.cs:87>
-		NullCheck(L_11);
-		bool L_14;
-		L_14 = Animation_Play_m717560D2F561D9E12583AB3B435E6BC996448C3E(L_11, NULL);
+		Animation_t6593B06C39E3B139808B19F2C719C860F3F61040* L_15 = V_2;
+		NullCheck(L_15);
+		bool L_16;
+		L_16 = Animation_Play_m717560D2F561D9E12583AB3B435E6BC996448C3E(L_15, NULL);
 	}
 
-IL_005e:
+IL_0068:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/Utilities/AnchorVisuals.cs:90>
-		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_15 = __this->___m_ArrowCoroutine;
-		if (!L_15)
+		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_17 = __this->___m_ArrowCoroutine;
+		V_4 = (bool)((!(((RuntimeObject*)(Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B*)L_17) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
+		bool L_18 = V_4;
+		if (!L_18)
 		{
-			goto IL_0072;
+			goto IL_0084;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/Utilities/AnchorVisuals.cs:91>
-		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_16 = __this->___m_ArrowCoroutine;
-		MonoBehaviour_StopCoroutine_mB0FC91BE84203BD8E360B3FBAE5B958B4C5ED22A(__this, L_16, NULL);
+		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_19 = __this->___m_ArrowCoroutine;
+		MonoBehaviour_StopCoroutine_mB0FC91BE84203BD8E360B3FBAE5B958B4C5ED22A(__this, L_19, NULL);
 	}
 
-IL_0072:
+IL_0084:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/Utilities/AnchorVisuals.cs:93>
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_17 = __this->___m_Arrow;
-		NullCheck(L_17);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_18;
-		L_18 = Transform_get_localPosition_mA9C86B990DF0685EA1061A120218993FDCC60A95(L_17, NULL);
-		V_0 = L_18;
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_20 = __this->___m_Arrow;
+		NullCheck(L_20);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_21;
+		L_21 = Transform_get_localPosition_mA9C86B990DF0685EA1061A120218993FDCC60A95(L_20, NULL);
+		V_0 = L_21;
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/Utilities/AnchorVisuals.cs:94>
-		Vector3TweenableVariable_t0DF651B487F89825D0D459293C4A862C62C0EBD5* L_19 = __this->___m_ArrowHeight;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_20 = V_0;
-		float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E L_21;
-		L_21 = float3_op_Implicit_mE1831A3AC179B7EB3236F8202EC8DD5CE05376AB(L_20, NULL);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_22 = V_0;
-		float L_23 = L_22.___x;
-		float L_24 = __this->___m_TargetArrowHeight;
+		Vector3TweenableVariable_t0DF651B487F89825D0D459293C4A862C62C0EBD5* L_22 = __this->___m_ArrowHeight;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_23 = V_0;
+		float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E L_24;
+		L_24 = float3_op_Implicit_mE1831A3AC179B7EB3236F8202EC8DD5CE05376AB(L_23, NULL);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_25 = V_0;
-		float L_26 = L_25.___z;
-		float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E L_27;
-		memset((&L_27), 0, sizeof(L_27));
-		float3__ctor_mC61002CD0EC13D7C37D846D021A78C028FB80DB9_inline((&L_27), L_23, L_24, L_26, NULL);
-		float L_28 = __this->___m_ArrowAnimationDuration;
-		NullCheck(L_19);
-		RuntimeObject* L_29;
-		L_29 = TweenableVariableBase_1_PlaySequence_mB3722607DB9F357ED113FD577C2E0F1CB97C8F13(L_19, L_21, L_27, L_28, (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)NULL, TweenableVariableBase_1_PlaySequence_mB3722607DB9F357ED113FD577C2E0F1CB97C8F13_RuntimeMethod_var);
-		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_30;
-		L_30 = MonoBehaviour_StartCoroutine_m4CAFF732AA28CD3BDC5363B44A863575530EC812(__this, L_29, NULL);
-		__this->___m_ArrowCoroutine = L_30;
-		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_ArrowCoroutine), (void*)L_30);
+		float L_26 = L_25.___x;
+		float L_27 = __this->___m_TargetArrowHeight;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_28 = V_0;
+		float L_29 = L_28.___z;
+		float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E L_30;
+		memset((&L_30), 0, sizeof(L_30));
+		float3__ctor_mC61002CD0EC13D7C37D846D021A78C028FB80DB9_inline((&L_30), L_26, L_27, L_29, NULL);
+		float L_31 = __this->___m_ArrowAnimationDuration;
+		NullCheck(L_22);
+		RuntimeObject* L_32;
+		L_32 = TweenableVariableBase_1_PlaySequence_mB3722607DB9F357ED113FD577C2E0F1CB97C8F13(L_22, L_24, L_30, L_31, (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)NULL, TweenableVariableBase_1_PlaySequence_mB3722607DB9F357ED113FD577C2E0F1CB97C8F13_RuntimeMethod_var);
+		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_33;
+		L_33 = MonoBehaviour_StartCoroutine_m4CAFF732AA28CD3BDC5363B44A863575530EC812(__this, L_32, NULL);
+		__this->___m_ArrowCoroutine = L_33;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_ArrowCoroutine), (void*)L_33);
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/Utilities/AnchorVisuals.cs:95>
 		return;
 	}
 }
-// Method Definition Index: 91687
+// Method Definition Index: 92315
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnchorVisuals_OnAnchorExit_mAA9D964A39C0C0582B3FB65BBFD663954206D138 (AnchorVisuals_tADD311F15E7D134BECD65013C79781A7365182BE* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9145,100 +9653,109 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnchorVisuals_OnAnchorExit_mAA9D964A39C0
 	}
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
 	memset((&V_0), 0, sizeof(V_0));
-	String_t* V_1 = NULL;
+	bool V_1 = false;
+	Animation_t6593B06C39E3B139808B19F2C719C860F3F61040* V_2 = NULL;
+	String_t* V_3 = NULL;
+	bool V_4 = false;
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/Utilities/AnchorVisuals.cs:102>
 		Animation_t6593B06C39E3B139808B19F2C719C860F3F61040* L_0 = __this->___m_FadeAnimation;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_1)
+		V_1 = L_1;
+		bool L_2 = V_1;
+		if (!L_2)
 		{
-			goto IL_004d;
+			goto IL_0056;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/Utilities/AnchorVisuals.cs:105>
-		Animation_t6593B06C39E3B139808B19F2C719C860F3F61040* L_2 = __this->___m_FadeAnimation;
-		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/Utilities/AnchorVisuals.cs:106>
 		Animation_t6593B06C39E3B139808B19F2C719C860F3F61040* L_3 = __this->___m_FadeAnimation;
-		NullCheck(L_3);
-		AnimationClip_t00BD2F131D308A4AD2C6B0BF66644FC25FECE712* L_4;
-		L_4 = Animation_get_clip_m6041709D3BC8EA54D2D65B9560D2B4E51F78BD51(L_3, NULL);
+		V_2 = L_3;
+		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/Utilities/AnchorVisuals.cs:106>
+		Animation_t6593B06C39E3B139808B19F2C719C860F3F61040* L_4 = __this->___m_FadeAnimation;
 		NullCheck(L_4);
-		String_t* L_5;
-		L_5 = Object_get_name_mAC2F6B897CF1303BA4249B4CB55271AFACBB6392(L_4, NULL);
-		V_1 = L_5;
+		AnimationClip_t00BD2F131D308A4AD2C6B0BF66644FC25FECE712* L_5;
+		L_5 = Animation_get_clip_m6041709D3BC8EA54D2D65B9560D2B4E51F78BD51(L_4, NULL);
+		NullCheck(L_5);
+		String_t* L_6;
+		L_6 = Object_get_name_mAC2F6B897CF1303BA4249B4CB55271AFACBB6392(L_5, NULL);
+		V_3 = L_6;
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/Utilities/AnchorVisuals.cs:107>
-		Animation_t6593B06C39E3B139808B19F2C719C860F3F61040* L_6 = L_2;
-		String_t* L_7 = V_1;
-		NullCheck(L_6);
-		AnimationState_tC704F25A20169025B6CFDC2F00DC84152B5B73CE* L_8;
-		L_8 = Animation_get_Item_m60997A8CDE7F415FC55FBB0D6D3F28339C4B32E8(L_6, L_7, NULL);
-		NullCheck(L_8);
-		AnimationState_set_normalizedTime_m80C40785819379D8B3DD64D22E88338921ED5085(L_8, (1.0f), NULL);
+		Animation_t6593B06C39E3B139808B19F2C719C860F3F61040* L_7 = V_2;
+		String_t* L_8 = V_3;
+		NullCheck(L_7);
+		AnimationState_tC704F25A20169025B6CFDC2F00DC84152B5B73CE* L_9;
+		L_9 = Animation_get_Item_m60997A8CDE7F415FC55FBB0D6D3F28339C4B32E8(L_7, L_8, NULL);
+		NullCheck(L_9);
+		AnimationState_set_normalizedTime_m80C40785819379D8B3DD64D22E88338921ED5085(L_9, (1.0f), NULL);
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/Utilities/AnchorVisuals.cs:108>
-		Animation_t6593B06C39E3B139808B19F2C719C860F3F61040* L_9 = L_6;
-		String_t* L_10 = V_1;
-		NullCheck(L_9);
-		AnimationState_tC704F25A20169025B6CFDC2F00DC84152B5B73CE* L_11;
-		L_11 = Animation_get_Item_m60997A8CDE7F415FC55FBB0D6D3F28339C4B32E8(L_9, L_10, NULL);
-		NullCheck(L_11);
-		AnimationState_set_speed_m9FADB34E8FA313E07ABF8F90B6F4179D2DAF9E7D(L_11, (-1.5f), NULL);
+		Animation_t6593B06C39E3B139808B19F2C719C860F3F61040* L_10 = V_2;
+		String_t* L_11 = V_3;
+		NullCheck(L_10);
+		AnimationState_tC704F25A20169025B6CFDC2F00DC84152B5B73CE* L_12;
+		L_12 = Animation_get_Item_m60997A8CDE7F415FC55FBB0D6D3F28339C4B32E8(L_10, L_11, NULL);
+		NullCheck(L_12);
+		AnimationState_set_speed_m9FADB34E8FA313E07ABF8F90B6F4179D2DAF9E7D(L_12, (-1.5f), NULL);
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/Utilities/AnchorVisuals.cs:109>
-		NullCheck(L_9);
-		bool L_12;
-		L_12 = Animation_Play_m717560D2F561D9E12583AB3B435E6BC996448C3E(L_9, NULL);
+		Animation_t6593B06C39E3B139808B19F2C719C860F3F61040* L_13 = V_2;
+		NullCheck(L_13);
+		bool L_14;
+		L_14 = Animation_Play_m717560D2F561D9E12583AB3B435E6BC996448C3E(L_13, NULL);
 	}
 
-IL_004d:
+IL_0056:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/Utilities/AnchorVisuals.cs:112>
-		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_13 = __this->___m_ArrowCoroutine;
-		if (!L_13)
+		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_15 = __this->___m_ArrowCoroutine;
+		V_4 = (bool)((!(((RuntimeObject*)(Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B*)L_15) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
+		bool L_16 = V_4;
+		if (!L_16)
 		{
-			goto IL_0061;
+			goto IL_0072;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/Utilities/AnchorVisuals.cs:113>
-		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_14 = __this->___m_ArrowCoroutine;
-		MonoBehaviour_StopCoroutine_mB0FC91BE84203BD8E360B3FBAE5B958B4C5ED22A(__this, L_14, NULL);
+		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_17 = __this->___m_ArrowCoroutine;
+		MonoBehaviour_StopCoroutine_mB0FC91BE84203BD8E360B3FBAE5B958B4C5ED22A(__this, L_17, NULL);
 	}
 
-IL_0061:
+IL_0072:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/Utilities/AnchorVisuals.cs:115>
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_15 = __this->___m_Arrow;
-		NullCheck(L_15);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_16;
-		L_16 = Transform_get_localPosition_mA9C86B990DF0685EA1061A120218993FDCC60A95(L_15, NULL);
-		V_0 = L_16;
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_18 = __this->___m_Arrow;
+		NullCheck(L_18);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_19;
+		L_19 = Transform_get_localPosition_mA9C86B990DF0685EA1061A120218993FDCC60A95(L_18, NULL);
+		V_0 = L_19;
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/Utilities/AnchorVisuals.cs:116>
-		Vector3TweenableVariable_t0DF651B487F89825D0D459293C4A862C62C0EBD5* L_17 = __this->___m_ArrowHeight;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_18 = V_0;
-		float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E L_19;
-		L_19 = float3_op_Implicit_mE1831A3AC179B7EB3236F8202EC8DD5CE05376AB(L_18, NULL);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_20 = V_0;
-		float L_21 = L_20.___x;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_22 = V_0;
-		float L_23 = L_22.___z;
-		float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E L_24;
-		memset((&L_24), 0, sizeof(L_24));
-		float3__ctor_mC61002CD0EC13D7C37D846D021A78C028FB80DB9_inline((&L_24), L_21, (0.0f), L_23, NULL);
-		float L_25 = __this->___m_ArrowAnimationDuration;
-		NullCheck(L_17);
-		RuntimeObject* L_26;
-		L_26 = TweenableVariableBase_1_PlaySequence_mB3722607DB9F357ED113FD577C2E0F1CB97C8F13(L_17, L_19, L_24, L_25, (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)NULL, TweenableVariableBase_1_PlaySequence_mB3722607DB9F357ED113FD577C2E0F1CB97C8F13_RuntimeMethod_var);
-		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_27;
-		L_27 = MonoBehaviour_StartCoroutine_m4CAFF732AA28CD3BDC5363B44A863575530EC812(__this, L_26, NULL);
-		__this->___m_ArrowCoroutine = L_27;
-		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_ArrowCoroutine), (void*)L_27);
+		Vector3TweenableVariable_t0DF651B487F89825D0D459293C4A862C62C0EBD5* L_20 = __this->___m_ArrowHeight;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_21 = V_0;
+		float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E L_22;
+		L_22 = float3_op_Implicit_mE1831A3AC179B7EB3236F8202EC8DD5CE05376AB(L_21, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_23 = V_0;
+		float L_24 = L_23.___x;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_25 = V_0;
+		float L_26 = L_25.___z;
+		float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E L_27;
+		memset((&L_27), 0, sizeof(L_27));
+		float3__ctor_mC61002CD0EC13D7C37D846D021A78C028FB80DB9_inline((&L_27), L_24, (0.0f), L_26, NULL);
+		float L_28 = __this->___m_ArrowAnimationDuration;
+		NullCheck(L_20);
+		RuntimeObject* L_29;
+		L_29 = TweenableVariableBase_1_PlaySequence_mB3722607DB9F357ED113FD577C2E0F1CB97C8F13(L_20, L_22, L_27, L_28, (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)NULL, TweenableVariableBase_1_PlaySequence_mB3722607DB9F357ED113FD577C2E0F1CB97C8F13_RuntimeMethod_var);
+		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_30;
+		L_30 = MonoBehaviour_StartCoroutine_m4CAFF732AA28CD3BDC5363B44A863575530EC812(__this, L_29, NULL);
+		__this->___m_ArrowCoroutine = L_30;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_ArrowCoroutine), (void*)L_30);
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/Utilities/AnchorVisuals.cs:117>
 		return;
 	}
 }
-// Method Definition Index: 91688
+// Method Definition Index: 92316
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnchorVisuals_HideArrowOnTeleport_m685B6943DB2F35F6130514AA48C525E5AE7FDD2C (AnchorVisuals_tADD311F15E7D134BECD65013C79781A7365182BE* __this, const RuntimeMethod* method) 
 {
 	{
@@ -9252,7 +9769,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnchorVisuals_HideArrowOnTeleport_m685B6
 		return;
 	}
 }
-// Method Definition Index: 91689
+// Method Definition Index: 92317
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnchorVisuals__ctor_m07DC15827C6A77E5F5B3D0931566A8248904EBFA (AnchorVisuals_tADD311F15E7D134BECD65013C79781A7365182BE* __this, const RuntimeMethod* method) 
 {
 	{
@@ -9272,7 +9789,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnchorVisuals__ctor_m07DC15827C6A77E5F5B
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 91690
+// Method Definition Index: 92318
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Billboard_Awake_mA0382C9B0D4439BE1883A40B2FBC40A81CBAB37A (Billboard_tC4DAEFDBF13D35AF88264278525BD30B9AF77A99* __this, const RuntimeMethod* method) 
 {
 	{
@@ -9290,13 +9807,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Billboard_Awake_mA0382C9B0D4439BE1883A40
 		return;
 	}
 }
-// Method Definition Index: 91691
+// Method Definition Index: 92319
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Billboard_Update_mFE6A9ED6FB0A3379E152E07DDD93797154A50928 (Billboard_tC4DAEFDBF13D35AF88264278525BD30B9AF77A99* __this, const RuntimeMethod* method) 
 {
 	Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 V_0;
 	memset((&V_0), 0, sizeof(V_0));
-	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_1;
-	memset((&V_1), 0, sizeof(V_1));
+	bool V_1 = false;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_2;
+	memset((&V_2), 0, sizeof(V_2));
+	bool V_3 = false;
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/Utilities/Billboard.cs:29>
 		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_0 = __this->___m_Camera;
@@ -9317,56 +9836,60 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Billboard_Update_mFE6A9ED6FB0A3379E152E0
 		V_0 = L_6;
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/Utilities/Billboard.cs:31>
 		bool L_7 = __this->___m_WorldUp;
-		if (!L_7)
+		V_1 = L_7;
+		bool L_8 = V_1;
+		if (!L_8)
 		{
-			goto IL_006d;
+			goto IL_0074;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/Utilities/Billboard.cs:33>
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_8;
-		L_8 = Quaternion_get_eulerAngles_m2DB5158B5C3A71FD60FC8A6EE43D3AAA1CFED122_inline((&V_0), NULL);
-		V_1 = L_8;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_9;
+		L_9 = Quaternion_get_eulerAngles_m2DB5158B5C3A71FD60FC8A6EE43D3AAA1CFED122_inline((&V_0), NULL);
+		V_2 = L_9;
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/Utilities/Billboard.cs:34>
-		(&V_1)->___x = (0.0f);
+		(&V_2)->___x = (0.0f);
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/Utilities/Billboard.cs:35>
-		(&V_1)->___z = (0.0f);
+		(&V_2)->___z = (0.0f);
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/Utilities/Billboard.cs:37>
-		bool L_9 = __this->___m_FlipForward;
-		if (!L_9)
+		bool L_10 = __this->___m_FlipForward;
+		V_3 = L_10;
+		bool L_11 = V_3;
+		if (!L_11)
 		{
-			goto IL_0066;
+			goto IL_006c;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/Utilities/Billboard.cs:38>
-		float* L_10 = (float*)(&(&V_1)->___y);
-		float* L_11 = L_10;
-		float L_12 = *((float*)L_11);
-		*((float*)L_11) = (float)((float)il2cpp_codegen_add(L_12, (180.0f)));
+		float* L_12 = (float*)(&(&V_2)->___y);
+		float* L_13 = L_12;
+		float L_14 = *((float*)L_13);
+		*((float*)L_13) = (float)((float)il2cpp_codegen_add(L_14, (180.0f)));
 	}
 
-IL_0066:
+IL_006c:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/Utilities/Billboard.cs:40>
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_13 = V_1;
-		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_14;
-		L_14 = Quaternion_Euler_m5BCCC19216CFAD2426F15BC51A30421880D27B73_inline(L_13, NULL);
-		V_0 = L_14;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_15 = V_2;
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_16;
+		L_16 = Quaternion_Euler_m5BCCC19216CFAD2426F15BC51A30421880D27B73_inline(L_15, NULL);
+		V_0 = L_16;
 	}
 
-IL_006d:
+IL_0074:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/Utilities/Billboard.cs:43>
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_15 = __this->___m_Transform;
-		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_16 = V_0;
-		NullCheck(L_15);
-		Transform_set_rotation_m61340DE74726CF0F9946743A727C4D444397331D(L_15, L_16, NULL);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_17 = __this->___m_Transform;
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_18 = V_0;
+		NullCheck(L_17);
+		Transform_set_rotation_m61340DE74726CF0F9946743A727C4D444397331D(L_17, L_18, NULL);
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/Utilities/Billboard.cs:44>
 		return;
 	}
 }
-// Method Definition Index: 91692
+// Method Definition Index: 92320
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Billboard__ctor_m110052EAEE7D4955FB7E745CF7B61D43EB7D7B41 (Billboard_tC4DAEFDBF13D35AF88264278525BD30B9AF77A99* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9383,7 +9906,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Billboard__ctor_m110052EAEE7D4955FB7E745
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 91693
+// Method Definition Index: 92321
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PositionOscillator_Start_mACB372DF99F58BC0E93CDC6EA9115A8EDDE225DF (PositionOscillator_t573F44DD2E62583C67263EC964FCD2D0B1CC856F* __this, const RuntimeMethod* method) 
 {
 	{
@@ -9406,7 +9929,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PositionOscillator_Start_mACB372DF99F58B
 		return;
 	}
 }
-// Method Definition Index: 91694
+// Method Definition Index: 92322
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PositionOscillator_Update_mFCB2752ECAC900B5098885659AE40B1641170163 (PositionOscillator_t573F44DD2E62583C67263EC964FCD2D0B1CC856F* __this, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
@@ -9450,7 +9973,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PositionOscillator_Update_mFCB2752ECAC90
 		return;
 	}
 }
-// Method Definition Index: 91695
+// Method Definition Index: 92323
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PositionOscillator__ctor_m3C3CE228811E462791D0E492CE52DA61B826D002 (PositionOscillator_t573F44DD2E62583C67263EC964FCD2D0B1CC856F* __this, const RuntimeMethod* method) 
 {
 	{
@@ -9470,7 +9993,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PositionOscillator__ctor_m3C3CE228811E46
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 91696
+// Method Definition Index: 92324
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RotationOscillator_Start_mE4F4CDE07EB32CF151B4B1BA36F5F466D6FBB192 (RotationOscillator_t3299F4AE944599C9D2001189F93B1572DE765327* __this, const RuntimeMethod* method) 
 {
 	{
@@ -9494,7 +10017,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RotationOscillator_Start_mE4F4CDE07EB32C
 		return;
 	}
 }
-// Method Definition Index: 91697
+// Method Definition Index: 92325
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RotationOscillator_Update_mB98CCC2ED550C192C6D73EDA7941370606FBE6D9 (RotationOscillator_t3299F4AE944599C9D2001189F93B1572DE765327* __this, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
@@ -9538,7 +10061,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RotationOscillator_Update_mB98CCC2ED550C
 		return;
 	}
 }
-// Method Definition Index: 91698
+// Method Definition Index: 92326
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RotationOscillator__ctor_m9F8A6B6339D12DFBFB4184B8E2CC5F5AEFE77516 (RotationOscillator_t3299F4AE944599C9D2001189F93B1572DE765327* __this, const RuntimeMethod* method) 
 {
 	{
@@ -9558,7 +10081,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RotationOscillator__ctor_m9F8A6B6339D12D
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 91699
+// Method Definition Index: 92327
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ObjectResetPlane_Start_mB392CE4851EE4B43ECA891CDAC0E58811DBEB749 (ObjectResetPlane_t250386B64E13D2BF74C06B92F37342283E4C392B* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9577,10 +10100,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ObjectResetPlane_Start_mB392CE4851EE4B43
 	Enumerator_t519AE1DAA64E517296768BEA2E732ED47F76A91D V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* V_1 = NULL;
-	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_2;
-	memset((&V_2), 0, sizeof(V_2));
-	Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 V_3;
+	bool V_2 = false;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_3;
 	memset((&V_3), 0, sizeof(V_3));
+	bool V_4 = false;
+	Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 V_5;
+	memset((&V_5), 0, sizeof(V_5));
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/ObjectResetPlane.cs:32>
 		List_1_t991BBC5A1D51F59A450367DF944DAA207F22D06D* L_0 = __this->___m_ObjectsToReset;
@@ -9593,7 +10118,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ObjectResetPlane_Start_mB392CE4851EE4B43
 		auto __finallyBlock = il2cpp::utils::Finally([&]
 		{
 
-FINALLY_0089:
+FINALLY_00a1:
 			{
 				Enumerator_Dispose_m9BF6C1C74CD711998DC8FAE5D6B8083586F5CFB5((&V_0), Enumerator_Dispose_m9BF6C1C74CD711998DC8FAE5D6B8083586F5CFB5_RuntimeMethod_var);
 				return;
@@ -9602,10 +10127,10 @@ FINALLY_0089:
 		try
 		{
 			{
-				goto IL_007e_1;
+				goto IL_0093_1;
 			}
 
-IL_000e_1:
+IL_0013_1:
 			{
 				//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/ObjectResetPlane.cs:32>
 				Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_2;
@@ -9616,83 +10141,91 @@ IL_000e_1:
 				il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 				bool L_4;
 				L_4 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_3, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-				if (!L_4)
+				V_2 = L_4;
+				bool L_5 = V_2;
+				if (!L_5)
 				{
-					goto IL_005f_1;
+					goto IL_006e_1;
 				}
 			}
 			{
 				//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/ObjectResetPlane.cs:36>
-				Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_5 = V_1;
-				NullCheck(L_5);
-				Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6;
-				L_6 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_5, NULL);
-				V_2 = L_6;
+				Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_6 = V_1;
+				NullCheck(L_6);
+				Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_7;
+				L_7 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_6, NULL);
+				V_3 = L_7;
 				//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/ObjectResetPlane.cs:38>
-				Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_7 = __this->___m_ObjectRoot;
+				Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_8 = __this->___m_ObjectRoot;
 				il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-				bool L_8;
-				L_8 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_7, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-				if (!L_8)
+				bool L_9;
+				L_9 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_8, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+				V_4 = L_9;
+				bool L_10 = V_4;
+				if (!L_10)
 				{
-					goto IL_0046_1;
+					goto IL_0053_1;
 				}
 			}
 			{
 				//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/ObjectResetPlane.cs:39>
-				Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_9 = __this->___m_ObjectRoot;
-				Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_10 = V_1;
-				NullCheck(L_10);
-				Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_11;
-				L_11 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_10, NULL);
-				NullCheck(L_9);
-				Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_12;
-				L_12 = Transform_InverseTransformPoint_m18CD395144D9C78F30E15A5B82B6670E792DBA5D(L_9, L_11, NULL);
-				V_2 = L_12;
+				Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_11 = __this->___m_ObjectRoot;
+				Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_12 = V_1;
+				NullCheck(L_12);
+				Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_13;
+				L_13 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_12, NULL);
+				NullCheck(L_11);
+				Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_14;
+				L_14 = Transform_InverseTransformPoint_m18CD395144D9C78F30E15A5B82B6670E792DBA5D(L_11, L_13, NULL);
+				V_3 = L_14;
 			}
 
-IL_0046_1:
+IL_0053_1:
 			{
 				//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/ObjectResetPlane.cs:41>
-				List_1_t785970ECD3400B166B17F92860A0ABA24BBD51B2* L_13 = __this->___m_OriginalPositions;
-				Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_14 = V_2;
-				Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_15 = V_1;
+				List_1_t785970ECD3400B166B17F92860A0ABA24BBD51B2* L_15 = __this->___m_OriginalPositions;
+				Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_16 = V_3;
+				Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_17 = V_1;
+				NullCheck(L_17);
+				Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_18;
+				L_18 = Transform_get_rotation_m32AF40CA0D50C797DA639A696F8EAEC7524C179C(L_17, NULL);
+				Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_19;
+				memset((&L_19), 0, sizeof(L_19));
+				Pose__ctor_m15CA45808A2BBF1956E836D22C387FAB80BED051((&L_19), L_16, L_18, NULL);
 				NullCheck(L_15);
-				Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_16;
-				L_16 = Transform_get_rotation_m32AF40CA0D50C797DA639A696F8EAEC7524C179C(L_15, NULL);
-				Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_17;
-				memset((&L_17), 0, sizeof(L_17));
-				Pose__ctor_m15CA45808A2BBF1956E836D22C387FAB80BED051((&L_17), L_14, L_16, NULL);
-				NullCheck(L_13);
-				List_1_Add_m1AB3815922EAB4210EC4D8F2053BEE86A700CE89_inline(L_13, L_17, List_1_Add_m1AB3815922EAB4210EC4D8F2053BEE86A700CE89_RuntimeMethod_var);
-				goto IL_007e_1;
+				List_1_Add_m1AB3815922EAB4210EC4D8F2053BEE86A700CE89_inline(L_15, L_19, List_1_Add_m1AB3815922EAB4210EC4D8F2053BEE86A700CE89_RuntimeMethod_var);
+				goto IL_0092_1;
 			}
 
-IL_005f_1:
+IL_006e_1:
 			{
 				//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/ObjectResetPlane.cs:45>
 				il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 				Debug_LogWarning_m23033D7E2F0F298BE465B7F3A63CDF40A4EB70EB(_stringLiteral5F74F4552573907FBE09143A3589664BC9ED23CD, __this, NULL);
 				//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/ObjectResetPlane.cs:46>
-				List_1_t785970ECD3400B166B17F92860A0ABA24BBD51B2* L_18 = __this->___m_OriginalPositions;
-				il2cpp_codegen_initobj((&V_3), sizeof(Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971));
-				Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_19 = V_3;
-				NullCheck(L_18);
-				List_1_Add_m1AB3815922EAB4210EC4D8F2053BEE86A700CE89_inline(L_18, L_19, List_1_Add_m1AB3815922EAB4210EC4D8F2053BEE86A700CE89_RuntimeMethod_var);
+				List_1_t785970ECD3400B166B17F92860A0ABA24BBD51B2* L_20 = __this->___m_OriginalPositions;
+				il2cpp_codegen_initobj((&V_5), sizeof(Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971));
+				Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_21 = V_5;
+				NullCheck(L_20);
+				List_1_Add_m1AB3815922EAB4210EC4D8F2053BEE86A700CE89_inline(L_20, L_21, List_1_Add_m1AB3815922EAB4210EC4D8F2053BEE86A700CE89_RuntimeMethod_var);
 			}
 
-IL_007e_1:
+IL_0092_1:
+			{
+			}
+
+IL_0093_1:
 			{
 				//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/ObjectResetPlane.cs:32>
-				bool L_20;
-				L_20 = Enumerator_MoveNext_mBAA697FE341E389C86536D9444A3E4AC02109E87((&V_0), Enumerator_MoveNext_mBAA697FE341E389C86536D9444A3E4AC02109E87_RuntimeMethod_var);
-				if (L_20)
+				bool L_22;
+				L_22 = Enumerator_MoveNext_mBAA697FE341E389C86536D9444A3E4AC02109E87((&V_0), Enumerator_MoveNext_mBAA697FE341E389C86536D9444A3E4AC02109E87_RuntimeMethod_var);
+				if (L_22)
 				{
-					goto IL_000e_1;
+					goto IL_0013_1;
 				}
 			}
 			{
-				goto IL_0097;
+				goto IL_00b0;
 			}
 		}
 		catch(Il2CppExceptionWrapper& e)
@@ -9701,13 +10234,13 @@ IL_007e_1:
 		}
 	}
 
-IL_0097:
+IL_00b0:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/ObjectResetPlane.cs:49>
 		return;
 	}
 }
-// Method Definition Index: 91700
+// Method Definition Index: 92328
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ObjectResetPlane_Update_mFFD955BAF5684166CC09D48B84E7BE6C790EA971 (ObjectResetPlane_t250386B64E13D2BF74C06B92F37342283E4C392B* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9721,11 +10254,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ObjectResetPlane_Update_mFFD955BAF568416
 		s_Il2CppMethodInitialized = true;
 	}
 	float V_0 = 0.0f;
-	int32_t V_1 = 0;
-	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* V_2 = NULL;
-	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_3;
-	memset((&V_3), 0, sizeof(V_3));
-	Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* V_4 = NULL;
+	bool V_1 = false;
+	int32_t V_2 = 0;
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* V_3 = NULL;
+	bool V_4 = false;
+	bool V_5 = false;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_6;
+	memset((&V_6), 0, sizeof(V_6));
+	Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* V_7 = NULL;
+	bool V_8 = false;
+	bool V_9 = false;
+	bool V_10 = false;
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/ObjectResetPlane.cs:56>
 		float L_0 = __this->___m_CheckTimer;
@@ -9734,159 +10273,187 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ObjectResetPlane_Update_mFFD955BAF568416
 		__this->___m_CheckTimer = ((float)il2cpp_codegen_subtract(L_0, L_1));
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/ObjectResetPlane.cs:58>
 		float L_2 = __this->___m_CheckTimer;
-		if ((!(((float)L_2) > ((float)(0.0f)))))
+		V_1 = (bool)((((float)L_2) > ((float)(0.0f)))? 1 : 0);
+		bool L_3 = V_1;
+		if (!L_3)
 		{
-			goto IL_0020;
+			goto IL_0029;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/ObjectResetPlane.cs:59>
-		return;
+		goto IL_0114;
 	}
 
-IL_0020:
+IL_0029:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/ObjectResetPlane.cs:61>
-		float L_3 = __this->___m_CheckDuration;
-		__this->___m_CheckTimer = L_3;
+		float L_4 = __this->___m_CheckDuration;
+		__this->___m_CheckTimer = L_4;
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/ObjectResetPlane.cs:63>
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_4;
-		L_4 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
-		NullCheck(L_4);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_5;
-		L_5 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_4, NULL);
-		float L_6 = L_5.___y;
-		V_0 = L_6;
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_5;
+		L_5 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		NullCheck(L_5);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6;
+		L_6 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_5, NULL);
+		float L_7 = L_6.___y;
+		V_0 = L_7;
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/ObjectResetPlane.cs:65>
-		V_1 = 0;
-		goto IL_00d2;
+		V_2 = 0;
+		goto IL_00fd;
 	}
 
-IL_0044:
+IL_004d:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/ObjectResetPlane.cs:67>
-		List_1_t991BBC5A1D51F59A450367DF944DAA207F22D06D* L_7 = __this->___m_ObjectsToReset;
-		int32_t L_8 = V_1;
-		NullCheck(L_7);
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_9;
-		L_9 = List_1_get_Item_m8EAA91B4CE37CBB6C720FD238E4505097B29FFDA(L_7, L_8, List_1_get_Item_m8EAA91B4CE37CBB6C720FD238E4505097B29FFDA_RuntimeMethod_var);
-		V_2 = L_9;
+		List_1_t991BBC5A1D51F59A450367DF944DAA207F22D06D* L_8 = __this->___m_ObjectsToReset;
+		int32_t L_9 = V_2;
+		NullCheck(L_8);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_10;
+		L_10 = List_1_get_Item_m8EAA91B4CE37CBB6C720FD238E4505097B29FFDA(L_8, L_9, List_1_get_Item_m8EAA91B4CE37CBB6C720FD238E4505097B29FFDA_RuntimeMethod_var);
+		V_3 = L_10;
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/ObjectResetPlane.cs:68>
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_10 = V_2;
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_11 = V_3;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		bool L_11;
-		L_11 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_10, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (L_11)
+		bool L_12;
+		L_12 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_11, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		V_4 = L_12;
+		bool L_13 = V_4;
+		if (!L_13)
 		{
-			goto IL_00ce;
+			goto IL_006d;
 		}
 	}
 	{
+		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/ObjectResetPlane.cs:69>
+		goto IL_00f9;
+	}
+
+IL_006d:
+	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/ObjectResetPlane.cs:71>
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_12 = V_2;
-		NullCheck(L_12);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_13;
-		L_13 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_12, NULL);
-		float L_14 = L_13.___y;
-		float L_15 = V_0;
-		if ((!(((float)L_14) < ((float)L_15))))
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_14 = V_3;
+		NullCheck(L_14);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_15;
+		L_15 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_14, NULL);
+		float L_16 = L_15.___y;
+		float L_17 = V_0;
+		V_5 = (bool)((((float)L_16) < ((float)L_17))? 1 : 0);
+		bool L_18 = V_5;
+		if (!L_18)
 		{
-			goto IL_00ce;
+			goto IL_00f8;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/ObjectResetPlane.cs:73>
-		List_1_t785970ECD3400B166B17F92860A0ABA24BBD51B2* L_16 = __this->___m_OriginalPositions;
-		int32_t L_17 = V_1;
-		NullCheck(L_16);
-		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_18;
-		L_18 = List_1_get_Item_m30DAA93C38186B88FCB4FDE8CD17B27CC6517431(L_16, L_17, List_1_get_Item_m30DAA93C38186B88FCB4FDE8CD17B27CC6517431_RuntimeMethod_var);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_19 = L_18.___position;
-		V_3 = L_19;
+		List_1_t785970ECD3400B166B17F92860A0ABA24BBD51B2* L_19 = __this->___m_OriginalPositions;
+		int32_t L_20 = V_2;
+		NullCheck(L_19);
+		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_21;
+		L_21 = List_1_get_Item_m30DAA93C38186B88FCB4FDE8CD17B27CC6517431(L_19, L_20, List_1_get_Item_m30DAA93C38186B88FCB4FDE8CD17B27CC6517431_RuntimeMethod_var);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_22 = L_21.___position;
+		V_6 = L_22;
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/ObjectResetPlane.cs:74>
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_20 = __this->___m_ObjectRoot;
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_23 = __this->___m_ObjectRoot;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		bool L_21;
-		L_21 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_20, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_21)
+		bool L_24;
+		L_24 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_23, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		V_8 = L_24;
+		bool L_25 = V_8;
+		if (!L_25)
 		{
-			goto IL_0095;
+			goto IL_00b6;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/ObjectResetPlane.cs:75>
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_22 = __this->___m_ObjectRoot;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_23 = V_3;
-		NullCheck(L_22);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_24;
-		L_24 = Transform_TransformPoint_m05BFF013DB830D7BFE44A007703694AE1062EE44(L_22, L_23, NULL);
-		V_3 = L_24;
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_26 = __this->___m_ObjectRoot;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_27 = V_6;
+		NullCheck(L_26);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_28;
+		L_28 = Transform_TransformPoint_m05BFF013DB830D7BFE44A007703694AE1062EE44(L_26, L_27, NULL);
+		V_6 = L_28;
 	}
 
-IL_0095:
+IL_00b6:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/ObjectResetPlane.cs:77>
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_25 = V_2;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_26 = V_3;
-		List_1_t785970ECD3400B166B17F92860A0ABA24BBD51B2* L_27 = __this->___m_OriginalPositions;
-		int32_t L_28 = V_1;
-		NullCheck(L_27);
-		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_29;
-		L_29 = List_1_get_Item_m30DAA93C38186B88FCB4FDE8CD17B27CC6517431(L_27, L_28, List_1_get_Item_m30DAA93C38186B88FCB4FDE8CD17B27CC6517431_RuntimeMethod_var);
-		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_30 = L_29.___rotation;
-		NullCheck(L_25);
-		Transform_SetPositionAndRotation_m418859BF59086EEAA084FFD6F258A43FAB408F5A(L_25, L_26, L_30, NULL);
-		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/ObjectResetPlane.cs:79>
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_31 = V_2;
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_29 = V_3;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_30 = V_6;
+		List_1_t785970ECD3400B166B17F92860A0ABA24BBD51B2* L_31 = __this->___m_OriginalPositions;
+		int32_t L_32 = V_2;
 		NullCheck(L_31);
-		Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* L_32;
-		L_32 = Component_GetComponentInChildren_TisRigidbody_t268697F5A994213ED97393309870968BC1C7393C_m8D7F962D37E4362174AE5FE843014811F239F155(L_31, Component_GetComponentInChildren_TisRigidbody_t268697F5A994213ED97393309870968BC1C7393C_m8D7F962D37E4362174AE5FE843014811F239F155_RuntimeMethod_var);
-		V_4 = L_32;
+		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_33;
+		L_33 = List_1_get_Item_m30DAA93C38186B88FCB4FDE8CD17B27CC6517431(L_31, L_32, List_1_get_Item_m30DAA93C38186B88FCB4FDE8CD17B27CC6517431_RuntimeMethod_var);
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_34 = L_33.___rotation;
+		NullCheck(L_29);
+		Transform_SetPositionAndRotation_m418859BF59086EEAA084FFD6F258A43FAB408F5A(L_29, L_30, L_34, NULL);
+		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/ObjectResetPlane.cs:79>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_35 = V_3;
+		NullCheck(L_35);
+		Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* L_36;
+		L_36 = Component_GetComponentInChildren_TisRigidbody_t268697F5A994213ED97393309870968BC1C7393C_m8D7F962D37E4362174AE5FE843014811F239F155(L_35, Component_GetComponentInChildren_TisRigidbody_t268697F5A994213ED97393309870968BC1C7393C_m8D7F962D37E4362174AE5FE843014811F239F155_RuntimeMethod_var);
+		V_7 = L_36;
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/ObjectResetPlane.cs:80>
-		Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* L_33 = V_4;
+		Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* L_37 = V_7;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		bool L_34;
-		L_34 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_33, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_34)
+		bool L_38;
+		L_38 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_37, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		V_9 = L_38;
+		bool L_39 = V_9;
+		if (!L_39)
 		{
-			goto IL_00ce;
+			goto IL_00f7;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/ObjectResetPlane.cs:82>
-		Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* L_35 = V_4;
-		RuntimeObject* L_36;
-		L_36 = ObjectResetPlane_ResetRigidbodyRoutine_m1BBFD060733C8A37BDCF98EE92075DFC760F738F(__this, L_35, NULL);
-		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_37;
-		L_37 = MonoBehaviour_StartCoroutine_m4CAFF732AA28CD3BDC5363B44A863575530EC812(__this, L_36, NULL);
+		Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* L_40 = V_7;
+		RuntimeObject* L_41;
+		L_41 = ObjectResetPlane_ResetRigidbodyRoutine_m1BBFD060733C8A37BDCF98EE92075DFC760F738F(__this, L_40, NULL);
+		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_42;
+		L_42 = MonoBehaviour_StartCoroutine_m4CAFF732AA28CD3BDC5363B44A863575530EC812(__this, L_41, NULL);
 	}
 
-IL_00ce:
+IL_00f7:
 	{
-		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/ObjectResetPlane.cs:65>
-		int32_t L_38 = V_1;
-		V_1 = ((int32_t)il2cpp_codegen_add(L_38, 1));
 	}
 
-IL_00d2:
+IL_00f8:
+	{
+	}
+
+IL_00f9:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/ObjectResetPlane.cs:65>
-		int32_t L_39 = V_1;
-		List_1_t991BBC5A1D51F59A450367DF944DAA207F22D06D* L_40 = __this->___m_ObjectsToReset;
-		NullCheck(L_40);
-		int32_t L_41;
-		L_41 = List_1_get_Count_mB5E64608D47703A98476E026480AE38671047C87_inline(L_40, List_1_get_Count_mB5E64608D47703A98476E026480AE38671047C87_RuntimeMethod_var);
-		if ((((int32_t)L_39) < ((int32_t)L_41)))
+		int32_t L_43 = V_2;
+		V_2 = ((int32_t)il2cpp_codegen_add(L_43, 1));
+	}
+
+IL_00fd:
+	{
+		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/ObjectResetPlane.cs:65>
+		int32_t L_44 = V_2;
+		List_1_t991BBC5A1D51F59A450367DF944DAA207F22D06D* L_45 = __this->___m_ObjectsToReset;
+		NullCheck(L_45);
+		int32_t L_46;
+		L_46 = List_1_get_Count_mB5E64608D47703A98476E026480AE38671047C87_inline(L_45, List_1_get_Count_mB5E64608D47703A98476E026480AE38671047C87_RuntimeMethod_var);
+		V_10 = (bool)((((int32_t)L_44) < ((int32_t)L_46))? 1 : 0);
+		bool L_47 = V_10;
+		if (L_47)
 		{
-			goto IL_0044;
+			goto IL_004d;
 		}
 	}
+
+IL_0114:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/ObjectResetPlane.cs:86>
 		return;
 	}
 }
-// Method Definition Index: 91701
+// Method Definition Index: 92329
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ObjectResetPlane_ResetRigidbodyRoutine_m1BBFD060733C8A37BDCF98EE92075DFC760F738F (ObjectResetPlane_t250386B64E13D2BF74C06B92F37342283E4C392B* __this, Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* ___0_body, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9900,14 +10467,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ObjectResetPlane_ResetRigidbod
 		U3CResetRigidbodyRoutineU3Ed__7_tD23442B8D711C17B43ACB603D6C02757C5424B21* L_0 = (U3CResetRigidbodyRoutineU3Ed__7_tD23442B8D711C17B43ACB603D6C02757C5424B21*)il2cpp_codegen_object_new(U3CResetRigidbodyRoutineU3Ed__7_tD23442B8D711C17B43ACB603D6C02757C5424B21_il2cpp_TypeInfo_var);
 		U3CResetRigidbodyRoutineU3Ed__7__ctor_mC3548147548CA1F0742DA9A9A63F382AF8B123AE(L_0, 0, NULL);
 		U3CResetRigidbodyRoutineU3Ed__7_tD23442B8D711C17B43ACB603D6C02757C5424B21* L_1 = L_0;
-		Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* L_2 = ___0_body;
 		NullCheck(L_1);
-		L_1->___body = L_2;
-		Il2CppCodeGenWriteBarrier((void**)(&L_1->___body), (void*)L_2);
-		return L_1;
+		L_1->___U3CU3E4__this = __this;
+		Il2CppCodeGenWriteBarrier((void**)(&L_1->___U3CU3E4__this), (void*)__this);
+		U3CResetRigidbodyRoutineU3Ed__7_tD23442B8D711C17B43ACB603D6C02757C5424B21* L_2 = L_1;
+		Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* L_3 = ___0_body;
+		NullCheck(L_2);
+		L_2->___body = L_3;
+		Il2CppCodeGenWriteBarrier((void**)(&L_2->___body), (void*)L_3);
+		return L_2;
 	}
 }
-// Method Definition Index: 91702
+// Method Definition Index: 92330
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ObjectResetPlane__ctor_mC9E2B69E8F9FD3B1F1011DC301332C45113439D2 (ObjectResetPlane_t250386B64E13D2BF74C06B92F37342283E4C392B* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9927,6 +10498,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ObjectResetPlane__ctor_mC9E2B69E8F9FD3B1
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_ObjectsToReset), (void*)L_0);
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/ObjectResetPlane.cs:17>
 		__this->___m_CheckDuration = (2.0f);
+		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/ObjectResetPlane.cs:21>
+		__this->___m_ObjectRoot = (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1*)NULL;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_ObjectRoot), (void*)(Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1*)NULL);
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/ObjectResetPlane.cs:23>
 		List_1_t785970ECD3400B166B17F92860A0ABA24BBD51B2* L_1 = (List_1_t785970ECD3400B166B17F92860A0ABA24BBD51B2*)il2cpp_codegen_object_new(List_1_t785970ECD3400B166B17F92860A0ABA24BBD51B2_il2cpp_TypeInfo_var);
 		List_1__ctor_m6C9BC48FF099B7CF07ADD778D1DDD6B7D42ED791(L_1, List_1__ctor_m6C9BC48FF099B7CF07ADD778D1DDD6B7D42ED791_RuntimeMethod_var);
@@ -9944,7 +10518,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ObjectResetPlane__ctor_mC9E2B69E8F9FD3B1
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 91703
+// Method Definition Index: 92331
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CResetRigidbodyRoutineU3Ed__7__ctor_mC3548147548CA1F0742DA9A9A63F382AF8B123AE (U3CResetRigidbodyRoutineU3Ed__7_tD23442B8D711C17B43ACB603D6C02757C5424B21* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9955,7 +10529,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CResetRigidbodyRoutineU3Ed__7__ctor_mC
 		return;
 	}
 }
-// Method Definition Index: 91704
+// Method Definition Index: 92332
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CResetRigidbodyRoutineU3Ed__7_System_IDisposable_Dispose_mC46300D3BD0B9BE1560A525064A54F1DDD9DD2CC (U3CResetRigidbodyRoutineU3Ed__7_tD23442B8D711C17B43ACB603D6C02757C5424B21* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9963,7 +10537,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CResetRigidbodyRoutineU3Ed__7_System_I
 		return;
 	}
 }
-// Method Definition Index: 91705
+// Method Definition Index: 92333
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CResetRigidbodyRoutineU3Ed__7_MoveNext_mE1B83DA17D70BB95E76469686A08764AC6EDC158 (U3CResetRigidbodyRoutineU3Ed__7_tD23442B8D711C17B43ACB603D6C02757C5424B21* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9979,21 +10553,41 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CResetRigidbodyRoutineU3Ed__7_MoveNext
 		int32_t L_1 = V_0;
 		if (!L_1)
 		{
-			goto IL_0010;
+			goto IL_0012;
 		}
 	}
+	{
+		goto IL_000c;
+	}
+
+IL_000c:
 	{
 		int32_t L_2 = V_0;
 		if ((((int32_t)L_2) == ((int32_t)1)))
 		{
-			goto IL_0037;
+			goto IL_0014;
 		}
 	}
+	{
+		goto IL_0016;
+	}
+
+IL_0012:
+	{
+		goto IL_0018;
+	}
+
+IL_0014:
+	{
+		goto IL_0041;
+	}
+
+IL_0016:
 	{
 		return (bool)0;
 	}
 
-IL_0010:
+IL_0018:
 	{
 		__this->___U3CU3E1__state = (-1);
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/ObjectResetPlane.cs:90>
@@ -10009,7 +10603,7 @@ IL_0010:
 		return (bool)1;
 	}
 
-IL_0037:
+IL_0041:
 	{
 		__this->___U3CU3E1__state = (-1);
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/ObjectResetPlane.cs:92>
@@ -10020,7 +10614,7 @@ IL_0037:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 91706
+// Method Definition Index: 92334
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CResetRigidbodyRoutineU3Ed__7_System_Collections_Generic_IEnumeratorU3CSystem_ObjectU3E_get_Current_m1850B2F10BF8A8307A0AEBC50D7BD10C154E475C (U3CResetRigidbodyRoutineU3Ed__7_tD23442B8D711C17B43ACB603D6C02757C5424B21* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10029,7 +10623,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CResetRigidbodyRoutineU3Ed__
 		return L_0;
 	}
 }
-// Method Definition Index: 91707
+// Method Definition Index: 92335
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CResetRigidbodyRoutineU3Ed__7_System_Collections_IEnumerator_Reset_mF6A6C4B9C85C2AF254CD205BF0AEB1CFC92EC8BF (U3CResetRigidbodyRoutineU3Ed__7_tD23442B8D711C17B43ACB603D6C02757C5424B21* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10039,7 +10633,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CResetRigidbodyRoutineU3Ed__7_System_C
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&U3CResetRigidbodyRoutineU3Ed__7_System_Collections_IEnumerator_Reset_mF6A6C4B9C85C2AF254CD205BF0AEB1CFC92EC8BF_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 91708
+// Method Definition Index: 92336
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CResetRigidbodyRoutineU3Ed__7_System_Collections_IEnumerator_get_Current_m2DB5C059CB4008A145432A1ECB6BBB7F38637265 (U3CResetRigidbodyRoutineU3Ed__7_tD23442B8D711C17B43ACB603D6C02757C5424B21* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10056,7 +10650,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CResetRigidbodyRoutineU3Ed__
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 91709
+// Method Definition Index: 92337
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PokeBlendShapeAnimator_OnEnable_mAB39E2D0F0FF5A0B6757102E41170CFF296CF59A (PokeBlendShapeAnimator_t48459CB445F2396B407770EBB860FC85B1B2F282* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10073,6 +10667,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PokeBlendShapeAnimator_OnEnable_mAB39E2D
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&PokeBlendShapeAnimator_U3COnEnableU3Eb__10_1_m1E7963F2192F3A1C80A82AD16EFF8FD27D5A1AF0_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
+	int32_t G_B3_0 = 0;
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/PokeBlendShapeAnimator.cs:49>
 		XRPokeFilter_tC756187569A8DFE55C540B756688000609B89AC8* L_0 = __this->___m_PokeFilter;
@@ -10081,7 +10677,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PokeBlendShapeAnimator_OnEnable_mAB39E2D
 		L_1 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
 		if (L_1)
 		{
-			goto IL_001c;
+			goto IL_001d;
 		}
 	}
 	{
@@ -10089,71 +10685,86 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PokeBlendShapeAnimator_OnEnable_mAB39E2D
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_3;
 		L_3 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_2, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_3)
-		{
-			goto IL_0024;
-		}
+		G_B3_0 = ((int32_t)(L_3));
+		goto IL_001e;
 	}
 
-IL_001c:
+IL_001d:
+	{
+		G_B3_0 = 1;
+	}
+
+IL_001e:
+	{
+		V_0 = (bool)G_B3_0;
+		bool L_4 = V_0;
+		if (!L_4)
+		{
+			goto IL_002d;
+		}
+	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/PokeBlendShapeAnimator.cs:51>
 		Behaviour_set_enabled_mF1DCFE60EB09E0529FE9476CA804A3AA2D72B16A(__this, (bool)0, NULL);
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/PokeBlendShapeAnimator.cs:52>
-		return;
+		goto IL_009a;
 	}
 
-IL_0024:
+IL_002d:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/PokeBlendShapeAnimator.cs:55>
-		XRPokeFilter_tC756187569A8DFE55C540B756688000609B89AC8* L_4 = __this->___m_PokeFilter;
-		NullCheck(L_4);
-		RuntimeObject* L_5;
-		L_5 = Component_GetComponent_TisIXRHoverInteractable_tB88E3F220034149EC6037AB0126FC607CC2CF219_mEE6B356A977A12B0BE632D42B58DD22EDF2BD125(L_4, Component_GetComponent_TisIXRHoverInteractable_tB88E3F220034149EC6037AB0126FC607CC2CF219_mEE6B356A977A12B0BE632D42B58DD22EDF2BD125_RuntimeMethod_var);
-		__this->___m_HoverInteractable = L_5;
-		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_HoverInteractable), (void*)L_5);
+		XRPokeFilter_tC756187569A8DFE55C540B756688000609B89AC8* L_5 = __this->___m_PokeFilter;
+		NullCheck(L_5);
+		RuntimeObject* L_6;
+		L_6 = Component_GetComponent_TisIXRHoverInteractable_tB88E3F220034149EC6037AB0126FC607CC2CF219_mEE6B356A977A12B0BE632D42B58DD22EDF2BD125(L_5, Component_GetComponent_TisIXRHoverInteractable_tB88E3F220034149EC6037AB0126FC607CC2CF219_mEE6B356A977A12B0BE632D42B58DD22EDF2BD125_RuntimeMethod_var);
+		__this->___m_HoverInteractable = L_6;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_HoverInteractable), (void*)L_6);
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/PokeBlendShapeAnimator.cs:56>
-		XRPokeFilter_tC756187569A8DFE55C540B756688000609B89AC8* L_6 = __this->___m_PokeFilter;
-		NullCheck(L_6);
-		RuntimeObject* L_7;
-		L_7 = Component_GetComponent_TisIXRInteractionStrengthInteractable_t0C79B1621B5D4987893370F8AF403574853D44B7_m30F0483203CBCAD90D7F82B220056EA8E75DD550(L_6, Component_GetComponent_TisIXRInteractionStrengthInteractable_t0C79B1621B5D4987893370F8AF403574853D44B7_m30F0483203CBCAD90D7F82B220056EA8E75DD550_RuntimeMethod_var);
-		__this->___m_InteractionStrengthInteractable = L_7;
-		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_InteractionStrengthInteractable), (void*)L_7);
+		XRPokeFilter_tC756187569A8DFE55C540B756688000609B89AC8* L_7 = __this->___m_PokeFilter;
+		NullCheck(L_7);
+		RuntimeObject* L_8;
+		L_8 = Component_GetComponent_TisIXRInteractionStrengthInteractable_t0C79B1621B5D4987893370F8AF403574853D44B7_m30F0483203CBCAD90D7F82B220056EA8E75DD550(L_7, Component_GetComponent_TisIXRInteractionStrengthInteractable_t0C79B1621B5D4987893370F8AF403574853D44B7_m30F0483203CBCAD90D7F82B220056EA8E75DD550_RuntimeMethod_var);
+		__this->___m_InteractionStrengthInteractable = L_8;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_InteractionStrengthInteractable), (void*)L_8);
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/PokeBlendShapeAnimator.cs:58>
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/PokeBlendShapeAnimator.cs:59>
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/PokeBlendShapeAnimator.cs:60>
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/PokeBlendShapeAnimator.cs:61>
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/PokeBlendShapeAnimator.cs:62>
-		BindingsGroup_tD5EC90BB10F9D310FE467A7E3A4CAE2E32D0397A* L_8 = __this->___m_BindingsGroup;
-		XRPokeFilter_tC756187569A8DFE55C540B756688000609B89AC8* L_9 = __this->___m_PokeFilter;
-		NullCheck(L_9);
-		RuntimeObject* L_10;
-		L_10 = XRPokeFilter_get_pokeStateData_mFB6599849FC866D93E2E02661F591C9D3F65048A(L_9, NULL);
-		Action_1_t1FB720A83B3555E719F665FB0110E7C51487F3F8* L_11 = (Action_1_t1FB720A83B3555E719F665FB0110E7C51487F3F8*)il2cpp_codegen_object_new(Action_1_t1FB720A83B3555E719F665FB0110E7C51487F3F8_il2cpp_TypeInfo_var);
-		Action_1__ctor_m51E8C8F6D6AAA447F906F82CBA1114C86E69FF54(L_11, __this, (intptr_t)((void*)PokeBlendShapeAnimator_U3COnEnableU3Eb__10_0_m5A846165F2893202A66A686FD422B6D006ADE48A_RuntimeMethod_var), NULL);
+		BindingsGroup_tD5EC90BB10F9D310FE467A7E3A4CAE2E32D0397A* L_9 = __this->___m_BindingsGroup;
+		XRPokeFilter_tC756187569A8DFE55C540B756688000609B89AC8* L_10 = __this->___m_PokeFilter;
 		NullCheck(L_10);
-		RuntimeObject* L_12;
-		L_12 = InterfaceFuncInvoker1< RuntimeObject*, Action_1_t1FB720A83B3555E719F665FB0110E7C51487F3F8* >::Invoke(0, IReadOnlyBindableVariable_1_tD608177C44612AEF9CD25AEDCA15F1734DD0E073_il2cpp_TypeInfo_var, L_10, L_11);
-		NullCheck(L_8);
-		BindingsGroup_AddBinding_m18697E73861A1C67DE0674F162B43CCE9E67C89B(L_8, L_12, NULL);
+		RuntimeObject* L_11;
+		L_11 = XRPokeFilter_get_pokeStateData_mFB6599849FC866D93E2E02661F591C9D3F65048A(L_10, NULL);
+		Action_1_t1FB720A83B3555E719F665FB0110E7C51487F3F8* L_12 = (Action_1_t1FB720A83B3555E719F665FB0110E7C51487F3F8*)il2cpp_codegen_object_new(Action_1_t1FB720A83B3555E719F665FB0110E7C51487F3F8_il2cpp_TypeInfo_var);
+		Action_1__ctor_m51E8C8F6D6AAA447F906F82CBA1114C86E69FF54(L_12, __this, (intptr_t)((void*)PokeBlendShapeAnimator_U3COnEnableU3Eb__10_0_m5A846165F2893202A66A686FD422B6D006ADE48A_RuntimeMethod_var), NULL);
+		NullCheck(L_11);
+		RuntimeObject* L_13;
+		L_13 = InterfaceFuncInvoker1< RuntimeObject*, Action_1_t1FB720A83B3555E719F665FB0110E7C51487F3F8* >::Invoke(0, IReadOnlyBindableVariable_1_tD608177C44612AEF9CD25AEDCA15F1734DD0E073_il2cpp_TypeInfo_var, L_11, L_12);
+		NullCheck(L_9);
+		BindingsGroup_AddBinding_m18697E73861A1C67DE0674F162B43CCE9E67C89B(L_9, L_13, NULL);
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/PokeBlendShapeAnimator.cs:64>
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/PokeBlendShapeAnimator.cs:65>
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/PokeBlendShapeAnimator.cs:66>
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/PokeBlendShapeAnimator.cs:67>
-		BindingsGroup_tD5EC90BB10F9D310FE467A7E3A4CAE2E32D0397A* L_13 = __this->___m_BindingsGroup;
-		FloatTweenableVariable_t19D1F16FBA79A41A8234F4F6C1D7DB51EAC07D48* L_14 = __this->___m_TweenableVariable;
-		Action_1_t310F18CB4338A2740CA701F160C62E2C3198E66A* L_15 = (Action_1_t310F18CB4338A2740CA701F160C62E2C3198E66A*)il2cpp_codegen_object_new(Action_1_t310F18CB4338A2740CA701F160C62E2C3198E66A_il2cpp_TypeInfo_var);
-		Action_1__ctor_m770CD2F8BB65F2EDA5128CA2F96D71C35B23E859(L_15, __this, (intptr_t)((void*)PokeBlendShapeAnimator_U3COnEnableU3Eb__10_1_m1E7963F2192F3A1C80A82AD16EFF8FD27D5A1AF0_RuntimeMethod_var), NULL);
+		BindingsGroup_tD5EC90BB10F9D310FE467A7E3A4CAE2E32D0397A* L_14 = __this->___m_BindingsGroup;
+		FloatTweenableVariable_t19D1F16FBA79A41A8234F4F6C1D7DB51EAC07D48* L_15 = __this->___m_TweenableVariable;
+		Action_1_t310F18CB4338A2740CA701F160C62E2C3198E66A* L_16 = (Action_1_t310F18CB4338A2740CA701F160C62E2C3198E66A*)il2cpp_codegen_object_new(Action_1_t310F18CB4338A2740CA701F160C62E2C3198E66A_il2cpp_TypeInfo_var);
+		Action_1__ctor_m770CD2F8BB65F2EDA5128CA2F96D71C35B23E859(L_16, __this, (intptr_t)((void*)PokeBlendShapeAnimator_U3COnEnableU3Eb__10_1_m1E7963F2192F3A1C80A82AD16EFF8FD27D5A1AF0_RuntimeMethod_var), NULL);
+		NullCheck(L_15);
+		RuntimeObject* L_17;
+		L_17 = BindableVariableBase_1_SubscribeAndUpdate_m5B7D6AA6417F69F27C39806544D0D88892BA6AE7(L_15, L_16, BindableVariableBase_1_SubscribeAndUpdate_m5B7D6AA6417F69F27C39806544D0D88892BA6AE7_RuntimeMethod_var);
 		NullCheck(L_14);
-		RuntimeObject* L_16;
-		L_16 = BindableVariableBase_1_SubscribeAndUpdate_m5B7D6AA6417F69F27C39806544D0D88892BA6AE7(L_14, L_15, BindableVariableBase_1_SubscribeAndUpdate_m5B7D6AA6417F69F27C39806544D0D88892BA6AE7_RuntimeMethod_var);
-		NullCheck(L_13);
-		BindingsGroup_AddBinding_m18697E73861A1C67DE0674F162B43CCE9E67C89B(L_13, L_16, NULL);
+		BindingsGroup_AddBinding_m18697E73861A1C67DE0674F162B43CCE9E67C89B(L_14, L_17, NULL);
+	}
+
+IL_009a:
+	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/PokeBlendShapeAnimator.cs:68>
 		return;
 	}
 }
-// Method Definition Index: 91710
+// Method Definition Index: 92338
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PokeBlendShapeAnimator_OnDisable_m65AD1604A108B0A15667E0784602FA4EE3C1815A (PokeBlendShapeAnimator_t48459CB445F2396B407770EBB860FC85B1B2F282* __this, const RuntimeMethod* method) 
 {
 	{
@@ -10165,7 +10776,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PokeBlendShapeAnimator_OnDisable_m65AD16
 		return;
 	}
 }
-// Method Definition Index: 91711
+// Method Definition Index: 92339
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PokeBlendShapeAnimator_Update_m7CDB6D5998E10235EBCB4BF29B11184B37A67058 (PokeBlendShapeAnimator_t48459CB445F2396B407770EBB860FC85B1B2F282* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10182,9 +10793,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PokeBlendShapeAnimator_Update_m7CDB6D599
 	}
 	float V_0 = 0.0f;
 	float V_1 = 0.0f;
-	int32_t V_2 = 0;
-	RuntimeObject* V_3 = NULL;
-	float V_4 = 0.0f;
+	bool V_2 = false;
+	int32_t V_3 = 0;
+	RuntimeObject* V_4 = NULL;
+	float V_5 = 0.0f;
+	bool V_6 = false;
+	bool V_7 = false;
+	bool V_8 = false;
 	FloatTweenableVariable_t19D1F16FBA79A41A8234F4F6C1D7DB51EAC07D48* G_B10_0 = NULL;
 	FloatTweenableVariable_t19D1F16FBA79A41A8234F4F6C1D7DB51EAC07D48* G_B9_0 = NULL;
 	float G_B11_0 = 0.0f;
@@ -10204,128 +10819,140 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PokeBlendShapeAnimator_Update_m7CDB6D599
 		NullCheck(L_3);
 		int32_t L_4;
 		L_4 = List_1_get_Count_m9767A091ADB8D7F7B698451FE1BB2A1528C2E152_inline(L_3, List_1_get_Count_m9767A091ADB8D7F7B698451FE1BB2A1528C2E152_RuntimeMethod_var);
-		if (L_4)
+		V_2 = (bool)((((int32_t)L_4) == ((int32_t)0))? 1 : 0);
+		bool L_5 = V_2;
+		if (!L_5)
 		{
-			goto IL_0029;
+			goto IL_0034;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/PokeBlendShapeAnimator.cs:85>
-		return;
+		goto IL_00c8;
 	}
 
-IL_0029:
+IL_0034:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/PokeBlendShapeAnimator.cs:87>
 		V_0 = (0.0f);
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/PokeBlendShapeAnimator.cs:88>
 		V_1 = (0.0f);
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/PokeBlendShapeAnimator.cs:89>
-		V_2 = 0;
-		goto IL_0076;
+		V_3 = 0;
+		goto IL_0092;
 	}
 
-IL_0039:
+IL_0044:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/PokeBlendShapeAnimator.cs:91>
-		RuntimeObject* L_5 = __this->___m_HoverInteractable;
-		NullCheck(L_5);
-		List_1_tB29D4BFC3BAB9F740D409256A24C885712CA4C95* L_6;
-		L_6 = InterfaceFuncInvoker0< List_1_tB29D4BFC3BAB9F740D409256A24C885712CA4C95* >::Invoke(4, IXRHoverInteractable_tB88E3F220034149EC6037AB0126FC607CC2CF219_il2cpp_TypeInfo_var, L_5);
-		int32_t L_7 = V_2;
+		RuntimeObject* L_6 = __this->___m_HoverInteractable;
 		NullCheck(L_6);
-		RuntimeObject* L_8;
-		L_8 = List_1_get_Item_m118881A6117DB328B006412BD9A85A5A8742CD64(L_6, L_7, List_1_get_Item_m118881A6117DB328B006412BD9A85A5A8742CD64_RuntimeMethod_var);
-		V_3 = L_8;
+		List_1_tB29D4BFC3BAB9F740D409256A24C885712CA4C95* L_7;
+		L_7 = InterfaceFuncInvoker0< List_1_tB29D4BFC3BAB9F740D409256A24C885712CA4C95* >::Invoke(4, IXRHoverInteractable_tB88E3F220034149EC6037AB0126FC607CC2CF219_il2cpp_TypeInfo_var, L_6);
+		int32_t L_8 = V_3;
+		NullCheck(L_7);
+		RuntimeObject* L_9;
+		L_9 = List_1_get_Item_m118881A6117DB328B006412BD9A85A5A8742CD64(L_7, L_8, List_1_get_Item_m118881A6117DB328B006412BD9A85A5A8742CD64_RuntimeMethod_var);
+		V_4 = L_9;
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/PokeBlendShapeAnimator.cs:92>
-		RuntimeObject* L_9 = __this->___m_InteractionStrengthInteractable;
-		RuntimeObject* L_10 = V_3;
-		NullCheck(L_9);
-		float L_11;
-		L_11 = InterfaceFuncInvoker1< float, RuntimeObject* >::Invoke(1, IXRInteractionStrengthInteractable_t0C79B1621B5D4987893370F8AF403574853D44B7_il2cpp_TypeInfo_var, L_9, L_10);
-		V_4 = L_11;
+		RuntimeObject* L_10 = __this->___m_InteractionStrengthInteractable;
+		RuntimeObject* L_11 = V_4;
+		NullCheck(L_10);
+		float L_12;
+		L_12 = InterfaceFuncInvoker1< float, RuntimeObject* >::Invoke(1, IXRInteractionStrengthInteractable_t0C79B1621B5D4987893370F8AF403574853D44B7_il2cpp_TypeInfo_var, L_10, L_11);
+		V_5 = L_12;
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/PokeBlendShapeAnimator.cs:93>
-		RuntimeObject* L_12 = V_3;
+		RuntimeObject* L_13 = V_4;
+		V_6 = (bool)((!(((RuntimeObject*)(RuntimeObject*)((RuntimeObject*)IsInst((RuntimeObject*)L_13, IPokeStateDataProvider_t14F2B731F2979D1138EB70A11E36F274A23DC91C_il2cpp_TypeInfo_var))) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/PokeBlendShapeAnimator.cs:94>
-		if (!((!(((RuntimeObject*)(RuntimeObject*)((RuntimeObject*)IsInst((RuntimeObject*)L_12, IPokeStateDataProvider_t14F2B731F2979D1138EB70A11E36F274A23DC91C_il2cpp_TypeInfo_var))) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0))
+		bool L_14 = V_6;
+		V_7 = L_14;
+		bool L_15 = V_7;
+		if (!L_15)
 		{
-			goto IL_0069;
+			goto IL_0082;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/PokeBlendShapeAnimator.cs:96>
-		float L_13 = V_4;
-		V_0 = L_13;
-		goto IL_0072;
+		float L_16 = V_5;
+		V_0 = L_16;
+		goto IL_008d;
 	}
 
-IL_0069:
+IL_0082:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/PokeBlendShapeAnimator.cs:100>
-		float L_14 = V_1;
-		float L_15 = V_4;
-		float L_16;
-		L_16 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline(L_14, L_15, NULL);
-		V_1 = L_16;
+		float L_17 = V_1;
+		float L_18 = V_5;
+		float L_19;
+		L_19 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline(L_17, L_18, NULL);
+		V_1 = L_19;
 	}
 
-IL_0072:
+IL_008d:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/PokeBlendShapeAnimator.cs:89>
-		int32_t L_17 = V_2;
-		V_2 = ((int32_t)il2cpp_codegen_add(L_17, 1));
+		int32_t L_20 = V_3;
+		V_3 = ((int32_t)il2cpp_codegen_add(L_20, 1));
 	}
 
-IL_0076:
+IL_0092:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/PokeBlendShapeAnimator.cs:89>
-		int32_t L_18 = V_2;
-		RuntimeObject* L_19 = __this->___m_HoverInteractable;
-		NullCheck(L_19);
-		List_1_tB29D4BFC3BAB9F740D409256A24C885712CA4C95* L_20;
-		L_20 = InterfaceFuncInvoker0< List_1_tB29D4BFC3BAB9F740D409256A24C885712CA4C95* >::Invoke(4, IXRHoverInteractable_tB88E3F220034149EC6037AB0126FC607CC2CF219_il2cpp_TypeInfo_var, L_19);
-		NullCheck(L_20);
-		int32_t L_21;
-		L_21 = List_1_get_Count_m9767A091ADB8D7F7B698451FE1BB2A1528C2E152_inline(L_20, List_1_get_Count_m9767A091ADB8D7F7B698451FE1BB2A1528C2E152_RuntimeMethod_var);
-		if ((((int32_t)L_18) < ((int32_t)L_21)))
+		int32_t L_21 = V_3;
+		RuntimeObject* L_22 = __this->___m_HoverInteractable;
+		NullCheck(L_22);
+		List_1_tB29D4BFC3BAB9F740D409256A24C885712CA4C95* L_23;
+		L_23 = InterfaceFuncInvoker0< List_1_tB29D4BFC3BAB9F740D409256A24C885712CA4C95* >::Invoke(4, IXRHoverInteractable_tB88E3F220034149EC6037AB0126FC607CC2CF219_il2cpp_TypeInfo_var, L_22);
+		NullCheck(L_23);
+		int32_t L_24;
+		L_24 = List_1_get_Count_m9767A091ADB8D7F7B698451FE1BB2A1528C2E152_inline(L_23, List_1_get_Count_m9767A091ADB8D7F7B698451FE1BB2A1528C2E152_RuntimeMethod_var);
+		V_8 = (bool)((((int32_t)L_21) < ((int32_t)L_24))? 1 : 0);
+		bool L_25 = V_8;
+		if (L_25)
 		{
-			goto IL_0039;
+			goto IL_0044;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/PokeBlendShapeAnimator.cs:104>
-		FloatTweenableVariable_t19D1F16FBA79A41A8234F4F6C1D7DB51EAC07D48* L_22 = __this->___m_TweenableVariable;
-		float L_23 = V_0;
-		float L_24 = V_1;
-		if ((((float)L_23) > ((float)L_24)))
+		FloatTweenableVariable_t19D1F16FBA79A41A8234F4F6C1D7DB51EAC07D48* L_26 = __this->___m_TweenableVariable;
+		float L_27 = V_0;
+		float L_28 = V_1;
+		if ((((float)L_27) > ((float)L_28)))
 		{
-			G_B10_0 = L_22;
-			goto IL_009a;
+			G_B10_0 = L_26;
+			goto IL_00bc;
 		}
-		G_B9_0 = L_22;
+		G_B9_0 = L_26;
 	}
 	{
 		G_B11_0 = (0.0f);
 		G_B11_1 = G_B9_0;
-		goto IL_00a0;
+		goto IL_00c2;
 	}
 
-IL_009a:
+IL_00bc:
 	{
-		float L_25 = __this->___m_TweenTarget;
-		G_B11_0 = L_25;
+		float L_29 = __this->___m_TweenTarget;
+		G_B11_0 = L_29;
 		G_B11_1 = G_B10_0;
 	}
 
-IL_00a0:
+IL_00c2:
 	{
 		NullCheck(G_B11_1);
 		TweenableVariableBase_1_set_target_m353B619618455D8C59D23B5D02D69EFB492AAA59(G_B11_1, G_B11_0, TweenableVariableBase_1_set_target_m353B619618455D8C59D23B5D02D69EFB492AAA59_RuntimeMethod_var);
+	}
+
+IL_00c8:
+	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/PokeBlendShapeAnimator.cs:105>
 		return;
 	}
 }
-// Method Definition Index: 91712
+// Method Definition Index: 92340
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PokeBlendShapeAnimator__ctor_m16AC335520A1160C13AB18DCE0A8D11B85ACF50F (PokeBlendShapeAnimator_t48459CB445F2396B407770EBB860FC85B1B2F282* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10352,7 +10979,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PokeBlendShapeAnimator__ctor_m16AC335520
 		return;
 	}
 }
-// Method Definition Index: 91713
+// Method Definition Index: 92341
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PokeBlendShapeAnimator_U3COnEnableU3Eb__10_0_m5A846165F2893202A66A686FD422B6D006ADE48A (PokeBlendShapeAnimator_t48459CB445F2396B407770EBB860FC85B1B2F282* __this, PokeStateData_t87D34716C1C477FC04D9344710D09399FE6F5032 ___0_data, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
@@ -10372,7 +10999,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PokeBlendShapeAnimator_U3COnEnableU3Eb__
 		return;
 	}
 }
-// Method Definition Index: 91714
+// Method Definition Index: 92342
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PokeBlendShapeAnimator_U3COnEnableU3Eb__10_1_m1E7963F2192F3A1C80A82AD16EFF8FD27D5A1AF0 (PokeBlendShapeAnimator_t48459CB445F2396B407770EBB860FC85B1B2F282* __this, float ___0_newValue, const RuntimeMethod* method) 
 {
 	{
@@ -10394,7 +11021,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PokeBlendShapeAnimator_U3COnEnableU3Eb__
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 91715
+// Method Definition Index: 92343
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ToggleGameObject_get_activationGameObject_m1F1B6421F159376BB842ED8B1E26449A5E899600 (ToggleGameObject_tD82BA740FE7646FFB4D3A12353FB4DF6CCE4F7AD* __this, const RuntimeMethod* method) 
 {
 	{
@@ -10403,7 +11030,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR GameObject_t76FEDD663AB33C991A9C9A23129337651
 		return L_0;
 	}
 }
-// Method Definition Index: 91716
+// Method Definition Index: 92344
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ToggleGameObject_set_activationGameObject_m80D56AC98F3C2732F92DEE560641F1977D2F30B6 (ToggleGameObject_tD82BA740FE7646FFB4D3A12353FB4DF6CCE4F7AD* __this, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -10414,7 +11041,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ToggleGameObject_set_activationGameObjec
 		return;
 	}
 }
-// Method Definition Index: 91717
+// Method Definition Index: 92345
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ToggleGameObject_get_currentlyActive_mBA87E8441E4BBDD08808D1CA538640F0EDB93A38 (ToggleGameObject_tD82BA740FE7646FFB4D3A12353FB4DF6CCE4F7AD* __this, const RuntimeMethod* method) 
 {
 	{
@@ -10423,7 +11050,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ToggleGameObject_get_currentlyActive_mBA
 		return L_0;
 	}
 }
-// Method Definition Index: 91718
+// Method Definition Index: 92346
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ToggleGameObject_set_currentlyActive_mA8A72B3C48F9A5D84797062CB3EE824D5A24D0EB (ToggleGameObject_tD82BA740FE7646FFB4D3A12353FB4DF6CCE4F7AD* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -10440,7 +11067,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ToggleGameObject_set_currentlyActive_mA8
 		return;
 	}
 }
-// Method Definition Index: 91719
+// Method Definition Index: 92347
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ToggleGameObject_ToggleActiveState_m129D4EAC372691B533A31ADD755B7C53EB4D35AF (ToggleGameObject_tD82BA740FE7646FFB4D3A12353FB4DF6CCE4F7AD* __this, const RuntimeMethod* method) 
 {
 	{
@@ -10457,7 +11084,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ToggleGameObject_ToggleActiveState_m129D
 		return;
 	}
 }
-// Method Definition Index: 91720
+// Method Definition Index: 92348
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ToggleGameObject__ctor_mB392B39C494AB4DB4CB0725BB149568E52029BD5 (ToggleGameObject_tD82BA740FE7646FFB4D3A12353FB4DF6CCE4F7AD* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10474,7 +11101,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ToggleGameObject__ctor_mB392B39C494AB4DB
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 91721
+// Method Definition Index: 92349
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TransformSync_OnValidate_m962E893D30AA1375D88CA555517794CF1FB862FB (TransformSync_tF9249B51AC95936B597FBF4BAF7DBB4B6D30BD35* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10483,6 +11110,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TransformSync_OnValidate_m962E893D30AA13
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
 	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* G_B3_0 = NULL;
 	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* G_B2_0 = NULL;
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 G_B4_0;
@@ -10494,73 +11122,75 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TransformSync_OnValidate_m962E893D30AA13
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_1)
+		V_0 = L_1;
+		bool L_2 = V_0;
+		if (!L_2)
 		{
-			goto IL_0054;
+			goto IL_005a;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/TransformSync.cs:39>
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/TransformSync.cs:40>
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/TransformSync.cs:41>
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_2;
-		L_2 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_3;
 		L_3 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
-		NullCheck(L_3);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_4;
-		L_4 = Transform_get_parent_m65354E28A4C94EC00EBCF03532F7B0718380791E(L_3, NULL);
+		L_4 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		NullCheck(L_4);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_5;
+		L_5 = Transform_get_parent_m65354E28A4C94EC00EBCF03532F7B0718380791E(L_4, NULL);
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		bool L_5;
-		L_5 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_4, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (L_5)
+		bool L_6;
+		L_6 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_5, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (L_6)
 		{
-			G_B3_0 = L_2;
-			goto IL_0044;
+			G_B3_0 = L_3;
+			goto IL_0048;
 		}
-		G_B2_0 = L_2;
+		G_B2_0 = L_3;
 	}
 	{
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_6;
-		L_6 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
-		NullCheck(L_6);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_7;
-		L_7 = Transform_get_parent_m65354E28A4C94EC00EBCF03532F7B0718380791E(L_6, NULL);
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_8 = __this->___m_TargetTransform;
-		NullCheck(L_8);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_9;
-		L_9 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_8, NULL);
+		L_7 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
 		NullCheck(L_7);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_8;
+		L_8 = Transform_get_parent_m65354E28A4C94EC00EBCF03532F7B0718380791E(L_7, NULL);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_9 = __this->___m_TargetTransform;
+		NullCheck(L_9);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_10;
-		L_10 = Transform_InverseTransformPoint_m18CD395144D9C78F30E15A5B82B6670E792DBA5D(L_7, L_9, NULL);
-		G_B4_0 = L_10;
+		L_10 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_9, NULL);
+		NullCheck(L_8);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_11;
+		L_11 = Transform_InverseTransformPoint_m18CD395144D9C78F30E15A5B82B6670E792DBA5D(L_8, L_10, NULL);
+		G_B4_0 = L_11;
 		G_B4_1 = G_B2_0;
-		goto IL_004f;
+		goto IL_0053;
 	}
 
-IL_0044:
+IL_0048:
 	{
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_11 = __this->___m_TargetTransform;
-		NullCheck(L_11);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_12;
-		L_12 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_11, NULL);
-		G_B4_0 = L_12;
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_12 = __this->___m_TargetTransform;
+		NullCheck(L_12);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_13;
+		L_13 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_12, NULL);
+		G_B4_0 = L_13;
 		G_B4_1 = G_B3_0;
 	}
 
-IL_004f:
+IL_0053:
 	{
 		NullCheck(G_B4_1);
 		Transform_set_localPosition_mDE1C997F7D79C0885210B7732B4BA50EE7D73134(G_B4_1, G_B4_0, NULL);
 	}
 
-IL_0054:
+IL_005a:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/TransformSync.cs:43>
 		return;
 	}
 }
-// Method Definition Index: 91722
+// Method Definition Index: 92350
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TransformSync_Awake_mA0B96B3C0BDE871DA71C0B847FC628D9E6170448 (TransformSync_tF9249B51AC95936B597FBF4BAF7DBB4B6D30BD35* __this, const RuntimeMethod* method) 
 {
 	{
@@ -10573,7 +11203,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TransformSync_Awake_mA0B96B3C0BDE871DA71
 		return;
 	}
 }
-// Method Definition Index: 91723
+// Method Definition Index: 92351
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TransformSync_OnEnable_mC6A0414A04C45A9191991B131F726AD66AB8414F (TransformSync_tF9249B51AC95936B597FBF4BAF7DBB4B6D30BD35* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10586,72 +11216,82 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TransformSync_OnEnable_mC6A0414A04C45A91
 		s_Il2CppMethodInitialized = true;
 	}
 	Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* V_0 = NULL;
+	bool V_1 = false;
+	bool V_2 = false;
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/TransformSync.cs:58>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0 = __this->___m_TargetTransform;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_1)
+		V_1 = L_1;
+		bool L_2 = V_1;
+		if (!L_2)
 		{
-			goto IL_0016;
+			goto IL_001c;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/TransformSync.cs:60>
 		Behaviour_set_enabled_mF1DCFE60EB09E0529FE9476CA804A3AA2D72B16A(__this, (bool)0, NULL);
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/TransformSync.cs:61>
-		return;
+		goto IL_0077;
 	}
 
-IL_0016:
+IL_001c:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/TransformSync.cs:63>
 		__this->___m_HasTransform = (bool)1;
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/TransformSync.cs:65>
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_2 = __this->___m_TargetTransform;
-		NullCheck(L_2);
-		bool L_3;
-		L_3 = Component_TryGetComponent_TisRigidbody_t268697F5A994213ED97393309870968BC1C7393C_m2C2A32AA4FD62D8B9BF5E40B7E2F3EF738C532A6(L_2, (&V_0), Component_TryGetComponent_TisRigidbody_t268697F5A994213ED97393309870968BC1C7393C_m2C2A32AA4FD62D8B9BF5E40B7E2F3EF738C532A6_RuntimeMethod_var);
-		if (!L_3)
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_3 = __this->___m_TargetTransform;
+		NullCheck(L_3);
+		bool L_4;
+		L_4 = Component_TryGetComponent_TisRigidbody_t268697F5A994213ED97393309870968BC1C7393C_m2C2A32AA4FD62D8B9BF5E40B7E2F3EF738C532A6(L_3, (&V_0), Component_TryGetComponent_TisRigidbody_t268697F5A994213ED97393309870968BC1C7393C_m2C2A32AA4FD62D8B9BF5E40B7E2F3EF738C532A6_RuntimeMethod_var);
+		V_2 = L_4;
+		bool L_5 = V_2;
+		if (!L_5)
 		{
-			goto IL_003a;
+			goto IL_0044;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/TransformSync.cs:67>
-		Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* L_4 = V_0;
-		__this->___m_Rigidbody = L_4;
-		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Rigidbody), (void*)L_4);
+		Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* L_6 = V_0;
+		__this->___m_Rigidbody = L_6;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Rigidbody), (void*)L_6);
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/TransformSync.cs:68>
 		__this->___m_HasRigidbody = (bool)1;
 	}
 
-IL_003a:
+IL_0044:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/TransformSync.cs:71>
-		Vector3TweenableVariable_t0DF651B487F89825D0D459293C4A862C62C0EBD5* L_5 = __this->___m_PositionTweenable;
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_6 = __this->___m_ThisTransform;
-		NullCheck(L_6);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_7;
-		L_7 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_6, NULL);
-		float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E L_8;
-		L_8 = float3_op_Implicit_mE1831A3AC179B7EB3236F8202EC8DD5CE05376AB(L_7, NULL);
-		NullCheck(L_5);
-		TweenableVariableAsyncBase_1_set_Value_mBE82FC9D214396EF51C5F3840321A8134DCC925B(L_5, L_8, TweenableVariableAsyncBase_1_set_Value_mBE82FC9D214396EF51C5F3840321A8134DCC925B_RuntimeMethod_var);
+		Vector3TweenableVariable_t0DF651B487F89825D0D459293C4A862C62C0EBD5* L_7 = __this->___m_PositionTweenable;
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_8 = __this->___m_ThisTransform;
+		NullCheck(L_8);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_9;
+		L_9 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_8, NULL);
+		float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E L_10;
+		L_10 = float3_op_Implicit_mE1831A3AC179B7EB3236F8202EC8DD5CE05376AB(L_9, NULL);
+		NullCheck(L_7);
+		TweenableVariableAsyncBase_1_set_Value_mBE82FC9D214396EF51C5F3840321A8134DCC925B(L_7, L_10, TweenableVariableAsyncBase_1_set_Value_mBE82FC9D214396EF51C5F3840321A8134DCC925B_RuntimeMethod_var);
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/TransformSync.cs:72>
-		QuaternionTweenableVariable_t511E026E030C36326A4F6FF19A68C459B5993145* L_9 = __this->___m_RotationTweenable;
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_10 = __this->___m_ThisTransform;
-		NullCheck(L_10);
-		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_11;
-		L_11 = Transform_get_rotation_m32AF40CA0D50C797DA639A696F8EAEC7524C179C(L_10, NULL);
-		NullCheck(L_9);
-		BindableVariableBase_1_set_Value_m19676F8DE67466CD43313044F2ADBAD0B83D9F0B(L_9, L_11, BindableVariableBase_1_set_Value_m19676F8DE67466CD43313044F2ADBAD0B83D9F0B_RuntimeMethod_var);
+		QuaternionTweenableVariable_t511E026E030C36326A4F6FF19A68C459B5993145* L_11 = __this->___m_RotationTweenable;
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_12 = __this->___m_ThisTransform;
+		NullCheck(L_12);
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_13;
+		L_13 = Transform_get_rotation_m32AF40CA0D50C797DA639A696F8EAEC7524C179C(L_12, NULL);
+		NullCheck(L_11);
+		BindableVariableBase_1_set_Value_m19676F8DE67466CD43313044F2ADBAD0B83D9F0B(L_11, L_13, BindableVariableBase_1_set_Value_m19676F8DE67466CD43313044F2ADBAD0B83D9F0B_RuntimeMethod_var);
+	}
+
+IL_0077:
+	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/TransformSync.cs:73>
 		return;
 	}
 }
-// Method Definition Index: 91724
+// Method Definition Index: 92352
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TransformSync_Update_mB3CF6CBB79DB975B144B23DD3D9D0F73B9C583E7 (TransformSync_tF9249B51AC95936B597FBF4BAF7DBB4B6D30BD35* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10666,7 +11306,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TransformSync_Update_mB3CF6CBB79DB975B14
 		s_Il2CppMethodInitialized = true;
 	}
 	float V_0 = 0.0f;
+	bool V_1 = false;
 	float G_B3_0 = 0.0f;
+	int32_t G_B6_0 = 0;
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/TransformSync.cs:80>
 		Vector3TweenableVariable_t0DF651B487F89825D0D459293C4A862C62C0EBD5* L_0 = __this->___m_PositionTweenable;
@@ -10690,15 +11332,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TransformSync_Update_mB3CF6CBB79DB975B14
 		float L_7 = __this->___m_SmoothFollowSpeed;
 		if ((((float)L_7) > ((float)(0.0f))))
 		{
-			goto IL_0045;
+			goto IL_0048;
 		}
 	}
 	{
 		G_B3_0 = (1.0f);
-		goto IL_0051;
+		goto IL_0054;
 	}
 
-IL_0045:
+IL_0048:
 	{
 		float L_8 = __this->___m_SmoothFollowSpeed;
 		float L_9;
@@ -10706,7 +11348,7 @@ IL_0045:
 		G_B3_0 = ((float)il2cpp_codegen_multiply(L_8, L_9));
 	}
 
-IL_0051:
+IL_0054:
 	{
 		V_0 = G_B3_0;
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/TransformSync.cs:84>
@@ -10723,40 +11365,53 @@ IL_0051:
 		bool L_14 = __this->___m_HasRigidbody;
 		if (L_14)
 		{
-			goto IL_00a0;
+			goto IL_007f;
 		}
 	}
 	{
 		bool L_15 = __this->___m_HasTransform;
-		if (!L_15)
+		G_B6_0 = ((int32_t)(L_15));
+		goto IL_0080;
+	}
+
+IL_007f:
+	{
+		G_B6_0 = 0;
+	}
+
+IL_0080:
+	{
+		V_1 = (bool)G_B6_0;
+		bool L_16 = V_1;
+		if (!L_16)
 		{
-			goto IL_00a0;
+			goto IL_00ab;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/TransformSync.cs:88>
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_16 = __this->___m_TargetTransform;
-		Vector3TweenableVariable_t0DF651B487F89825D0D459293C4A862C62C0EBD5* L_17 = __this->___m_PositionTweenable;
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_17 = __this->___m_TargetTransform;
+		Vector3TweenableVariable_t0DF651B487F89825D0D459293C4A862C62C0EBD5* L_18 = __this->___m_PositionTweenable;
+		NullCheck(L_18);
+		float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E L_19;
+		L_19 = TweenableVariableAsyncBase_1_get_Value_m1FEDA58A135C58DC7573858CF65871F63712896F(L_18, TweenableVariableAsyncBase_1_get_Value_m1FEDA58A135C58DC7573858CF65871F63712896F_RuntimeMethod_var);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_20;
+		L_20 = float3_op_Implicit_m9CC301DFD67EEFAA15CA05E91913E862B22326F6(L_19, NULL);
+		QuaternionTweenableVariable_t511E026E030C36326A4F6FF19A68C459B5993145* L_21 = __this->___m_RotationTweenable;
+		NullCheck(L_21);
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_22;
+		L_22 = BindableVariableBase_1_get_Value_mDA92236BCE8EC7928399D7271AA97D7B62941EEC_inline(L_21, BindableVariableBase_1_get_Value_mDA92236BCE8EC7928399D7271AA97D7B62941EEC_RuntimeMethod_var);
 		NullCheck(L_17);
-		float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E L_18;
-		L_18 = TweenableVariableAsyncBase_1_get_Value_m1FEDA58A135C58DC7573858CF65871F63712896F(L_17, TweenableVariableAsyncBase_1_get_Value_m1FEDA58A135C58DC7573858CF65871F63712896F_RuntimeMethod_var);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_19;
-		L_19 = float3_op_Implicit_m9CC301DFD67EEFAA15CA05E91913E862B22326F6(L_18, NULL);
-		QuaternionTweenableVariable_t511E026E030C36326A4F6FF19A68C459B5993145* L_20 = __this->___m_RotationTweenable;
-		NullCheck(L_20);
-		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_21;
-		L_21 = BindableVariableBase_1_get_Value_mDA92236BCE8EC7928399D7271AA97D7B62941EEC_inline(L_20, BindableVariableBase_1_get_Value_mDA92236BCE8EC7928399D7271AA97D7B62941EEC_RuntimeMethod_var);
-		NullCheck(L_16);
-		Transform_SetPositionAndRotation_m418859BF59086EEAA084FFD6F258A43FAB408F5A(L_16, L_19, L_21, NULL);
+		Transform_SetPositionAndRotation_m418859BF59086EEAA084FFD6F258A43FAB408F5A(L_17, L_20, L_22, NULL);
 	}
 
-IL_00a0:
+IL_00ab:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/TransformSync.cs:89>
 		return;
 	}
 }
-// Method Definition Index: 91725
+// Method Definition Index: 92353
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TransformSync_FixedUpdate_m85F1774A245BF1ADB65D927A3964B76CAE9B5562 (TransformSync_tF9249B51AC95936B597FBF4BAF7DBB4B6D30BD35* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10766,44 +11421,51 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TransformSync_FixedUpdate_m85F1774A245BF
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TweenableVariableAsyncBase_1_get_Value_m1FEDA58A135C58DC7573858CF65871F63712896F_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/TransformSync.cs:96>
 		bool L_0 = __this->___m_HasRigidbody;
-		if (L_0)
+		V_0 = (bool)((((int32_t)L_0) == ((int32_t)0))? 1 : 0);
+		bool L_1 = V_0;
+		if (!L_1)
 		{
-			goto IL_0009;
+			goto IL_0010;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/TransformSync.cs:97>
-		return;
+		goto IL_0043;
 	}
 
-IL_0009:
+IL_0010:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/TransformSync.cs:99>
-		Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* L_1 = __this->___m_Rigidbody;
-		Vector3TweenableVariable_t0DF651B487F89825D0D459293C4A862C62C0EBD5* L_2 = __this->___m_PositionTweenable;
+		Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* L_2 = __this->___m_Rigidbody;
+		Vector3TweenableVariable_t0DF651B487F89825D0D459293C4A862C62C0EBD5* L_3 = __this->___m_PositionTweenable;
+		NullCheck(L_3);
+		float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E L_4;
+		L_4 = TweenableVariableAsyncBase_1_get_Value_m1FEDA58A135C58DC7573858CF65871F63712896F(L_3, TweenableVariableAsyncBase_1_get_Value_m1FEDA58A135C58DC7573858CF65871F63712896F_RuntimeMethod_var);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_5;
+		L_5 = float3_op_Implicit_m9CC301DFD67EEFAA15CA05E91913E862B22326F6(L_4, NULL);
 		NullCheck(L_2);
-		float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E L_3;
-		L_3 = TweenableVariableAsyncBase_1_get_Value_m1FEDA58A135C58DC7573858CF65871F63712896F(L_2, TweenableVariableAsyncBase_1_get_Value_m1FEDA58A135C58DC7573858CF65871F63712896F_RuntimeMethod_var);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4;
-		L_4 = float3_op_Implicit_m9CC301DFD67EEFAA15CA05E91913E862B22326F6(L_3, NULL);
-		NullCheck(L_1);
-		Rigidbody_MovePosition_mB2CD29ABC8F59AC338C0A3A5A6B75C38FDA92CA9(L_1, L_4, NULL);
+		Rigidbody_MovePosition_mB2CD29ABC8F59AC338C0A3A5A6B75C38FDA92CA9(L_2, L_5, NULL);
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/TransformSync.cs:100>
-		Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* L_5 = __this->___m_Rigidbody;
-		QuaternionTweenableVariable_t511E026E030C36326A4F6FF19A68C459B5993145* L_6 = __this->___m_RotationTweenable;
+		Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* L_6 = __this->___m_Rigidbody;
+		QuaternionTweenableVariable_t511E026E030C36326A4F6FF19A68C459B5993145* L_7 = __this->___m_RotationTweenable;
+		NullCheck(L_7);
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_8;
+		L_8 = BindableVariableBase_1_get_Value_mDA92236BCE8EC7928399D7271AA97D7B62941EEC_inline(L_7, BindableVariableBase_1_get_Value_mDA92236BCE8EC7928399D7271AA97D7B62941EEC_RuntimeMethod_var);
 		NullCheck(L_6);
-		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_7;
-		L_7 = BindableVariableBase_1_get_Value_mDA92236BCE8EC7928399D7271AA97D7B62941EEC_inline(L_6, BindableVariableBase_1_get_Value_mDA92236BCE8EC7928399D7271AA97D7B62941EEC_RuntimeMethod_var);
-		NullCheck(L_5);
-		Rigidbody_MoveRotation_m85825C7206E770E39DED9EE6D792702F577A891D(L_5, L_7, NULL);
+		Rigidbody_MoveRotation_m85825C7206E770E39DED9EE6D792702F577A891D(L_6, L_8, NULL);
+	}
+
+IL_0043:
+	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/DemoAssets/Scripts/TransformSync.cs:101>
 		return;
 	}
 }
-// Method Definition Index: 91726
+// Method Definition Index: 92354
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TransformSync__ctor_m3C110D314A2E40254333D38385D6C5B688E158D1 (TransformSync_tF9249B51AC95936B597FBF4BAF7DBB4B6D30BD35* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10838,7 +11500,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TransformSync__ctor_m3C110D314A2E4025433
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 91727
+// Method Definition Index: 92355
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t HandsOneEuroFilterPostProcessor_get_callbackOrder_m5D243C8AA0EF087C996ED91011F848E3AE98F390 (HandsOneEuroFilterPostProcessor_tE99F8855C6D85959C0EDF9226ED522B08DBF14AE* __this, const RuntimeMethod* method) 
 {
 	{
@@ -10846,7 +11508,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t HandsOneEuroFilterPostProcessor_get_c
 		return 0;
 	}
 }
-// Method Definition Index: 91728
+// Method Definition Index: 92356
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HandsOneEuroFilterPostProcessor_OnDisable_mBD971CDB8FD1760CBF18B9B96AD58FDDB87AB636 (HandsOneEuroFilterPostProcessor_tE99F8855C6D85959C0EDF9226ED522B08DBF14AE* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10855,31 +11517,34 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HandsOneEuroFilterPostProcessor_OnDisabl
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&XRHandSubsystem_UnregisterProcessor_TisHandsOneEuroFilterPostProcessor_tE99F8855C6D85959C0EDF9226ED522B08DBF14AE_m4D7372F140F71694A16CA0931A25DDBF9431BC0A_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/HandsOneEuroFilterPostProcessor.cs:50>
 		XRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C* L_0 = __this->___m_Subsystem;
-		if (!L_0)
+		V_0 = (bool)((!(((RuntimeObject*)(XRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C*)L_0) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
+		bool L_1 = V_0;
+		if (!L_1)
 		{
-			goto IL_001b;
+			goto IL_0024;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/HandsOneEuroFilterPostProcessor.cs:52>
-		XRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C* L_1 = __this->___m_Subsystem;
-		NullCheck(L_1);
-		XRHandSubsystem_UnregisterProcessor_TisHandsOneEuroFilterPostProcessor_tE99F8855C6D85959C0EDF9226ED522B08DBF14AE_m4D7372F140F71694A16CA0931A25DDBF9431BC0A(L_1, __this, XRHandSubsystem_UnregisterProcessor_TisHandsOneEuroFilterPostProcessor_tE99F8855C6D85959C0EDF9226ED522B08DBF14AE_m4D7372F140F71694A16CA0931A25DDBF9431BC0A_RuntimeMethod_var);
+		XRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C* L_2 = __this->___m_Subsystem;
+		NullCheck(L_2);
+		XRHandSubsystem_UnregisterProcessor_TisHandsOneEuroFilterPostProcessor_tE99F8855C6D85959C0EDF9226ED522B08DBF14AE_m4D7372F140F71694A16CA0931A25DDBF9431BC0A(L_2, __this, XRHandSubsystem_UnregisterProcessor_TisHandsOneEuroFilterPostProcessor_tE99F8855C6D85959C0EDF9226ED522B08DBF14AE_m4D7372F140F71694A16CA0931A25DDBF9431BC0A_RuntimeMethod_var);
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/HandsOneEuroFilterPostProcessor.cs:53>
 		__this->___m_Subsystem = (XRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Subsystem), (void*)(XRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C*)NULL);
 	}
 
-IL_001b:
+IL_0024:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/HandsOneEuroFilterPostProcessor.cs:55>
 		return;
 	}
 }
-// Method Definition Index: 91729
+// Method Definition Index: 92357
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HandsOneEuroFilterPostProcessor_Update_mA58B93433811CC33488F39101D4E120C01863148 (HandsOneEuroFilterPostProcessor_tE99F8855C6D85959C0EDF9226ED522B08DBF14AE* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10895,10 +11560,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HandsOneEuroFilterPostProcessor_Update_m
 		s_Il2CppMethodInitialized = true;
 	}
 	bool V_0 = false;
-	int32_t V_1 = 0;
-	XRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C* V_2 = NULL;
-	XRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C* G_B7_0 = NULL;
-	XRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C* G_B6_0 = NULL;
+	bool V_1 = false;
+	int32_t V_2 = 0;
+	XRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C* V_3 = NULL;
+	bool V_4 = false;
+	bool V_5 = false;
+	bool V_6 = false;
+	int32_t G_B3_0 = 0;
+	XRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C* G_B9_0 = NULL;
+	XRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C* G_B8_0 = NULL;
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/HandsOneEuroFilterPostProcessor.cs:62>
 		XRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C* L_0 = __this->___m_Subsystem;
@@ -10912,134 +11582,157 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HandsOneEuroFilterPostProcessor_Update_m
 		NullCheck(L_1);
 		bool L_2;
 		L_2 = SubsystemWithProvider_get_running_m6BF31FC3BDA38C56C0F60FEA37767A4151B22C44_inline(L_1, NULL);
-		if (!L_2)
-		{
-			goto IL_0016;
-		}
-	}
-	{
-		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/HandsOneEuroFilterPostProcessor.cs:63>
-		return;
+		G_B3_0 = ((int32_t)(L_2));
+		goto IL_0017;
 	}
 
 IL_0016:
 	{
+		G_B3_0 = 0;
+	}
+
+IL_0017:
+	{
+		V_1 = (bool)G_B3_0;
+		bool L_3 = V_1;
+		if (!L_3)
+		{
+			goto IL_0020;
+		}
+	}
+	{
+		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/HandsOneEuroFilterPostProcessor.cs:63>
+		goto IL_00a8;
+	}
+
+IL_0020:
+	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/HandsOneEuroFilterPostProcessor.cs:65>
 		il2cpp_codegen_runtime_class_init_inline(HandsOneEuroFilterPostProcessor_tE99F8855C6D85959C0EDF9226ED522B08DBF14AE_il2cpp_TypeInfo_var);
-		List_1_tE4111BEC044D13259EFD4EC5907636C855887179* L_3 = ((HandsOneEuroFilterPostProcessor_tE99F8855C6D85959C0EDF9226ED522B08DBF14AE_StaticFields*)il2cpp_codegen_static_fields_for(HandsOneEuroFilterPostProcessor_tE99F8855C6D85959C0EDF9226ED522B08DBF14AE_il2cpp_TypeInfo_var))->___s_SubsystemsReuse;
+		List_1_tE4111BEC044D13259EFD4EC5907636C855887179* L_4 = ((HandsOneEuroFilterPostProcessor_tE99F8855C6D85959C0EDF9226ED522B08DBF14AE_StaticFields*)il2cpp_codegen_static_fields_for(HandsOneEuroFilterPostProcessor_tE99F8855C6D85959C0EDF9226ED522B08DBF14AE_il2cpp_TypeInfo_var))->___s_SubsystemsReuse;
 		il2cpp_codegen_runtime_class_init_inline(SubsystemManager_t9A7261E4D0B53B996F04B8707D8E1C33AB65E824_il2cpp_TypeInfo_var);
-		SubsystemManager_GetSubsystems_TisXRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C_m80B420587E83801A6C5F75FED3B6CEF1693D2C73(L_3, SubsystemManager_GetSubsystems_TisXRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C_m80B420587E83801A6C5F75FED3B6CEF1693D2C73_RuntimeMethod_var);
+		SubsystemManager_GetSubsystems_TisXRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C_m80B420587E83801A6C5F75FED3B6CEF1693D2C73(L_4, SubsystemManager_GetSubsystems_TisXRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C_m80B420587E83801A6C5F75FED3B6CEF1693D2C73_RuntimeMethod_var);
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/HandsOneEuroFilterPostProcessor.cs:66>
 		V_0 = (bool)0;
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/HandsOneEuroFilterPostProcessor.cs:67>
-		V_1 = 0;
-		goto IL_005b;
+		V_2 = 0;
+		goto IL_006e;
 	}
 
-IL_0026:
+IL_0031:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/HandsOneEuroFilterPostProcessor.cs:69>
 		il2cpp_codegen_runtime_class_init_inline(HandsOneEuroFilterPostProcessor_tE99F8855C6D85959C0EDF9226ED522B08DBF14AE_il2cpp_TypeInfo_var);
-		List_1_tE4111BEC044D13259EFD4EC5907636C855887179* L_4 = ((HandsOneEuroFilterPostProcessor_tE99F8855C6D85959C0EDF9226ED522B08DBF14AE_StaticFields*)il2cpp_codegen_static_fields_for(HandsOneEuroFilterPostProcessor_tE99F8855C6D85959C0EDF9226ED522B08DBF14AE_il2cpp_TypeInfo_var))->___s_SubsystemsReuse;
-		int32_t L_5 = V_1;
-		NullCheck(L_4);
-		XRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C* L_6;
-		L_6 = List_1_get_Item_m75273E2FDEA382223C6F78765C1A71E6A758CF9F(L_4, L_5, List_1_get_Item_m75273E2FDEA382223C6F78765C1A71E6A758CF9F_RuntimeMethod_var);
-		V_2 = L_6;
+		List_1_tE4111BEC044D13259EFD4EC5907636C855887179* L_5 = ((HandsOneEuroFilterPostProcessor_tE99F8855C6D85959C0EDF9226ED522B08DBF14AE_StaticFields*)il2cpp_codegen_static_fields_for(HandsOneEuroFilterPostProcessor_tE99F8855C6D85959C0EDF9226ED522B08DBF14AE_il2cpp_TypeInfo_var))->___s_SubsystemsReuse;
+		int32_t L_6 = V_2;
+		NullCheck(L_5);
+		XRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C* L_7;
+		L_7 = List_1_get_Item_m75273E2FDEA382223C6F78765C1A71E6A758CF9F(L_5, L_6, List_1_get_Item_m75273E2FDEA382223C6F78765C1A71E6A758CF9F_RuntimeMethod_var);
+		V_3 = L_7;
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/HandsOneEuroFilterPostProcessor.cs:70>
-		XRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C* L_7 = V_2;
-		NullCheck(L_7);
-		bool L_8;
-		L_8 = SubsystemWithProvider_get_running_m6BF31FC3BDA38C56C0F60FEA37767A4151B22C44_inline(L_7, NULL);
-		if (!L_8)
+		XRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C* L_8 = V_3;
+		NullCheck(L_8);
+		bool L_9;
+		L_9 = SubsystemWithProvider_get_running_m6BF31FC3BDA38C56C0F60FEA37767A4151B22C44_inline(L_8, NULL);
+		V_4 = L_9;
+		bool L_10 = V_4;
+		if (!L_10)
 		{
-			goto IL_0057;
+			goto IL_0069;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/HandsOneEuroFilterPostProcessor.cs:72>
-		XRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C* L_9 = __this->___m_Subsystem;
-		XRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C* L_10 = L_9;
-		if (L_10)
+		XRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C* L_11 = __this->___m_Subsystem;
+		XRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C* L_12 = L_11;
+		if (L_12)
 		{
-			G_B7_0 = L_10;
-			goto IL_0046;
+			G_B9_0 = L_12;
+			goto IL_0057;
 		}
-		G_B6_0 = L_10;
+		G_B8_0 = L_12;
 	}
 	{
-		goto IL_004c;
-	}
-
-IL_0046:
-	{
-		NullCheck(G_B7_0);
-		XRHandSubsystem_UnregisterProcessor_TisHandsOneEuroFilterPostProcessor_tE99F8855C6D85959C0EDF9226ED522B08DBF14AE_m4D7372F140F71694A16CA0931A25DDBF9431BC0A(G_B7_0, __this, XRHandSubsystem_UnregisterProcessor_TisHandsOneEuroFilterPostProcessor_tE99F8855C6D85959C0EDF9226ED522B08DBF14AE_m4D7372F140F71694A16CA0931A25DDBF9431BC0A_RuntimeMethod_var);
-	}
-
-IL_004c:
-	{
-		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/HandsOneEuroFilterPostProcessor.cs:73>
-		XRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C* L_11 = V_2;
-		__this->___m_Subsystem = L_11;
-		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Subsystem), (void*)L_11);
-		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/HandsOneEuroFilterPostProcessor.cs:74>
-		V_0 = (bool)1;
-		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/HandsOneEuroFilterPostProcessor.cs:75>
-		goto IL_0068;
+		goto IL_005e;
 	}
 
 IL_0057:
 	{
-		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/HandsOneEuroFilterPostProcessor.cs:67>
-		int32_t L_12 = V_1;
-		V_1 = ((int32_t)il2cpp_codegen_add(L_12, 1));
+		NullCheck(G_B9_0);
+		XRHandSubsystem_UnregisterProcessor_TisHandsOneEuroFilterPostProcessor_tE99F8855C6D85959C0EDF9226ED522B08DBF14AE_m4D7372F140F71694A16CA0931A25DDBF9431BC0A(G_B9_0, __this, XRHandSubsystem_UnregisterProcessor_TisHandsOneEuroFilterPostProcessor_tE99F8855C6D85959C0EDF9226ED522B08DBF14AE_m4D7372F140F71694A16CA0931A25DDBF9431BC0A_RuntimeMethod_var);
 	}
 
-IL_005b:
+IL_005e:
+	{
+		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/HandsOneEuroFilterPostProcessor.cs:73>
+		XRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C* L_13 = V_3;
+		__this->___m_Subsystem = L_13;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Subsystem), (void*)L_13);
+		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/HandsOneEuroFilterPostProcessor.cs:74>
+		V_0 = (bool)1;
+		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/HandsOneEuroFilterPostProcessor.cs:75>
+		goto IL_0081;
+	}
+
+IL_0069:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/HandsOneEuroFilterPostProcessor.cs:67>
-		int32_t L_13 = V_1;
+		int32_t L_14 = V_2;
+		V_2 = ((int32_t)il2cpp_codegen_add(L_14, 1));
+	}
+
+IL_006e:
+	{
+		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/HandsOneEuroFilterPostProcessor.cs:67>
+		int32_t L_15 = V_2;
 		il2cpp_codegen_runtime_class_init_inline(HandsOneEuroFilterPostProcessor_tE99F8855C6D85959C0EDF9226ED522B08DBF14AE_il2cpp_TypeInfo_var);
-		List_1_tE4111BEC044D13259EFD4EC5907636C855887179* L_14 = ((HandsOneEuroFilterPostProcessor_tE99F8855C6D85959C0EDF9226ED522B08DBF14AE_StaticFields*)il2cpp_codegen_static_fields_for(HandsOneEuroFilterPostProcessor_tE99F8855C6D85959C0EDF9226ED522B08DBF14AE_il2cpp_TypeInfo_var))->___s_SubsystemsReuse;
-		NullCheck(L_14);
-		int32_t L_15;
-		L_15 = List_1_get_Count_m571D52D1CFC36A69BDAFBAC74B0F075F8BB773BC_inline(L_14, List_1_get_Count_m571D52D1CFC36A69BDAFBAC74B0F075F8BB773BC_RuntimeMethod_var);
-		if ((((int32_t)L_13) < ((int32_t)L_15)))
+		List_1_tE4111BEC044D13259EFD4EC5907636C855887179* L_16 = ((HandsOneEuroFilterPostProcessor_tE99F8855C6D85959C0EDF9226ED522B08DBF14AE_StaticFields*)il2cpp_codegen_static_fields_for(HandsOneEuroFilterPostProcessor_tE99F8855C6D85959C0EDF9226ED522B08DBF14AE_il2cpp_TypeInfo_var))->___s_SubsystemsReuse;
+		NullCheck(L_16);
+		int32_t L_17;
+		L_17 = List_1_get_Count_m571D52D1CFC36A69BDAFBAC74B0F075F8BB773BC_inline(L_16, List_1_get_Count_m571D52D1CFC36A69BDAFBAC74B0F075F8BB773BC_RuntimeMethod_var);
+		V_5 = (bool)((((int32_t)L_15) < ((int32_t)L_17))? 1 : 0);
+		bool L_18 = V_5;
+		if (L_18)
 		{
-			goto IL_0026;
+			goto IL_0031;
 		}
 	}
 
-IL_0068:
+IL_0081:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/HandsOneEuroFilterPostProcessor.cs:79>
-		bool L_16 = V_0;
-		if (L_16)
+		bool L_19 = V_0;
+		V_6 = (bool)((((int32_t)L_19) == ((int32_t)0))? 1 : 0);
+		bool L_20 = V_6;
+		if (!L_20)
 		{
-			goto IL_006c;
+			goto IL_008d;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/HandsOneEuroFilterPostProcessor.cs:80>
-		return;
+		goto IL_00a8;
 	}
 
-IL_006c:
+IL_008d:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/HandsOneEuroFilterPostProcessor.cs:82>
 		__this->___m_WasLeftHandTrackedLastFrame = (bool)0;
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/HandsOneEuroFilterPostProcessor.cs:83>
 		__this->___m_WasRightHandTrackedLastFrame = (bool)0;
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/HandsOneEuroFilterPostProcessor.cs:84>
-		XRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C* L_17 = __this->___m_Subsystem;
-		NullCheck(L_17);
-		XRHandSubsystem_RegisterProcessor_TisHandsOneEuroFilterPostProcessor_tE99F8855C6D85959C0EDF9226ED522B08DBF14AE_mAE287F8EE1D94EA60206BF6CB28A0566B8884338(L_17, __this, XRHandSubsystem_RegisterProcessor_TisHandsOneEuroFilterPostProcessor_tE99F8855C6D85959C0EDF9226ED522B08DBF14AE_mAE287F8EE1D94EA60206BF6CB28A0566B8884338_RuntimeMethod_var);
+		XRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C* L_21 = __this->___m_Subsystem;
+		NullCheck(L_21);
+		XRHandSubsystem_RegisterProcessor_TisHandsOneEuroFilterPostProcessor_tE99F8855C6D85959C0EDF9226ED522B08DBF14AE_mAE287F8EE1D94EA60206BF6CB28A0566B8884338(L_21, __this, XRHandSubsystem_RegisterProcessor_TisHandsOneEuroFilterPostProcessor_tE99F8855C6D85959C0EDF9226ED522B08DBF14AE_mAE287F8EE1D94EA60206BF6CB28A0566B8884338_RuntimeMethod_var);
+	}
+
+IL_00a8:
+	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/HandsOneEuroFilterPostProcessor.cs:85>
 		return;
 	}
 }
-// Method Definition Index: 91730
+// Method Definition Index: 92358
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HandsOneEuroFilterPostProcessor_ProcessJoints_m56BC37BB34DD89613C8911DE8618E81BBD4FD0C5 (HandsOneEuroFilterPostProcessor_tE99F8855C6D85959C0EDF9226ED522B08DBF14AE* __this, XRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C* ___0_subsystem, int32_t ___1_successFlags, int32_t ___2_updateType, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11052,18 +11745,22 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HandsOneEuroFilterPostProcessor_ProcessJ
 	memset((&V_0), 0, sizeof(V_0));
 	XRHand_t42370E2B19E7613E9C8FFA4A4B749C91FF021471 V_1;
 	memset((&V_1), 0, sizeof(V_1));
-	Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 V_2;
-	memset((&V_2), 0, sizeof(V_2));
-	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_3;
+	bool V_2 = false;
+	Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 V_3;
 	memset((&V_3), 0, sizeof(V_3));
-	Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 V_4;
-	memset((&V_4), 0, sizeof(V_4));
-	Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 V_5;
+	bool V_4 = false;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_5;
 	memset((&V_5), 0, sizeof(V_5));
-	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_6;
+	Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 V_6;
 	memset((&V_6), 0, sizeof(V_6));
-	Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 V_7;
-	memset((&V_7), 0, sizeof(V_7));
+	bool V_7 = false;
+	Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 V_8;
+	memset((&V_8), 0, sizeof(V_8));
+	bool V_9 = false;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_10;
+	memset((&V_10), 0, sizeof(V_10));
+	Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 V_11;
+	memset((&V_11), 0, sizeof(V_11));
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/HandsOneEuroFilterPostProcessor.cs:90>
 		XRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C* L_0 = ___0_subsystem;
@@ -11074,144 +11771,160 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HandsOneEuroFilterPostProcessor_ProcessJ
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/HandsOneEuroFilterPostProcessor.cs:91>
 		bool L_2;
 		L_2 = XRHand_get_isTracked_mDFC9D4FDE271E2DC90D5459B1A6EA304F97B7428_inline((&V_0), NULL);
-		if (!L_2)
+		V_2 = L_2;
+		bool L_3 = V_2;
+		if (!L_3)
 		{
-			goto IL_0074;
+			goto IL_0089;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/HandsOneEuroFilterPostProcessor.cs:93>
-		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_3;
-		L_3 = XRHand_get_rootPose_m4F34E7F55AEBFD2FF7491364ADB00B27BF86F1A5_inline((&V_0), NULL);
-		V_2 = L_3;
+		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_4;
+		L_4 = XRHand_get_rootPose_m4F34E7F55AEBFD2FF7491364ADB00B27BF86F1A5_inline((&V_0), NULL);
+		V_3 = L_4;
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/HandsOneEuroFilterPostProcessor.cs:94>
-		bool L_4 = __this->___m_WasLeftHandTrackedLastFrame;
-		if (L_4)
+		bool L_5 = __this->___m_WasLeftHandTrackedLastFrame;
+		V_4 = (bool)((((int32_t)L_5) == ((int32_t)0))? 1 : 0);
+		bool L_6 = V_4;
+		if (!L_6)
 		{
-			goto IL_0033;
+			goto IL_0041;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/HandsOneEuroFilterPostProcessor.cs:96>
-		OneEuroFilterVector3_t71848A0EF10F7FB56132C476132C61D96078B8B3* L_5 = __this->___m_LeftHandFilter;
-		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_6 = V_2;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_7 = L_6.___position;
-		NullCheck(L_5);
-		OneEuroFilterVector3_Initialize_m61A3828A7C86A0A1B51364B2C784EBCE925DA4B2(L_5, L_7, NULL);
-		goto IL_0074;
+		OneEuroFilterVector3_t71848A0EF10F7FB56132C476132C61D96078B8B3* L_7 = __this->___m_LeftHandFilter;
+		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_8 = V_3;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_9 = L_8.___position;
+		NullCheck(L_7);
+		OneEuroFilterVector3_Initialize_m61A3828A7C86A0A1B51364B2C784EBCE925DA4B2(L_7, L_9, NULL);
+		goto IL_0088;
 	}
 
-IL_0033:
+IL_0041:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/HandsOneEuroFilterPostProcessor.cs:100>
-		OneEuroFilterVector3_t71848A0EF10F7FB56132C476132C61D96078B8B3* L_8 = __this->___m_LeftHandFilter;
-		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_9 = V_2;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_10 = L_9.___position;
-		float L_11;
-		L_11 = Time_get_deltaTime_mC3195000401F0FD167DD2F948FD2BC58330D0865(NULL);
-		float L_12 = __this->___m_FilterMinCutoff;
-		float L_13 = __this->___m_FilterBeta;
-		NullCheck(L_8);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_14;
-		L_14 = OneEuroFilterVector3_Filter_m9A180E6E60F1BA648E5C930C1BB2B82FDA57D4EE(L_8, L_10, L_11, L_12, L_13, NULL);
-		V_3 = L_14;
+		OneEuroFilterVector3_t71848A0EF10F7FB56132C476132C61D96078B8B3* L_10 = __this->___m_LeftHandFilter;
+		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_11 = V_3;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_12 = L_11.___position;
+		float L_13;
+		L_13 = Time_get_deltaTime_mC3195000401F0FD167DD2F948FD2BC58330D0865(NULL);
+		float L_14 = __this->___m_FilterMinCutoff;
+		float L_15 = __this->___m_FilterBeta;
+		NullCheck(L_10);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_16;
+		L_16 = OneEuroFilterVector3_Filter_m9A180E6E60F1BA648E5C930C1BB2B82FDA57D4EE(L_10, L_12, L_13, L_14, L_15, NULL);
+		V_5 = L_16;
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/HandsOneEuroFilterPostProcessor.cs:101>
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_15 = V_3;
-		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_16 = V_2;
-		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_17 = L_16.___rotation;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_17 = V_5;
+		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_18 = V_3;
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_19 = L_18.___rotation;
 		il2cpp_codegen_runtime_class_init_inline(Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971_il2cpp_TypeInfo_var);
-		Pose__ctor_m15CA45808A2BBF1956E836D22C387FAB80BED051((&V_4), L_15, L_17, NULL);
+		Pose__ctor_m15CA45808A2BBF1956E836D22C387FAB80BED051((&V_6), L_17, L_19, NULL);
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/HandsOneEuroFilterPostProcessor.cs:103>
-		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_18 = V_4;
-		XRHandProcessingUtility_SetRootPose_m116319D83FE5DC86798991011D0230A2531E35EE((&V_0), L_18, NULL);
+		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_20 = V_6;
+		XRHandProcessingUtility_SetRootPose_m116319D83FE5DC86798991011D0230A2531E35EE((&V_0), L_20, NULL);
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/HandsOneEuroFilterPostProcessor.cs:104>
-		XRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C* L_19 = ___0_subsystem;
-		XRHand_t42370E2B19E7613E9C8FFA4A4B749C91FF021471 L_20 = V_0;
-		XRHandProcessingUtility_SetCorrespondingHand_m7AB9505CF0D27B84D54B7AB39746D4B66EED9CD7(L_19, L_20, NULL);
+		XRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C* L_21 = ___0_subsystem;
+		XRHand_t42370E2B19E7613E9C8FFA4A4B749C91FF021471 L_22 = V_0;
+		XRHandProcessingUtility_SetCorrespondingHand_m7AB9505CF0D27B84D54B7AB39746D4B66EED9CD7(L_21, L_22, NULL);
 	}
 
-IL_0074:
+IL_0088:
+	{
+	}
+
+IL_0089:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/HandsOneEuroFilterPostProcessor.cs:108>
-		bool L_21;
-		L_21 = XRHand_get_isTracked_mDFC9D4FDE271E2DC90D5459B1A6EA304F97B7428_inline((&V_0), NULL);
-		__this->___m_WasLeftHandTrackedLastFrame = L_21;
+		bool L_23;
+		L_23 = XRHand_get_isTracked_mDFC9D4FDE271E2DC90D5459B1A6EA304F97B7428_inline((&V_0), NULL);
+		__this->___m_WasLeftHandTrackedLastFrame = L_23;
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/HandsOneEuroFilterPostProcessor.cs:110>
-		XRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C* L_22 = ___0_subsystem;
-		NullCheck(L_22);
-		XRHand_t42370E2B19E7613E9C8FFA4A4B749C91FF021471 L_23;
-		L_23 = XRHandSubsystem_get_rightHand_mDE333FDF35460E1A06BE051AF9C2144B7053ED3C(L_22, NULL);
-		V_1 = L_23;
+		XRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C* L_24 = ___0_subsystem;
+		NullCheck(L_24);
+		XRHand_t42370E2B19E7613E9C8FFA4A4B749C91FF021471 L_25;
+		L_25 = XRHandSubsystem_get_rightHand_mDE333FDF35460E1A06BE051AF9C2144B7053ED3C(L_24, NULL);
+		V_1 = L_25;
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/HandsOneEuroFilterPostProcessor.cs:111>
-		bool L_24;
-		L_24 = XRHand_get_isTracked_mDFC9D4FDE271E2DC90D5459B1A6EA304F97B7428_inline((&V_1), NULL);
-		if (!L_24)
+		bool L_26;
+		L_26 = XRHand_get_isTracked_mDFC9D4FDE271E2DC90D5459B1A6EA304F97B7428_inline((&V_1), NULL);
+		V_7 = L_26;
+		bool L_27 = V_7;
+		if (!L_27)
 		{
-			goto IL_00fb;
+			goto IL_0124;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/HandsOneEuroFilterPostProcessor.cs:113>
-		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_25;
-		L_25 = XRHand_get_rootPose_m4F34E7F55AEBFD2FF7491364ADB00B27BF86F1A5_inline((&V_1), NULL);
-		V_5 = L_25;
+		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_28;
+		L_28 = XRHand_get_rootPose_m4F34E7F55AEBFD2FF7491364ADB00B27BF86F1A5_inline((&V_1), NULL);
+		V_8 = L_28;
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/HandsOneEuroFilterPostProcessor.cs:114>
-		bool L_26 = __this->___m_WasRightHandTrackedLastFrame;
-		if (L_26)
+		bool L_29 = __this->___m_WasRightHandTrackedLastFrame;
+		V_9 = (bool)((((int32_t)L_29) == ((int32_t)0))? 1 : 0);
+		bool L_30 = V_9;
+		if (!L_30)
 		{
-			goto IL_00b6;
+			goto IL_00da;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/HandsOneEuroFilterPostProcessor.cs:116>
-		OneEuroFilterVector3_t71848A0EF10F7FB56132C476132C61D96078B8B3* L_27 = __this->___m_RightHandFilter;
-		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_28 = V_5;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_29 = L_28.___position;
-		NullCheck(L_27);
-		OneEuroFilterVector3_Initialize_m61A3828A7C86A0A1B51364B2C784EBCE925DA4B2(L_27, L_29, NULL);
-		goto IL_00fb;
+		OneEuroFilterVector3_t71848A0EF10F7FB56132C476132C61D96078B8B3* L_31 = __this->___m_RightHandFilter;
+		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_32 = V_8;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_33 = L_32.___position;
+		NullCheck(L_31);
+		OneEuroFilterVector3_Initialize_m61A3828A7C86A0A1B51364B2C784EBCE925DA4B2(L_31, L_33, NULL);
+		goto IL_0123;
 	}
 
-IL_00b6:
+IL_00da:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/HandsOneEuroFilterPostProcessor.cs:120>
-		OneEuroFilterVector3_t71848A0EF10F7FB56132C476132C61D96078B8B3* L_30 = __this->___m_RightHandFilter;
-		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_31 = V_5;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_32 = L_31.___position;
-		float L_33;
-		L_33 = Time_get_deltaTime_mC3195000401F0FD167DD2F948FD2BC58330D0865(NULL);
-		float L_34 = __this->___m_FilterMinCutoff;
-		float L_35 = __this->___m_FilterBeta;
-		NullCheck(L_30);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_36;
-		L_36 = OneEuroFilterVector3_Filter_m9A180E6E60F1BA648E5C930C1BB2B82FDA57D4EE(L_30, L_32, L_33, L_34, L_35, NULL);
-		V_6 = L_36;
+		OneEuroFilterVector3_t71848A0EF10F7FB56132C476132C61D96078B8B3* L_34 = __this->___m_RightHandFilter;
+		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_35 = V_8;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_36 = L_35.___position;
+		float L_37;
+		L_37 = Time_get_deltaTime_mC3195000401F0FD167DD2F948FD2BC58330D0865(NULL);
+		float L_38 = __this->___m_FilterMinCutoff;
+		float L_39 = __this->___m_FilterBeta;
+		NullCheck(L_34);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_40;
+		L_40 = OneEuroFilterVector3_Filter_m9A180E6E60F1BA648E5C930C1BB2B82FDA57D4EE(L_34, L_36, L_37, L_38, L_39, NULL);
+		V_10 = L_40;
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/HandsOneEuroFilterPostProcessor.cs:121>
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_37 = V_6;
-		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_38 = V_5;
-		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_39 = L_38.___rotation;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_41 = V_10;
+		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_42 = V_8;
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_43 = L_42.___rotation;
 		il2cpp_codegen_runtime_class_init_inline(Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971_il2cpp_TypeInfo_var);
-		Pose__ctor_m15CA45808A2BBF1956E836D22C387FAB80BED051((&V_7), L_37, L_39, NULL);
+		Pose__ctor_m15CA45808A2BBF1956E836D22C387FAB80BED051((&V_11), L_41, L_43, NULL);
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/HandsOneEuroFilterPostProcessor.cs:123>
-		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_40 = V_7;
-		XRHandProcessingUtility_SetRootPose_m116319D83FE5DC86798991011D0230A2531E35EE((&V_1), L_40, NULL);
+		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_44 = V_11;
+		XRHandProcessingUtility_SetRootPose_m116319D83FE5DC86798991011D0230A2531E35EE((&V_1), L_44, NULL);
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/HandsOneEuroFilterPostProcessor.cs:124>
-		XRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C* L_41 = ___0_subsystem;
-		XRHand_t42370E2B19E7613E9C8FFA4A4B749C91FF021471 L_42 = V_1;
-		XRHandProcessingUtility_SetCorrespondingHand_m7AB9505CF0D27B84D54B7AB39746D4B66EED9CD7(L_41, L_42, NULL);
+		XRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C* L_45 = ___0_subsystem;
+		XRHand_t42370E2B19E7613E9C8FFA4A4B749C91FF021471 L_46 = V_1;
+		XRHandProcessingUtility_SetCorrespondingHand_m7AB9505CF0D27B84D54B7AB39746D4B66EED9CD7(L_45, L_46, NULL);
 	}
 
-IL_00fb:
+IL_0123:
+	{
+	}
+
+IL_0124:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/HandsOneEuroFilterPostProcessor.cs:128>
-		bool L_43;
-		L_43 = XRHand_get_isTracked_mDFC9D4FDE271E2DC90D5459B1A6EA304F97B7428_inline((&V_1), NULL);
-		__this->___m_WasRightHandTrackedLastFrame = L_43;
+		bool L_47;
+		L_47 = XRHand_get_isTracked_mDFC9D4FDE271E2DC90D5459B1A6EA304F97B7428_inline((&V_1), NULL);
+		__this->___m_WasRightHandTrackedLastFrame = L_47;
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/HandsOneEuroFilterPostProcessor.cs:129>
 		return;
 	}
 }
-// Method Definition Index: 91731
+// Method Definition Index: 92359
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HandsOneEuroFilterPostProcessor__ctor_m968575A7EBDD3D00B7FC8A5CB90DC8A10A74484E (HandsOneEuroFilterPostProcessor_tE99F8855C6D85959C0EDF9226ED522B08DBF14AE* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11243,7 +11956,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HandsOneEuroFilterPostProcessor__ctor_m9
 		return;
 	}
 }
-// Method Definition Index: 91732
+// Method Definition Index: 92360
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HandsOneEuroFilterPostProcessor__cctor_m90652D1EE65223F7C87F967FA02F23BE96F94156 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11271,7 +11984,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HandsOneEuroFilterPostProcessor__cctor_m
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 91733
+// Method Definition Index: 92361
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HideObjectWhenInteractorBlocked_OnEnable_mD721B134FC7F3A25CC0F56937D43B117AE4B6378 (HideObjectWhenInteractorBlocked_tFF893F1B7C9DDC188C484B983256019D399F00E9* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11282,6 +11995,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HideObjectWhenInteractorBlocked_OnEnable
 		s_Il2CppMethodInitialized = true;
 	}
 	RuntimeObject* V_0 = NULL;
+	bool V_1 = false;
+	bool V_2 = false;
+	int32_t G_B3_0 = 0;
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/HideObjectWhenInteractorBlocked.cs:27>
 		XRBaseInteractor_t4AF6FC9A7611B9417B4A43E11704AFF85B4A0FB4* L_0 = __this->___m_Interactor;
@@ -11290,7 +12006,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HideObjectWhenInteractorBlocked_OnEnable
 		L_1 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
 		if (L_1)
 		{
-			goto IL_001c;
+			goto IL_001d;
 		}
 	}
 	{
@@ -11298,47 +12014,60 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HideObjectWhenInteractorBlocked_OnEnable
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_3;
 		L_3 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_2, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_3)
-		{
-			goto IL_0023;
-		}
+		G_B3_0 = ((int32_t)(L_3));
+		goto IL_001e;
 	}
 
-IL_001c:
+IL_001d:
+	{
+		G_B3_0 = 1;
+	}
+
+IL_001e:
+	{
+		V_1 = (bool)G_B3_0;
+		bool L_4 = V_1;
+		if (!L_4)
+		{
+			goto IL_002a;
+		}
+	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/HideObjectWhenInteractorBlocked.cs:28>
 		Behaviour_set_enabled_mF1DCFE60EB09E0529FE9476CA804A3AA2D72B16A(__this, (bool)0, NULL);
 	}
 
-IL_0023:
+IL_002a:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/HideObjectWhenInteractorBlocked.cs:30>
 		__this->___m_HasCurveDataProvider = (bool)0;
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/HideObjectWhenInteractorBlocked.cs:31>
-		XRBaseInteractor_t4AF6FC9A7611B9417B4A43E11704AFF85B4A0FB4* L_4 = __this->___m_Interactor;
-		V_0 = ((RuntimeObject*)IsInst((RuntimeObject*)L_4, ICurveInteractionDataProvider_tCAD1F7E51653D0E39F0146E20903EAA6FE82FA59_il2cpp_TypeInfo_var));
-		RuntimeObject* L_5 = V_0;
-		if (!L_5)
+		XRBaseInteractor_t4AF6FC9A7611B9417B4A43E11704AFF85B4A0FB4* L_5 = __this->___m_Interactor;
+		V_0 = ((RuntimeObject*)IsInst((RuntimeObject*)L_5, ICurveInteractionDataProvider_tCAD1F7E51653D0E39F0146E20903EAA6FE82FA59_il2cpp_TypeInfo_var));
+		RuntimeObject* L_6 = V_0;
+		V_2 = (bool)((!(((RuntimeObject*)(RuntimeObject*)L_6) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
+		bool L_7 = V_2;
+		if (!L_7)
 		{
-			goto IL_0047;
+			goto IL_0055;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/HideObjectWhenInteractorBlocked.cs:33>
-		RuntimeObject* L_6 = V_0;
-		__this->___m_CurveInteractionDataProvider = L_6;
-		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_CurveInteractionDataProvider), (void*)L_6);
+		RuntimeObject* L_8 = V_0;
+		__this->___m_CurveInteractionDataProvider = L_8;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_CurveInteractionDataProvider), (void*)L_8);
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/HideObjectWhenInteractorBlocked.cs:34>
 		__this->___m_HasCurveDataProvider = (bool)1;
 	}
 
-IL_0047:
+IL_0055:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/HideObjectWhenInteractorBlocked.cs:36>
 		return;
 	}
 }
-// Method Definition Index: 91734
+// Method Definition Index: 92362
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HideObjectWhenInteractorBlocked_Update_mEAEE1F87BFEDFF9E4E952B6FAAE5E0CC14210EFC (HideObjectWhenInteractorBlocked_tFF893F1B7C9DDC188C484B983256019D399F00E9* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11347,6 +12076,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HideObjectWhenInteractorBlocked_Update_m
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ICurveInteractionDataProvider_tCAD1F7E51653D0E39F0146E20903EAA6FE82FA59_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
 	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* G_B4_0 = NULL;
 	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* G_B3_0 = NULL;
 	int32_t G_B5_0 = 0;
@@ -11354,62 +12084,68 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HideObjectWhenInteractorBlocked_Update_m
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/HideObjectWhenInteractorBlocked.cs:43>
 		bool L_0 = __this->___m_HasCurveDataProvider;
-		if (!L_0)
+		V_0 = L_0;
+		bool L_1 = V_0;
+		if (!L_1)
 		{
-			goto IL_001f;
+			goto IL_0024;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/HideObjectWhenInteractorBlocked.cs:44>
-		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_1 = __this->___m_ObjectToHide;
-		RuntimeObject* L_2 = __this->___m_CurveInteractionDataProvider;
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_2 = __this->___m_ObjectToHide;
+		RuntimeObject* L_3 = __this->___m_CurveInteractionDataProvider;
+		NullCheck(L_3);
+		bool L_4;
+		L_4 = InterfaceFuncInvoker0< bool >::Invoke(0, ICurveInteractionDataProvider_tCAD1F7E51653D0E39F0146E20903EAA6FE82FA59_il2cpp_TypeInfo_var, L_3);
 		NullCheck(L_2);
-		bool L_3;
-		L_3 = InterfaceFuncInvoker0< bool >::Invoke(0, ICurveInteractionDataProvider_tCAD1F7E51653D0E39F0146E20903EAA6FE82FA59_il2cpp_TypeInfo_var, L_2);
-		NullCheck(L_1);
-		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_1, L_3, NULL);
-		return;
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_2, L_4, NULL);
+		goto IL_004e;
 	}
 
-IL_001f:
+IL_0024:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/HideObjectWhenInteractorBlocked.cs:46>
-		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_4 = __this->___m_ObjectToHide;
-		XRBaseInteractor_t4AF6FC9A7611B9417B4A43E11704AFF85B4A0FB4* L_5 = __this->___m_Interactor;
-		NullCheck(L_5);
-		bool L_6;
-		L_6 = Behaviour_get_isActiveAndEnabled_mEB4ECCE9761A7016BC619557CEFEA1A30D3BF28A(L_5, NULL);
-		if (!L_6)
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_5 = __this->___m_ObjectToHide;
+		XRBaseInteractor_t4AF6FC9A7611B9417B4A43E11704AFF85B4A0FB4* L_6 = __this->___m_Interactor;
+		NullCheck(L_6);
+		bool L_7;
+		L_7 = Behaviour_get_isActiveAndEnabled_mEB4ECCE9761A7016BC619557CEFEA1A30D3BF28A(L_6, NULL);
+		if (!L_7)
 		{
-			G_B4_0 = L_4;
-			goto IL_0042;
+			G_B4_0 = L_5;
+			goto IL_0047;
 		}
-		G_B3_0 = L_4;
+		G_B3_0 = L_5;
 	}
 	{
-		XRBaseInteractor_t4AF6FC9A7611B9417B4A43E11704AFF85B4A0FB4* L_7 = __this->___m_Interactor;
-		bool L_8;
-		L_8 = XRInteractorExtensions_IsBlockedByInteractionWithinGroup_m0DDF8DED74ED6C86C3CDA970E470EFE354092E7C(L_7, NULL);
-		G_B5_0 = ((((int32_t)L_8) == ((int32_t)0))? 1 : 0);
+		XRBaseInteractor_t4AF6FC9A7611B9417B4A43E11704AFF85B4A0FB4* L_8 = __this->___m_Interactor;
+		bool L_9;
+		L_9 = XRInteractorExtensions_IsBlockedByInteractionWithinGroup_m0DDF8DED74ED6C86C3CDA970E470EFE354092E7C(L_8, NULL);
+		G_B5_0 = ((((int32_t)L_9) == ((int32_t)0))? 1 : 0);
 		G_B5_1 = G_B3_0;
-		goto IL_0043;
+		goto IL_0048;
 	}
 
-IL_0042:
+IL_0047:
 	{
 		G_B5_0 = 0;
 		G_B5_1 = G_B4_0;
 	}
 
-IL_0043:
+IL_0048:
 	{
 		NullCheck(G_B5_1);
 		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(G_B5_1, (bool)G_B5_0, NULL);
+	}
+
+IL_004e:
+	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/HideObjectWhenInteractorBlocked.cs:47>
 		return;
 	}
 }
-// Method Definition Index: 91735
+// Method Definition Index: 92363
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HideObjectWhenInteractorBlocked__ctor_mB6F4F329FB9C299CFE8576538BA51EEE1B4370BE (HideObjectWhenInteractorBlocked_tFF893F1B7C9DDC188C484B983256019D399F00E9* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -11426,7 +12162,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HideObjectWhenInteractorBlocked__ctor_mB
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 91736
+// Method Definition Index: 92364
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* LocalPositionOffsetAffordanceReceiver_get_transformToTranslate_m4B628BADA1191F4FF9FDEEF3D8C06A01B66EEA79 (LocalPositionOffsetAffordanceReceiver_t80AA3C7E3F8F611E956801F4CEB708BA255EFD08* __this, const RuntimeMethod* method) 
 {
 	{
@@ -11435,7 +12171,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Transform_tB27202C6F4E36D225EE28A13E4D662BF99
 		return L_0;
 	}
 }
-// Method Definition Index: 91737
+// Method Definition Index: 92365
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LocalPositionOffsetAffordanceReceiver_set_transformToTranslate_m51039ECE106F088CB14D32B4071FE6A260E6BA7D (LocalPositionOffsetAffordanceReceiver_t80AA3C7E3F8F611E956801F4CEB708BA255EFD08* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11459,7 +12195,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LocalPositionOffsetAffordanceReceiver_se
 		return;
 	}
 }
-// Method Definition Index: 91738
+// Method Definition Index: 92366
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LocalPositionOffsetAffordanceReceiver_OnEnable_mF1286F85D4A10F40B727B28D190C01B0D541938C (LocalPositionOffsetAffordanceReceiver_t80AA3C7E3F8F611E956801F4CEB708BA255EFD08* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11482,7 +12218,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LocalPositionOffsetAffordanceReceiver_On
 		return;
 	}
 }
-// Method Definition Index: 91739
+// Method Definition Index: 92367
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E LocalPositionOffsetAffordanceReceiver_GetCurrentValueForCapture_m934738FBEC8127ED0804F9BEBA9B28EA279018AB (LocalPositionOffsetAffordanceReceiver_t80AA3C7E3F8F611E956801F4CEB708BA255EFD08* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11491,66 +12227,82 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC37
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
+	float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E V_1;
+	memset((&V_1), 0, sizeof(V_1));
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/LocalPositionOffsetAffordanceReceiver.cs:45>
 		bool L_0 = __this->___m_HasTransformToTranslate;
-		if (!L_0)
+		V_0 = L_0;
+		bool L_1 = V_0;
+		if (!L_1)
 		{
-			goto IL_001e;
+			goto IL_0023;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/LocalPositionOffsetAffordanceReceiver.cs:47>
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_1 = __this->___m_TransformToTranslate;
-		NullCheck(L_1);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2;
-		L_2 = Transform_get_localPosition_mA9C86B990DF0685EA1061A120218993FDCC60A95(L_1, NULL);
-		float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E L_3;
-		L_3 = float3_op_Implicit_mE1831A3AC179B7EB3236F8202EC8DD5CE05376AB(L_2, NULL);
-		__this->___m_InitialOffset = L_3;
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_2 = __this->___m_TransformToTranslate;
+		NullCheck(L_2);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3;
+		L_3 = Transform_get_localPosition_mA9C86B990DF0685EA1061A120218993FDCC60A95(L_2, NULL);
+		float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E L_4;
+		L_4 = float3_op_Implicit_mE1831A3AC179B7EB3236F8202EC8DD5CE05376AB(L_3, NULL);
+		__this->___m_InitialOffset = L_4;
 	}
 
-IL_001e:
+IL_0023:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/LocalPositionOffsetAffordanceReceiver.cs:50>
-		float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E L_4 = ((float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E_StaticFields*)il2cpp_codegen_static_fields_for(float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E_il2cpp_TypeInfo_var))->___zero;
-		return L_4;
+		float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E L_5 = ((float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E_StaticFields*)il2cpp_codegen_static_fields_for(float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E_il2cpp_TypeInfo_var))->___zero;
+		V_1 = L_5;
+		goto IL_002b;
+	}
+
+IL_002b:
+	{
+		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/LocalPositionOffsetAffordanceReceiver.cs:51>
+		float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E L_6 = V_1;
+		return L_6;
 	}
 }
-// Method Definition Index: 91740
+// Method Definition Index: 92368
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LocalPositionOffsetAffordanceReceiver_OnAffordanceValueUpdated_m35118C068B9C960E7C25B17E745C79C8F73D671C (LocalPositionOffsetAffordanceReceiver_t80AA3C7E3F8F611E956801F4CEB708BA255EFD08* __this, float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E ___0_newValue, const RuntimeMethod* method) 
 {
+	bool V_0 = false;
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/LocalPositionOffsetAffordanceReceiver.cs:56>
 		bool L_0 = __this->___m_HasTransformToTranslate;
-		if (!L_0)
+		V_0 = L_0;
+		bool L_1 = V_0;
+		if (!L_1)
 		{
-			goto IL_0024;
+			goto IL_002a;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/LocalPositionOffsetAffordanceReceiver.cs:58>
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_1 = __this->___m_TransformToTranslate;
-		float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E L_2 = __this->___m_InitialOffset;
-		float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E L_3 = ___0_newValue;
-		float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E L_4;
-		L_4 = float3_op_Addition_mFFCF4F7457594F5EFB0678C0DE90AAD3D3F6947B_inline(L_2, L_3, NULL);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_5;
-		L_5 = float3_op_Implicit_m9CC301DFD67EEFAA15CA05E91913E862B22326F6(L_4, NULL);
-		NullCheck(L_1);
-		Transform_set_localPosition_mDE1C997F7D79C0885210B7732B4BA50EE7D73134(L_1, L_5, NULL);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_2 = __this->___m_TransformToTranslate;
+		float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E L_3 = __this->___m_InitialOffset;
+		float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E L_4 = ___0_newValue;
+		float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E L_5;
+		L_5 = float3_op_Addition_mFFCF4F7457594F5EFB0678C0DE90AAD3D3F6947B_inline(L_3, L_4, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6;
+		L_6 = float3_op_Implicit_m9CC301DFD67EEFAA15CA05E91913E862B22326F6(L_5, NULL);
+		NullCheck(L_2);
+		Transform_set_localPosition_mDE1C997F7D79C0885210B7732B4BA50EE7D73134(L_2, L_6, NULL);
 	}
 
-IL_0024:
+IL_002a:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/LocalPositionOffsetAffordanceReceiver.cs:61>
-		float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E L_6 = ___0_newValue;
-		Vector3AffordanceReceiver_OnAffordanceValueUpdated_mBB5120B9FB6E709161DBD0AD58362174BC06F719(__this, L_6, NULL);
+		float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E L_7 = ___0_newValue;
+		Vector3AffordanceReceiver_OnAffordanceValueUpdated_mBB5120B9FB6E709161DBD0AD58362174BC06F719(__this, L_7, NULL);
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/LocalPositionOffsetAffordanceReceiver.cs:62>
 		return;
 	}
 }
-// Method Definition Index: 91741
+// Method Definition Index: 92369
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LocalPositionOffsetAffordanceReceiver_OnValidate_m38F9459261F16EE89038DA80FFB180DD087B88CB (LocalPositionOffsetAffordanceReceiver_t80AA3C7E3F8F611E956801F4CEB708BA255EFD08* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11559,32 +12311,35 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LocalPositionOffsetAffordanceReceiver_On
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/LocalPositionOffsetAffordanceReceiver.cs:69>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0 = __this->___m_TransformToTranslate;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_1)
+		V_0 = L_1;
+		bool L_2 = V_0;
+		if (!L_2)
 		{
-			goto IL_001a;
+			goto IL_001d;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/LocalPositionOffsetAffordanceReceiver.cs:70>
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_2;
-		L_2 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
-		__this->___m_TransformToTranslate = L_2;
-		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_TransformToTranslate), (void*)L_2);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_3;
+		L_3 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		__this->___m_TransformToTranslate = L_3;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_TransformToTranslate), (void*)L_3);
 	}
 
-IL_001a:
+IL_001d:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/LocalPositionOffsetAffordanceReceiver.cs:71>
 		return;
 	}
 }
-// Method Definition Index: 91742
+// Method Definition Index: 92370
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LocalPositionOffsetAffordanceReceiver__ctor_m323FADB127F0EF7ADDA36A7AFB1C71D5C30BC1AF (LocalPositionOffsetAffordanceReceiver_t80AA3C7E3F8F611E956801F4CEB708BA255EFD08* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11609,7 +12364,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LocalPositionOffsetAffordanceReceiver__c
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 91743
+// Method Definition Index: 92371
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR InputActionProperty_tE5B1633784A72FC044A0BB5C0BE140DD7BD84FAD MetaSystemGestureDetector_get_aimFlagsAction_m2C5805AB317B9939E6277CB717063E1E589907FF (MetaSystemGestureDetector_t476B40FD3E3296828C5A114BD02737744AF41507* __this, const RuntimeMethod* method) 
 {
 	{
@@ -11618,7 +12373,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR InputActionProperty_tE5B1633784A72FC044A0BB5C
 		return L_0;
 	}
 }
-// Method Definition Index: 91744
+// Method Definition Index: 92372
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MetaSystemGestureDetector_set_aimFlagsAction_m952D5A40B7C040E76B430C915A8B28ECB3F62C1B (MetaSystemGestureDetector_t476B40FD3E3296828C5A114BD02737744AF41507* __this, InputActionProperty_tE5B1633784A72FC044A0BB5C0BE140DD7BD84FAD ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11627,14 +12382,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MetaSystemGestureDetector_set_aimFlagsAc
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
+	bool V_1 = false;
+	int32_t G_B5_0 = 0;
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/MetaSystemGestureDetector.cs:62>
 		il2cpp_codegen_runtime_class_init_inline(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_il2cpp_TypeInfo_var);
 		bool L_0;
 		L_0 = Application_get_isPlaying_m25B0ABDFEF54F5370CD3F263A813540843D00F34(NULL);
-		if (!L_0)
+		V_0 = L_0;
+		bool L_1 = V_0;
+		if (!L_1)
 		{
-			goto IL_000d;
+			goto IL_0011;
 		}
 	}
 	{
@@ -11642,30 +12402,43 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MetaSystemGestureDetector_set_aimFlagsAc
 		MetaSystemGestureDetector_UnbindAimFlags_m9BCE9DF16D45F777D63BBE5285E51685F2E3801C(__this, NULL);
 	}
 
-IL_000d:
+IL_0011:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/MetaSystemGestureDetector.cs:65>
-		InputActionProperty_tE5B1633784A72FC044A0BB5C0BE140DD7BD84FAD L_1 = ___0_value;
-		__this->___m_AimFlagsAction = L_1;
+		InputActionProperty_tE5B1633784A72FC044A0BB5C0BE140DD7BD84FAD L_2 = ___0_value;
+		__this->___m_AimFlagsAction = L_2;
 		Il2CppCodeGenWriteBarrier((void**)&(((&__this->___m_AimFlagsAction))->___m_Action), (void*)NULL);
 		#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
 		Il2CppCodeGenWriteBarrier((void**)&(((&__this->___m_AimFlagsAction))->___m_Reference), (void*)NULL);
 		#endif
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/MetaSystemGestureDetector.cs:67>
 		il2cpp_codegen_runtime_class_init_inline(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_il2cpp_TypeInfo_var);
-		bool L_2;
-		L_2 = Application_get_isPlaying_m25B0ABDFEF54F5370CD3F263A813540843D00F34(NULL);
-		if (!L_2)
+		bool L_3;
+		L_3 = Application_get_isPlaying_m25B0ABDFEF54F5370CD3F263A813540843D00F34(NULL);
+		if (!L_3)
 		{
-			goto IL_0029;
+			goto IL_0027;
 		}
 	}
 	{
-		bool L_3;
-		L_3 = Behaviour_get_isActiveAndEnabled_mEB4ECCE9761A7016BC619557CEFEA1A30D3BF28A(__this, NULL);
-		if (!L_3)
+		bool L_4;
+		L_4 = Behaviour_get_isActiveAndEnabled_mEB4ECCE9761A7016BC619557CEFEA1A30D3BF28A(__this, NULL);
+		G_B5_0 = ((int32_t)(L_4));
+		goto IL_0028;
+	}
+
+IL_0027:
+	{
+		G_B5_0 = 0;
+	}
+
+IL_0028:
+	{
+		V_1 = (bool)G_B5_0;
+		bool L_5 = V_1;
+		if (!L_5)
 		{
-			goto IL_0029;
+			goto IL_0033;
 		}
 	}
 	{
@@ -11673,13 +12446,13 @@ IL_000d:
 		MetaSystemGestureDetector_BindAimFlags_mCC549E02D18E15D393769447B59914D2261B9FB6(__this, NULL);
 	}
 
-IL_0029:
+IL_0033:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/MetaSystemGestureDetector.cs:69>
 		return;
 	}
 }
-// Method Definition Index: 91745
+// Method Definition Index: 92373
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977* MetaSystemGestureDetector_get_systemGestureStarted_m32D8A43F2C9D2738E7A2D3F2C61D7BE624C226C8 (MetaSystemGestureDetector_t476B40FD3E3296828C5A114BD02737744AF41507* __this, const RuntimeMethod* method) 
 {
 	{
@@ -11688,7 +12461,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F
 		return L_0;
 	}
 }
-// Method Definition Index: 91746
+// Method Definition Index: 92374
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MetaSystemGestureDetector_set_systemGestureStarted_m56B4A305A63317E7F54B0A4F1038886FF117FFA6 (MetaSystemGestureDetector_t476B40FD3E3296828C5A114BD02737744AF41507* __this, UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -11699,7 +12472,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MetaSystemGestureDetector_set_systemGest
 		return;
 	}
 }
-// Method Definition Index: 91747
+// Method Definition Index: 92375
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977* MetaSystemGestureDetector_get_systemGestureEnded_mB04C5815904953F622CFC12FBA97EE30B9534586 (MetaSystemGestureDetector_t476B40FD3E3296828C5A114BD02737744AF41507* __this, const RuntimeMethod* method) 
 {
 	{
@@ -11708,7 +12481,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F
 		return L_0;
 	}
 }
-// Method Definition Index: 91748
+// Method Definition Index: 92376
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MetaSystemGestureDetector_set_systemGestureEnded_mC007E016BA98BD84EC3EA88051F4EF4CEEC03EAB (MetaSystemGestureDetector_t476B40FD3E3296828C5A114BD02737744AF41507* __this, UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -11719,7 +12492,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MetaSystemGestureDetector_set_systemGest
 		return;
 	}
 }
-// Method Definition Index: 91749
+// Method Definition Index: 92377
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977* MetaSystemGestureDetector_get_menuPressed_m753D80451BECA3D92A4712E28578B63FFE117087 (MetaSystemGestureDetector_t476B40FD3E3296828C5A114BD02737744AF41507* __this, const RuntimeMethod* method) 
 {
 	{
@@ -11728,7 +12501,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F
 		return L_0;
 	}
 }
-// Method Definition Index: 91750
+// Method Definition Index: 92378
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MetaSystemGestureDetector_set_menuPressed_m46EEEC1A31E2ED1012F2F822594C9A6BF00D8318 (MetaSystemGestureDetector_t476B40FD3E3296828C5A114BD02737744AF41507* __this, UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -11739,7 +12512,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MetaSystemGestureDetector_set_menuPresse
 		return;
 	}
 }
-// Method Definition Index: 91751
+// Method Definition Index: 92379
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* MetaSystemGestureDetector_get_systemGestureState_m941EF54EBED75B6F8C7C4EA920C3A37F7471CF8A (MetaSystemGestureDetector_t476B40FD3E3296828C5A114BD02737744AF41507* __this, const RuntimeMethod* method) 
 {
 	{
@@ -11748,7 +12521,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* MetaSystemGestureDetector_get_
 		return L_0;
 	}
 }
-// Method Definition Index: 91752
+// Method Definition Index: 92380
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MetaSystemGestureDetector_OnEnable_m3B14BE9ED3EFC8AC1705E39C66A7A074652DBB90 (MetaSystemGestureDetector_t476B40FD3E3296828C5A114BD02737744AF41507* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11758,6 +12531,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MetaSystemGestureDetector_OnEnable_m3B14
 		s_Il2CppMethodInitialized = true;
 	}
 	InputAction_t1B550AD2B55AF322AFB53CD28DA64081220D01CD* V_0 = NULL;
+	bool V_1 = false;
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/MetaSystemGestureDetector.cs:145>
 		MetaSystemGestureDetector_BindAimFlags_mCC549E02D18E15D393769447B59914D2261B9FB6(__this, NULL);
@@ -11768,27 +12542,29 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MetaSystemGestureDetector_OnEnable_m3B14
 		V_0 = L_1;
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/MetaSystemGestureDetector.cs:150>
 		InputAction_t1B550AD2B55AF322AFB53CD28DA64081220D01CD* L_2 = V_0;
-		if (!L_2)
+		V_1 = (bool)((!(((RuntimeObject*)(InputAction_t1B550AD2B55AF322AFB53CD28DA64081220D01CD*)L_2) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
+		bool L_3 = V_1;
+		if (!L_3)
 		{
-			goto IL_0023;
+			goto IL_002b;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/MetaSystemGestureDetector.cs:152>
-		InputAction_t1B550AD2B55AF322AFB53CD28DA64081220D01CD* L_3 = V_0;
-		NullCheck(L_3);
-		int32_t L_4;
-		L_4 = InputAction_ReadValue_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_mE5E9DB38576465AB81987CCC701100CC64849541(L_3, InputAction_ReadValue_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_mE5E9DB38576465AB81987CCC701100CC64849541_RuntimeMethod_var);
-		MetaSystemGestureDetector_UpdateAimFlags_m951BE31692BAA2A28618E0F8354BC9E907B4F4FC(__this, ((int64_t)L_4), (bool)1, NULL);
+		InputAction_t1B550AD2B55AF322AFB53CD28DA64081220D01CD* L_4 = V_0;
+		NullCheck(L_4);
+		int32_t L_5;
+		L_5 = InputAction_ReadValue_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_mE5E9DB38576465AB81987CCC701100CC64849541(L_4, InputAction_ReadValue_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_mE5E9DB38576465AB81987CCC701100CC64849541_RuntimeMethod_var);
+		MetaSystemGestureDetector_UpdateAimFlags_m951BE31692BAA2A28618E0F8354BC9E907B4F4FC(__this, ((int64_t)L_5), (bool)1, NULL);
 	}
 
-IL_0023:
+IL_002b:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/MetaSystemGestureDetector.cs:158>
 		return;
 	}
 }
-// Method Definition Index: 91753
+// Method Definition Index: 92381
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MetaSystemGestureDetector_OnDisable_m6DCC095C2E7BCB2927CFC799AEC744A6BFB4DA05 (MetaSystemGestureDetector_t476B40FD3E3296828C5A114BD02737744AF41507* __this, const RuntimeMethod* method) 
 {
 	{
@@ -11798,7 +12574,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MetaSystemGestureDetector_OnDisable_m6DC
 		return;
 	}
 }
-// Method Definition Index: 91754
+// Method Definition Index: 92382
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MetaSystemGestureDetector_BindAimFlags_mCC549E02D18E15D393769447B59914D2261B9FB6 (MetaSystemGestureDetector_t476B40FD3E3296828C5A114BD02737744AF41507* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11809,62 +12585,72 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MetaSystemGestureDetector_BindAimFlags_m
 		s_Il2CppMethodInitialized = true;
 	}
 	InputAction_t1B550AD2B55AF322AFB53CD28DA64081220D01CD* V_0 = NULL;
+	bool V_1 = false;
+	bool V_2 = false;
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/MetaSystemGestureDetector.cs:170>
 		bool L_0 = __this->___m_AimFlagsBound;
-		if (!L_0)
+		V_1 = L_0;
+		bool L_1 = V_1;
+		if (!L_1)
 		{
-			goto IL_0009;
+			goto IL_000d;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/MetaSystemGestureDetector.cs:171>
-		return;
+		goto IL_005c;
 	}
 
-IL_0009:
+IL_000d:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/MetaSystemGestureDetector.cs:173>
-		InputActionProperty_tE5B1633784A72FC044A0BB5C0BE140DD7BD84FAD* L_1 = (InputActionProperty_tE5B1633784A72FC044A0BB5C0BE140DD7BD84FAD*)(&__this->___m_AimFlagsAction);
-		InputAction_t1B550AD2B55AF322AFB53CD28DA64081220D01CD* L_2;
-		L_2 = InputActionProperty_get_action_mABF2197D9CC6586E5DFB0481CF9C1B2586F41A47(L_1, NULL);
-		V_0 = L_2;
+		InputActionProperty_tE5B1633784A72FC044A0BB5C0BE140DD7BD84FAD* L_2 = (InputActionProperty_tE5B1633784A72FC044A0BB5C0BE140DD7BD84FAD*)(&__this->___m_AimFlagsAction);
+		InputAction_t1B550AD2B55AF322AFB53CD28DA64081220D01CD* L_3;
+		L_3 = InputActionProperty_get_action_mABF2197D9CC6586E5DFB0481CF9C1B2586F41A47(L_2, NULL);
+		V_0 = L_3;
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/MetaSystemGestureDetector.cs:174>
-		InputAction_t1B550AD2B55AF322AFB53CD28DA64081220D01CD* L_3 = V_0;
-		if (L_3)
+		InputAction_t1B550AD2B55AF322AFB53CD28DA64081220D01CD* L_4 = V_0;
+		V_2 = (bool)((((RuntimeObject*)(InputAction_t1B550AD2B55AF322AFB53CD28DA64081220D01CD*)L_4) == ((RuntimeObject*)(RuntimeObject*)NULL))? 1 : 0);
+		bool L_5 = V_2;
+		if (!L_5)
 		{
-			goto IL_0019;
+			goto IL_0023;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/MetaSystemGestureDetector.cs:175>
-		return;
+		goto IL_005c;
 	}
 
-IL_0019:
+IL_0023:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/MetaSystemGestureDetector.cs:177>
-		InputAction_t1B550AD2B55AF322AFB53CD28DA64081220D01CD* L_4 = V_0;
-		Action_1_tEB0353AA1A112B6F2D921B58DCC9D9D4C0498E6E* L_5 = (Action_1_tEB0353AA1A112B6F2D921B58DCC9D9D4C0498E6E*)il2cpp_codegen_object_new(Action_1_tEB0353AA1A112B6F2D921B58DCC9D9D4C0498E6E_il2cpp_TypeInfo_var);
-		Action_1__ctor_mA763900B34C3394F230AE63708F530CA9A192B57(L_5, __this, (intptr_t)((void*)MetaSystemGestureDetector_OnAimFlagsActionPerformedOrCanceled_mA039A6CD5B5CAAE457D7672710A4A314ACCE12BD_RuntimeMethod_var), NULL);
-		NullCheck(L_4);
-		InputAction_add_performed_m0337FFA16EBEF7AE365C3B558CFDFF7BB9747B54(L_4, L_5, NULL);
-		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/MetaSystemGestureDetector.cs:178>
 		InputAction_t1B550AD2B55AF322AFB53CD28DA64081220D01CD* L_6 = V_0;
 		Action_1_tEB0353AA1A112B6F2D921B58DCC9D9D4C0498E6E* L_7 = (Action_1_tEB0353AA1A112B6F2D921B58DCC9D9D4C0498E6E*)il2cpp_codegen_object_new(Action_1_tEB0353AA1A112B6F2D921B58DCC9D9D4C0498E6E_il2cpp_TypeInfo_var);
 		Action_1__ctor_mA763900B34C3394F230AE63708F530CA9A192B57(L_7, __this, (intptr_t)((void*)MetaSystemGestureDetector_OnAimFlagsActionPerformedOrCanceled_mA039A6CD5B5CAAE457D7672710A4A314ACCE12BD_RuntimeMethod_var), NULL);
 		NullCheck(L_6);
-		InputAction_add_canceled_m69EC253E21CC314BFB350A86E294D0651F5ECA77(L_6, L_7, NULL);
+		InputAction_add_performed_m0337FFA16EBEF7AE365C3B558CFDFF7BB9747B54(L_6, L_7, NULL);
+		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/MetaSystemGestureDetector.cs:178>
+		InputAction_t1B550AD2B55AF322AFB53CD28DA64081220D01CD* L_8 = V_0;
+		Action_1_tEB0353AA1A112B6F2D921B58DCC9D9D4C0498E6E* L_9 = (Action_1_tEB0353AA1A112B6F2D921B58DCC9D9D4C0498E6E*)il2cpp_codegen_object_new(Action_1_tEB0353AA1A112B6F2D921B58DCC9D9D4C0498E6E_il2cpp_TypeInfo_var);
+		Action_1__ctor_mA763900B34C3394F230AE63708F530CA9A192B57(L_9, __this, (intptr_t)((void*)MetaSystemGestureDetector_OnAimFlagsActionPerformedOrCanceled_mA039A6CD5B5CAAE457D7672710A4A314ACCE12BD_RuntimeMethod_var), NULL);
+		NullCheck(L_8);
+		InputAction_add_canceled_m69EC253E21CC314BFB350A86E294D0651F5ECA77(L_8, L_9, NULL);
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/MetaSystemGestureDetector.cs:179>
 		__this->___m_AimFlagsBound = (bool)1;
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/MetaSystemGestureDetector.cs:181>
-		InputActionProperty_tE5B1633784A72FC044A0BB5C0BE140DD7BD84FAD L_8 = __this->___m_AimFlagsAction;
-		InputActionPropertyExtensions_EnableDirectAction_m4F6A0B5DD5EFACC0B84BFCBD5FA15491DBE9DA26(L_8, NULL);
+		InputActionProperty_tE5B1633784A72FC044A0BB5C0BE140DD7BD84FAD L_10 = __this->___m_AimFlagsAction;
+		InputActionPropertyExtensions_EnableDirectAction_m4F6A0B5DD5EFACC0B84BFCBD5FA15491DBE9DA26(L_10, NULL);
+	}
+
+IL_005c:
+	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/MetaSystemGestureDetector.cs:182>
 		return;
 	}
 }
-// Method Definition Index: 91755
+// Method Definition Index: 92383
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MetaSystemGestureDetector_UnbindAimFlags_m9BCE9DF16D45F777D63BBE5285E51685F2E3801C (MetaSystemGestureDetector_t476B40FD3E3296828C5A114BD02737744AF41507* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11875,62 +12661,72 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MetaSystemGestureDetector_UnbindAimFlags
 		s_Il2CppMethodInitialized = true;
 	}
 	InputAction_t1B550AD2B55AF322AFB53CD28DA64081220D01CD* V_0 = NULL;
+	bool V_1 = false;
+	bool V_2 = false;
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/MetaSystemGestureDetector.cs:186>
 		bool L_0 = __this->___m_AimFlagsBound;
-		if (L_0)
+		V_1 = (bool)((((int32_t)L_0) == ((int32_t)0))? 1 : 0);
+		bool L_1 = V_1;
+		if (!L_1)
 		{
-			goto IL_0009;
+			goto IL_0010;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/MetaSystemGestureDetector.cs:187>
-		return;
+		goto IL_005f;
 	}
 
-IL_0009:
+IL_0010:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/MetaSystemGestureDetector.cs:189>
-		InputActionProperty_tE5B1633784A72FC044A0BB5C0BE140DD7BD84FAD* L_1 = (InputActionProperty_tE5B1633784A72FC044A0BB5C0BE140DD7BD84FAD*)(&__this->___m_AimFlagsAction);
-		InputAction_t1B550AD2B55AF322AFB53CD28DA64081220D01CD* L_2;
-		L_2 = InputActionProperty_get_action_mABF2197D9CC6586E5DFB0481CF9C1B2586F41A47(L_1, NULL);
-		V_0 = L_2;
+		InputActionProperty_tE5B1633784A72FC044A0BB5C0BE140DD7BD84FAD* L_2 = (InputActionProperty_tE5B1633784A72FC044A0BB5C0BE140DD7BD84FAD*)(&__this->___m_AimFlagsAction);
+		InputAction_t1B550AD2B55AF322AFB53CD28DA64081220D01CD* L_3;
+		L_3 = InputActionProperty_get_action_mABF2197D9CC6586E5DFB0481CF9C1B2586F41A47(L_2, NULL);
+		V_0 = L_3;
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/MetaSystemGestureDetector.cs:190>
-		InputAction_t1B550AD2B55AF322AFB53CD28DA64081220D01CD* L_3 = V_0;
-		if (L_3)
+		InputAction_t1B550AD2B55AF322AFB53CD28DA64081220D01CD* L_4 = V_0;
+		V_2 = (bool)((((RuntimeObject*)(InputAction_t1B550AD2B55AF322AFB53CD28DA64081220D01CD*)L_4) == ((RuntimeObject*)(RuntimeObject*)NULL))? 1 : 0);
+		bool L_5 = V_2;
+		if (!L_5)
 		{
-			goto IL_0019;
+			goto IL_0026;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/MetaSystemGestureDetector.cs:191>
-		return;
+		goto IL_005f;
 	}
 
-IL_0019:
+IL_0026:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/MetaSystemGestureDetector.cs:193>
-		InputActionProperty_tE5B1633784A72FC044A0BB5C0BE140DD7BD84FAD L_4 = __this->___m_AimFlagsAction;
-		InputActionPropertyExtensions_DisableDirectAction_m976F69C07BC1AF691C6D3A1E03BBD4EA0D265932(L_4, NULL);
+		InputActionProperty_tE5B1633784A72FC044A0BB5C0BE140DD7BD84FAD L_6 = __this->___m_AimFlagsAction;
+		InputActionPropertyExtensions_DisableDirectAction_m976F69C07BC1AF691C6D3A1E03BBD4EA0D265932(L_6, NULL);
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/MetaSystemGestureDetector.cs:195>
-		InputAction_t1B550AD2B55AF322AFB53CD28DA64081220D01CD* L_5 = V_0;
-		Action_1_tEB0353AA1A112B6F2D921B58DCC9D9D4C0498E6E* L_6 = (Action_1_tEB0353AA1A112B6F2D921B58DCC9D9D4C0498E6E*)il2cpp_codegen_object_new(Action_1_tEB0353AA1A112B6F2D921B58DCC9D9D4C0498E6E_il2cpp_TypeInfo_var);
-		Action_1__ctor_mA763900B34C3394F230AE63708F530CA9A192B57(L_6, __this, (intptr_t)((void*)MetaSystemGestureDetector_OnAimFlagsActionPerformedOrCanceled_mA039A6CD5B5CAAE457D7672710A4A314ACCE12BD_RuntimeMethod_var), NULL);
-		NullCheck(L_5);
-		InputAction_remove_performed_m1BE84CED38F11F17C825FA782B35C92D708E6E44(L_5, L_6, NULL);
-		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/MetaSystemGestureDetector.cs:196>
 		InputAction_t1B550AD2B55AF322AFB53CD28DA64081220D01CD* L_7 = V_0;
 		Action_1_tEB0353AA1A112B6F2D921B58DCC9D9D4C0498E6E* L_8 = (Action_1_tEB0353AA1A112B6F2D921B58DCC9D9D4C0498E6E*)il2cpp_codegen_object_new(Action_1_tEB0353AA1A112B6F2D921B58DCC9D9D4C0498E6E_il2cpp_TypeInfo_var);
 		Action_1__ctor_mA763900B34C3394F230AE63708F530CA9A192B57(L_8, __this, (intptr_t)((void*)MetaSystemGestureDetector_OnAimFlagsActionPerformedOrCanceled_mA039A6CD5B5CAAE457D7672710A4A314ACCE12BD_RuntimeMethod_var), NULL);
 		NullCheck(L_7);
-		InputAction_remove_canceled_m7CF8D377C61DB1290E153C56312A7C075544AF7F(L_7, L_8, NULL);
+		InputAction_remove_performed_m1BE84CED38F11F17C825FA782B35C92D708E6E44(L_7, L_8, NULL);
+		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/MetaSystemGestureDetector.cs:196>
+		InputAction_t1B550AD2B55AF322AFB53CD28DA64081220D01CD* L_9 = V_0;
+		Action_1_tEB0353AA1A112B6F2D921B58DCC9D9D4C0498E6E* L_10 = (Action_1_tEB0353AA1A112B6F2D921B58DCC9D9D4C0498E6E*)il2cpp_codegen_object_new(Action_1_tEB0353AA1A112B6F2D921B58DCC9D9D4C0498E6E_il2cpp_TypeInfo_var);
+		Action_1__ctor_mA763900B34C3394F230AE63708F530CA9A192B57(L_10, __this, (intptr_t)((void*)MetaSystemGestureDetector_OnAimFlagsActionPerformedOrCanceled_mA039A6CD5B5CAAE457D7672710A4A314ACCE12BD_RuntimeMethod_var), NULL);
+		NullCheck(L_9);
+		InputAction_remove_canceled_m7CF8D377C61DB1290E153C56312A7C075544AF7F(L_9, L_10, NULL);
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/MetaSystemGestureDetector.cs:197>
 		__this->___m_AimFlagsBound = (bool)0;
+	}
+
+IL_005f:
+	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/MetaSystemGestureDetector.cs:198>
 		return;
 	}
 }
-// Method Definition Index: 91756
+// Method Definition Index: 92384
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MetaSystemGestureDetector_SetGestureState_mA8408914616784FF6321DC18D99C6CC46B0CE0C8 (MetaSystemGestureDetector_t476B40FD3E3296828C5A114BD02737744AF41507* __this, int32_t ___0_state, bool ___1_forceInvoke, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11940,16 +12736,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MetaSystemGestureDetector_SetGestureStat
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&BindableVariableBase_1_set_Value_m397C0DBE79B512C6383D85035C208443AD76AC7E_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977* G_B8_0 = NULL;
-	UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977* G_B7_0 = NULL;
+	bool V_0 = false;
+	int32_t V_1 = 0;
+	int32_t V_2 = 0;
+	int32_t G_B3_0 = 0;
 	UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977* G_B11_0 = NULL;
 	UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977* G_B10_0 = NULL;
+	UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977* G_B15_0 = NULL;
+	UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977* G_B14_0 = NULL;
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/MetaSystemGestureDetector.cs:202>
 		bool L_0 = ___1_forceInvoke;
 		if (L_0)
 		{
-			goto IL_0012;
+			goto IL_0014;
 		}
 	}
 	{
@@ -11958,89 +12758,126 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MetaSystemGestureDetector_SetGestureStat
 		int32_t L_2;
 		L_2 = BindableVariableBase_1_get_Value_mCB6FA52E7F1830E7FD9289E4F4FBE44948813802_inline(L_1, BindableVariableBase_1_get_Value_mCB6FA52E7F1830E7FD9289E4F4FBE44948813802_RuntimeMethod_var);
 		int32_t L_3 = ___0_state;
-		if ((!(((uint32_t)L_2) == ((uint32_t)L_3))))
+		G_B3_0 = ((((int32_t)L_2) == ((int32_t)L_3))? 1 : 0);
+		goto IL_0015;
+	}
+
+IL_0014:
+	{
+		G_B3_0 = 0;
+	}
+
+IL_0015:
+	{
+		V_0 = (bool)G_B3_0;
+		bool L_4 = V_0;
+		if (!L_4)
 		{
-			goto IL_0012;
+			goto IL_001b;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/MetaSystemGestureDetector.cs:203>
-		return;
+		goto IL_005f;
 	}
 
-IL_0012:
+IL_001b:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/MetaSystemGestureDetector.cs:205>
-		BindableEnum_1_t2DAF495BF038E3782E6ADC1CF417A3934BB6284C* L_4 = __this->___m_SystemGestureState;
-		int32_t L_5 = ___0_state;
-		NullCheck(L_4);
-		BindableVariableBase_1_set_Value_m397C0DBE79B512C6383D85035C208443AD76AC7E(L_4, L_5, BindableVariableBase_1_set_Value_m397C0DBE79B512C6383D85035C208443AD76AC7E_RuntimeMethod_var);
+		BindableEnum_1_t2DAF495BF038E3782E6ADC1CF417A3934BB6284C* L_5 = __this->___m_SystemGestureState;
 		int32_t L_6 = ___0_state;
-		if (!L_6)
-		{
-			goto IL_0026;
-		}
-	}
-	{
+		NullCheck(L_5);
+		BindableVariableBase_1_set_Value_m397C0DBE79B512C6383D85035C208443AD76AC7E(L_5, L_6, BindableVariableBase_1_set_Value_m397C0DBE79B512C6383D85035C208443AD76AC7E_RuntimeMethod_var);
+		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/MetaSystemGestureDetector.cs:206>
 		int32_t L_7 = ___0_state;
-		if ((((int32_t)L_7) == ((int32_t)1)))
+		V_2 = L_7;
+		int32_t L_8 = V_2;
+		V_1 = L_8;
+		int32_t L_9 = V_1;
+		if (!L_9)
 		{
 			goto IL_0037;
 		}
 	}
 	{
-		return;
-	}
-
-IL_0026:
-	{
-		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/MetaSystemGestureDetector.cs:209>
-		UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977* L_8 = __this->___m_SystemGestureEnded;
-		UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977* L_9 = L_8;
-		if (L_9)
-		{
-			G_B8_0 = L_9;
-			goto IL_0031;
-		}
-		G_B7_0 = L_9;
-	}
-	{
-		return;
+		goto IL_0031;
 	}
 
 IL_0031:
 	{
-		NullCheck(G_B8_0);
-		UnityEvent_Invoke_mFBF80D59B03C30C5FE6A06F897D954ACADE061D2(G_B8_0, NULL);
-		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/MetaSystemGestureDetector.cs:210>
-		return;
+		int32_t L_10 = V_1;
+		if ((((int32_t)L_10) == ((int32_t)1)))
+		{
+			goto IL_004b;
+		}
+	}
+	{
+		goto IL_005f;
 	}
 
 IL_0037:
 	{
-		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/MetaSystemGestureDetector.cs:212>
-		UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977* L_10 = __this->___m_SystemGestureStarted;
-		UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977* L_11 = L_10;
-		if (L_11)
+		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/MetaSystemGestureDetector.cs:209>
+		UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977* L_11 = __this->___m_SystemGestureEnded;
+		UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977* L_12 = L_11;
+		if (L_12)
 		{
-			G_B11_0 = L_11;
-			goto IL_0042;
+			G_B11_0 = L_12;
+			goto IL_0043;
 		}
-		G_B10_0 = L_11;
+		G_B10_0 = L_12;
 	}
 	{
-		return;
+		goto IL_0049;
 	}
 
-IL_0042:
+IL_0043:
 	{
 		NullCheck(G_B11_0);
 		UnityEvent_Invoke_mFBF80D59B03C30C5FE6A06F897D954ACADE061D2(G_B11_0, NULL);
+	}
+
+IL_0049:
+	{
+		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/MetaSystemGestureDetector.cs:210>
+		goto IL_005f;
+	}
+
+IL_004b:
+	{
+		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/MetaSystemGestureDetector.cs:212>
+		UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977* L_13 = __this->___m_SystemGestureStarted;
+		UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977* L_14 = L_13;
+		if (L_14)
+		{
+			G_B15_0 = L_14;
+			goto IL_0057;
+		}
+		G_B14_0 = L_14;
+	}
+	{
+		goto IL_005d;
+	}
+
+IL_0057:
+	{
+		NullCheck(G_B15_0);
+		UnityEvent_Invoke_mFBF80D59B03C30C5FE6A06F897D954ACADE061D2(G_B15_0, NULL);
+	}
+
+IL_005d:
+	{
+		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/MetaSystemGestureDetector.cs:213>
+		goto IL_005f;
+	}
+
+IL_005f:
+	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/MetaSystemGestureDetector.cs:215>
 		return;
 	}
 }
-// Method Definition Index: 91757
+// Method Definition Index: 92385
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MetaSystemGestureDetector_UpdateAimFlags_m951BE31692BAA2A28618E0F8354BC9E907B4F4FC (MetaSystemGestureDetector_t476B40FD3E3296828C5A114BD02737744AF41507* __this, uint64_t ___0_value, bool ___1_forceInvoke, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12053,126 +12890,161 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MetaSystemGestureDetector_UpdateAimFlags
 	bool V_1 = false;
 	bool V_2 = false;
 	bool V_3 = false;
+	bool V_4 = false;
+	bool V_5 = false;
+	bool V_6 = false;
+	bool V_7 = false;
+	bool V_8 = false;
 	UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977* G_B3_0 = NULL;
 	UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977* G_B2_0 = NULL;
+	int32_t G_B12_0 = 0;
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/MetaSystemGestureDetector.cs:220>
 		uint64_t L_0 = __this->___m_AimFlags;
+		V_0 = (bool)((!(((uint64_t)((int64_t)((int64_t)L_0&((int64_t)((int32_t)256))))) <= ((uint64_t)((int64_t)0))))? 1 : 0);
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/MetaSystemGestureDetector.cs:221>
 		uint64_t L_1 = ___0_value;
 		__this->___m_AimFlags = L_1;
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/MetaSystemGestureDetector.cs:222>
 		uint64_t L_2 = __this->___m_AimFlags;
-		V_0 = (bool)((!(((uint64_t)((int64_t)((int64_t)L_2&((int64_t)((int32_t)64))))) <= ((uint64_t)((int64_t)0))))? 1 : 0);
+		V_1 = (bool)((!(((uint64_t)((int64_t)((int64_t)L_2&((int64_t)((int32_t)64))))) <= ((uint64_t)((int64_t)0))))? 1 : 0);
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/MetaSystemGestureDetector.cs:223>
 		uint64_t L_3 = __this->___m_AimFlags;
-		V_1 = (bool)((!(((uint64_t)((int64_t)((int64_t)L_3&((int64_t)((int32_t)256))))) <= ((uint64_t)((int64_t)0))))? 1 : 0);
+		V_2 = (bool)((!(((uint64_t)((int64_t)((int64_t)L_3&((int64_t)((int32_t)256))))) <= ((uint64_t)((int64_t)0))))? 1 : 0);
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/MetaSystemGestureDetector.cs:224>
 		uint64_t L_4 = __this->___m_AimFlags;
-		V_2 = (bool)((!(((uint64_t)((int64_t)((int64_t)L_4&((int64_t)2)))) <= ((uint64_t)((int64_t)0))))? 1 : 0);
+		V_3 = (bool)((!(((uint64_t)((int64_t)((int64_t)L_4&((int64_t)2)))) <= ((uint64_t)((int64_t)0))))? 1 : 0);
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/MetaSystemGestureDetector.cs:225>
 		uint64_t L_5 = __this->___m_AimFlags;
-		V_3 = (bool)((!(((uint64_t)((int64_t)((int64_t)L_5&((int64_t)4)))) <= ((uint64_t)((int64_t)0))))? 1 : 0);
+		V_4 = (bool)((!(((uint64_t)((int64_t)((int64_t)L_5&((int64_t)4)))) <= ((uint64_t)((int64_t)0))))? 1 : 0);
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/MetaSystemGestureDetector.cs:227>
-		bool L_6 = V_1;
-		if (!((int32_t)(((((int32_t)((!(((uint64_t)((int64_t)((int64_t)L_0&((int64_t)((int32_t)256))))) <= ((uint64_t)((int64_t)0))))? 1 : 0)) == ((int32_t)0))? 1 : 0)&(int32_t)L_6)))
+		bool L_6 = V_0;
+		bool L_7 = V_2;
+		V_5 = (bool)((int32_t)(((((int32_t)L_6) == ((int32_t)0))? 1 : 0)&(int32_t)L_7));
+		bool L_8 = V_5;
+		if (!L_8)
 		{
-			goto IL_006d;
+			goto IL_0078;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/MetaSystemGestureDetector.cs:229>
-		UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977* L_7 = __this->___m_MenuPressed;
-		UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977* L_8 = L_7;
-		if (L_8)
+		UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977* L_9 = __this->___m_MenuPressed;
+		UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977* L_10 = L_9;
+		if (L_10)
 		{
-			G_B3_0 = L_8;
-			goto IL_0068;
+			G_B3_0 = L_10;
+			goto IL_0071;
 		}
-		G_B2_0 = L_8;
+		G_B2_0 = L_10;
 	}
 	{
-		goto IL_006d;
+		goto IL_0077;
 	}
 
-IL_0068:
+IL_0071:
 	{
 		NullCheck(G_B3_0);
 		UnityEvent_Invoke_mFBF80D59B03C30C5FE6A06F897D954ACADE061D2(G_B3_0, NULL);
 	}
 
-IL_006d:
+IL_0077:
+	{
+	}
+
+IL_0078:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/MetaSystemGestureDetector.cs:232>
-		bool L_9 = V_0;
-		bool L_10 = V_1;
-		if (!((int32_t)((int32_t)L_9|(int32_t)L_10)))
+		bool L_11 = V_1;
+		bool L_12 = V_2;
+		V_6 = (bool)((int32_t)((int32_t)L_11|(int32_t)L_12));
+		bool L_13 = V_6;
+		if (!L_13)
 		{
-			goto IL_007b;
+			goto IL_008d;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/MetaSystemGestureDetector.cs:234>
-		bool L_11 = ___1_forceInvoke;
-		MetaSystemGestureDetector_SetGestureState_mA8408914616784FF6321DC18D99C6CC46B0CE0C8(__this, 1, L_11, NULL);
+		bool L_14 = ___1_forceInvoke;
+		MetaSystemGestureDetector_SetGestureState_mA8408914616784FF6321DC18D99C6CC46B0CE0C8(__this, 1, L_14, NULL);
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/MetaSystemGestureDetector.cs:235>
-		return;
+		goto IL_00d0;
 	}
 
-IL_007b:
+IL_008d:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/MetaSystemGestureDetector.cs:238>
-		bool L_12 = V_2;
-		if (!L_12)
-		{
-			goto IL_0087;
-		}
-	}
-	{
-		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/MetaSystemGestureDetector.cs:240>
-		bool L_13 = ___1_forceInvoke;
-		MetaSystemGestureDetector_SetGestureState_mA8408914616784FF6321DC18D99C6CC46B0CE0C8(__this, 0, L_13, NULL);
-		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/MetaSystemGestureDetector.cs:241>
-		return;
-	}
-
-IL_0087:
-	{
-		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/MetaSystemGestureDetector.cs:246>
-		bool L_14 = V_3;
-		if (!L_14)
-		{
-			goto IL_00a0;
-		}
-	}
-	{
-		BindableEnum_1_t2DAF495BF038E3782E6ADC1CF417A3934BB6284C* L_15 = __this->___m_SystemGestureState;
-		NullCheck(L_15);
-		int32_t L_16;
-		L_16 = BindableVariableBase_1_get_Value_mCB6FA52E7F1830E7FD9289E4F4FBE44948813802_inline(L_15, BindableVariableBase_1_get_Value_mCB6FA52E7F1830E7FD9289E4F4FBE44948813802_RuntimeMethod_var);
+		bool L_15 = V_3;
+		V_7 = L_15;
+		bool L_16 = V_7;
 		if (!L_16)
 		{
 			goto IL_00a0;
 		}
 	}
 	{
-		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/MetaSystemGestureDetector.cs:248>
+		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/MetaSystemGestureDetector.cs:240>
 		bool L_17 = ___1_forceInvoke;
-		MetaSystemGestureDetector_SetGestureState_mA8408914616784FF6321DC18D99C6CC46B0CE0C8(__this, 1, L_17, NULL);
-		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/MetaSystemGestureDetector.cs:249>
-		return;
+		MetaSystemGestureDetector_SetGestureState_mA8408914616784FF6321DC18D99C6CC46B0CE0C8(__this, 0, L_17, NULL);
+		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/MetaSystemGestureDetector.cs:241>
+		goto IL_00d0;
 	}
 
 IL_00a0:
 	{
+		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/MetaSystemGestureDetector.cs:246>
+		bool L_18 = V_4;
+		if (!L_18)
+		{
+			goto IL_00b4;
+		}
+	}
+	{
+		BindableEnum_1_t2DAF495BF038E3782E6ADC1CF417A3934BB6284C* L_19 = __this->___m_SystemGestureState;
+		NullCheck(L_19);
+		int32_t L_20;
+		L_20 = BindableVariableBase_1_get_Value_mCB6FA52E7F1830E7FD9289E4F4FBE44948813802_inline(L_19, BindableVariableBase_1_get_Value_mCB6FA52E7F1830E7FD9289E4F4FBE44948813802_RuntimeMethod_var);
+		G_B12_0 = ((!(((uint32_t)L_20) <= ((uint32_t)0)))? 1 : 0);
+		goto IL_00b5;
+	}
+
+IL_00b4:
+	{
+		G_B12_0 = 0;
+	}
+
+IL_00b5:
+	{
+		V_8 = (bool)G_B12_0;
+		bool L_21 = V_8;
+		if (!L_21)
+		{
+			goto IL_00c7;
+		}
+	}
+	{
+		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/MetaSystemGestureDetector.cs:248>
+		bool L_22 = ___1_forceInvoke;
+		MetaSystemGestureDetector_SetGestureState_mA8408914616784FF6321DC18D99C6CC46B0CE0C8(__this, 1, L_22, NULL);
+		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/MetaSystemGestureDetector.cs:249>
+		goto IL_00d0;
+	}
+
+IL_00c7:
+	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/MetaSystemGestureDetector.cs:252>
-		bool L_18 = ___1_forceInvoke;
-		MetaSystemGestureDetector_SetGestureState_mA8408914616784FF6321DC18D99C6CC46B0CE0C8(__this, 0, L_18, NULL);
+		bool L_23 = ___1_forceInvoke;
+		MetaSystemGestureDetector_SetGestureState_mA8408914616784FF6321DC18D99C6CC46B0CE0C8(__this, 0, L_23, NULL);
+	}
+
+IL_00d0:
+	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/MetaSystemGestureDetector.cs:253>
 		return;
 	}
 }
-// Method Definition Index: 91758
+// Method Definition Index: 92386
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MetaSystemGestureDetector_OnAimFlagsActionPerformedOrCanceled_mA039A6CD5B5CAAE457D7672710A4A314ACCE12BD (MetaSystemGestureDetector_t476B40FD3E3296828C5A114BD02737744AF41507* __this, CallbackContext_tB251EE41F509C6E8A6B05EC97C029A45DF4F5FA8 ___0_context, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12190,7 +13062,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MetaSystemGestureDetector_OnAimFlagsActi
 		return;
 	}
 }
-// Method Definition Index: 91759
+// Method Definition Index: 92387
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MetaSystemGestureDetector__ctor_mF5508C719F65E5677F3CBA6B36FC1ADA4D6BFF88 (MetaSystemGestureDetector_t476B40FD3E3296828C5A114BD02737744AF41507* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12239,7 +13111,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MetaSystemGestureDetector__ctor_mF5508C7
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 91760
+// Method Definition Index: 92388
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OneEuroFilterVector3__ctor_m0A4D4430F87ED1FFB2509D3A0FEE3EF9908203B5 (OneEuroFilterVector3_t71848A0EF10F7FB56132C476132C61D96078B8B3* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_initialRawValue, float ___1_minCutoff, float ___2_beta, const RuntimeMethod* method) 
 {
 	{
@@ -12261,7 +13133,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OneEuroFilterVector3__ctor_m0A4D4430F87E
 		return;
 	}
 }
-// Method Definition Index: 91761
+// Method Definition Index: 92389
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OneEuroFilterVector3_Initialize_m61A3828A7C86A0A1B51364B2C784EBCE925DA4B2 (OneEuroFilterVector3_t71848A0EF10F7FB56132C476132C61D96078B8B3* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_initialRawValue, const RuntimeMethod* method) 
 {
 	{
@@ -12275,9 +13147,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OneEuroFilterVector3_Initialize_m61A3828
 		return;
 	}
 }
-// Method Definition Index: 91762
+// Method Definition Index: 92390
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 OneEuroFilterVector3_Filter_m7FF7A90C7C87CA0CC3BBD4F510A0972C61B08C5A (OneEuroFilterVector3_t71848A0EF10F7FB56132C476132C61D96078B8B3* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_rawValue, float ___1_deltaTime, const RuntimeMethod* method) 
 {
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/OneEuroFilterVector3.cs:87>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ___0_rawValue;
@@ -12286,114 +13160,159 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A
 		float L_3 = __this->___m_Beta;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4;
 		L_4 = OneEuroFilterVector3_Filter_m9A180E6E60F1BA648E5C930C1BB2B82FDA57D4EE(__this, L_0, L_1, L_2, L_3, NULL);
-		return L_4;
+		V_0 = L_4;
+		goto IL_0018;
+	}
+
+IL_0018:
+	{
+		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/OneEuroFilterVector3.cs:88>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_5 = V_0;
+		return L_5;
 	}
 }
-// Method Definition Index: 91763
+// Method Definition Index: 92391
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 OneEuroFilterVector3_Filter_m9A180E6E60F1BA648E5C930C1BB2B82FDA57D4EE (OneEuroFilterVector3_t71848A0EF10F7FB56132C476132C61D96078B8B3* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_rawValue, float ___1_deltaTime, float ___2_minCutoff, float ___3_beta, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
 	float V_1 = 0.0f;
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_2;
 	memset((&V_2), 0, sizeof(V_2));
-	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_3;
-	memset((&V_3), 0, sizeof(V_3));
+	bool V_3 = false;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_4;
+	memset((&V_4), 0, sizeof(V_4));
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_5;
+	memset((&V_5), 0, sizeof(V_5));
+	int32_t G_B4_0 = 0;
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/OneEuroFilterVector3.cs:103>
 		float L_0 = ___1_deltaTime;
 		if ((((float)L_0) < ((float)(0.00100000005f))))
 		{
-			goto IL_0019;
+			goto IL_001c;
 		}
 	}
 	{
 		float L_1 = ___2_minCutoff;
 		if ((((float)L_1) < ((float)(0.0f))))
 		{
-			goto IL_0019;
+			goto IL_001c;
 		}
 	}
 	{
 		float L_2 = ___3_beta;
-		if ((!(((float)L_2) < ((float)(0.0f)))))
+		G_B4_0 = ((((float)L_2) < ((float)(0.0f)))? 1 : 0);
+		goto IL_001d;
+	}
+
+IL_001c:
+	{
+		G_B4_0 = 1;
+	}
+
+IL_001d:
+	{
+		V_3 = (bool)G_B4_0;
+		bool L_3 = V_3;
+		if (!L_3)
 		{
-			goto IL_0020;
+			goto IL_002b;
 		}
 	}
-
-IL_0019:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/OneEuroFilterVector3.cs:104>
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3 = __this->___m_LastFilteredValue;
-		return L_3;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4 = __this->___m_LastFilteredValue;
+		V_4 = L_4;
+		goto IL_0075;
 	}
 
-IL_0020:
+IL_002b:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/OneEuroFilterVector3.cs:109>
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4 = ___0_rawValue;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_5 = __this->___m_LastRawValue;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6;
-		L_6 = Vector3_op_Subtraction_mE42023FF80067CB44A1D4A27EB7CF2B24CABB828_inline(L_4, L_5, NULL);
-		float L_7 = ___1_deltaTime;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_8;
-		L_8 = Vector3_op_Division_mCC6BB24E372AB96B8380D1678446EF6A8BAE13BB_inline(L_6, L_7, NULL);
-		V_3 = L_8;
-		float L_9;
-		L_9 = Vector3_get_magnitude_mF0D6017E90B345F1F52D1CC564C640F1A847AF2D_inline((&V_3), NULL);
-		V_0 = L_9;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_5 = ___0_rawValue;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6 = __this->___m_LastRawValue;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_7;
+		L_7 = Vector3_op_Subtraction_mE42023FF80067CB44A1D4A27EB7CF2B24CABB828_inline(L_5, L_6, NULL);
+		float L_8 = ___1_deltaTime;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_9;
+		L_9 = Vector3_op_Division_mCC6BB24E372AB96B8380D1678446EF6A8BAE13BB_inline(L_7, L_8, NULL);
+		V_5 = L_9;
+		float L_10;
+		L_10 = Vector3_get_magnitude_mF0D6017E90B345F1F52D1CC564C640F1A847AF2D_inline((&V_5), NULL);
+		V_0 = L_10;
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/OneEuroFilterVector3.cs:113>
-		float L_10 = ___2_minCutoff;
-		float L_11 = ___3_beta;
-		float L_12 = V_0;
-		float L_13 = ___1_deltaTime;
-		float L_14;
-		L_14 = OneEuroFilterVector3_ComputeAlpha_m080BCA51525F137888E3385C83DC431792636D18(((float)il2cpp_codegen_add(L_10, ((float)il2cpp_codegen_multiply(L_11, L_12)))), L_13, NULL);
-		V_1 = L_14;
+		float L_11 = ___2_minCutoff;
+		float L_12 = ___3_beta;
+		float L_13 = V_0;
+		float L_14 = ___1_deltaTime;
+		float L_15;
+		L_15 = OneEuroFilterVector3_ComputeAlpha_m080BCA51525F137888E3385C83DC431792636D18(((float)il2cpp_codegen_add(L_11, ((float)il2cpp_codegen_multiply(L_12, L_13)))), L_14, NULL);
+		V_1 = L_15;
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/OneEuroFilterVector3.cs:116>
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_15 = __this->___m_LastFilteredValue;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_16 = ___0_rawValue;
-		float L_17 = V_1;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_18;
-		L_18 = Vector3_Lerp_m3A906D0530A94FAABB94F0F905E84D99BE85C3F8_inline(L_15, L_16, L_17, NULL);
-		V_2 = L_18;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_16 = __this->___m_LastFilteredValue;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_17 = ___0_rawValue;
+		float L_18 = V_1;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_19;
+		L_19 = Vector3_Lerp_m3A906D0530A94FAABB94F0F905E84D99BE85C3F8_inline(L_16, L_17, L_18, NULL);
+		V_2 = L_19;
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/OneEuroFilterVector3.cs:118>
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_19 = ___0_rawValue;
-		__this->___m_LastRawValue = L_19;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_20 = ___0_rawValue;
+		__this->___m_LastRawValue = L_20;
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/OneEuroFilterVector3.cs:119>
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_20 = V_2;
-		__this->___m_LastFilteredValue = L_20;
-		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/OneEuroFilterVector3.cs:121>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_21 = V_2;
-		return L_21;
+		__this->___m_LastFilteredValue = L_21;
+		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/OneEuroFilterVector3.cs:121>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_22 = V_2;
+		V_4 = L_22;
+		goto IL_0075;
+	}
+
+IL_0075:
+	{
+		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/OneEuroFilterVector3.cs:122>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_23 = V_4;
+		return L_23;
 	}
 }
-// Method Definition Index: 91764
+// Method Definition Index: 92392
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float OneEuroFilterVector3_ComputeAlpha_m080BCA51525F137888E3385C83DC431792636D18 (float ___0_cutoffFrequency, float ___1_deltaTime, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
+	bool V_1 = false;
+	float V_2 = 0.0f;
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/OneEuroFilterVector3.cs:128>
 		float L_0 = ___0_cutoffFrequency;
-		if ((!(((float)L_0) <= ((float)(0.0f)))))
+		V_1 = (bool)((((int32_t)((!(((float)L_0) <= ((float)(0.0f))))? 1 : 0)) == ((int32_t)0))? 1 : 0);
+		bool L_1 = V_1;
+		if (!L_1)
 		{
-			goto IL_000e;
+			goto IL_0018;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/OneEuroFilterVector3.cs:129>
-		return (0.0f);
+		V_2 = (0.0f);
+		goto IL_0038;
 	}
 
-IL_000e:
+IL_0018:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/OneEuroFilterVector3.cs:131>
-		float L_1 = ___0_cutoffFrequency;
-		V_0 = ((float)((1.0f)/((float)il2cpp_codegen_multiply((6.28318548f), L_1))));
+		float L_2 = ___0_cutoffFrequency;
+		V_0 = ((float)((1.0f)/((float)il2cpp_codegen_multiply((6.28318548f), L_2))));
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/OneEuroFilterVector3.cs:132>
-		float L_2 = V_0;
-		float L_3 = ___1_deltaTime;
-		return ((float)((1.0f)/((float)il2cpp_codegen_add((1.0f), ((float)(L_2/L_3))))));
+		float L_3 = V_0;
+		float L_4 = ___1_deltaTime;
+		V_2 = ((float)((1.0f)/((float)il2cpp_codegen_add((1.0f), ((float)(L_3/L_4))))));
+		goto IL_0038;
+	}
+
+IL_0038:
+	{
+		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/OneEuroFilterVector3.cs:133>
+		float L_5 = V_2;
+		return L_5;
 	}
 }
 #ifdef __clang__
@@ -12404,7 +13323,7 @@ IL_000e:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 91765
+// Method Definition Index: 92393
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PinchPointFollow_OnEnable_mA638AFC894D304EB87EA77CAC5D3EA1E8792CE2E (PinchPointFollow_tCD3FAB10E82231C7AB75912BC57946C882926007* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12420,104 +13339,113 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PinchPointFollow_OnEnable_mA638AFC894D30
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UnityEvent_1_AddListener_m99A4E8A2A6CA8CE961FC4C7D493AA7CCAABC075F_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
+	bool V_1 = false;
+	bool V_2 = false;
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PinchPointFollow.cs:65>
 		XRHandTrackingEvents_tF1DA1153E15422968E62D8B84B99D5C00018574C* L_0 = __this->___m_XRHandTrackingEvents;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_1)
+		V_0 = L_1;
+		bool L_2 = V_0;
+		if (!L_2)
 		{
-			goto IL_002a;
+			goto IL_002e;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PinchPointFollow.cs:66>
-		XRHandTrackingEvents_tF1DA1153E15422968E62D8B84B99D5C00018574C* L_2 = __this->___m_XRHandTrackingEvents;
-		NullCheck(L_2);
-		HandUpdatedEvent_t74C37E98CEE73FC31A297B62298B2B48C247ED4F* L_3;
-		L_3 = XRHandTrackingEvents_get_jointsUpdated_m6C6EE24CBAB5FC3EB60054CF339D6A188EF5427D_inline(L_2, NULL);
-		UnityAction_1_tD8E577BBDA15F91FFFDAAEAA34D63D17B25A275D* L_4 = (UnityAction_1_tD8E577BBDA15F91FFFDAAEAA34D63D17B25A275D*)il2cpp_codegen_object_new(UnityAction_1_tD8E577BBDA15F91FFFDAAEAA34D63D17B25A275D_il2cpp_TypeInfo_var);
-		UnityAction_1__ctor_m30EFFD8F09529B3469E99DCF5EC509D0F069270B(L_4, __this, (intptr_t)((void*)PinchPointFollow_OnJointsUpdated_mB80D533063E17091BC9842EBA5AC7C5ABF356823_RuntimeMethod_var), NULL);
+		XRHandTrackingEvents_tF1DA1153E15422968E62D8B84B99D5C00018574C* L_3 = __this->___m_XRHandTrackingEvents;
 		NullCheck(L_3);
-		UnityEvent_1_AddListener_m99A4E8A2A6CA8CE961FC4C7D493AA7CCAABC075F(L_3, L_4, UnityEvent_1_AddListener_m99A4E8A2A6CA8CE961FC4C7D493AA7CCAABC075F_RuntimeMethod_var);
+		HandUpdatedEvent_t74C37E98CEE73FC31A297B62298B2B48C247ED4F* L_4;
+		L_4 = XRHandTrackingEvents_get_jointsUpdated_m6C6EE24CBAB5FC3EB60054CF339D6A188EF5427D_inline(L_3, NULL);
+		UnityAction_1_tD8E577BBDA15F91FFFDAAEAA34D63D17B25A275D* L_5 = (UnityAction_1_tD8E577BBDA15F91FFFDAAEAA34D63D17B25A275D*)il2cpp_codegen_object_new(UnityAction_1_tD8E577BBDA15F91FFFDAAEAA34D63D17B25A275D_il2cpp_TypeInfo_var);
+		UnityAction_1__ctor_m30EFFD8F09529B3469E99DCF5EC509D0F069270B(L_5, __this, (intptr_t)((void*)PinchPointFollow_OnJointsUpdated_mB80D533063E17091BC9842EBA5AC7C5ABF356823_RuntimeMethod_var), NULL);
+		NullCheck(L_4);
+		UnityEvent_1_AddListener_m99A4E8A2A6CA8CE961FC4C7D493AA7CCAABC075F(L_4, L_5, UnityEvent_1_AddListener_m99A4E8A2A6CA8CE961FC4C7D493AA7CCAABC075F_RuntimeMethod_var);
 	}
 
-IL_002a:
+IL_002e:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PinchPointFollow.cs:68>
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_5;
-		L_5 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
-		NullCheck(L_5);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6;
-		L_6 = Transform_get_localPosition_mA9C86B990DF0685EA1061A120218993FDCC60A95(L_5, NULL);
-		OneEuroFilterVector3_t71848A0EF10F7FB56132C476132C61D96078B8B3* L_7 = (OneEuroFilterVector3_t71848A0EF10F7FB56132C476132C61D96078B8B3*)il2cpp_codegen_object_new(OneEuroFilterVector3_t71848A0EF10F7FB56132C476132C61D96078B8B3_il2cpp_TypeInfo_var);
-		OneEuroFilterVector3__ctor_m0A4D4430F87ED1FFB2509D3A0FEE3EF9908203B5(L_7, L_6, (50.0f), (10.0f), NULL);
-		__this->___m_OneEuroFilterVector3 = L_7;
-		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_OneEuroFilterVector3), (void*)L_7);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_6;
+		L_6 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		NullCheck(L_6);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_7;
+		L_7 = Transform_get_localPosition_mA9C86B990DF0685EA1061A120218993FDCC60A95(L_6, NULL);
+		OneEuroFilterVector3_t71848A0EF10F7FB56132C476132C61D96078B8B3* L_8 = (OneEuroFilterVector3_t71848A0EF10F7FB56132C476132C61D96078B8B3*)il2cpp_codegen_object_new(OneEuroFilterVector3_t71848A0EF10F7FB56132C476132C61D96078B8B3_il2cpp_TypeInfo_var);
+		OneEuroFilterVector3__ctor_m0A4D4430F87ED1FFB2509D3A0FEE3EF9908203B5(L_8, L_7, (50.0f), (10.0f), NULL);
+		__this->___m_OneEuroFilterVector3 = L_8;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_OneEuroFilterVector3), (void*)L_8);
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PinchPointFollow.cs:69>
-		XRRayInteractor_tDB7FC857A50F0B25DE4CEC0EE930242BB7380649* L_8 = __this->___m_RayInteractor;
+		XRRayInteractor_tDB7FC857A50F0B25DE4CEC0EE930242BB7380649* L_9 = __this->___m_RayInteractor;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		bool L_9;
-		L_9 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_8, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_9)
+		bool L_10;
+		L_10 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_9, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		V_1 = L_10;
+		bool L_11 = V_1;
+		if (!L_11)
 		{
-			goto IL_006b;
+			goto IL_0073;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PinchPointFollow.cs:71>
-		XRRayInteractor_tDB7FC857A50F0B25DE4CEC0EE930242BB7380649* L_10 = __this->___m_RayInteractor;
-		__this->___m_RayProvider = L_10;
-		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_RayProvider), (void*)L_10);
+		XRRayInteractor_tDB7FC857A50F0B25DE4CEC0EE930242BB7380649* L_12 = __this->___m_RayInteractor;
+		__this->___m_RayProvider = L_12;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_RayProvider), (void*)L_12);
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PinchPointFollow.cs:72>
 		__this->___m_HasRayProvider = (bool)1;
 	}
 
-IL_006b:
+IL_0073:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PinchPointFollow.cs:74>
-		NearFarInteractor_t43B1C14C2D72CB717E3624B0759E265F5D215E9C* L_11 = __this->___m_NearFarInteractor;
+		NearFarInteractor_t43B1C14C2D72CB717E3624B0759E265F5D215E9C* L_13 = __this->___m_NearFarInteractor;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		bool L_12;
-		L_12 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_11, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_12)
+		bool L_14;
+		L_14 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_13, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		V_2 = L_14;
+		bool L_15 = V_2;
+		if (!L_15)
 		{
-			goto IL_008c;
+			goto IL_0098;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PinchPointFollow.cs:76>
-		NearFarInteractor_t43B1C14C2D72CB717E3624B0759E265F5D215E9C* L_13 = __this->___m_NearFarInteractor;
-		__this->___m_RayProvider = L_13;
-		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_RayProvider), (void*)L_13);
+		NearFarInteractor_t43B1C14C2D72CB717E3624B0759E265F5D215E9C* L_16 = __this->___m_NearFarInteractor;
+		__this->___m_RayProvider = L_16;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_RayProvider), (void*)L_16);
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PinchPointFollow.cs:77>
 		__this->___m_HasRayProvider = (bool)1;
 	}
 
-IL_008c:
+IL_0098:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PinchPointFollow.cs:79>
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_14 = __this->___m_TargetRotation;
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_17 = __this->___m_TargetRotation;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		bool L_15;
-		L_15 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_14, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		__this->___m_HasTargetRotationTransform = L_15;
+		bool L_18;
+		L_18 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_17, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		__this->___m_HasTargetRotationTransform = L_18;
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PinchPointFollow.cs:80>
-		BindingsGroup_tD5EC90BB10F9D310FE467A7E3A4CAE2E32D0397A* L_16 = __this->___m_BindingsGroup;
-		QuaternionTweenableVariable_t511E026E030C36326A4F6FF19A68C459B5993145* L_17 = __this->___m_QuaternionTweenableVariable;
-		Action_1_tD0624B0C9A4314C84D75B0C2A563B322540AB9AE* L_18 = (Action_1_tD0624B0C9A4314C84D75B0C2A563B322540AB9AE*)il2cpp_codegen_object_new(Action_1_tD0624B0C9A4314C84D75B0C2A563B322540AB9AE_il2cpp_TypeInfo_var);
-		Action_1__ctor_m481669CFBDADF4015FB0F255EA1C18D7DF497119(L_18, __this, (intptr_t)((void*)PinchPointFollow_U3COnEnableU3Eb__11_0_m2134C2C368FF054C4D631499A6997FA299C1050F_RuntimeMethod_var), NULL);
-		NullCheck(L_17);
-		RuntimeObject* L_19;
-		L_19 = BindableVariableBase_1_Subscribe_m8B3373ACCB95632BA3620236C7C2D3596424E729(L_17, L_18, BindableVariableBase_1_Subscribe_m8B3373ACCB95632BA3620236C7C2D3596424E729_RuntimeMethod_var);
-		NullCheck(L_16);
-		BindingsGroup_AddBinding_m18697E73861A1C67DE0674F162B43CCE9E67C89B(L_16, L_19, NULL);
+		BindingsGroup_tD5EC90BB10F9D310FE467A7E3A4CAE2E32D0397A* L_19 = __this->___m_BindingsGroup;
+		QuaternionTweenableVariable_t511E026E030C36326A4F6FF19A68C459B5993145* L_20 = __this->___m_QuaternionTweenableVariable;
+		Action_1_tD0624B0C9A4314C84D75B0C2A563B322540AB9AE* L_21 = (Action_1_tD0624B0C9A4314C84D75B0C2A563B322540AB9AE*)il2cpp_codegen_object_new(Action_1_tD0624B0C9A4314C84D75B0C2A563B322540AB9AE_il2cpp_TypeInfo_var);
+		Action_1__ctor_m481669CFBDADF4015FB0F255EA1C18D7DF497119(L_21, __this, (intptr_t)((void*)PinchPointFollow_U3COnEnableU3Eb__11_0_m2134C2C368FF054C4D631499A6997FA299C1050F_RuntimeMethod_var), NULL);
+		NullCheck(L_20);
+		RuntimeObject* L_22;
+		L_22 = BindableVariableBase_1_Subscribe_m8B3373ACCB95632BA3620236C7C2D3596424E729(L_20, L_21, BindableVariableBase_1_Subscribe_m8B3373ACCB95632BA3620236C7C2D3596424E729_RuntimeMethod_var);
+		NullCheck(L_19);
+		BindingsGroup_AddBinding_m18697E73861A1C67DE0674F162B43CCE9E67C89B(L_19, L_22, NULL);
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PinchPointFollow.cs:85>
 		return;
 	}
 }
-// Method Definition Index: 91766
+// Method Definition Index: 92394
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PinchPointFollow_OnDisable_mFD8286A010C0C8D06EC88608F6DA4EB946D3DC63 (PinchPointFollow_tCD3FAB10E82231C7AB75912BC57946C882926007* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12529,6 +13457,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PinchPointFollow_OnDisable_mFD8286A010C0
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UnityEvent_1_RemoveListener_mB8F03365EAD03A61E41C519F5558616043D2A58A_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PinchPointFollow.cs:93>
 		BindingsGroup_tD5EC90BB10F9D310FE467A7E3A4CAE2E32D0397A* L_0 = __this->___m_BindingsGroup;
@@ -12539,30 +13468,32 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PinchPointFollow_OnDisable_mFD8286A010C0
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_2;
 		L_2 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_1, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_2)
+		V_0 = L_2;
+		bool L_3 = V_0;
+		if (!L_3)
 		{
-			goto IL_0035;
+			goto IL_003a;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PinchPointFollow.cs:95>
-		XRHandTrackingEvents_tF1DA1153E15422968E62D8B84B99D5C00018574C* L_3 = __this->___m_XRHandTrackingEvents;
-		NullCheck(L_3);
-		HandUpdatedEvent_t74C37E98CEE73FC31A297B62298B2B48C247ED4F* L_4;
-		L_4 = XRHandTrackingEvents_get_jointsUpdated_m6C6EE24CBAB5FC3EB60054CF339D6A188EF5427D_inline(L_3, NULL);
-		UnityAction_1_tD8E577BBDA15F91FFFDAAEAA34D63D17B25A275D* L_5 = (UnityAction_1_tD8E577BBDA15F91FFFDAAEAA34D63D17B25A275D*)il2cpp_codegen_object_new(UnityAction_1_tD8E577BBDA15F91FFFDAAEAA34D63D17B25A275D_il2cpp_TypeInfo_var);
-		UnityAction_1__ctor_m30EFFD8F09529B3469E99DCF5EC509D0F069270B(L_5, __this, (intptr_t)((void*)PinchPointFollow_OnJointsUpdated_mB80D533063E17091BC9842EBA5AC7C5ABF356823_RuntimeMethod_var), NULL);
+		XRHandTrackingEvents_tF1DA1153E15422968E62D8B84B99D5C00018574C* L_4 = __this->___m_XRHandTrackingEvents;
 		NullCheck(L_4);
-		UnityEvent_1_RemoveListener_mB8F03365EAD03A61E41C519F5558616043D2A58A(L_4, L_5, UnityEvent_1_RemoveListener_mB8F03365EAD03A61E41C519F5558616043D2A58A_RuntimeMethod_var);
+		HandUpdatedEvent_t74C37E98CEE73FC31A297B62298B2B48C247ED4F* L_5;
+		L_5 = XRHandTrackingEvents_get_jointsUpdated_m6C6EE24CBAB5FC3EB60054CF339D6A188EF5427D_inline(L_4, NULL);
+		UnityAction_1_tD8E577BBDA15F91FFFDAAEAA34D63D17B25A275D* L_6 = (UnityAction_1_tD8E577BBDA15F91FFFDAAEAA34D63D17B25A275D*)il2cpp_codegen_object_new(UnityAction_1_tD8E577BBDA15F91FFFDAAEAA34D63D17B25A275D_il2cpp_TypeInfo_var);
+		UnityAction_1__ctor_m30EFFD8F09529B3469E99DCF5EC509D0F069270B(L_6, __this, (intptr_t)((void*)PinchPointFollow_OnJointsUpdated_mB80D533063E17091BC9842EBA5AC7C5ABF356823_RuntimeMethod_var), NULL);
+		NullCheck(L_5);
+		UnityEvent_1_RemoveListener_mB8F03365EAD03A61E41C519F5558616043D2A58A(L_5, L_6, UnityEvent_1_RemoveListener_mB8F03365EAD03A61E41C519F5558616043D2A58A_RuntimeMethod_var);
 	}
 
-IL_0035:
+IL_003a:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PinchPointFollow.cs:97>
 		return;
 	}
 }
-// Method Definition Index: 91767
+// Method Definition Index: 92395
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PinchPointFollow_TryGetPinchPosition_mF45280399D6D584F71E85CDA62C316BF4E72F5ED (XRHandJointsUpdatedEventArgs_t23369A3B3D49D837CF21B765B7F0E248F362E31F* ___0_args, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___1_position, const RuntimeMethod* method) 
 {
 	XRHandJoint_tDB955774276659AFD2294D516FC8A76A51E94783 V_0;
@@ -12573,19 +13504,30 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PinchPointFollow_TryGetPinchPosition_mF4
 	memset((&V_2), 0, sizeof(V_2));
 	Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 V_3;
 	memset((&V_3), 0, sizeof(V_3));
-	XRCommonHandGestures_tB24C5F4CF6285CC0D00E1830EE0D3FEB331CC926* V_4 = NULL;
-	Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 V_5;
-	memset((&V_5), 0, sizeof(V_5));
-	XRCommonHandGestures_tB24C5F4CF6285CC0D00E1830EE0D3FEB331CC926* G_B6_0 = NULL;
+	bool V_4 = false;
+	XRCommonHandGestures_tB24C5F4CF6285CC0D00E1830EE0D3FEB331CC926* V_5 = NULL;
+	Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 V_6;
+	memset((&V_6), 0, sizeof(V_6));
+	bool V_7 = false;
+	bool V_8 = false;
+	bool V_9 = false;
+	bool V_10 = false;
+	bool V_11 = false;
+	XRCommonHandGestures_tB24C5F4CF6285CC0D00E1830EE0D3FEB331CC926* G_B5_0 = NULL;
+	XRCommonHandGestures_tB24C5F4CF6285CC0D00E1830EE0D3FEB331CC926* G_B7_0 = NULL;
+	int32_t G_B10_0 = 0;
+	int32_t G_B15_0 = 0;
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PinchPointFollow.cs:103>
 		XRHandJointsUpdatedEventArgs_t23369A3B3D49D837CF21B765B7F0E248F362E31F* L_0 = ___0_args;
 		NullCheck(L_0);
 		XRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C* L_1;
 		L_1 = XRHandJointsUpdatedEventArgs_get_subsystem_m51DF184364282BEFE4D25FA886A5FAB30B8ABD1D_inline(L_0, NULL);
-		if (!L_1)
+		V_4 = (bool)((!(((RuntimeObject*)(XRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C*)L_1) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
+		bool L_2 = V_4;
+		if (!L_2)
 		{
-			goto IL_009b;
+			goto IL_00bf;
 		}
 	}
 	{
@@ -12594,193 +13536,247 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PinchPointFollow_TryGetPinchPosition_mF4
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PinchPointFollow.cs:107>
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PinchPointFollow.cs:108>
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PinchPointFollow.cs:109>
-		XRHandJointsUpdatedEventArgs_t23369A3B3D49D837CF21B765B7F0E248F362E31F* L_2 = ___0_args;
-		NullCheck(L_2);
-		XRHand_t42370E2B19E7613E9C8FFA4A4B749C91FF021471* L_3 = (XRHand_t42370E2B19E7613E9C8FFA4A4B749C91FF021471*)(&L_2->___hand);
-		int32_t L_4;
-		L_4 = XRHand_get_handedness_m87563F81CAF693404C49463EAC73DA29D517F752_inline(L_3, NULL);
-		if ((((int32_t)L_4) == ((int32_t)1)))
+		XRHandJointsUpdatedEventArgs_t23369A3B3D49D837CF21B765B7F0E248F362E31F* L_3 = ___0_args;
+		NullCheck(L_3);
+		XRHand_t42370E2B19E7613E9C8FFA4A4B749C91FF021471* L_4 = (XRHand_t42370E2B19E7613E9C8FFA4A4B749C91FF021471*)(&L_3->___hand);
+		int32_t L_5;
+		L_5 = XRHand_get_handedness_m87563F81CAF693404C49463EAC73DA29D517F752_inline(L_4, NULL);
+		if ((((int32_t)L_5) == ((int32_t)1)))
 		{
-			goto IL_0037;
+			goto IL_0040;
 		}
 	}
 	{
-		XRHandJointsUpdatedEventArgs_t23369A3B3D49D837CF21B765B7F0E248F362E31F* L_5 = ___0_args;
-		NullCheck(L_5);
-		XRHand_t42370E2B19E7613E9C8FFA4A4B749C91FF021471* L_6 = (XRHand_t42370E2B19E7613E9C8FFA4A4B749C91FF021471*)(&L_5->___hand);
-		int32_t L_7;
-		L_7 = XRHand_get_handedness_m87563F81CAF693404C49463EAC73DA29D517F752_inline(L_6, NULL);
-		if ((((int32_t)L_7) == ((int32_t)2)))
+		XRHandJointsUpdatedEventArgs_t23369A3B3D49D837CF21B765B7F0E248F362E31F* L_6 = ___0_args;
+		NullCheck(L_6);
+		XRHand_t42370E2B19E7613E9C8FFA4A4B749C91FF021471* L_7 = (XRHand_t42370E2B19E7613E9C8FFA4A4B749C91FF021471*)(&L_6->___hand);
+		int32_t L_8;
+		L_8 = XRHand_get_handedness_m87563F81CAF693404C49463EAC73DA29D517F752_inline(L_7, NULL);
+		if ((((int32_t)L_8) == ((int32_t)2)))
 		{
-			goto IL_002a;
+			goto IL_0033;
 		}
 	}
 	{
-		G_B6_0 = ((XRCommonHandGestures_tB24C5F4CF6285CC0D00E1830EE0D3FEB331CC926*)(NULL));
-		goto IL_0042;
+		G_B5_0 = ((XRCommonHandGestures_tB24C5F4CF6285CC0D00E1830EE0D3FEB331CC926*)(NULL));
+		goto IL_003e;
 	}
 
-IL_002a:
+IL_0033:
 	{
-		XRHandJointsUpdatedEventArgs_t23369A3B3D49D837CF21B765B7F0E248F362E31F* L_8 = ___0_args;
-		NullCheck(L_8);
-		XRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C* L_9;
-		L_9 = XRHandJointsUpdatedEventArgs_get_subsystem_m51DF184364282BEFE4D25FA886A5FAB30B8ABD1D_inline(L_8, NULL);
+		XRHandJointsUpdatedEventArgs_t23369A3B3D49D837CF21B765B7F0E248F362E31F* L_9 = ___0_args;
 		NullCheck(L_9);
-		XRCommonHandGestures_tB24C5F4CF6285CC0D00E1830EE0D3FEB331CC926* L_10;
-		L_10 = XRHandSubsystem_get_rightHandCommonGestures_m2AAEC0F78069E25F51F2D198DCE571C7610A4F58(L_9, NULL);
-		G_B6_0 = L_10;
-		goto IL_0042;
+		XRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C* L_10;
+		L_10 = XRHandJointsUpdatedEventArgs_get_subsystem_m51DF184364282BEFE4D25FA886A5FAB30B8ABD1D_inline(L_9, NULL);
+		NullCheck(L_10);
+		XRCommonHandGestures_tB24C5F4CF6285CC0D00E1830EE0D3FEB331CC926* L_11;
+		L_11 = XRHandSubsystem_get_rightHandCommonGestures_m2AAEC0F78069E25F51F2D198DCE571C7610A4F58(L_10, NULL);
+		G_B5_0 = L_11;
 	}
 
-IL_0037:
+IL_003e:
 	{
-		XRHandJointsUpdatedEventArgs_t23369A3B3D49D837CF21B765B7F0E248F362E31F* L_11 = ___0_args;
-		NullCheck(L_11);
-		XRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C* L_12;
-		L_12 = XRHandJointsUpdatedEventArgs_get_subsystem_m51DF184364282BEFE4D25FA886A5FAB30B8ABD1D_inline(L_11, NULL);
+		G_B7_0 = G_B5_0;
+		goto IL_004b;
+	}
+
+IL_0040:
+	{
+		XRHandJointsUpdatedEventArgs_t23369A3B3D49D837CF21B765B7F0E248F362E31F* L_12 = ___0_args;
 		NullCheck(L_12);
-		XRCommonHandGestures_tB24C5F4CF6285CC0D00E1830EE0D3FEB331CC926* L_13;
-		L_13 = XRHandSubsystem_get_leftHandCommonGestures_mB8EF93A3DDF74E588EF9627C6D8D321C4437A6C2(L_12, NULL);
-		G_B6_0 = L_13;
+		XRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C* L_13;
+		L_13 = XRHandJointsUpdatedEventArgs_get_subsystem_m51DF184364282BEFE4D25FA886A5FAB30B8ABD1D_inline(L_12, NULL);
+		NullCheck(L_13);
+		XRCommonHandGestures_tB24C5F4CF6285CC0D00E1830EE0D3FEB331CC926* L_14;
+		L_14 = XRHandSubsystem_get_leftHandCommonGestures_mB8EF93A3DDF74E588EF9627C6D8D321C4437A6C2(L_13, NULL);
+		G_B7_0 = L_14;
 	}
 
-IL_0042:
+IL_004b:
 	{
-		V_4 = G_B6_0;
+		V_5 = G_B7_0;
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PinchPointFollow.cs:110>
-		XRCommonHandGestures_tB24C5F4CF6285CC0D00E1830EE0D3FEB331CC926* L_14 = V_4;
-		if (!L_14)
+		XRCommonHandGestures_tB24C5F4CF6285CC0D00E1830EE0D3FEB331CC926* L_15 = V_5;
+		if (!L_15)
 		{
-			goto IL_009b;
+			goto IL_005c;
 		}
 	}
 	{
-		XRCommonHandGestures_tB24C5F4CF6285CC0D00E1830EE0D3FEB331CC926* L_15 = V_4;
-		NullCheck(L_15);
-		bool L_16;
-		L_16 = XRCommonHandGestures_TryGetPinchPose_mD46BC643CE0C404EBF841669A3C8743E1C865078(L_15, (&V_5), NULL);
-		if (!L_16)
+		XRCommonHandGestures_tB24C5F4CF6285CC0D00E1830EE0D3FEB331CC926* L_16 = V_5;
+		NullCheck(L_16);
+		bool L_17;
+		L_17 = XRCommonHandGestures_TryGetPinchPose_mD46BC643CE0C404EBF841669A3C8743E1C865078(L_16, (&V_6), NULL);
+		G_B10_0 = ((int32_t)(L_17));
+		goto IL_005d;
+	}
+
+IL_005c:
+	{
+		G_B10_0 = 0;
+	}
+
+IL_005d:
+	{
+		V_7 = (bool)G_B10_0;
+		bool L_18 = V_7;
+		if (!L_18)
 		{
-			goto IL_009b;
+			goto IL_00be;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PinchPointFollow.cs:113>
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PinchPointFollow.cs:114>
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PinchPointFollow.cs:115>
-		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_17 = V_5;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_18 = L_17.___position;
-		float L_19 = L_18.___x;
-		bool L_20;
-		L_20 = Single_IsNaN_mFE637F6ECA9F7697CE8EFF56427858F4C5EDF75D_inline(L_19, NULL);
-		if (L_20)
+		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_19 = V_6;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_20 = L_19.___position;
+		float L_21 = L_20.___x;
+		bool L_22;
+		L_22 = Single_IsNaN_mFE637F6ECA9F7697CE8EFF56427858F4C5EDF75D_inline(L_21, NULL);
+		if (L_22)
 		{
-			goto IL_009b;
+			goto IL_00a0;
 		}
 	}
 	{
-		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_21 = V_5;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_22 = L_21.___position;
-		float L_23 = L_22.___y;
-		bool L_24;
-		L_24 = Single_IsNaN_mFE637F6ECA9F7697CE8EFF56427858F4C5EDF75D_inline(L_23, NULL);
-		if (L_24)
+		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_23 = V_6;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_24 = L_23.___position;
+		float L_25 = L_24.___y;
+		bool L_26;
+		L_26 = Single_IsNaN_mFE637F6ECA9F7697CE8EFF56427858F4C5EDF75D_inline(L_25, NULL);
+		if (L_26)
 		{
-			goto IL_009b;
+			goto IL_00a0;
 		}
 	}
 	{
-		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_25 = V_5;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_26 = L_25.___position;
-		float L_27 = L_26.___z;
-		bool L_28;
-		L_28 = Single_IsNaN_mFE637F6ECA9F7697CE8EFF56427858F4C5EDF75D_inline(L_27, NULL);
-		if (L_28)
+		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_27 = V_6;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_28 = L_27.___position;
+		float L_29 = L_28.___z;
+		bool L_30;
+		L_30 = Single_IsNaN_mFE637F6ECA9F7697CE8EFF56427858F4C5EDF75D_inline(L_29, NULL);
+		G_B15_0 = ((((int32_t)L_30) == ((int32_t)0))? 1 : 0);
+		goto IL_00a1;
+	}
+
+IL_00a0:
+	{
+		G_B15_0 = 0;
+	}
+
+IL_00a1:
+	{
+		V_8 = (bool)G_B15_0;
+		bool L_31 = V_8;
+		if (!L_31)
 		{
-			goto IL_009b;
+			goto IL_00bd;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PinchPointFollow.cs:117>
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_29 = ___1_position;
-		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_30 = V_5;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_31 = L_30.___position;
-		*(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)L_29 = L_31;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_32 = ___1_position;
+		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_33 = V_6;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_34 = L_33.___position;
+		*(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)L_32 = L_34;
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PinchPointFollow.cs:118>
-		return (bool)1;
+		V_9 = (bool)1;
+		goto IL_0141;
 	}
 
-IL_009b:
+IL_00bd:
+	{
+	}
+
+IL_00be:
+	{
+	}
+
+IL_00bf:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PinchPointFollow.cs:124>
-		XRHandJointsUpdatedEventArgs_t23369A3B3D49D837CF21B765B7F0E248F362E31F* L_32 = ___0_args;
-		NullCheck(L_32);
-		XRHand_t42370E2B19E7613E9C8FFA4A4B749C91FF021471* L_33 = (XRHand_t42370E2B19E7613E9C8FFA4A4B749C91FF021471*)(&L_32->___hand);
-		XRHandJoint_tDB955774276659AFD2294D516FC8A76A51E94783 L_34;
-		L_34 = XRHand_GetJoint_mDD5E7D4F45C9701AF8911EA4394F258CB5E68035(L_33, 6, NULL);
-		V_0 = L_34;
+		XRHandJointsUpdatedEventArgs_t23369A3B3D49D837CF21B765B7F0E248F362E31F* L_35 = ___0_args;
+		NullCheck(L_35);
+		XRHand_t42370E2B19E7613E9C8FFA4A4B749C91FF021471* L_36 = (XRHand_t42370E2B19E7613E9C8FFA4A4B749C91FF021471*)(&L_35->___hand);
+		XRHandJoint_tDB955774276659AFD2294D516FC8A76A51E94783 L_37;
+		L_37 = XRHand_GetJoint_mDD5E7D4F45C9701AF8911EA4394F258CB5E68035(L_36, 6, NULL);
+		V_0 = L_37;
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PinchPointFollow.cs:125>
-		bool L_35;
-		L_35 = XRHandJoint_TryGetPose_m1AA1E69E7753E1CC4E64F8649751BF7D30CE113E((&V_0), (&V_1), NULL);
-		if (L_35)
+		bool L_38;
+		L_38 = XRHandJoint_TryGetPose_m1AA1E69E7753E1CC4E64F8649751BF7D30CE113E((&V_0), (&V_1), NULL);
+		V_10 = (bool)((((int32_t)L_38) == ((int32_t)0))? 1 : 0);
+		bool L_39 = V_10;
+		if (!L_39)
 		{
-			goto IL_00c0;
+			goto IL_00ef;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PinchPointFollow.cs:127>
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_36 = ___1_position;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_37;
-		L_37 = Vector3_get_zero_m0C1249C3F25B1C70EAD3CC8B31259975A457AE39_inline(NULL);
-		*(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)L_36 = L_37;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_40 = ___1_position;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_41;
+		L_41 = Vector3_get_zero_m0C1249C3F25B1C70EAD3CC8B31259975A457AE39_inline(NULL);
+		*(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)L_40 = L_41;
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PinchPointFollow.cs:128>
-		return (bool)0;
+		V_9 = (bool)0;
+		goto IL_0141;
 	}
 
-IL_00c0:
+IL_00ef:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PinchPointFollow.cs:131>
-		XRHandJointsUpdatedEventArgs_t23369A3B3D49D837CF21B765B7F0E248F362E31F* L_38 = ___0_args;
-		NullCheck(L_38);
-		XRHand_t42370E2B19E7613E9C8FFA4A4B749C91FF021471* L_39 = (XRHand_t42370E2B19E7613E9C8FFA4A4B749C91FF021471*)(&L_38->___hand);
-		XRHandJoint_tDB955774276659AFD2294D516FC8A76A51E94783 L_40;
-		L_40 = XRHand_GetJoint_mDD5E7D4F45C9701AF8911EA4394F258CB5E68035(L_39, ((int32_t)11), NULL);
-		V_2 = L_40;
+		XRHandJointsUpdatedEventArgs_t23369A3B3D49D837CF21B765B7F0E248F362E31F* L_42 = ___0_args;
+		NullCheck(L_42);
+		XRHand_t42370E2B19E7613E9C8FFA4A4B749C91FF021471* L_43 = (XRHand_t42370E2B19E7613E9C8FFA4A4B749C91FF021471*)(&L_42->___hand);
+		XRHandJoint_tDB955774276659AFD2294D516FC8A76A51E94783 L_44;
+		L_44 = XRHand_GetJoint_mDD5E7D4F45C9701AF8911EA4394F258CB5E68035(L_43, ((int32_t)11), NULL);
+		V_2 = L_44;
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PinchPointFollow.cs:132>
-		bool L_41;
-		L_41 = XRHandJoint_TryGetPose_m1AA1E69E7753E1CC4E64F8649751BF7D30CE113E((&V_2), (&V_3), NULL);
-		if (L_41)
+		bool L_45;
+		L_45 = XRHandJoint_TryGetPose_m1AA1E69E7753E1CC4E64F8649751BF7D30CE113E((&V_2), (&V_3), NULL);
+		V_11 = (bool)((((int32_t)L_45) == ((int32_t)0))? 1 : 0);
+		bool L_46 = V_11;
+		if (!L_46)
 		{
-			goto IL_00e6;
+			goto IL_0120;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PinchPointFollow.cs:134>
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_42 = ___1_position;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_43;
-		L_43 = Vector3_get_zero_m0C1249C3F25B1C70EAD3CC8B31259975A457AE39_inline(NULL);
-		*(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)L_42 = L_43;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_47 = ___1_position;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_48;
+		L_48 = Vector3_get_zero_m0C1249C3F25B1C70EAD3CC8B31259975A457AE39_inline(NULL);
+		*(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)L_47 = L_48;
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PinchPointFollow.cs:135>
-		return (bool)0;
+		V_9 = (bool)0;
+		goto IL_0141;
 	}
 
-IL_00e6:
+IL_0120:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PinchPointFollow.cs:138>
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_44 = ___1_position;
-		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_45 = V_1;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_46 = L_45.___position;
-		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_47 = V_3;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_48 = L_47.___position;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_49;
-		L_49 = Vector3_Lerp_m3A906D0530A94FAABB94F0F905E84D99BE85C3F8_inline(L_46, L_48, (0.5f), NULL);
-		*(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)L_44 = L_49;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_49 = ___1_position;
+		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_50 = V_1;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_51 = L_50.___position;
+		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_52 = V_3;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_53 = L_52.___position;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_54;
+		L_54 = Vector3_Lerp_m3A906D0530A94FAABB94F0F905E84D99BE85C3F8_inline(L_51, L_53, (0.5f), NULL);
+		*(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)L_49 = L_54;
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PinchPointFollow.cs:139>
-		return (bool)1;
+		V_9 = (bool)1;
+		goto IL_0141;
+	}
+
+IL_0141:
+	{
+		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PinchPointFollow.cs:140>
+		bool L_55 = V_9;
+		return L_55;
 	}
 }
-// Method Definition Index: 91768
+// Method Definition Index: 92396
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PinchPointFollow_OnJointsUpdated_mB80D533063E17091BC9842EBA5AC7C5ABF356823 (PinchPointFollow_tCD3FAB10E82231C7AB75912BC57946C882926007* __this, XRHandJointsUpdatedEventArgs_t23369A3B3D49D837CF21B765B7F0E248F362E31F* ___0_args, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12795,200 +13791,231 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PinchPointFollow_OnJointsUpdated_mB80D53
 	memset((&V_0), 0, sizeof(V_0));
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_1;
 	memset((&V_1), 0, sizeof(V_1));
-	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_2;
-	memset((&V_2), 0, sizeof(V_2));
-	float V_3 = 0.0f;
+	bool V_2 = false;
+	bool V_3 = false;
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_4;
 	memset((&V_4), 0, sizeof(V_4));
-	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_5;
-	memset((&V_5), 0, sizeof(V_5));
-	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* V_6 = NULL;
-	Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 V_7;
-	memset((&V_7), 0, sizeof(V_7));
-	float G_B13_0 = 0.0f;
+	float V_5 = 0.0f;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_6;
+	memset((&V_6), 0, sizeof(V_6));
+	bool V_7 = false;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_8;
+	memset((&V_8), 0, sizeof(V_8));
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* V_9 = NULL;
+	Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 V_10;
+	memset((&V_10), 0, sizeof(V_10));
+	bool V_11 = false;
+	bool V_12 = false;
+	int32_t G_B5_0 = 0;
+	float G_B16_0 = 0.0f;
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PinchPointFollow.cs:144>
 		XRHandJointsUpdatedEventArgs_t23369A3B3D49D837CF21B765B7F0E248F362E31F* L_0 = ___0_args;
 		bool L_1;
 		L_1 = PinchPointFollow_TryGetPinchPosition_mF45280399D6D584F71E85CDA62C316BF4E72F5ED(L_0, (&V_0), NULL);
-		if (L_1)
+		V_2 = (bool)((((int32_t)L_1) == ((int32_t)0))? 1 : 0);
+		bool L_2 = V_2;
+		if (!L_2)
 		{
-			goto IL_000b;
+			goto IL_0015;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PinchPointFollow.cs:145>
-		return;
+		goto IL_0133;
 	}
 
-IL_000b:
+IL_0015:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PinchPointFollow.cs:147>
-		OneEuroFilterVector3_t71848A0EF10F7FB56132C476132C61D96078B8B3* L_2 = __this->___m_OneEuroFilterVector3;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3 = V_0;
-		float L_4;
-		L_4 = Time_get_deltaTime_mC3195000401F0FD167DD2F948FD2BC58330D0865(NULL);
-		NullCheck(L_2);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_5;
-		L_5 = OneEuroFilterVector3_Filter_m7FF7A90C7C87CA0CC3BBD4F510A0972C61B08C5A(L_2, L_3, L_4, NULL);
-		V_1 = L_5;
+		OneEuroFilterVector3_t71848A0EF10F7FB56132C476132C61D96078B8B3* L_3 = __this->___m_OneEuroFilterVector3;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4 = V_0;
+		float L_5;
+		L_5 = Time_get_deltaTime_mC3195000401F0FD167DD2F948FD2BC58330D0865(NULL);
+		NullCheck(L_3);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6;
+		L_6 = OneEuroFilterVector3_Filter_m7FF7A90C7C87CA0CC3BBD4F510A0972C61B08C5A(L_3, L_4, L_5, NULL);
+		V_1 = L_6;
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PinchPointFollow.cs:150>
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_6;
-		L_6 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_7 = V_1;
-		NullCheck(L_6);
-		Transform_set_localPosition_mDE1C997F7D79C0885210B7732B4BA50EE7D73134(L_6, L_7, NULL);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_7;
+		L_7 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_8 = V_1;
+		NullCheck(L_7);
+		Transform_set_localPosition_mDE1C997F7D79C0885210B7732B4BA50EE7D73134(L_7, L_8, NULL);
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PinchPointFollow.cs:152>
-		bool L_8 = __this->___m_HasTargetRotationTransform;
-		if (!L_8)
+		bool L_9 = __this->___m_HasTargetRotationTransform;
+		if (!L_9)
 		{
-			goto IL_0106;
+			goto IL_0044;
 		}
 	}
 	{
-		bool L_9 = __this->___m_HasRayProvider;
-		if (!L_9)
+		bool L_10 = __this->___m_HasRayProvider;
+		G_B5_0 = ((int32_t)(L_10));
+		goto IL_0045;
+	}
+
+IL_0044:
+	{
+		G_B5_0 = 0;
+	}
+
+IL_0045:
+	{
+		V_3 = (bool)G_B5_0;
+		bool L_11 = V_3;
+		if (!L_11)
 		{
-			goto IL_0106;
+			goto IL_0133;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PinchPointFollow.cs:156>
-		RuntimeObject* L_10 = __this->___m_RayProvider;
-		NullCheck(L_10);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_11;
-		L_11 = InterfaceFuncInvoker0< Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 >::Invoke(4, IXRRayProvider_t71198F3B334688B7D9AAEFCF0A7BCD0372E24878_il2cpp_TypeInfo_var, L_10);
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_12;
-		L_12 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		RuntimeObject* L_12 = __this->___m_RayProvider;
 		NullCheck(L_12);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_13;
-		L_13 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_12, NULL);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_14;
-		L_14 = Vector3_op_Subtraction_mE42023FF80067CB44A1D4A27EB7CF2B24CABB828_inline(L_11, L_13, NULL);
-		V_4 = L_14;
+		L_13 = InterfaceFuncInvoker0< Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 >::Invoke(4, IXRRayProvider_t71198F3B334688B7D9AAEFCF0A7BCD0372E24878_il2cpp_TypeInfo_var, L_12);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_14;
+		L_14 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		NullCheck(L_14);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_15;
-		L_15 = Vector3_get_normalized_m736BBF65D5CDA7A18414370D15B4DFCC1E466F07_inline((&V_4), NULL);
-		V_2 = L_15;
-		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PinchPointFollow.cs:157>
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_16 = V_2;
+		L_15 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_14, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_16;
+		L_16 = Vector3_op_Subtraction_mE42023FF80067CB44A1D4A27EB7CF2B24CABB828_inline(L_13, L_15, NULL);
+		V_6 = L_16;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_17;
-		L_17 = Vector3_get_zero_m0C1249C3F25B1C70EAD3CC8B31259975A457AE39_inline(NULL);
-		bool L_18;
-		L_18 = Vector3_op_Inequality_m9F170CDFBF1E490E559DA5D06D6547501A402BBF_inline(L_16, L_17, NULL);
-		if (!L_18)
+		L_17 = Vector3_get_normalized_m736BBF65D5CDA7A18414370D15B4DFCC1E466F07_inline((&V_6), NULL);
+		V_4 = L_17;
+		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PinchPointFollow.cs:157>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_18 = V_4;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_19;
+		L_19 = Vector3_get_zero_m0C1249C3F25B1C70EAD3CC8B31259975A457AE39_inline(NULL);
+		bool L_20;
+		L_20 = Vector3_op_Inequality_m9F170CDFBF1E490E559DA5D06D6547501A402BBF_inline(L_18, L_19, NULL);
+		V_7 = L_20;
+		bool L_21 = V_7;
+		if (!L_21)
 		{
-			goto IL_00c3;
+			goto IL_00e9;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PinchPointFollow.cs:163>
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_19;
-		L_19 = Vector3_get_up_m128AF3FDC820BF59D5DE86D973E7DE3F20C3AEBA_inline(NULL);
-		V_5 = L_19;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_22;
+		L_22 = Vector3_get_up_m128AF3FDC820BF59D5DE86D973E7DE3F20C3AEBA_inline(NULL);
+		V_8 = L_22;
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PinchPointFollow.cs:164>
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_20;
-		L_20 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
-		NullCheck(L_20);
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_21;
-		L_21 = Transform_get_parent_m65354E28A4C94EC00EBCF03532F7B0718380791E(L_20, NULL);
-		V_6 = L_21;
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_23;
+		L_23 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		NullCheck(L_23);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_24;
+		L_24 = Transform_get_parent_m65354E28A4C94EC00EBCF03532F7B0718380791E(L_23, NULL);
+		V_9 = L_24;
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PinchPointFollow.cs:165>
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_22 = V_6;
-		if (!L_22)
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_25 = V_9;
+		V_11 = (bool)((!(((RuntimeObject*)(Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1*)L_25) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
+		bool L_26 = V_11;
+		if (!L_26)
 		{
-			goto IL_0092;
+			goto IL_00ae;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PinchPointFollow.cs:166>
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_23 = V_6;
-		NullCheck(L_23);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_24;
-		L_24 = Transform_get_up_mE47A9D9D96422224DD0539AA5524DA5440145BB2(L_23, NULL);
-		V_5 = L_24;
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_27 = V_9;
+		NullCheck(L_27);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_28;
+		L_28 = Transform_get_up_mE47A9D9D96422224DD0539AA5524DA5440145BB2(L_27, NULL);
+		V_8 = L_28;
 	}
 
-IL_0092:
+IL_00ae:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PinchPointFollow.cs:168>
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_25 = V_2;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_26 = V_5;
-		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_27;
-		L_27 = Quaternion_LookRotation_mFB02EDC8F733774DFAC3BEA4B4BB265A228F8307_inline(L_25, L_26, NULL);
-		V_7 = L_27;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_29 = V_4;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_30 = V_8;
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_31;
+		L_31 = Quaternion_LookRotation_mFB02EDC8F733774DFAC3BEA4B4BB265A228F8307_inline(L_29, L_30, NULL);
+		V_10 = L_31;
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PinchPointFollow.cs:171>
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_28 = __this->___m_TargetRotation;
-		NullCheck(L_28);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_29;
-		L_29 = Transform_get_forward_mFCFACF7165FDAB21E80E384C494DF278386CEE2F(L_28, NULL);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_30 = V_2;
-		float L_31;
-		L_31 = Vector3_Dot_mBB86BB940AA0A32FA7D3C02AC42E5BC7095A5D52_inline(L_29, L_30, NULL);
-		if ((!(((float)L_31) > ((float)(0.5f)))))
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_32 = __this->___m_TargetRotation;
+		NullCheck(L_32);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_33;
+		L_33 = Transform_get_forward_mFCFACF7165FDAB21E80E384C494DF278386CEE2F(L_32, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_34 = V_4;
+		float L_35;
+		L_35 = Vector3_Dot_mBB86BB940AA0A32FA7D3C02AC42E5BC7095A5D52_inline(L_33, L_34, NULL);
+		V_12 = (bool)((((float)L_35) > ((float)(0.5f)))? 1 : 0);
+		bool L_36 = V_12;
+		if (!L_36)
 		{
-			goto IL_00d9;
+			goto IL_00e6;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PinchPointFollow.cs:172>
-		QuaternionTweenableVariable_t511E026E030C36326A4F6FF19A68C459B5993145* L_32 = __this->___m_QuaternionTweenableVariable;
-		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_33 = V_7;
-		NullCheck(L_32);
-		TweenableVariableBase_1_set_target_m3B5D4156AFDDEE2E041341605265E52A487F1657(L_32, L_33, TweenableVariableBase_1_set_target_m3B5D4156AFDDEE2E041341605265E52A487F1657_RuntimeMethod_var);
-		goto IL_00d9;
+		QuaternionTweenableVariable_t511E026E030C36326A4F6FF19A68C459B5993145* L_37 = __this->___m_QuaternionTweenableVariable;
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_38 = V_10;
+		NullCheck(L_37);
+		TweenableVariableBase_1_set_target_m3B5D4156AFDDEE2E041341605265E52A487F1657(L_37, L_38, TweenableVariableBase_1_set_target_m3B5D4156AFDDEE2E041341605265E52A487F1657_RuntimeMethod_var);
 	}
 
-IL_00c3:
+IL_00e6:
+	{
+		goto IL_0102;
+	}
+
+IL_00e9:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PinchPointFollow.cs:176>
-		QuaternionTweenableVariable_t511E026E030C36326A4F6FF19A68C459B5993145* L_34 = __this->___m_QuaternionTweenableVariable;
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_35 = __this->___m_TargetRotation;
-		NullCheck(L_35);
-		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_36;
-		L_36 = Transform_get_rotation_m32AF40CA0D50C797DA639A696F8EAEC7524C179C(L_35, NULL);
-		NullCheck(L_34);
-		TweenableVariableBase_1_set_target_m3B5D4156AFDDEE2E041341605265E52A487F1657(L_34, L_36, TweenableVariableBase_1_set_target_m3B5D4156AFDDEE2E041341605265E52A487F1657_RuntimeMethod_var);
+		QuaternionTweenableVariable_t511E026E030C36326A4F6FF19A68C459B5993145* L_39 = __this->___m_QuaternionTweenableVariable;
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_40 = __this->___m_TargetRotation;
+		NullCheck(L_40);
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_41;
+		L_41 = Transform_get_rotation_m32AF40CA0D50C797DA639A696F8EAEC7524C179C(L_40, NULL);
+		NullCheck(L_39);
+		TweenableVariableBase_1_set_target_m3B5D4156AFDDEE2E041341605265E52A487F1657(L_39, L_41, TweenableVariableBase_1_set_target_m3B5D4156AFDDEE2E041341605265E52A487F1657_RuntimeMethod_var);
 	}
 
-IL_00d9:
+IL_0102:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PinchPointFollow.cs:179>
-		float L_37 = __this->___m_RotationSmoothingSpeed;
-		if ((((float)L_37) > ((float)(0.0f))))
+		float L_42 = __this->___m_RotationSmoothingSpeed;
+		if ((((float)L_42) > ((float)(0.0f))))
 		{
-			goto IL_00ed;
+			goto IL_0116;
 		}
 	}
 	{
-		G_B13_0 = (1.0f);
-		goto IL_00f9;
+		G_B16_0 = (1.0f);
+		goto IL_0122;
 	}
 
-IL_00ed:
+IL_0116:
 	{
-		float L_38 = __this->___m_RotationSmoothingSpeed;
-		float L_39;
-		L_39 = Time_get_deltaTime_mC3195000401F0FD167DD2F948FD2BC58330D0865(NULL);
-		G_B13_0 = ((float)il2cpp_codegen_multiply(L_38, L_39));
+		float L_43 = __this->___m_RotationSmoothingSpeed;
+		float L_44;
+		L_44 = Time_get_deltaTime_mC3195000401F0FD167DD2F948FD2BC58330D0865(NULL);
+		G_B16_0 = ((float)il2cpp_codegen_multiply(L_43, L_44));
 	}
 
-IL_00f9:
+IL_0122:
 	{
-		V_3 = G_B13_0;
+		V_5 = G_B16_0;
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PinchPointFollow.cs:180>
-		QuaternionTweenableVariable_t511E026E030C36326A4F6FF19A68C459B5993145* L_40 = __this->___m_QuaternionTweenableVariable;
-		float L_41 = V_3;
-		NullCheck(L_40);
-		TweenableVariableBase_1_HandleTween_m197557B3C05112A4C89C97E2200E07C1DCF2C274(L_40, L_41, TweenableVariableBase_1_HandleTween_m197557B3C05112A4C89C97E2200E07C1DCF2C274_RuntimeMethod_var);
+		QuaternionTweenableVariable_t511E026E030C36326A4F6FF19A68C459B5993145* L_45 = __this->___m_QuaternionTweenableVariable;
+		float L_46 = V_5;
+		NullCheck(L_45);
+		TweenableVariableBase_1_HandleTween_m197557B3C05112A4C89C97E2200E07C1DCF2C274(L_45, L_46, TweenableVariableBase_1_HandleTween_m197557B3C05112A4C89C97E2200E07C1DCF2C274_RuntimeMethod_var);
 	}
 
-IL_0106:
+IL_0133:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PinchPointFollow.cs:182>
 		return;
 	}
 }
-// Method Definition Index: 91769
+// Method Definition Index: 92397
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PinchPointFollow__ctor_m8C1DDBEBA98EFE2D67937E627C9BD2BC04C2E792 (PinchPointFollow_tCD3FAB10E82231C7AB75912BC57946C882926007* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13015,7 +14042,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PinchPointFollow__ctor_m8C1DDBEBA98EFE2D
 		return;
 	}
 }
-// Method Definition Index: 91770
+// Method Definition Index: 92398
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PinchPointFollow_U3COnEnableU3Eb__11_0_m2134C2C368FF054C4D631499A6997FA299C1050F (PinchPointFollow_tCD3FAB10E82231C7AB75912BC57946C882926007* __this, Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___0_newValue, const RuntimeMethod* method) 
 {
 	{
@@ -13036,7 +14063,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PinchPointFollow_U3COnEnableU3Eb__11_0_m
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 91771
+// Method Definition Index: 92399
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PokeGestureDetector_OnEnable_m6DD27B030C68C0264DA2550664810470AB98F3D1 (PokeGestureDetector_t94EB69FA33D2BEB523C380F2D7D9DF399AF41B17* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13051,6 +14078,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PokeGestureDetector_OnEnable_m6DD27B030C
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SubsystemManager_t9A7261E4D0B53B996F04B8707D8E1C33AB65E824_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PokeGestureDetector.cs:44>
 		il2cpp_codegen_runtime_class_init_inline(PokeGestureDetector_t94EB69FA33D2BEB523C380F2D7D9DF399AF41B17_il2cpp_TypeInfo_var);
@@ -13062,43 +14090,49 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PokeGestureDetector_OnEnable_m6DD27B030C
 		NullCheck(L_1);
 		int32_t L_2;
 		L_2 = List_1_get_Count_m571D52D1CFC36A69BDAFBAC74B0F075F8BB773BC_inline(L_1, List_1_get_Count_m571D52D1CFC36A69BDAFBAC74B0F075F8BB773BC_RuntimeMethod_var);
-		if (L_2)
+		V_0 = (bool)((((int32_t)L_2) == ((int32_t)0))? 1 : 0);
+		bool L_3 = V_0;
+		if (!L_3)
 		{
-			goto IL_0017;
+			goto IL_001f;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PokeGestureDetector.cs:46>
-		return;
+		goto IL_0057;
 	}
 
-IL_0017:
+IL_001f:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PokeGestureDetector.cs:48>
 		il2cpp_codegen_runtime_class_init_inline(PokeGestureDetector_t94EB69FA33D2BEB523C380F2D7D9DF399AF41B17_il2cpp_TypeInfo_var);
-		List_1_tE4111BEC044D13259EFD4EC5907636C855887179* L_3 = ((PokeGestureDetector_t94EB69FA33D2BEB523C380F2D7D9DF399AF41B17_StaticFields*)il2cpp_codegen_static_fields_for(PokeGestureDetector_t94EB69FA33D2BEB523C380F2D7D9DF399AF41B17_il2cpp_TypeInfo_var))->___s_Subsystems;
-		NullCheck(L_3);
-		XRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C* L_4;
-		L_4 = List_1_get_Item_m75273E2FDEA382223C6F78765C1A71E6A758CF9F(L_3, 0, List_1_get_Item_m75273E2FDEA382223C6F78765C1A71E6A758CF9F_RuntimeMethod_var);
-		__this->___m_Subsystem = L_4;
-		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Subsystem), (void*)L_4);
+		List_1_tE4111BEC044D13259EFD4EC5907636C855887179* L_4 = ((PokeGestureDetector_t94EB69FA33D2BEB523C380F2D7D9DF399AF41B17_StaticFields*)il2cpp_codegen_static_fields_for(PokeGestureDetector_t94EB69FA33D2BEB523C380F2D7D9DF399AF41B17_il2cpp_TypeInfo_var))->___s_Subsystems;
+		NullCheck(L_4);
+		XRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C* L_5;
+		L_5 = List_1_get_Item_m75273E2FDEA382223C6F78765C1A71E6A758CF9F(L_4, 0, List_1_get_Item_m75273E2FDEA382223C6F78765C1A71E6A758CF9F_RuntimeMethod_var);
+		__this->___m_Subsystem = L_5;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Subsystem), (void*)L_5);
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PokeGestureDetector.cs:49>
-		XRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C* L_5 = __this->___m_Subsystem;
-		XRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C* L_6 = L_5;
-		NullCheck(L_6);
-		Action_3_t7D778238CD0A45B8368B3EAC4062AD2D477E1997* L_7 = L_6->___updatedHands;
-		Action_3_t7D778238CD0A45B8368B3EAC4062AD2D477E1997* L_8 = (Action_3_t7D778238CD0A45B8368B3EAC4062AD2D477E1997*)il2cpp_codegen_object_new(Action_3_t7D778238CD0A45B8368B3EAC4062AD2D477E1997_il2cpp_TypeInfo_var);
-		Action_3__ctor_m3AB504B4A53E26F38ACFEC08DD59973F0169F14B(L_8, __this, (intptr_t)((void*)PokeGestureDetector_OnUpdatedHands_mAE314CD7D196CFD58C6B76C605EC9AC61A2DDD0B_RuntimeMethod_var), NULL);
-		Delegate_t* L_9;
-		L_9 = Delegate_Combine_m1F725AEF318BE6F0426863490691A6F4606E7D00(L_7, L_8, NULL);
-		NullCheck(L_6);
-		L_6->___updatedHands = ((Action_3_t7D778238CD0A45B8368B3EAC4062AD2D477E1997*)Castclass((RuntimeObject*)L_9, Action_3_t7D778238CD0A45B8368B3EAC4062AD2D477E1997_il2cpp_TypeInfo_var));
-		Il2CppCodeGenWriteBarrier((void**)(&L_6->___updatedHands), (void*)((Action_3_t7D778238CD0A45B8368B3EAC4062AD2D477E1997*)Castclass((RuntimeObject*)L_9, Action_3_t7D778238CD0A45B8368B3EAC4062AD2D477E1997_il2cpp_TypeInfo_var)));
+		XRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C* L_6 = __this->___m_Subsystem;
+		XRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C* L_7 = L_6;
+		NullCheck(L_7);
+		Action_3_t7D778238CD0A45B8368B3EAC4062AD2D477E1997* L_8 = L_7->___updatedHands;
+		Action_3_t7D778238CD0A45B8368B3EAC4062AD2D477E1997* L_9 = (Action_3_t7D778238CD0A45B8368B3EAC4062AD2D477E1997*)il2cpp_codegen_object_new(Action_3_t7D778238CD0A45B8368B3EAC4062AD2D477E1997_il2cpp_TypeInfo_var);
+		Action_3__ctor_m3AB504B4A53E26F38ACFEC08DD59973F0169F14B(L_9, __this, (intptr_t)((void*)PokeGestureDetector_OnUpdatedHands_mAE314CD7D196CFD58C6B76C605EC9AC61A2DDD0B_RuntimeMethod_var), NULL);
+		Delegate_t* L_10;
+		L_10 = Delegate_Combine_m1F725AEF318BE6F0426863490691A6F4606E7D00(L_8, L_9, NULL);
+		NullCheck(L_7);
+		L_7->___updatedHands = ((Action_3_t7D778238CD0A45B8368B3EAC4062AD2D477E1997*)Castclass((RuntimeObject*)L_10, Action_3_t7D778238CD0A45B8368B3EAC4062AD2D477E1997_il2cpp_TypeInfo_var));
+		Il2CppCodeGenWriteBarrier((void**)(&L_7->___updatedHands), (void*)((Action_3_t7D778238CD0A45B8368B3EAC4062AD2D477E1997*)Castclass((RuntimeObject*)L_10, Action_3_t7D778238CD0A45B8368B3EAC4062AD2D477E1997_il2cpp_TypeInfo_var)));
+	}
+
+IL_0057:
+	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PokeGestureDetector.cs:53>
 		return;
 	}
 }
-// Method Definition Index: 91772
+// Method Definition Index: 92400
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PokeGestureDetector_OnDisable_m0CD604623E5AC457F5A211AB6DB87B8AEF5CEA9F (PokeGestureDetector_t94EB69FA33D2BEB523C380F2D7D9DF399AF41B17* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13108,41 +14142,48 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PokeGestureDetector_OnDisable_m0CD604623
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&PokeGestureDetector_OnUpdatedHands_mAE314CD7D196CFD58C6B76C605EC9AC61A2DDD0B_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PokeGestureDetector.cs:61>
 		XRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C* L_0 = __this->___m_Subsystem;
-		if (L_0)
+		V_0 = (bool)((((RuntimeObject*)(XRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C*)L_0) == ((RuntimeObject*)(RuntimeObject*)NULL))? 1 : 0);
+		bool L_1 = V_0;
+		if (!L_1)
 		{
-			goto IL_0009;
+			goto IL_0010;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PokeGestureDetector.cs:62>
-		return;
+		goto IL_003e;
 	}
 
-IL_0009:
+IL_0010:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PokeGestureDetector.cs:64>
-		XRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C* L_1 = __this->___m_Subsystem;
-		XRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C* L_2 = L_1;
-		NullCheck(L_2);
-		Action_3_t7D778238CD0A45B8368B3EAC4062AD2D477E1997* L_3 = L_2->___updatedHands;
-		Action_3_t7D778238CD0A45B8368B3EAC4062AD2D477E1997* L_4 = (Action_3_t7D778238CD0A45B8368B3EAC4062AD2D477E1997*)il2cpp_codegen_object_new(Action_3_t7D778238CD0A45B8368B3EAC4062AD2D477E1997_il2cpp_TypeInfo_var);
-		Action_3__ctor_m3AB504B4A53E26F38ACFEC08DD59973F0169F14B(L_4, __this, (intptr_t)((void*)PokeGestureDetector_OnUpdatedHands_mAE314CD7D196CFD58C6B76C605EC9AC61A2DDD0B_RuntimeMethod_var), NULL);
-		Delegate_t* L_5;
-		L_5 = Delegate_Remove_m8B7DD5661308FA972E23CA1CC3FC9CEB355504E3(L_3, L_4, NULL);
-		NullCheck(L_2);
-		L_2->___updatedHands = ((Action_3_t7D778238CD0A45B8368B3EAC4062AD2D477E1997*)Castclass((RuntimeObject*)L_5, Action_3_t7D778238CD0A45B8368B3EAC4062AD2D477E1997_il2cpp_TypeInfo_var));
-		Il2CppCodeGenWriteBarrier((void**)(&L_2->___updatedHands), (void*)((Action_3_t7D778238CD0A45B8368B3EAC4062AD2D477E1997*)Castclass((RuntimeObject*)L_5, Action_3_t7D778238CD0A45B8368B3EAC4062AD2D477E1997_il2cpp_TypeInfo_var)));
+		XRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C* L_2 = __this->___m_Subsystem;
+		XRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C* L_3 = L_2;
+		NullCheck(L_3);
+		Action_3_t7D778238CD0A45B8368B3EAC4062AD2D477E1997* L_4 = L_3->___updatedHands;
+		Action_3_t7D778238CD0A45B8368B3EAC4062AD2D477E1997* L_5 = (Action_3_t7D778238CD0A45B8368B3EAC4062AD2D477E1997*)il2cpp_codegen_object_new(Action_3_t7D778238CD0A45B8368B3EAC4062AD2D477E1997_il2cpp_TypeInfo_var);
+		Action_3__ctor_m3AB504B4A53E26F38ACFEC08DD59973F0169F14B(L_5, __this, (intptr_t)((void*)PokeGestureDetector_OnUpdatedHands_mAE314CD7D196CFD58C6B76C605EC9AC61A2DDD0B_RuntimeMethod_var), NULL);
+		Delegate_t* L_6;
+		L_6 = Delegate_Remove_m8B7DD5661308FA972E23CA1CC3FC9CEB355504E3(L_4, L_5, NULL);
+		NullCheck(L_3);
+		L_3->___updatedHands = ((Action_3_t7D778238CD0A45B8368B3EAC4062AD2D477E1997*)Castclass((RuntimeObject*)L_6, Action_3_t7D778238CD0A45B8368B3EAC4062AD2D477E1997_il2cpp_TypeInfo_var));
+		Il2CppCodeGenWriteBarrier((void**)(&L_3->___updatedHands), (void*)((Action_3_t7D778238CD0A45B8368B3EAC4062AD2D477E1997*)Castclass((RuntimeObject*)L_6, Action_3_t7D778238CD0A45B8368B3EAC4062AD2D477E1997_il2cpp_TypeInfo_var)));
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PokeGestureDetector.cs:65>
 		__this->___m_Subsystem = (XRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Subsystem), (void*)(XRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C*)NULL);
+	}
+
+IL_003e:
+	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PokeGestureDetector.cs:67>
 		return;
 	}
 }
-// Method Definition Index: 91773
+// Method Definition Index: 92401
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PokeGestureDetector_OnUpdatedHands_mAE314CD7D196CFD58C6B76C605EC9AC61A2DDD0B (PokeGestureDetector_t94EB69FA33D2BEB523C380F2D7D9DF399AF41B17* __this, XRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C* ___0_subsystem, int32_t ___1_updateSuccessFlags, int32_t ___2_updateType, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13157,101 +14198,104 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PokeGestureDetector_OnUpdatedHands_mAE31
 	XRHand_t42370E2B19E7613E9C8FFA4A4B749C91FF021471 V_2;
 	memset((&V_2), 0, sizeof(V_2));
 	int32_t V_3 = 0;
-	PokeGestureDetector_t94EB69FA33D2BEB523C380F2D7D9DF399AF41B17* G_B9_0 = NULL;
-	PokeGestureDetector_t94EB69FA33D2BEB523C380F2D7D9DF399AF41B17* G_B6_0 = NULL;
+	int32_t V_4 = 0;
+	bool V_5 = false;
+	bool V_6 = false;
+	bool V_7 = false;
+	bool V_8 = false;
+	PokeGestureDetector_t94EB69FA33D2BEB523C380F2D7D9DF399AF41B17* G_B10_0 = NULL;
 	PokeGestureDetector_t94EB69FA33D2BEB523C380F2D7D9DF399AF41B17* G_B7_0 = NULL;
 	PokeGestureDetector_t94EB69FA33D2BEB523C380F2D7D9DF399AF41B17* G_B8_0 = NULL;
-	int32_t G_B10_0 = 0;
-	PokeGestureDetector_t94EB69FA33D2BEB523C380F2D7D9DF399AF41B17* G_B10_1 = NULL;
-	PokeGestureDetector_t94EB69FA33D2BEB523C380F2D7D9DF399AF41B17* G_B17_0 = NULL;
-	PokeGestureDetector_t94EB69FA33D2BEB523C380F2D7D9DF399AF41B17* G_B14_0 = NULL;
+	PokeGestureDetector_t94EB69FA33D2BEB523C380F2D7D9DF399AF41B17* G_B9_0 = NULL;
+	int32_t G_B11_0 = 0;
+	PokeGestureDetector_t94EB69FA33D2BEB523C380F2D7D9DF399AF41B17* G_B11_1 = NULL;
+	PokeGestureDetector_t94EB69FA33D2BEB523C380F2D7D9DF399AF41B17* G_B18_0 = NULL;
 	PokeGestureDetector_t94EB69FA33D2BEB523C380F2D7D9DF399AF41B17* G_B15_0 = NULL;
 	PokeGestureDetector_t94EB69FA33D2BEB523C380F2D7D9DF399AF41B17* G_B16_0 = NULL;
-	int32_t G_B18_0 = 0;
-	PokeGestureDetector_t94EB69FA33D2BEB523C380F2D7D9DF399AF41B17* G_B18_1 = NULL;
+	PokeGestureDetector_t94EB69FA33D2BEB523C380F2D7D9DF399AF41B17* G_B17_0 = NULL;
+	int32_t G_B19_0 = 0;
+	PokeGestureDetector_t94EB69FA33D2BEB523C380F2D7D9DF399AF41B17* G_B19_1 = NULL;
+	int32_t G_B23_0 = 0;
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PokeGestureDetector.cs:72>
 		bool L_0 = __this->___m_IsPoking;
 		V_0 = L_0;
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PokeGestureDetector.cs:73>
 		int32_t L_1 = __this->___m_Handedness;
-		V_3 = L_1;
-		int32_t L_2 = V_3;
-		if ((((int32_t)L_2) == ((int32_t)1)))
-		{
-			goto IL_0018;
-		}
-	}
-	{
+		V_4 = L_1;
+		int32_t L_2 = V_4;
+		V_3 = L_2;
 		int32_t L_3 = V_3;
-		if ((((int32_t)L_3) == ((int32_t)2)))
-		{
-			goto IL_0052;
-		}
-	}
-	{
-		goto IL_008a;
-	}
-
-IL_0018:
-	{
-		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PokeGestureDetector.cs:76>
-		int32_t L_4 = ___1_updateSuccessFlags;
-		il2cpp_codegen_runtime_class_init_inline(PokeGestureDetector_t94EB69FA33D2BEB523C380F2D7D9DF399AF41B17_il2cpp_TypeInfo_var);
-		bool L_5;
-		L_5 = PokeGestureDetector_HasUpdateSuccessFlag_mBC99EAA5370D5E23ABC01C313A03ECB88EF99655(L_4, 2, NULL);
-		if (L_5)
+		if ((((int32_t)L_3) == ((int32_t)1)))
 		{
 			goto IL_0022;
 		}
 	}
 	{
-		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PokeGestureDetector.cs:77>
-		return;
+		goto IL_0019;
+	}
+
+IL_0019:
+	{
+		int32_t L_4 = V_3;
+		if ((((int32_t)L_4) == ((int32_t)2)))
+		{
+			goto IL_0067;
+		}
+	}
+	{
+		goto IL_00a9;
 	}
 
 IL_0022:
 	{
-		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PokeGestureDetector.cs:79>
-		XRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C* L_6 = ___0_subsystem;
-		NullCheck(L_6);
-		XRHand_t42370E2B19E7613E9C8FFA4A4B749C91FF021471 L_7;
-		L_7 = XRHandSubsystem_get_leftHand_mD3B931E5129348FEE34C3965A0CF8E62A0CFFB97(L_6, NULL);
-		V_1 = L_7;
-		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PokeGestureDetector.cs:80>
-		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PokeGestureDetector.cs:81>
-		XRHand_t42370E2B19E7613E9C8FFA4A4B749C91FF021471 L_8 = V_1;
+		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PokeGestureDetector.cs:76>
+		int32_t L_5 = ___1_updateSuccessFlags;
 		il2cpp_codegen_runtime_class_init_inline(PokeGestureDetector_t94EB69FA33D2BEB523C380F2D7D9DF399AF41B17_il2cpp_TypeInfo_var);
-		bool L_9;
-		L_9 = PokeGestureDetector_IsIndexExtended_mBCAEF05D801F4F24AD729FC1696EC0E8F758BA73(L_8, NULL);
-		if (!L_9)
+		bool L_6;
+		L_6 = PokeGestureDetector_HasUpdateSuccessFlag_mBC99EAA5370D5E23ABC01C313A03ECB88EF99655(L_5, 2, NULL);
+		V_5 = (bool)((((int32_t)L_6) == ((int32_t)0))? 1 : 0);
+		bool L_7 = V_5;
+		if (!L_7)
 		{
-			G_B9_0 = __this;
-			goto IL_004a;
+			goto IL_0037;
 		}
-		G_B6_0 = __this;
 	}
 	{
+		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PokeGestureDetector.cs:77>
+		goto IL_00df;
+	}
+
+IL_0037:
+	{
+		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PokeGestureDetector.cs:79>
+		XRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C* L_8 = ___0_subsystem;
+		NullCheck(L_8);
+		XRHand_t42370E2B19E7613E9C8FFA4A4B749C91FF021471 L_9;
+		L_9 = XRHandSubsystem_get_leftHand_mD3B931E5129348FEE34C3965A0CF8E62A0CFFB97(L_8, NULL);
+		V_1 = L_9;
+		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PokeGestureDetector.cs:80>
+		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PokeGestureDetector.cs:81>
 		XRHand_t42370E2B19E7613E9C8FFA4A4B749C91FF021471 L_10 = V_1;
 		il2cpp_codegen_runtime_class_init_inline(PokeGestureDetector_t94EB69FA33D2BEB523C380F2D7D9DF399AF41B17_il2cpp_TypeInfo_var);
 		bool L_11;
-		L_11 = PokeGestureDetector_IsMiddleGrabbing_m992C297A51CC20F8133E1663916F766F3AFE75E0(L_10, NULL);
+		L_11 = PokeGestureDetector_IsIndexExtended_mBCAEF05D801F4F24AD729FC1696EC0E8F758BA73(L_10, NULL);
 		if (!L_11)
 		{
-			G_B9_0 = G_B6_0;
-			goto IL_004a;
+			G_B10_0 = __this;
+			goto IL_005f;
 		}
-		G_B7_0 = G_B6_0;
+		G_B7_0 = __this;
 	}
 	{
 		XRHand_t42370E2B19E7613E9C8FFA4A4B749C91FF021471 L_12 = V_1;
 		il2cpp_codegen_runtime_class_init_inline(PokeGestureDetector_t94EB69FA33D2BEB523C380F2D7D9DF399AF41B17_il2cpp_TypeInfo_var);
 		bool L_13;
-		L_13 = PokeGestureDetector_IsRingGrabbing_m50488D913D581FD7EF82AE8F4972D8220A1CAAB4(L_12, NULL);
+		L_13 = PokeGestureDetector_IsMiddleGrabbing_m992C297A51CC20F8133E1663916F766F3AFE75E0(L_12, NULL);
 		if (!L_13)
 		{
-			G_B9_0 = G_B7_0;
-			goto IL_004a;
+			G_B10_0 = G_B7_0;
+			goto IL_005f;
 		}
 		G_B8_0 = G_B7_0;
 	}
@@ -13259,140 +14303,171 @@ IL_0022:
 		XRHand_t42370E2B19E7613E9C8FFA4A4B749C91FF021471 L_14 = V_1;
 		il2cpp_codegen_runtime_class_init_inline(PokeGestureDetector_t94EB69FA33D2BEB523C380F2D7D9DF399AF41B17_il2cpp_TypeInfo_var);
 		bool L_15;
-		L_15 = PokeGestureDetector_IsLittleGrabbing_m43A33AD4EBC1FC7E56712E6806559F19E67666A5(L_14, NULL);
-		G_B10_0 = ((int32_t)(L_15));
-		G_B10_1 = G_B8_0;
-		goto IL_004b;
+		L_15 = PokeGestureDetector_IsRingGrabbing_m50488D913D581FD7EF82AE8F4972D8220A1CAAB4(L_14, NULL);
+		if (!L_15)
+		{
+			G_B10_0 = G_B8_0;
+			goto IL_005f;
+		}
+		G_B9_0 = G_B8_0;
 	}
-
-IL_004a:
 	{
-		G_B10_0 = 0;
-		G_B10_1 = G_B9_0;
-	}
-
-IL_004b:
-	{
-		NullCheck(G_B10_1);
-		G_B10_1->___m_IsPoking = (bool)G_B10_0;
-		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PokeGestureDetector.cs:82>
-		goto IL_008a;
-	}
-
-IL_0052:
-	{
-		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PokeGestureDetector.cs:84>
-		int32_t L_16 = ___1_updateSuccessFlags;
+		XRHand_t42370E2B19E7613E9C8FFA4A4B749C91FF021471 L_16 = V_1;
 		il2cpp_codegen_runtime_class_init_inline(PokeGestureDetector_t94EB69FA33D2BEB523C380F2D7D9DF399AF41B17_il2cpp_TypeInfo_var);
 		bool L_17;
-		L_17 = PokeGestureDetector_HasUpdateSuccessFlag_mBC99EAA5370D5E23ABC01C313A03ECB88EF99655(L_16, 8, NULL);
-		if (L_17)
+		L_17 = PokeGestureDetector_IsLittleGrabbing_m43A33AD4EBC1FC7E56712E6806559F19E67666A5(L_16, NULL);
+		G_B11_0 = ((int32_t)(L_17));
+		G_B11_1 = G_B9_0;
+		goto IL_0060;
+	}
+
+IL_005f:
+	{
+		G_B11_0 = 0;
+		G_B11_1 = G_B10_0;
+	}
+
+IL_0060:
+	{
+		NullCheck(G_B11_1);
+		G_B11_1->___m_IsPoking = (bool)G_B11_0;
+		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PokeGestureDetector.cs:82>
+		goto IL_00a9;
+	}
+
+IL_0067:
+	{
+		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PokeGestureDetector.cs:84>
+		int32_t L_18 = ___1_updateSuccessFlags;
+		il2cpp_codegen_runtime_class_init_inline(PokeGestureDetector_t94EB69FA33D2BEB523C380F2D7D9DF399AF41B17_il2cpp_TypeInfo_var);
+		bool L_19;
+		L_19 = PokeGestureDetector_HasUpdateSuccessFlag_mBC99EAA5370D5E23ABC01C313A03ECB88EF99655(L_18, 8, NULL);
+		V_6 = (bool)((((int32_t)L_19) == ((int32_t)0))? 1 : 0);
+		bool L_20 = V_6;
+		if (!L_20)
 		{
-			goto IL_005c;
+			goto IL_0079;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PokeGestureDetector.cs:85>
-		return;
+		goto IL_00df;
 	}
 
-IL_005c:
+IL_0079:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PokeGestureDetector.cs:87>
-		XRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C* L_18 = ___0_subsystem;
-		NullCheck(L_18);
-		XRHand_t42370E2B19E7613E9C8FFA4A4B749C91FF021471 L_19;
-		L_19 = XRHandSubsystem_get_rightHand_mDE333FDF35460E1A06BE051AF9C2144B7053ED3C(L_18, NULL);
-		V_2 = L_19;
+		XRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C* L_21 = ___0_subsystem;
+		NullCheck(L_21);
+		XRHand_t42370E2B19E7613E9C8FFA4A4B749C91FF021471 L_22;
+		L_22 = XRHandSubsystem_get_rightHand_mDE333FDF35460E1A06BE051AF9C2144B7053ED3C(L_21, NULL);
+		V_2 = L_22;
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PokeGestureDetector.cs:88>
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PokeGestureDetector.cs:89>
-		XRHand_t42370E2B19E7613E9C8FFA4A4B749C91FF021471 L_20 = V_2;
+		XRHand_t42370E2B19E7613E9C8FFA4A4B749C91FF021471 L_23 = V_2;
 		il2cpp_codegen_runtime_class_init_inline(PokeGestureDetector_t94EB69FA33D2BEB523C380F2D7D9DF399AF41B17_il2cpp_TypeInfo_var);
-		bool L_21;
-		L_21 = PokeGestureDetector_IsIndexExtended_mBCAEF05D801F4F24AD729FC1696EC0E8F758BA73(L_20, NULL);
-		if (!L_21)
+		bool L_24;
+		L_24 = PokeGestureDetector_IsIndexExtended_mBCAEF05D801F4F24AD729FC1696EC0E8F758BA73(L_23, NULL);
+		if (!L_24)
 		{
-			G_B17_0 = __this;
-			goto IL_0084;
+			G_B18_0 = __this;
+			goto IL_00a1;
 		}
-		G_B14_0 = __this;
+		G_B15_0 = __this;
 	}
 	{
-		XRHand_t42370E2B19E7613E9C8FFA4A4B749C91FF021471 L_22 = V_2;
+		XRHand_t42370E2B19E7613E9C8FFA4A4B749C91FF021471 L_25 = V_2;
 		il2cpp_codegen_runtime_class_init_inline(PokeGestureDetector_t94EB69FA33D2BEB523C380F2D7D9DF399AF41B17_il2cpp_TypeInfo_var);
-		bool L_23;
-		L_23 = PokeGestureDetector_IsMiddleGrabbing_m992C297A51CC20F8133E1663916F766F3AFE75E0(L_22, NULL);
-		if (!L_23)
+		bool L_26;
+		L_26 = PokeGestureDetector_IsMiddleGrabbing_m992C297A51CC20F8133E1663916F766F3AFE75E0(L_25, NULL);
+		if (!L_26)
 		{
-			G_B17_0 = G_B14_0;
-			goto IL_0084;
-		}
-		G_B15_0 = G_B14_0;
-	}
-	{
-		XRHand_t42370E2B19E7613E9C8FFA4A4B749C91FF021471 L_24 = V_2;
-		il2cpp_codegen_runtime_class_init_inline(PokeGestureDetector_t94EB69FA33D2BEB523C380F2D7D9DF399AF41B17_il2cpp_TypeInfo_var);
-		bool L_25;
-		L_25 = PokeGestureDetector_IsRingGrabbing_m50488D913D581FD7EF82AE8F4972D8220A1CAAB4(L_24, NULL);
-		if (!L_25)
-		{
-			G_B17_0 = G_B15_0;
-			goto IL_0084;
+			G_B18_0 = G_B15_0;
+			goto IL_00a1;
 		}
 		G_B16_0 = G_B15_0;
 	}
 	{
-		XRHand_t42370E2B19E7613E9C8FFA4A4B749C91FF021471 L_26 = V_2;
+		XRHand_t42370E2B19E7613E9C8FFA4A4B749C91FF021471 L_27 = V_2;
 		il2cpp_codegen_runtime_class_init_inline(PokeGestureDetector_t94EB69FA33D2BEB523C380F2D7D9DF399AF41B17_il2cpp_TypeInfo_var);
-		bool L_27;
-		L_27 = PokeGestureDetector_IsLittleGrabbing_m43A33AD4EBC1FC7E56712E6806559F19E67666A5(L_26, NULL);
-		G_B18_0 = ((int32_t)(L_27));
-		G_B18_1 = G_B16_0;
-		goto IL_0085;
-	}
-
-IL_0084:
-	{
-		G_B18_0 = 0;
-		G_B18_1 = G_B17_0;
-	}
-
-IL_0085:
-	{
-		NullCheck(G_B18_1);
-		G_B18_1->___m_IsPoking = (bool)G_B18_0;
-	}
-
-IL_008a:
-	{
-		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PokeGestureDetector.cs:93>
-		bool L_28 = __this->___m_IsPoking;
+		bool L_28;
+		L_28 = PokeGestureDetector_IsRingGrabbing_m50488D913D581FD7EF82AE8F4972D8220A1CAAB4(L_27, NULL);
 		if (!L_28)
 		{
-			goto IL_009c;
+			G_B18_0 = G_B16_0;
+			goto IL_00a1;
+		}
+		G_B17_0 = G_B16_0;
+	}
+	{
+		XRHand_t42370E2B19E7613E9C8FFA4A4B749C91FF021471 L_29 = V_2;
+		il2cpp_codegen_runtime_class_init_inline(PokeGestureDetector_t94EB69FA33D2BEB523C380F2D7D9DF399AF41B17_il2cpp_TypeInfo_var);
+		bool L_30;
+		L_30 = PokeGestureDetector_IsLittleGrabbing_m43A33AD4EBC1FC7E56712E6806559F19E67666A5(L_29, NULL);
+		G_B19_0 = ((int32_t)(L_30));
+		G_B19_1 = G_B17_0;
+		goto IL_00a2;
+	}
+
+IL_00a1:
+	{
+		G_B19_0 = 0;
+		G_B19_1 = G_B18_0;
+	}
+
+IL_00a2:
+	{
+		NullCheck(G_B19_1);
+		G_B19_1->___m_IsPoking = (bool)G_B19_0;
+		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PokeGestureDetector.cs:90>
+		goto IL_00a9;
+	}
+
+IL_00a9:
+	{
+		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PokeGestureDetector.cs:93>
+		bool L_31 = __this->___m_IsPoking;
+		if (!L_31)
+		{
+			goto IL_00b7;
 		}
 	}
 	{
-		bool L_29 = V_0;
-		if (L_29)
+		bool L_32 = V_0;
+		G_B23_0 = ((((int32_t)L_32) == ((int32_t)0))? 1 : 0);
+		goto IL_00b8;
+	}
+
+IL_00b7:
+	{
+		G_B23_0 = 0;
+	}
+
+IL_00b8:
+	{
+		V_7 = (bool)G_B23_0;
+		bool L_33 = V_7;
+		if (!L_33)
 		{
-			goto IL_009c;
+			goto IL_00c7;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PokeGestureDetector.cs:94>
 		PokeGestureDetector_StartPokeGesture_m70ABEC1433DA03E304CC7F1C701BA59F3BA7CA7D(__this, NULL);
-		return;
+		goto IL_00df;
 	}
 
-IL_009c:
+IL_00c7:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PokeGestureDetector.cs:95>
-		bool L_30 = __this->___m_IsPoking;
-		bool L_31 = V_0;
-		if (!((int32_t)(((((int32_t)L_30) == ((int32_t)0))? 1 : 0)&(int32_t)L_31)))
+		bool L_34 = __this->___m_IsPoking;
+		bool L_35 = V_0;
+		V_8 = (bool)((int32_t)(((((int32_t)L_34) == ((int32_t)0))? 1 : 0)&(int32_t)L_35));
+		bool L_36 = V_8;
+		if (!L_36)
 		{
-			goto IL_00af;
+			goto IL_00df;
 		}
 	}
 	{
@@ -13400,24 +14475,33 @@ IL_009c:
 		PokeGestureDetector_EndPokeGesture_mE8ECDBF9E14D27A44E583607A8BADF49391C04B8(__this, NULL);
 	}
 
-IL_00af:
+IL_00df:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PokeGestureDetector.cs:97>
 		return;
 	}
 }
-// Method Definition Index: 91774
+// Method Definition Index: 92402
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PokeGestureDetector_HasUpdateSuccessFlag_mBC99EAA5370D5E23ABC01C313A03ECB88EF99655 (int32_t ___0_successFlags, int32_t ___1_successFlag, const RuntimeMethod* method) 
 {
+	bool V_0 = false;
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PokeGestureDetector.cs:108>
 		int32_t L_0 = ___0_successFlags;
 		int32_t L_1 = ___1_successFlag;
 		int32_t L_2 = ___1_successFlag;
-		return (bool)((((int32_t)((int32_t)((int32_t)L_0&(int32_t)L_1))) == ((int32_t)L_2))? 1 : 0);
+		V_0 = (bool)((((int32_t)((int32_t)((int32_t)L_0&(int32_t)L_1))) == ((int32_t)L_2))? 1 : 0);
+		goto IL_000a;
+	}
+
+IL_000a:
+	{
+		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PokeGestureDetector.cs:109>
+		bool L_3 = V_0;
+		return L_3;
 	}
 }
-// Method Definition Index: 91775
+// Method Definition Index: 92403
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PokeGestureDetector_IsIndexExtended_mBCAEF05D801F4F24AD729FC1696EC0E8F758BA73 (XRHand_t42370E2B19E7613E9C8FFA4A4B749C91FF021471 ___0_hand, const RuntimeMethod* method) 
 {
 	Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 V_0;
@@ -13430,78 +14514,101 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PokeGestureDetector_IsIndexExtended_mBCA
 	memset((&V_3), 0, sizeof(V_3));
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_4;
 	memset((&V_4), 0, sizeof(V_4));
-	XRHandJoint_tDB955774276659AFD2294D516FC8A76A51E94783 V_5;
-	memset((&V_5), 0, sizeof(V_5));
+	bool V_5 = false;
+	XRHandJoint_tDB955774276659AFD2294D516FC8A76A51E94783 V_6;
+	memset((&V_6), 0, sizeof(V_6));
+	bool V_7 = false;
+	int32_t G_B4_0 = 0;
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PokeGestureDetector.cs:118>
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PokeGestureDetector.cs:119>
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PokeGestureDetector.cs:120>
 		XRHandJoint_tDB955774276659AFD2294D516FC8A76A51E94783 L_0;
 		L_0 = XRHand_GetJoint_mDD5E7D4F45C9701AF8911EA4394F258CB5E68035((&___0_hand), 1, NULL);
-		V_5 = L_0;
+		V_6 = L_0;
 		bool L_1;
-		L_1 = XRHandJoint_TryGetPose_m1AA1E69E7753E1CC4E64F8649751BF7D30CE113E((&V_5), (&V_0), NULL);
+		L_1 = XRHandJoint_TryGetPose_m1AA1E69E7753E1CC4E64F8649751BF7D30CE113E((&V_6), (&V_0), NULL);
 		if (!L_1)
 		{
-			goto IL_0041;
+			goto IL_0045;
 		}
 	}
 	{
 		XRHandJoint_tDB955774276659AFD2294D516FC8A76A51E94783 L_2;
 		L_2 = XRHand_GetJoint_mDD5E7D4F45C9701AF8911EA4394F258CB5E68035((&___0_hand), ((int32_t)11), NULL);
-		V_5 = L_2;
+		V_6 = L_2;
 		bool L_3;
-		L_3 = XRHandJoint_TryGetPose_m1AA1E69E7753E1CC4E64F8649751BF7D30CE113E((&V_5), (&V_1), NULL);
+		L_3 = XRHandJoint_TryGetPose_m1AA1E69E7753E1CC4E64F8649751BF7D30CE113E((&V_6), (&V_1), NULL);
 		if (!L_3)
 		{
-			goto IL_0041;
+			goto IL_0045;
 		}
 	}
 	{
 		XRHandJoint_tDB955774276659AFD2294D516FC8A76A51E94783 L_4;
 		L_4 = XRHand_GetJoint_mDD5E7D4F45C9701AF8911EA4394F258CB5E68035((&___0_hand), ((int32_t)9), NULL);
-		V_5 = L_4;
+		V_6 = L_4;
 		bool L_5;
-		L_5 = XRHandJoint_TryGetPose_m1AA1E69E7753E1CC4E64F8649751BF7D30CE113E((&V_5), (&V_2), NULL);
-		if (L_5)
+		L_5 = XRHandJoint_TryGetPose_m1AA1E69E7753E1CC4E64F8649751BF7D30CE113E((&V_6), (&V_2), NULL);
+		G_B4_0 = ((((int32_t)L_5) == ((int32_t)0))? 1 : 0);
+		goto IL_0046;
+	}
+
+IL_0045:
+	{
+		G_B4_0 = 1;
+	}
+
+IL_0046:
+	{
+		V_5 = (bool)G_B4_0;
+		bool L_6 = V_5;
+		if (!L_6)
 		{
-			goto IL_0043;
+			goto IL_0052;
 		}
 	}
-
-IL_0041:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PokeGestureDetector.cs:122>
-		return (bool)0;
+		V_7 = (bool)0;
+		goto IL_008b;
 	}
 
-IL_0043:
+IL_0052:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PokeGestureDetector.cs:125>
-		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_6 = V_1;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_7 = L_6.___position;
-		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_8 = V_0;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_9 = L_8.___position;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_10;
-		L_10 = Vector3_op_Subtraction_mE42023FF80067CB44A1D4A27EB7CF2B24CABB828_inline(L_7, L_9, NULL);
-		V_3 = L_10;
+		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_7 = V_1;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_8 = L_7.___position;
+		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_9 = V_0;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_10 = L_9.___position;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_11;
+		L_11 = Vector3_op_Subtraction_mE42023FF80067CB44A1D4A27EB7CF2B24CABB828_inline(L_8, L_10, NULL);
+		V_3 = L_11;
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PokeGestureDetector.cs:126>
-		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_11 = V_2;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_12 = L_11.___position;
-		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_13 = V_0;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_14 = L_13.___position;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_15;
-		L_15 = Vector3_op_Subtraction_mE42023FF80067CB44A1D4A27EB7CF2B24CABB828_inline(L_12, L_14, NULL);
-		V_4 = L_15;
+		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_12 = V_2;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_13 = L_12.___position;
+		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_14 = V_0;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_15 = L_14.___position;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_16;
+		L_16 = Vector3_op_Subtraction_mE42023FF80067CB44A1D4A27EB7CF2B24CABB828_inline(L_13, L_15, NULL);
+		V_4 = L_16;
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PokeGestureDetector.cs:127>
-		float L_16;
-		L_16 = Vector3_get_sqrMagnitude_m43C27DEC47C4811FB30AB474FF2131A963B66FC8_inline((&V_3), NULL);
 		float L_17;
-		L_17 = Vector3_get_sqrMagnitude_m43C27DEC47C4811FB30AB474FF2131A963B66FC8_inline((&V_4), NULL);
-		return (bool)((((float)L_16) > ((float)L_17))? 1 : 0);
+		L_17 = Vector3_get_sqrMagnitude_m43C27DEC47C4811FB30AB474FF2131A963B66FC8_inline((&V_3), NULL);
+		float L_18;
+		L_18 = Vector3_get_sqrMagnitude_m43C27DEC47C4811FB30AB474FF2131A963B66FC8_inline((&V_4), NULL);
+		V_7 = (bool)((((float)L_17) > ((float)L_18))? 1 : 0);
+		goto IL_008b;
+	}
+
+IL_008b:
+	{
+		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PokeGestureDetector.cs:128>
+		bool L_19 = V_7;
+		return L_19;
 	}
 }
-// Method Definition Index: 91776
+// Method Definition Index: 92404
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PokeGestureDetector_IsMiddleGrabbing_m992C297A51CC20F8133E1663916F766F3AFE75E0 (XRHand_t42370E2B19E7613E9C8FFA4A4B749C91FF021471 ___0_hand, const RuntimeMethod* method) 
 {
 	Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 V_0;
@@ -13514,78 +14621,101 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PokeGestureDetector_IsMiddleGrabbing_m99
 	memset((&V_3), 0, sizeof(V_3));
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_4;
 	memset((&V_4), 0, sizeof(V_4));
-	XRHandJoint_tDB955774276659AFD2294D516FC8A76A51E94783 V_5;
-	memset((&V_5), 0, sizeof(V_5));
+	bool V_5 = false;
+	XRHandJoint_tDB955774276659AFD2294D516FC8A76A51E94783 V_6;
+	memset((&V_6), 0, sizeof(V_6));
+	bool V_7 = false;
+	int32_t G_B4_0 = 0;
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PokeGestureDetector.cs:137>
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PokeGestureDetector.cs:138>
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PokeGestureDetector.cs:139>
 		XRHandJoint_tDB955774276659AFD2294D516FC8A76A51E94783 L_0;
 		L_0 = XRHand_GetJoint_mDD5E7D4F45C9701AF8911EA4394F258CB5E68035((&___0_hand), 1, NULL);
-		V_5 = L_0;
+		V_6 = L_0;
 		bool L_1;
-		L_1 = XRHandJoint_TryGetPose_m1AA1E69E7753E1CC4E64F8649751BF7D30CE113E((&V_5), (&V_0), NULL);
+		L_1 = XRHandJoint_TryGetPose_m1AA1E69E7753E1CC4E64F8649751BF7D30CE113E((&V_6), (&V_0), NULL);
 		if (!L_1)
 		{
-			goto IL_0041;
+			goto IL_0045;
 		}
 	}
 	{
 		XRHandJoint_tDB955774276659AFD2294D516FC8A76A51E94783 L_2;
 		L_2 = XRHand_GetJoint_mDD5E7D4F45C9701AF8911EA4394F258CB5E68035((&___0_hand), ((int32_t)16), NULL);
-		V_5 = L_2;
+		V_6 = L_2;
 		bool L_3;
-		L_3 = XRHandJoint_TryGetPose_m1AA1E69E7753E1CC4E64F8649751BF7D30CE113E((&V_5), (&V_1), NULL);
+		L_3 = XRHandJoint_TryGetPose_m1AA1E69E7753E1CC4E64F8649751BF7D30CE113E((&V_6), (&V_1), NULL);
 		if (!L_3)
 		{
-			goto IL_0041;
+			goto IL_0045;
 		}
 	}
 	{
 		XRHandJoint_tDB955774276659AFD2294D516FC8A76A51E94783 L_4;
 		L_4 = XRHand_GetJoint_mDD5E7D4F45C9701AF8911EA4394F258CB5E68035((&___0_hand), ((int32_t)13), NULL);
-		V_5 = L_4;
+		V_6 = L_4;
 		bool L_5;
-		L_5 = XRHandJoint_TryGetPose_m1AA1E69E7753E1CC4E64F8649751BF7D30CE113E((&V_5), (&V_2), NULL);
-		if (L_5)
+		L_5 = XRHandJoint_TryGetPose_m1AA1E69E7753E1CC4E64F8649751BF7D30CE113E((&V_6), (&V_2), NULL);
+		G_B4_0 = ((((int32_t)L_5) == ((int32_t)0))? 1 : 0);
+		goto IL_0046;
+	}
+
+IL_0045:
+	{
+		G_B4_0 = 1;
+	}
+
+IL_0046:
+	{
+		V_5 = (bool)G_B4_0;
+		bool L_6 = V_5;
+		if (!L_6)
 		{
-			goto IL_0043;
+			goto IL_0052;
 		}
 	}
-
-IL_0041:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PokeGestureDetector.cs:141>
-		return (bool)0;
+		V_7 = (bool)0;
+		goto IL_008e;
 	}
 
-IL_0043:
+IL_0052:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PokeGestureDetector.cs:144>
-		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_6 = V_1;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_7 = L_6.___position;
-		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_8 = V_0;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_9 = L_8.___position;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_10;
-		L_10 = Vector3_op_Subtraction_mE42023FF80067CB44A1D4A27EB7CF2B24CABB828_inline(L_7, L_9, NULL);
-		V_3 = L_10;
+		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_7 = V_1;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_8 = L_7.___position;
+		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_9 = V_0;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_10 = L_9.___position;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_11;
+		L_11 = Vector3_op_Subtraction_mE42023FF80067CB44A1D4A27EB7CF2B24CABB828_inline(L_8, L_10, NULL);
+		V_3 = L_11;
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PokeGestureDetector.cs:145>
-		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_11 = V_2;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_12 = L_11.___position;
-		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_13 = V_0;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_14 = L_13.___position;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_15;
-		L_15 = Vector3_op_Subtraction_mE42023FF80067CB44A1D4A27EB7CF2B24CABB828_inline(L_12, L_14, NULL);
-		V_4 = L_15;
+		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_12 = V_2;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_13 = L_12.___position;
+		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_14 = V_0;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_15 = L_14.___position;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_16;
+		L_16 = Vector3_op_Subtraction_mE42023FF80067CB44A1D4A27EB7CF2B24CABB828_inline(L_13, L_15, NULL);
+		V_4 = L_16;
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PokeGestureDetector.cs:146>
-		float L_16;
-		L_16 = Vector3_get_sqrMagnitude_m43C27DEC47C4811FB30AB474FF2131A963B66FC8_inline((&V_4), NULL);
 		float L_17;
-		L_17 = Vector3_get_sqrMagnitude_m43C27DEC47C4811FB30AB474FF2131A963B66FC8_inline((&V_3), NULL);
-		return (bool)((((int32_t)((!(((float)L_16) >= ((float)L_17)))? 1 : 0)) == ((int32_t)0))? 1 : 0);
+		L_17 = Vector3_get_sqrMagnitude_m43C27DEC47C4811FB30AB474FF2131A963B66FC8_inline((&V_4), NULL);
+		float L_18;
+		L_18 = Vector3_get_sqrMagnitude_m43C27DEC47C4811FB30AB474FF2131A963B66FC8_inline((&V_3), NULL);
+		V_7 = (bool)((((int32_t)((!(((float)L_17) >= ((float)L_18)))? 1 : 0)) == ((int32_t)0))? 1 : 0);
+		goto IL_008e;
+	}
+
+IL_008e:
+	{
+		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PokeGestureDetector.cs:147>
+		bool L_19 = V_7;
+		return L_19;
 	}
 }
-// Method Definition Index: 91777
+// Method Definition Index: 92405
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PokeGestureDetector_IsRingGrabbing_m50488D913D581FD7EF82AE8F4972D8220A1CAAB4 (XRHand_t42370E2B19E7613E9C8FFA4A4B749C91FF021471 ___0_hand, const RuntimeMethod* method) 
 {
 	Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 V_0;
@@ -13598,78 +14728,101 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PokeGestureDetector_IsRingGrabbing_m5048
 	memset((&V_3), 0, sizeof(V_3));
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_4;
 	memset((&V_4), 0, sizeof(V_4));
-	XRHandJoint_tDB955774276659AFD2294D516FC8A76A51E94783 V_5;
-	memset((&V_5), 0, sizeof(V_5));
+	bool V_5 = false;
+	XRHandJoint_tDB955774276659AFD2294D516FC8A76A51E94783 V_6;
+	memset((&V_6), 0, sizeof(V_6));
+	bool V_7 = false;
+	int32_t G_B4_0 = 0;
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PokeGestureDetector.cs:156>
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PokeGestureDetector.cs:157>
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PokeGestureDetector.cs:158>
 		XRHandJoint_tDB955774276659AFD2294D516FC8A76A51E94783 L_0;
 		L_0 = XRHand_GetJoint_mDD5E7D4F45C9701AF8911EA4394F258CB5E68035((&___0_hand), 1, NULL);
-		V_5 = L_0;
+		V_6 = L_0;
 		bool L_1;
-		L_1 = XRHandJoint_TryGetPose_m1AA1E69E7753E1CC4E64F8649751BF7D30CE113E((&V_5), (&V_0), NULL);
+		L_1 = XRHandJoint_TryGetPose_m1AA1E69E7753E1CC4E64F8649751BF7D30CE113E((&V_6), (&V_0), NULL);
 		if (!L_1)
 		{
-			goto IL_0041;
+			goto IL_0045;
 		}
 	}
 	{
 		XRHandJoint_tDB955774276659AFD2294D516FC8A76A51E94783 L_2;
 		L_2 = XRHand_GetJoint_mDD5E7D4F45C9701AF8911EA4394F258CB5E68035((&___0_hand), ((int32_t)21), NULL);
-		V_5 = L_2;
+		V_6 = L_2;
 		bool L_3;
-		L_3 = XRHandJoint_TryGetPose_m1AA1E69E7753E1CC4E64F8649751BF7D30CE113E((&V_5), (&V_1), NULL);
+		L_3 = XRHandJoint_TryGetPose_m1AA1E69E7753E1CC4E64F8649751BF7D30CE113E((&V_6), (&V_1), NULL);
 		if (!L_3)
 		{
-			goto IL_0041;
+			goto IL_0045;
 		}
 	}
 	{
 		XRHandJoint_tDB955774276659AFD2294D516FC8A76A51E94783 L_4;
 		L_4 = XRHand_GetJoint_mDD5E7D4F45C9701AF8911EA4394F258CB5E68035((&___0_hand), ((int32_t)18), NULL);
-		V_5 = L_4;
+		V_6 = L_4;
 		bool L_5;
-		L_5 = XRHandJoint_TryGetPose_m1AA1E69E7753E1CC4E64F8649751BF7D30CE113E((&V_5), (&V_2), NULL);
-		if (L_5)
+		L_5 = XRHandJoint_TryGetPose_m1AA1E69E7753E1CC4E64F8649751BF7D30CE113E((&V_6), (&V_2), NULL);
+		G_B4_0 = ((((int32_t)L_5) == ((int32_t)0))? 1 : 0);
+		goto IL_0046;
+	}
+
+IL_0045:
+	{
+		G_B4_0 = 1;
+	}
+
+IL_0046:
+	{
+		V_5 = (bool)G_B4_0;
+		bool L_6 = V_5;
+		if (!L_6)
 		{
-			goto IL_0043;
+			goto IL_0052;
 		}
 	}
-
-IL_0041:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PokeGestureDetector.cs:160>
-		return (bool)0;
+		V_7 = (bool)0;
+		goto IL_008e;
 	}
 
-IL_0043:
+IL_0052:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PokeGestureDetector.cs:163>
-		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_6 = V_1;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_7 = L_6.___position;
-		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_8 = V_0;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_9 = L_8.___position;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_10;
-		L_10 = Vector3_op_Subtraction_mE42023FF80067CB44A1D4A27EB7CF2B24CABB828_inline(L_7, L_9, NULL);
-		V_3 = L_10;
+		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_7 = V_1;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_8 = L_7.___position;
+		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_9 = V_0;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_10 = L_9.___position;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_11;
+		L_11 = Vector3_op_Subtraction_mE42023FF80067CB44A1D4A27EB7CF2B24CABB828_inline(L_8, L_10, NULL);
+		V_3 = L_11;
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PokeGestureDetector.cs:164>
-		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_11 = V_2;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_12 = L_11.___position;
-		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_13 = V_0;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_14 = L_13.___position;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_15;
-		L_15 = Vector3_op_Subtraction_mE42023FF80067CB44A1D4A27EB7CF2B24CABB828_inline(L_12, L_14, NULL);
-		V_4 = L_15;
+		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_12 = V_2;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_13 = L_12.___position;
+		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_14 = V_0;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_15 = L_14.___position;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_16;
+		L_16 = Vector3_op_Subtraction_mE42023FF80067CB44A1D4A27EB7CF2B24CABB828_inline(L_13, L_15, NULL);
+		V_4 = L_16;
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PokeGestureDetector.cs:165>
-		float L_16;
-		L_16 = Vector3_get_sqrMagnitude_m43C27DEC47C4811FB30AB474FF2131A963B66FC8_inline((&V_4), NULL);
 		float L_17;
-		L_17 = Vector3_get_sqrMagnitude_m43C27DEC47C4811FB30AB474FF2131A963B66FC8_inline((&V_3), NULL);
-		return (bool)((((int32_t)((!(((float)L_16) >= ((float)L_17)))? 1 : 0)) == ((int32_t)0))? 1 : 0);
+		L_17 = Vector3_get_sqrMagnitude_m43C27DEC47C4811FB30AB474FF2131A963B66FC8_inline((&V_4), NULL);
+		float L_18;
+		L_18 = Vector3_get_sqrMagnitude_m43C27DEC47C4811FB30AB474FF2131A963B66FC8_inline((&V_3), NULL);
+		V_7 = (bool)((((int32_t)((!(((float)L_17) >= ((float)L_18)))? 1 : 0)) == ((int32_t)0))? 1 : 0);
+		goto IL_008e;
+	}
+
+IL_008e:
+	{
+		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PokeGestureDetector.cs:166>
+		bool L_19 = V_7;
+		return L_19;
 	}
 }
-// Method Definition Index: 91778
+// Method Definition Index: 92406
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PokeGestureDetector_IsLittleGrabbing_m43A33AD4EBC1FC7E56712E6806559F19E67666A5 (XRHand_t42370E2B19E7613E9C8FFA4A4B749C91FF021471 ___0_hand, const RuntimeMethod* method) 
 {
 	Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 V_0;
@@ -13682,78 +14835,101 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PokeGestureDetector_IsLittleGrabbing_m43
 	memset((&V_3), 0, sizeof(V_3));
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_4;
 	memset((&V_4), 0, sizeof(V_4));
-	XRHandJoint_tDB955774276659AFD2294D516FC8A76A51E94783 V_5;
-	memset((&V_5), 0, sizeof(V_5));
+	bool V_5 = false;
+	XRHandJoint_tDB955774276659AFD2294D516FC8A76A51E94783 V_6;
+	memset((&V_6), 0, sizeof(V_6));
+	bool V_7 = false;
+	int32_t G_B4_0 = 0;
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PokeGestureDetector.cs:175>
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PokeGestureDetector.cs:176>
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PokeGestureDetector.cs:177>
 		XRHandJoint_tDB955774276659AFD2294D516FC8A76A51E94783 L_0;
 		L_0 = XRHand_GetJoint_mDD5E7D4F45C9701AF8911EA4394F258CB5E68035((&___0_hand), 1, NULL);
-		V_5 = L_0;
+		V_6 = L_0;
 		bool L_1;
-		L_1 = XRHandJoint_TryGetPose_m1AA1E69E7753E1CC4E64F8649751BF7D30CE113E((&V_5), (&V_0), NULL);
+		L_1 = XRHandJoint_TryGetPose_m1AA1E69E7753E1CC4E64F8649751BF7D30CE113E((&V_6), (&V_0), NULL);
 		if (!L_1)
 		{
-			goto IL_0041;
+			goto IL_0045;
 		}
 	}
 	{
 		XRHandJoint_tDB955774276659AFD2294D516FC8A76A51E94783 L_2;
 		L_2 = XRHand_GetJoint_mDD5E7D4F45C9701AF8911EA4394F258CB5E68035((&___0_hand), ((int32_t)26), NULL);
-		V_5 = L_2;
+		V_6 = L_2;
 		bool L_3;
-		L_3 = XRHandJoint_TryGetPose_m1AA1E69E7753E1CC4E64F8649751BF7D30CE113E((&V_5), (&V_1), NULL);
+		L_3 = XRHandJoint_TryGetPose_m1AA1E69E7753E1CC4E64F8649751BF7D30CE113E((&V_6), (&V_1), NULL);
 		if (!L_3)
 		{
-			goto IL_0041;
+			goto IL_0045;
 		}
 	}
 	{
 		XRHandJoint_tDB955774276659AFD2294D516FC8A76A51E94783 L_4;
 		L_4 = XRHand_GetJoint_mDD5E7D4F45C9701AF8911EA4394F258CB5E68035((&___0_hand), ((int32_t)23), NULL);
-		V_5 = L_4;
+		V_6 = L_4;
 		bool L_5;
-		L_5 = XRHandJoint_TryGetPose_m1AA1E69E7753E1CC4E64F8649751BF7D30CE113E((&V_5), (&V_2), NULL);
-		if (L_5)
+		L_5 = XRHandJoint_TryGetPose_m1AA1E69E7753E1CC4E64F8649751BF7D30CE113E((&V_6), (&V_2), NULL);
+		G_B4_0 = ((((int32_t)L_5) == ((int32_t)0))? 1 : 0);
+		goto IL_0046;
+	}
+
+IL_0045:
+	{
+		G_B4_0 = 1;
+	}
+
+IL_0046:
+	{
+		V_5 = (bool)G_B4_0;
+		bool L_6 = V_5;
+		if (!L_6)
 		{
-			goto IL_0043;
+			goto IL_0052;
 		}
 	}
-
-IL_0041:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PokeGestureDetector.cs:179>
-		return (bool)0;
+		V_7 = (bool)0;
+		goto IL_008e;
 	}
 
-IL_0043:
+IL_0052:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PokeGestureDetector.cs:182>
-		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_6 = V_1;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_7 = L_6.___position;
-		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_8 = V_0;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_9 = L_8.___position;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_10;
-		L_10 = Vector3_op_Subtraction_mE42023FF80067CB44A1D4A27EB7CF2B24CABB828_inline(L_7, L_9, NULL);
-		V_3 = L_10;
+		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_7 = V_1;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_8 = L_7.___position;
+		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_9 = V_0;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_10 = L_9.___position;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_11;
+		L_11 = Vector3_op_Subtraction_mE42023FF80067CB44A1D4A27EB7CF2B24CABB828_inline(L_8, L_10, NULL);
+		V_3 = L_11;
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PokeGestureDetector.cs:183>
-		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_11 = V_2;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_12 = L_11.___position;
-		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_13 = V_0;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_14 = L_13.___position;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_15;
-		L_15 = Vector3_op_Subtraction_mE42023FF80067CB44A1D4A27EB7CF2B24CABB828_inline(L_12, L_14, NULL);
-		V_4 = L_15;
+		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_12 = V_2;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_13 = L_12.___position;
+		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_14 = V_0;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_15 = L_14.___position;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_16;
+		L_16 = Vector3_op_Subtraction_mE42023FF80067CB44A1D4A27EB7CF2B24CABB828_inline(L_13, L_15, NULL);
+		V_4 = L_16;
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PokeGestureDetector.cs:184>
-		float L_16;
-		L_16 = Vector3_get_sqrMagnitude_m43C27DEC47C4811FB30AB474FF2131A963B66FC8_inline((&V_4), NULL);
 		float L_17;
-		L_17 = Vector3_get_sqrMagnitude_m43C27DEC47C4811FB30AB474FF2131A963B66FC8_inline((&V_3), NULL);
-		return (bool)((((int32_t)((!(((float)L_16) >= ((float)L_17)))? 1 : 0)) == ((int32_t)0))? 1 : 0);
+		L_17 = Vector3_get_sqrMagnitude_m43C27DEC47C4811FB30AB474FF2131A963B66FC8_inline((&V_4), NULL);
+		float L_18;
+		L_18 = Vector3_get_sqrMagnitude_m43C27DEC47C4811FB30AB474FF2131A963B66FC8_inline((&V_3), NULL);
+		V_7 = (bool)((((int32_t)((!(((float)L_17) >= ((float)L_18)))? 1 : 0)) == ((int32_t)0))? 1 : 0);
+		goto IL_008e;
+	}
+
+IL_008e:
+	{
+		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/PokeGestureDetector.cs:185>
+		bool L_19 = V_7;
+		return L_19;
 	}
 }
-// Method Definition Index: 91779
+// Method Definition Index: 92407
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PokeGestureDetector_StartPokeGesture_m70ABEC1433DA03E304CC7F1C701BA59F3BA7CA7D (PokeGestureDetector_t94EB69FA33D2BEB523C380F2D7D9DF399AF41B17* __this, const RuntimeMethod* method) 
 {
 	{
@@ -13767,7 +14943,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PokeGestureDetector_StartPokeGesture_m70
 		return;
 	}
 }
-// Method Definition Index: 91780
+// Method Definition Index: 92408
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PokeGestureDetector_EndPokeGesture_mE8ECDBF9E14D27A44E583607A8BADF49391C04B8 (PokeGestureDetector_t94EB69FA33D2BEB523C380F2D7D9DF399AF41B17* __this, const RuntimeMethod* method) 
 {
 	{
@@ -13781,7 +14957,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PokeGestureDetector_EndPokeGesture_mE8EC
 		return;
 	}
 }
-// Method Definition Index: 91781
+// Method Definition Index: 92409
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PokeGestureDetector__ctor_mA6D3EC9146A3DACF8D754DE5EB5485369BCB78C1 (PokeGestureDetector_t94EB69FA33D2BEB523C380F2D7D9DF399AF41B17* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -13790,7 +14966,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PokeGestureDetector__ctor_mA6D3EC9146A3D
 		return;
 	}
 }
-// Method Definition Index: 91782
+// Method Definition Index: 92410
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PokeGestureDetector__cctor_mBF87F492F57E3FF6709F92E8B4D3BF04CF36196B (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13818,7 +14994,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PokeGestureDetector__cctor_mBF87F492F57E
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 91783
+// Method Definition Index: 92411
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR XRInputButtonReader_t0727CFE55AD1B8ECEFCD382660D9AC0DA1639515* ReleaseThresholdButtonReader_get_valueInput_m24EE7FD368A9ED9F49F9335FA36143C6332B1ECF (ReleaseThresholdButtonReader_t354750E78CF51CF57D2A573A2DEECE5387239697* __this, const RuntimeMethod* method) 
 {
 	{
@@ -13827,7 +15003,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR XRInputButtonReader_t0727CFE55AD1B8ECEFCD3826
 		return L_0;
 	}
 }
-// Method Definition Index: 91784
+// Method Definition Index: 92412
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ReleaseThresholdButtonReader_set_valueInput_m8945D19B80516D7214A692D3ED455EEA9E8B6C43 (ReleaseThresholdButtonReader_t354750E78CF51CF57D2A573A2DEECE5387239697* __this, XRInputButtonReader_t0727CFE55AD1B8ECEFCD382660D9AC0DA1639515* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -13838,7 +15014,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ReleaseThresholdButtonReader_set_valueIn
 		return;
 	}
 }
-// Method Definition Index: 91785
+// Method Definition Index: 92413
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ReleaseThresholdButtonReader_get_pressThreshold_m3771542AC58EBF8DE00E2E08BF45F90ED9FA2ECC (ReleaseThresholdButtonReader_t354750E78CF51CF57D2A573A2DEECE5387239697* __this, const RuntimeMethod* method) 
 {
 	{
@@ -13847,7 +15023,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ReleaseThresholdButtonReader_get_pressT
 		return L_0;
 	}
 }
-// Method Definition Index: 91786
+// Method Definition Index: 92414
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ReleaseThresholdButtonReader_set_pressThreshold_m048414840430082E56E28C937DFD0EF6042F6CE9 (ReleaseThresholdButtonReader_t354750E78CF51CF57D2A573A2DEECE5387239697* __this, float ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -13857,7 +15033,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ReleaseThresholdButtonReader_set_pressTh
 		return;
 	}
 }
-// Method Definition Index: 91787
+// Method Definition Index: 92415
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ReleaseThresholdButtonReader_get_releaseThreshold_mAE3175C9BB7B5724DEFE5290B1180FC7D26238D7 (ReleaseThresholdButtonReader_t354750E78CF51CF57D2A573A2DEECE5387239697* __this, const RuntimeMethod* method) 
 {
 	{
@@ -13866,7 +15042,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ReleaseThresholdButtonReader_get_releas
 		return L_0;
 	}
 }
-// Method Definition Index: 91788
+// Method Definition Index: 92416
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ReleaseThresholdButtonReader_set_releaseThreshold_mB2E0E3D0B11C1F56F3EB4B0B8B362B11AFC1FEE0 (ReleaseThresholdButtonReader_t354750E78CF51CF57D2A573A2DEECE5387239697* __this, float ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -13876,7 +15052,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ReleaseThresholdButtonReader_set_release
 		return;
 	}
 }
-// Method Definition Index: 91789
+// Method Definition Index: 92417
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ReleaseThresholdButtonReader_OnEnable_m37FB52F2122CA24D9D9B998CB47BACAA752A49DC (ReleaseThresholdButtonReader_t354750E78CF51CF57D2A573A2DEECE5387239697* __this, const RuntimeMethod* method) 
 {
 	XRInputButtonReader_t0727CFE55AD1B8ECEFCD382660D9AC0DA1639515* G_B2_0 = NULL;
@@ -13888,23 +15064,27 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ReleaseThresholdButtonReader_OnEnable_m3
 		if (L_1)
 		{
 			G_B2_0 = L_1;
-			goto IL_000b;
+			goto IL_000d;
 		}
 		G_B1_0 = L_1;
 	}
 	{
-		return;
+		goto IL_0013;
 	}
 
-IL_000b:
+IL_000d:
 	{
 		NullCheck(G_B2_0);
 		XRInputButtonReader_EnableDirectActionIfModeUsed_mE9A109DD4852629D996091C59514A1BDB7FEB145(G_B2_0, NULL);
+	}
+
+IL_0013:
+	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/ReleaseThresholdButtonReader.cs:72>
 		return;
 	}
 }
-// Method Definition Index: 91790
+// Method Definition Index: 92418
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ReleaseThresholdButtonReader_OnDisable_m3E8CF2D16F44D75C6EC9DE7EE9026B5FA31CB802 (ReleaseThresholdButtonReader_t354750E78CF51CF57D2A573A2DEECE5387239697* __this, const RuntimeMethod* method) 
 {
 	XRInputButtonReader_t0727CFE55AD1B8ECEFCD382660D9AC0DA1639515* G_B2_0 = NULL;
@@ -13916,23 +15096,27 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ReleaseThresholdButtonReader_OnDisable_m
 		if (L_1)
 		{
 			G_B2_0 = L_1;
-			goto IL_000b;
+			goto IL_000d;
 		}
 		G_B1_0 = L_1;
 	}
 	{
-		return;
+		goto IL_0013;
 	}
 
-IL_000b:
+IL_000d:
 	{
 		NullCheck(G_B2_0);
 		XRInputButtonReader_DisableDirectActionIfModeUsed_mD7BCE5EAB00514C6BBF2D7831929C4D5FB3DA20A(G_B2_0, NULL);
+	}
+
+IL_0013:
+	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/ReleaseThresholdButtonReader.cs:80>
 		return;
 	}
 }
-// Method Definition Index: 91791
+// Method Definition Index: 92419
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ReleaseThresholdButtonReader_Update_m18893740DEFE0B2CA39B5E0FBF35EA4AB26B2A93 (ReleaseThresholdButtonReader_t354750E78CF51CF57D2A573A2DEECE5387239697* __this, const RuntimeMethod* method) 
 {
 	bool V_0 = false;
@@ -13968,7 +15152,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ReleaseThresholdButtonReader_Update_m188
 		if (((int32_t)((int32_t)L_4|(int32_t)L_5)))
 		{
 			G_B2_0 = __this;
-			goto IL_0031;
+			goto IL_0032;
 		}
 		G_B1_0 = __this;
 	}
@@ -13977,10 +15161,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ReleaseThresholdButtonReader_Update_m188
 		float L_7 = __this->___m_PressThreshold;
 		G_B3_0 = ((((int32_t)((!(((float)L_6) >= ((float)L_7)))? 1 : 0)) == ((int32_t)0))? 1 : 0);
 		G_B3_1 = G_B1_0;
-		goto IL_003a;
+		goto IL_003b;
 	}
 
-IL_0031:
+IL_0032:
 	{
 		float L_8 = V_1;
 		float L_9 = __this->___m_ReleaseThreshold;
@@ -13988,7 +15172,7 @@ IL_0031:
 		G_B3_1 = G_B2_0;
 	}
 
-IL_003a:
+IL_003b:
 	{
 		NullCheck(G_B3_1);
 		G_B3_1->___m_IsPerformed = (bool)G_B3_0;
@@ -13997,7 +15181,7 @@ IL_003a:
 		if (L_10)
 		{
 			G_B5_0 = __this;
-			goto IL_004b;
+			goto IL_004c;
 		}
 		G_B4_0 = __this;
 	}
@@ -14005,16 +15189,16 @@ IL_003a:
 		bool L_11 = __this->___m_IsPerformed;
 		G_B6_0 = ((int32_t)(L_11));
 		G_B6_1 = G_B4_0;
-		goto IL_004c;
+		goto IL_004d;
 	}
 
-IL_004b:
+IL_004c:
 	{
 		G_B6_0 = 0;
 		G_B6_1 = G_B5_0;
 	}
 
-IL_004c:
+IL_004d:
 	{
 		NullCheck(G_B6_1);
 		G_B6_1->___m_WasPerformedThisFrame = (bool)G_B6_0;
@@ -14023,7 +15207,7 @@ IL_004c:
 		if (!L_12)
 		{
 			G_B8_0 = __this;
-			goto IL_0060;
+			goto IL_0061;
 		}
 		G_B7_0 = __this;
 	}
@@ -14031,16 +15215,16 @@ IL_004c:
 		bool L_13 = __this->___m_IsPerformed;
 		G_B9_0 = ((((int32_t)L_13) == ((int32_t)0))? 1 : 0);
 		G_B9_1 = G_B7_0;
-		goto IL_0061;
+		goto IL_0062;
 	}
 
-IL_0060:
+IL_0061:
 	{
 		G_B9_0 = 0;
 		G_B9_1 = G_B8_0;
 	}
 
-IL_0061:
+IL_0062:
 	{
 		NullCheck(G_B9_1);
 		G_B9_1->___m_WasCompletedThisFrame = (bool)G_B9_0;
@@ -14048,48 +15232,85 @@ IL_0061:
 		return;
 	}
 }
-// Method Definition Index: 91792
+// Method Definition Index: 92420
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ReleaseThresholdButtonReader_ReadIsPerformed_m4F3760E91C6630CAA16789F3D4E7205B590CA3DB (ReleaseThresholdButtonReader_t354750E78CF51CF57D2A573A2DEECE5387239697* __this, const RuntimeMethod* method) 
 {
+	bool V_0 = false;
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/ReleaseThresholdButtonReader.cs:100>
 		bool L_0 = __this->___m_IsPerformed;
-		return L_0;
+		V_0 = L_0;
+		goto IL_000a;
+	}
+
+IL_000a:
+	{
+		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/ReleaseThresholdButtonReader.cs:101>
+		bool L_1 = V_0;
+		return L_1;
 	}
 }
-// Method Definition Index: 91793
+// Method Definition Index: 92421
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ReleaseThresholdButtonReader_ReadWasPerformedThisFrame_m8BA56CB61DBB4E9B89F459DBD04449F743B64086 (ReleaseThresholdButtonReader_t354750E78CF51CF57D2A573A2DEECE5387239697* __this, const RuntimeMethod* method) 
 {
+	bool V_0 = false;
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/ReleaseThresholdButtonReader.cs:106>
 		bool L_0 = __this->___m_WasPerformedThisFrame;
-		return L_0;
+		V_0 = L_0;
+		goto IL_000a;
+	}
+
+IL_000a:
+	{
+		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/ReleaseThresholdButtonReader.cs:107>
+		bool L_1 = V_0;
+		return L_1;
 	}
 }
-// Method Definition Index: 91794
+// Method Definition Index: 92422
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ReleaseThresholdButtonReader_ReadWasCompletedThisFrame_m1379ED56188FA24A4E012CFABB03A1B8D320C475 (ReleaseThresholdButtonReader_t354750E78CF51CF57D2A573A2DEECE5387239697* __this, const RuntimeMethod* method) 
 {
+	bool V_0 = false;
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/ReleaseThresholdButtonReader.cs:112>
 		bool L_0 = __this->___m_WasCompletedThisFrame;
-		return L_0;
+		V_0 = L_0;
+		goto IL_000a;
+	}
+
+IL_000a:
+	{
+		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/ReleaseThresholdButtonReader.cs:113>
+		bool L_1 = V_0;
+		return L_1;
 	}
 }
-// Method Definition Index: 91795
+// Method Definition Index: 92423
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ReleaseThresholdButtonReader_ReadValue_m2D0B59ED3949F1598832D6038208B92BFF412633 (ReleaseThresholdButtonReader_t354750E78CF51CF57D2A573A2DEECE5387239697* __this, const RuntimeMethod* method) 
 {
+	float V_0 = 0.0f;
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/ReleaseThresholdButtonReader.cs:118>
 		XRInputButtonReader_t0727CFE55AD1B8ECEFCD382660D9AC0DA1639515* L_0 = __this->___m_ValueInput;
 		NullCheck(L_0);
 		float L_1;
 		L_1 = XRInputButtonReader_ReadValue_m1165BE4BE0AA4C9A436145B2DB8DF5BA38A32F3C(L_0, NULL);
-		return L_1;
+		V_0 = L_1;
+		goto IL_000f;
+	}
+
+IL_000f:
+	{
+		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/ReleaseThresholdButtonReader.cs:119>
+		float L_2 = V_0;
+		return L_2;
 	}
 }
-// Method Definition Index: 91796
+// Method Definition Index: 92424
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ReleaseThresholdButtonReader_TryReadValue_mA6ADC0B74B6AFC9C870C6865A371754AB4841F8E (ReleaseThresholdButtonReader_t354750E78CF51CF57D2A573A2DEECE5387239697* __this, float* ___0_value, const RuntimeMethod* method) 
 {
+	bool V_0 = false;
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/ReleaseThresholdButtonReader.cs:124>
 		XRInputButtonReader_t0727CFE55AD1B8ECEFCD382660D9AC0DA1639515* L_0 = __this->___m_ValueInput;
@@ -14097,10 +15318,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ReleaseThresholdButtonReader_TryReadValu
 		NullCheck(L_0);
 		bool L_2;
 		L_2 = XRInputButtonReader_TryReadValue_m86E3327A732F6BD40E74FA40DEECFB417BF54C8A(L_0, L_1, NULL);
-		return L_2;
+		V_0 = L_2;
+		goto IL_0010;
+	}
+
+IL_0010:
+	{
+		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/ReleaseThresholdButtonReader.cs:125>
+		bool L_3 = V_0;
+		return L_3;
 	}
 }
-// Method Definition Index: 91797
+// Method Definition Index: 92425
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ReleaseThresholdButtonReader__ctor_m525B651415AA5DEE410C9A06FF5209D062607650 (ReleaseThresholdButtonReader_t354750E78CF51CF57D2A573A2DEECE5387239697* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14132,7 +15361,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ReleaseThresholdButtonReader__ctor_m525B
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 91798
+// Method Definition Index: 92426
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR XRInputValueReader_1_t7482F990F323B5D373DF221174629A7C3EB97BC5* ValueDerivedButtonReader_get_valueInput_mDAB005BDD433B538E9D4A627F44DACADCA3C4B8F (ValueDerivedButtonReader_t90C31BF7CB0D765150CB94E904FAA63E80315C9D* __this, const RuntimeMethod* method) 
 {
 	{
@@ -14141,7 +15370,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR XRInputValueReader_1_t7482F990F323B5D373DF221
 		return L_0;
 	}
 }
-// Method Definition Index: 91799
+// Method Definition Index: 92427
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ValueDerivedButtonReader_set_valueInput_m7810A7156A1E5A2AEFF837283E9B3586C82C75F0 (ValueDerivedButtonReader_t90C31BF7CB0D765150CB94E904FAA63E80315C9D* __this, XRInputValueReader_1_t7482F990F323B5D373DF221174629A7C3EB97BC5* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14158,7 +15387,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ValueDerivedButtonReader_set_valueInput_
 		return;
 	}
 }
-// Method Definition Index: 91800
+// Method Definition Index: 92428
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ValueDerivedButtonReader_get_pressThreshold_m7E106A7EEA388D00DF539D9C62B0F9727B041BDF (ValueDerivedButtonReader_t90C31BF7CB0D765150CB94E904FAA63E80315C9D* __this, const RuntimeMethod* method) 
 {
 	{
@@ -14167,7 +15396,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ValueDerivedButtonReader_get_pressThres
 		return L_0;
 	}
 }
-// Method Definition Index: 91801
+// Method Definition Index: 92429
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ValueDerivedButtonReader_set_pressThreshold_m9A8C9B4C7D312D08B238ADF4E2E1E9F0D79E713E (ValueDerivedButtonReader_t90C31BF7CB0D765150CB94E904FAA63E80315C9D* __this, float ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -14177,7 +15406,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ValueDerivedButtonReader_set_pressThresh
 		return;
 	}
 }
-// Method Definition Index: 91802
+// Method Definition Index: 92430
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ValueDerivedButtonReader_get_releaseThreshold_mDFA8DD65CAD0D20AE7910A602409A4879BBF5B84 (ValueDerivedButtonReader_t90C31BF7CB0D765150CB94E904FAA63E80315C9D* __this, const RuntimeMethod* method) 
 {
 	{
@@ -14186,7 +15415,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ValueDerivedButtonReader_get_releaseThr
 		return L_0;
 	}
 }
-// Method Definition Index: 91803
+// Method Definition Index: 92431
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ValueDerivedButtonReader_set_releaseThreshold_m6B25D26C5DC3542644D6871494756AA9917549BB (ValueDerivedButtonReader_t90C31BF7CB0D765150CB94E904FAA63E80315C9D* __this, float ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -14196,7 +15425,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ValueDerivedButtonReader_set_releaseThre
 		return;
 	}
 }
-// Method Definition Index: 91804
+// Method Definition Index: 92432
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ValueDerivedButtonReader_OnEnable_mD3452C97D3877C9C3D0B4B22807C427ECF9D7A3A (ValueDerivedButtonReader_t90C31BF7CB0D765150CB94E904FAA63E80315C9D* __this, const RuntimeMethod* method) 
 {
 	XRInputValueReader_1_t7482F990F323B5D373DF221174629A7C3EB97BC5* G_B2_0 = NULL;
@@ -14208,23 +15437,27 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ValueDerivedButtonReader_OnEnable_mD3452
 		if (L_1)
 		{
 			G_B2_0 = L_1;
-			goto IL_000b;
+			goto IL_000d;
 		}
 		G_B1_0 = L_1;
 	}
 	{
-		return;
+		goto IL_0013;
 	}
 
-IL_000b:
+IL_000d:
 	{
 		NullCheck(G_B2_0);
 		XRInputValueReader_EnableDirectActionIfModeUsed_m6194760B90FB92168D6DDCC80C20DD180169ACB2(G_B2_0, NULL);
+	}
+
+IL_0013:
+	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/ValueDerivedButtonReader.cs:64>
 		return;
 	}
 }
-// Method Definition Index: 91805
+// Method Definition Index: 92433
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ValueDerivedButtonReader_OnDisable_mED9102E3876AC5FC416E068503EC3054A056F22A (ValueDerivedButtonReader_t90C31BF7CB0D765150CB94E904FAA63E80315C9D* __this, const RuntimeMethod* method) 
 {
 	XRInputValueReader_1_t7482F990F323B5D373DF221174629A7C3EB97BC5* G_B2_0 = NULL;
@@ -14236,23 +15469,27 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ValueDerivedButtonReader_OnDisable_mED91
 		if (L_1)
 		{
 			G_B2_0 = L_1;
-			goto IL_000b;
+			goto IL_000d;
 		}
 		G_B1_0 = L_1;
 	}
 	{
-		return;
+		goto IL_0013;
 	}
 
-IL_000b:
+IL_000d:
 	{
 		NullCheck(G_B2_0);
 		XRInputValueReader_DisableDirectActionIfModeUsed_m533212E2020FD7FA589B8B9F536BD7DC6E8048BC(G_B2_0, NULL);
+	}
+
+IL_0013:
+	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/ValueDerivedButtonReader.cs:72>
 		return;
 	}
 }
-// Method Definition Index: 91806
+// Method Definition Index: 92434
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ValueDerivedButtonReader_Update_m2DCB52274DEEF0F6BB115E0E8900B3B7E8863FB0 (ValueDerivedButtonReader_t90C31BF7CB0D765150CB94E904FAA63E80315C9D* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14264,6 +15501,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ValueDerivedButtonReader_Update_m2DCB522
 	bool V_0 = false;
 	float V_1 = 0.0f;
 	bool V_2 = false;
+	bool V_3 = false;
 	ValueDerivedButtonReader_t90C31BF7CB0D765150CB94E904FAA63E80315C9D* G_B4_0 = NULL;
 	ValueDerivedButtonReader_t90C31BF7CB0D765150CB94E904FAA63E80315C9D* G_B3_0 = NULL;
 	int32_t G_B5_0 = 0;
@@ -14289,72 +15527,74 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ValueDerivedButtonReader_Update_m2DCB522
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/ValueDerivedButtonReader.cs:83>
 		bool L_5 = V_2;
 		bool L_6 = V_0;
-		if (!((int32_t)(((((int32_t)L_5) == ((int32_t)0))? 1 : 0)&(int32_t)L_6)))
+		V_3 = (bool)((int32_t)(((((int32_t)L_5) == ((int32_t)0))? 1 : 0)&(int32_t)L_6));
+		bool L_7 = V_3;
+		if (!L_7)
 		{
-			goto IL_0032;
+			goto IL_0035;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/ValueDerivedButtonReader.cs:84>
-		float L_7 = V_1;
-		float L_8 = __this->___m_ReleaseThreshold;
-		V_2 = (bool)((((float)L_7) > ((float)L_8))? 1 : 0);
+		float L_8 = V_1;
+		float L_9 = __this->___m_ReleaseThreshold;
+		V_2 = (bool)((((float)L_8) > ((float)L_9))? 1 : 0);
 	}
 
-IL_0032:
+IL_0035:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/ValueDerivedButtonReader.cs:86>
-		bool L_9 = V_2;
-		__this->___m_IsPerformed = L_9;
+		bool L_10 = V_2;
+		__this->___m_IsPerformed = L_10;
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/ValueDerivedButtonReader.cs:87>
-		bool L_10 = V_0;
-		if (L_10)
+		bool L_11 = V_0;
+		if (L_11)
 		{
 			G_B4_0 = __this;
-			goto IL_0045;
+			goto IL_0048;
 		}
 		G_B3_0 = __this;
 	}
 	{
-		bool L_11 = __this->___m_IsPerformed;
-		G_B5_0 = ((int32_t)(L_11));
+		bool L_12 = __this->___m_IsPerformed;
+		G_B5_0 = ((int32_t)(L_12));
 		G_B5_1 = G_B3_0;
-		goto IL_0046;
+		goto IL_0049;
 	}
 
-IL_0045:
+IL_0048:
 	{
 		G_B5_0 = 0;
 		G_B5_1 = G_B4_0;
 	}
 
-IL_0046:
+IL_0049:
 	{
 		NullCheck(G_B5_1);
 		G_B5_1->___m_WasPerformedThisFrame = (bool)G_B5_0;
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/ValueDerivedButtonReader.cs:88>
-		bool L_12 = V_0;
-		if (!L_12)
+		bool L_13 = V_0;
+		if (!L_13)
 		{
 			G_B7_0 = __this;
-			goto IL_005a;
+			goto IL_005d;
 		}
 		G_B6_0 = __this;
 	}
 	{
-		bool L_13 = __this->___m_IsPerformed;
-		G_B8_0 = ((((int32_t)L_13) == ((int32_t)0))? 1 : 0);
+		bool L_14 = __this->___m_IsPerformed;
+		G_B8_0 = ((((int32_t)L_14) == ((int32_t)0))? 1 : 0);
 		G_B8_1 = G_B6_0;
-		goto IL_005b;
+		goto IL_005e;
 	}
 
-IL_005a:
+IL_005d:
 	{
 		G_B8_0 = 0;
 		G_B8_1 = G_B7_0;
 	}
 
-IL_005b:
+IL_005e:
 	{
 		NullCheck(G_B8_1);
 		G_B8_1->___m_WasCompletedThisFrame = (bool)G_B8_0;
@@ -14362,34 +15602,61 @@ IL_005b:
 		return;
 	}
 }
-// Method Definition Index: 91807
+// Method Definition Index: 92435
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ValueDerivedButtonReader_ReadIsPerformed_m7ACBD12CEA1CA4EBFC69A4169D0DC5381A730548 (ValueDerivedButtonReader_t90C31BF7CB0D765150CB94E904FAA63E80315C9D* __this, const RuntimeMethod* method) 
 {
+	bool V_0 = false;
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/ValueDerivedButtonReader.cs:94>
 		bool L_0 = __this->___m_IsPerformed;
-		return L_0;
+		V_0 = L_0;
+		goto IL_000a;
+	}
+
+IL_000a:
+	{
+		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/ValueDerivedButtonReader.cs:95>
+		bool L_1 = V_0;
+		return L_1;
 	}
 }
-// Method Definition Index: 91808
+// Method Definition Index: 92436
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ValueDerivedButtonReader_ReadWasPerformedThisFrame_m240E8AFE5F7E61E14E0B904CFFD13D8C1EA5A7BF (ValueDerivedButtonReader_t90C31BF7CB0D765150CB94E904FAA63E80315C9D* __this, const RuntimeMethod* method) 
 {
+	bool V_0 = false;
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/ValueDerivedButtonReader.cs:100>
 		bool L_0 = __this->___m_WasPerformedThisFrame;
-		return L_0;
+		V_0 = L_0;
+		goto IL_000a;
+	}
+
+IL_000a:
+	{
+		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/ValueDerivedButtonReader.cs:101>
+		bool L_1 = V_0;
+		return L_1;
 	}
 }
-// Method Definition Index: 91809
+// Method Definition Index: 92437
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ValueDerivedButtonReader_ReadWasCompletedThisFrame_m812A21612452A50B00DA596034F7C39C5963F30E (ValueDerivedButtonReader_t90C31BF7CB0D765150CB94E904FAA63E80315C9D* __this, const RuntimeMethod* method) 
 {
+	bool V_0 = false;
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/ValueDerivedButtonReader.cs:106>
 		bool L_0 = __this->___m_WasCompletedThisFrame;
-		return L_0;
+		V_0 = L_0;
+		goto IL_000a;
+	}
+
+IL_000a:
+	{
+		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/ValueDerivedButtonReader.cs:107>
+		bool L_1 = V_0;
+		return L_1;
 	}
 }
-// Method Definition Index: 91810
+// Method Definition Index: 92438
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ValueDerivedButtonReader_ReadValue_mAF5AEF7DEC524C92467FCA0F302202E7F58826A2 (ValueDerivedButtonReader_t90C31BF7CB0D765150CB94E904FAA63E80315C9D* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14398,16 +15665,25 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ValueDerivedButtonReader_ReadValue_mAF5
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&XRInputValueReader_1_ReadValue_mAFA366F0FF0345B1A9F16C19F1815D10E427860D_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	float V_0 = 0.0f;
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/ValueDerivedButtonReader.cs:112>
 		XRInputValueReader_1_t7482F990F323B5D373DF221174629A7C3EB97BC5* L_0 = __this->___m_ValueInput;
 		NullCheck(L_0);
 		float L_1;
 		L_1 = XRInputValueReader_1_ReadValue_mAFA366F0FF0345B1A9F16C19F1815D10E427860D(L_0, XRInputValueReader_1_ReadValue_mAFA366F0FF0345B1A9F16C19F1815D10E427860D_RuntimeMethod_var);
-		return L_1;
+		V_0 = L_1;
+		goto IL_000f;
+	}
+
+IL_000f:
+	{
+		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/ValueDerivedButtonReader.cs:113>
+		float L_2 = V_0;
+		return L_2;
 	}
 }
-// Method Definition Index: 91811
+// Method Definition Index: 92439
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ValueDerivedButtonReader_TryReadValue_mEA073EFFD2F1A8C750955EADD9E738F6B83FDE2D (ValueDerivedButtonReader_t90C31BF7CB0D765150CB94E904FAA63E80315C9D* __this, float* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14416,6 +15692,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ValueDerivedButtonReader_TryReadValue_mE
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&XRInputValueReader_1_TryReadValue_mA7A16FB5DD2CFAD42DF5414A8B012EDCF587F9AC_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/ValueDerivedButtonReader.cs:118>
 		XRInputValueReader_1_t7482F990F323B5D373DF221174629A7C3EB97BC5* L_0 = __this->___m_ValueInput;
@@ -14423,10 +15700,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ValueDerivedButtonReader_TryReadValue_mE
 		NullCheck(L_0);
 		bool L_2;
 		L_2 = XRInputValueReader_1_TryReadValue_mA7A16FB5DD2CFAD42DF5414A8B012EDCF587F9AC(L_0, L_1, XRInputValueReader_1_TryReadValue_mA7A16FB5DD2CFAD42DF5414A8B012EDCF587F9AC_RuntimeMethod_var);
-		return L_2;
+		V_0 = L_2;
+		goto IL_0010;
+	}
+
+IL_0010:
+	{
+		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/ValueDerivedButtonReader.cs:119>
+		bool L_3 = V_0;
+		return L_3;
 	}
 }
-// Method Definition Index: 91812
+// Method Definition Index: 92440
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ValueDerivedButtonReader__ctor_m031C952CF148AE4B23A908A87C1263FD702134E9 (ValueDerivedButtonReader_t90C31BF7CB0D765150CB94E904FAA63E80315C9D* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14459,7 +15744,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ValueDerivedButtonReader__ctor_m031C952C
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 91813
+// Method Definition Index: 92441
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Vector3ScaleAffordanceReceiver_OnEnable_m1AED5622A1B5216D3965AF3EFEC13C49069C15C3 (Vector3ScaleAffordanceReceiver_tC5E30AA269B3C026CE28F6C0735CBA1C9B2FD52E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14469,6 +15754,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Vector3ScaleAffordanceReceiver_OnEnable_
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/Vector3ScaleAffordanceReceiver.cs:21>
 		BaseAffordanceStateReceiver_1_OnEnable_mB97FBD627A706DF4A4A13EF3276D3A3E8D87C4D4(__this, BaseAffordanceStateReceiver_1_OnEnable_mB97FBD627A706DF4A4A13EF3276D3A3E8D87C4D4_RuntimeMethod_var);
@@ -14477,26 +15763,28 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Vector3ScaleAffordanceReceiver_OnEnable_
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_1)
+		V_0 = L_1;
+		bool L_2 = V_0;
+		if (!L_2)
 		{
-			goto IL_0020;
+			goto IL_0024;
 		}
 	}
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/Vector3ScaleAffordanceReceiver.cs:23>
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_2;
-		L_2 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
-		__this->___m_TargetTransform = L_2;
-		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_TargetTransform), (void*)L_2);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_3;
+		L_3 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		__this->___m_TargetTransform = L_3;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_TargetTransform), (void*)L_3);
 	}
 
-IL_0020:
+IL_0024:
 	{
 		//<source_info:/home/rffa/Documents/AeroEye-Unity/Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/Scripts/Vector3ScaleAffordanceReceiver.cs:24>
 		return;
 	}
 }
-// Method Definition Index: 91814
+// Method Definition Index: 92442
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Vector3ScaleAffordanceReceiver_OnAffordanceValueUpdated_m73456EE221F4541A07AB10735F7C63A074FD8574 (Vector3ScaleAffordanceReceiver_tC5E30AA269B3C026CE28F6C0735CBA1C9B2FD52E* __this, float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E ___0_newValue, const RuntimeMethod* method) 
 {
 	{
@@ -14514,7 +15802,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Vector3ScaleAffordanceReceiver_OnAfforda
 		return;
 	}
 }
-// Method Definition Index: 91815
+// Method Definition Index: 92443
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Vector3ScaleAffordanceReceiver__ctor_m3D1CDD639CFD3EFB41BA48CA04B1460736661B55 (Vector3ScaleAffordanceReceiver_tC5E30AA269B3C026CE28F6C0735CBA1C9B2FD52E* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -14526,7 +15814,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Vector3ScaleAffordanceReceiver__ctor_m3D
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
-// Method Definition Index: 27194
+// Method Definition Index: 27407
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR SelectEnterEvent_tBA2614C8C25D8794D5804C4F66195D74E64FC5D0* XRBaseInteractor_get_selectEntered_mC85EF4187B4575CF00CE7E0957DE5D0E11FAA524_inline (XRBaseInteractor_t4AF6FC9A7611B9417B4A43E11704AFF85B4A0FB4* __this, const RuntimeMethod* method) 
 {
 	{
@@ -14535,7 +15823,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR SelectEnterEvent_tBA2614C8C25D879
 		return L_0;
 	}
 }
-// Method Definition Index: 28010
+// Method Definition Index: 28223
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* XRInteractorLineVisual_get_reticle_m0D0C8ABBDDC2E345D5C815F6D39DEB42CEE7FC90_inline (XRInteractorLineVisual_t5E2AB7AB814E981F6E309FA420D13DDBCF11D12E* __this, const RuntimeMethod* method) 
 {
 	{
@@ -14544,7 +15832,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR GameObject_t76FEDD663AB33C991A9C9
 		return L_0;
 	}
 }
-// Method Definition Index: 45427
+// Method Definition Index: 55163
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_zero_m0C1249C3F25B1C70EAD3CC8B31259975A457AE39_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14559,7 +15847,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_0;
 	}
 }
-// Method Definition Index: 82396
+// Method Definition Index: 82833
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR XRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C* XRHandJointsUpdatedEventArgs_get_subsystem_m51DF184364282BEFE4D25FA886A5FAB30B8ABD1D_inline (XRHandJointsUpdatedEventArgs_t23369A3B3D49D837CF21B765B7F0E248F362E31F* __this, const RuntimeMethod* method) 
 {
 	{
@@ -14568,7 +15856,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR XRHandSubsystem_t0EB20D332ADF52A3
 		return L_0;
 	}
 }
-// Method Definition Index: 93661
+// Method Definition Index: 94297
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool SubsystemWithProvider_get_running_m6BF31FC3BDA38C56C0F60FEA37767A4151B22C44_inline (SubsystemWithProvider_tC72E35EE2D413A4B0635B058154BABF265F31242* __this, const RuntimeMethod* method) 
 {
 	{
@@ -14577,7 +15865,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool SubsystemWithProvider_get_ru
 		return L_0;
 	}
 }
-// Method Definition Index: 82279
+// Method Definition Index: 82716
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool XRHand_get_isTracked_mDFC9D4FDE271E2DC90D5459B1A6EA304F97B7428_inline (XRHand_t42370E2B19E7613E9C8FFA4A4B749C91FF021471* __this, const RuntimeMethod* method) 
 {
 	{
@@ -14586,7 +15874,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool XRHand_get_isTracked_mDFC9D4
 		return L_0;
 	}
 }
-// Method Definition Index: 45451
+// Method Definition Index: 55187
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 Quaternion_Inverse_mD9C060AC626A7B406F4984AC98F8358DC89EF512_inline (Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___0_rotation, const RuntimeMethod* method) 
 {
 	{
@@ -14596,7 +15884,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E
 		return L_0;
 	}
 }
-// Method Definition Index: 82277
+// Method Definition Index: 82714
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 XRHand_get_rootPose_m4F34E7F55AEBFD2FF7491364ADB00B27BF86F1A5_inline (XRHand_t42370E2B19E7613E9C8FFA4A4B749C91FF021471* __this, const RuntimeMethod* method) 
 {
 	{
@@ -14605,7 +15893,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Pose_t06BA69EAA6E9FAF60056D519A87
 		return L_0;
 	}
 }
-// Method Definition Index: 45431
+// Method Definition Index: 55167
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_up_m128AF3FDC820BF59D5DE86D973E7DE3F20C3AEBA_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14620,7 +15908,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_0;
 	}
 }
-// Method Definition Index: 45464
+// Method Definition Index: 55200
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 Quaternion_LookRotation_mFB02EDC8F733774DFAC3BEA4B4BB265A228F8307_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_forward, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_upwards, const RuntimeMethod* method) 
 {
 	{
@@ -14630,7 +15918,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E
 		return L_0;
 	}
 }
-// Method Definition Index: 45436
+// Method Definition Index: 55172
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Subtraction_mE42023FF80067CB44A1D4A27EB7CF2B24CABB828_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_b, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
@@ -14657,7 +15945,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_12;
 	}
 }
-// Method Definition Index: 45414
+// Method Definition Index: 55150
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_ProjectOnPlane_m68FB895F6E9FCC45676BB8B95857D091C0D78794_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_vector, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_planeNormal, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14736,7 +16024,7 @@ IL_006f:
 		return L_23;
 	}
 }
-// Method Definition Index: 45440
+// Method Definition Index: 55176
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Division_mCC6BB24E372AB96B8380D1678446EF6A8BAE13BB_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, float ___1_d, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
@@ -14760,7 +16048,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_9;
 	}
 }
-// Method Definition Index: 45393
+// Method Definition Index: 55129
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_SmoothDamp_mF673AC30464B7DF671A0556140EB6E9DD75827ED_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_current, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_target, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___2_currentVelocity, float ___3_smoothTime, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
@@ -14792,7 +16080,7 @@ IL_001d:
 		return L_6;
 	}
 }
-// Method Definition Index: 45429
+// Method Definition Index: 55165
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_forward_mAA55A7034304DF8B2152EAD49AE779FC4CA2EB4A_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14807,7 +16095,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_0;
 	}
 }
-// Method Definition Index: 45438
+// Method Definition Index: 55174
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, float ___1_d, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
@@ -14831,7 +16119,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_9;
 	}
 }
-// Method Definition Index: 45421
+// Method Definition Index: 55157
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_SqrMagnitude_m5ED73273031577902F1BED4CA9C5A0E786A680D1_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_vector, const RuntimeMethod* method) 
 {
 	{
@@ -14841,7 +16129,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_SqrMagnitude_m5ED73
 		return L_0;
 	}
 }
-// Method Definition Index: 27594
+// Method Definition Index: 27807
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* XRRayInteractor_get_rotateReferenceFrame_mE6074C2D35AC2B3A9D855F270C0339389D42F138_inline (XRRayInteractor_tDB7FC857A50F0B25DE4CEC0EE930242BB7380649* __this, const RuntimeMethod* method) 
 {
 	{
@@ -14850,7 +16138,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Transform_tB27202C6F4E36D225EE28A
 		return L_0;
 	}
 }
-// Method Definition Index: 27595
+// Method Definition Index: 27808
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void XRRayInteractor_set_rotateReferenceFrame_mE42BF3694D4CF15AEBB678A756F3E75EBD210F72_inline (XRRayInteractor_tDB7FC857A50F0B25DE4CEC0EE930242BB7380649* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -14861,7 +16149,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void XRRayInteractor_set_rotateRe
 		return;
 	}
 }
-// Method Definition Index: 27196
+// Method Definition Index: 27409
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR SelectExitEvent_t15DC0A39F9657BA9E6BAE6250D8D64C9671201F6* XRBaseInteractor_get_selectExited_m680D2E90A7CAA747EB07AAE7427A287E7D49A370_inline (XRBaseInteractor_t4AF6FC9A7611B9417B4A43E11704AFF85B4A0FB4* __this, const RuntimeMethod* method) 
 {
 	{
@@ -14870,7 +16158,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR SelectExitEvent_t15DC0A39F9657BA9
 		return L_0;
 	}
 }
-// Method Definition Index: 82278
+// Method Definition Index: 82715
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t XRHand_get_handedness_m87563F81CAF693404C49463EAC73DA29D517F752_inline (XRHand_t42370E2B19E7613E9C8FFA4A4B749C91FF021471* __this, const RuntimeMethod* method) 
 {
 	{
@@ -14879,7 +16167,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t XRHand_get_handedness_m87
 		return L_0;
 	}
 }
-// Method Definition Index: 27211
+// Method Definition Index: 27424
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool XRBaseInteractor_get_hasSelection_m8BC5C4AF35F35DDD0785F3B66243FA381B0726D6_inline (XRBaseInteractor_t4AF6FC9A7611B9417B4A43E11704AFF85B4A0FB4* __this, const RuntimeMethod* method) 
 {
 	{
@@ -14888,7 +16176,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool XRBaseInteractor_get_hasSele
 		return L_0;
 	}
 }
-// Method Definition Index: 45418
+// Method Definition Index: 55154
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_Distance_m2314DB9B8BD01157E013DF87BEA557375C7F9FF9_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_b, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14941,7 +16229,7 @@ IL_0040:
 		return L_19;
 	}
 }
-// Method Definition Index: 45410
+// Method Definition Index: 55146
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_normalized_m736BBF65D5CDA7A18414370D15B4DFCC1E466F07_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, const RuntimeMethod* method) 
 {
 	{
@@ -14951,7 +16239,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_0;
 	}
 }
-// Method Definition Index: 45411
+// Method Definition Index: 55147
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_Dot_mBB86BB940AA0A32FA7D3C02AC42E5BC7095A5D52_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_lhs, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_rhs, const RuntimeMethod* method) 
 {
 	{
@@ -14971,7 +16259,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_Dot_mBB86BB940AA0A3
 		return ((float)il2cpp_codegen_add(((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_1, L_3)), ((float)il2cpp_codegen_multiply(L_5, L_7)))), ((float)il2cpp_codegen_multiply(L_9, L_11))));
 	}
 }
-// Method Definition Index: 45238
+// Method Definition Index: 54972
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_inline (Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* __this, float ___0_r, float ___1_g, float ___2_b, float ___3_a, const RuntimeMethod* method) 
 {
 	{
@@ -14991,7 +16279,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Color__ctor_m3786F0D6E510D9C
 		return;
 	}
 }
-// Method Definition Index: 45533
+// Method Definition Index: 55269
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Clamp_mEB9AEA827D27D20FCC787F7375156AF46BB12BBF_inline (float ___0_value, float ___1_min, float ___2_max, const RuntimeMethod* method) 
 {
 	bool V_0 = false;
@@ -15048,7 +16336,7 @@ IL_001d:
 		return L_9;
 	}
 }
-// Method Definition Index: 45536
+// Method Definition Index: 55272
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Lerp_m47EF2FFB7647BD0A1FDC26DC03E28B19812139B5_inline (float ___0_a, float ___1_b, float ___2_t, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
@@ -15071,7 +16359,7 @@ IL_0010:
 		return L_5;
 	}
 }
-// Method Definition Index: 45557
+// Method Definition Index: 55293
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* __this, float ___0_x, float ___1_y, const RuntimeMethod* method) 
 {
 	{
@@ -15085,16 +16373,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector2__ctor_m9525B79969AFF
 		return;
 	}
 }
-// Method Definition Index: 76941
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR SliderEvent_t92A82EF6C62E15AF92B640FE2D960E877E8C6555* Slider_get_onValueChanged_m4DA3FD0F8D7BB838F442C07F7796EEE584D0D4F6_inline (Slider_t87EA570E3D6556CABF57456C2F3873FFD86E652F* __this, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Library/PackageCache/com.unity.ugui@8aa876c215ef/Runtime/UGUI/UI/Core/Slider.cs:357>
-		SliderEvent_t92A82EF6C62E15AF92B640FE2D960E877E8C6555* L_0 = __this->___m_OnValueChanged;
-		return L_0;
-	}
-}
-// Method Definition Index: 53172
+// Method Definition Index: 47670
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void float3__ctor_mC61002CD0EC13D7C37D846D021A78C028FB80DB9_inline (float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E* __this, float ___0_x, float ___1_y, float ___2_z, const RuntimeMethod* method) 
 {
 	{
@@ -15111,7 +16390,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void float3__ctor_mC61002CD0EC13D
 		return;
 	}
 }
-// Method Definition Index: 45465
+// Method Definition Index: 55201
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 Quaternion_LookRotation_mDB2CCA75B8E1AB98104F2A6E1A1EA57D0D1298D7_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_forward, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
@@ -15126,7 +16405,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E
 		return L_1;
 	}
 }
-// Method Definition Index: 45477
+// Method Definition Index: 55213
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Quaternion_get_eulerAngles_m2DB5158B5C3A71FD60FC8A6EE43D3AAA1CFED122_inline (Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974* __this, const RuntimeMethod* method) 
 {
 	{
@@ -15140,7 +16419,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_2;
 	}
 }
-// Method Definition Index: 45479
+// Method Definition Index: 55215
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 Quaternion_Euler_m5BCCC19216CFAD2426F15BC51A30421880D27B73_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_euler, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
@@ -15156,7 +16435,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E
 		return L_2;
 	}
 }
-// Method Definition Index: 45435
+// Method Definition Index: 55171
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_b, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
@@ -15183,7 +16462,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_12;
 	}
 }
-// Method Definition Index: 45397
+// Method Definition Index: 55133
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, float ___0_x, float ___1_y, float ___2_z, const RuntimeMethod* method) 
 {
 	{
@@ -15200,7 +16479,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector3__ctor_m376936E6B999E
 		return;
 	}
 }
-// Method Definition Index: 45518
+// Method Definition Index: 55254
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline (float ___0_a, float ___1_b, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
@@ -15239,7 +16518,7 @@ IL_000c:
 		return L_4;
 	}
 }
-// Method Definition Index: 28843
+// Method Definition Index: 29056
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float PokeStateData_get_interactionStrength_mCDA09DA4CD62F5A7C4CC68D9B89040643595F852_inline (PokeStateData_t87D34716C1C477FC04D9344710D09399FE6F5032* __this, const RuntimeMethod* method) 
 {
 	{
@@ -15248,7 +16527,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float PokeStateData_get_interacti
 		return L_0;
 	}
 }
-// Method Definition Index: 91715
+// Method Definition Index: 92343
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ToggleGameObject_get_activationGameObject_m1F1B6421F159376BB842ED8B1E26449A5E899600_inline (ToggleGameObject_tD82BA740FE7646FFB4D3A12353FB4DF6CCE4F7AD* __this, const RuntimeMethod* method) 
 {
 	{
@@ -15257,9 +16536,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR GameObject_t76FEDD663AB33C991A9C9
 		return L_0;
 	}
 }
-// Method Definition Index: 53201
+// Method Definition Index: 47699
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E float3_op_Addition_mFFCF4F7457594F5EFB0678C0DE90AAD3D3F6947B_inline (float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E ___0_lhs, float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E ___1_rhs, const RuntimeMethod* method) 
 {
+	float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E V_0;
+	memset((&V_0), 0, sizeof(V_0));
 	{
 		//<source_info:./Library/PackageCache/com.unity.mathematics@19a9377c4ffa/Unity.Mathematics/float3.gen.cs:283>
 		float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E L_0 = ___0_lhs;
@@ -15277,10 +16558,18 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t4AB5D88249ADB24F69FFD0793
 		float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E L_12;
 		memset((&L_12), 0, sizeof(L_12));
 		float3__ctor_mC61002CD0EC13D7C37D846D021A78C028FB80DB9_inline((&L_12), ((float)il2cpp_codegen_add(L_1, L_3)), ((float)il2cpp_codegen_add(L_5, L_7)), ((float)il2cpp_codegen_add(L_9, L_11)), NULL);
-		return L_12;
+		V_0 = L_12;
+		goto IL_0030;
+	}
+
+IL_0030:
+	{
+		//<source_info:./Library/PackageCache/com.unity.mathematics@19a9377c4ffa/Unity.Mathematics/float3.gen.cs:283>
+		float3_t4AB5D88249ADB24F69FFD0793E8ED25E1CC3745E L_13 = V_0;
+		return L_13;
 	}
 }
-// Method Definition Index: 45420
+// Method Definition Index: 55156
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_get_magnitude_mF0D6017E90B345F1F52D1CC564C640F1A847AF2D_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15303,7 +16592,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_get_magnitude_mF0D6
 		return ((float)L_6);
 	}
 }
-// Method Definition Index: 45390
+// Method Definition Index: 55126
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_Lerp_m3A906D0530A94FAABB94F0F905E84D99BE85C3F8_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_b, float ___2_t, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
@@ -15356,7 +16645,7 @@ IL_0064:
 		return L_24;
 	}
 }
-// Method Definition Index: 82552
+// Method Definition Index: 82989
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR HandUpdatedEvent_t74C37E98CEE73FC31A297B62298B2B48C247ED4F* XRHandTrackingEvents_get_jointsUpdated_m6C6EE24CBAB5FC3EB60054CF339D6A188EF5427D_inline (XRHandTrackingEvents_tF1DA1153E15422968E62D8B84B99D5C00018574C* __this, const RuntimeMethod* method) 
 {
 	{
@@ -15365,7 +16654,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR HandUpdatedEvent_t74C37E98CEE73FC
 		return L_0;
 	}
 }
-// Method Definition Index: 2328
+// Method Definition Index: 2366
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Single_IsNaN_mFE637F6ECA9F7697CE8EFF56427858F4C5EDF75D_inline (float ___0_f, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -15376,7 +16665,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Single_IsNaN_mFE637F6ECA9F76
 		return (bool)((((int32_t)((int32_t)(L_1&((int32_t)2147483647LL)))) > ((int32_t)((int32_t)2139095040)))? 1 : 0);
 	}
 }
-// Method Definition Index: 45442
+// Method Definition Index: 55178
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Vector3_op_Inequality_m9F170CDFBF1E490E559DA5D06D6547501A402BBF_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_lhs, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_rhs, const RuntimeMethod* method) 
 {
 	{
@@ -15388,7 +16677,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Vector3_op_Inequality_m9F170
 		return (bool)((((int32_t)L_2) == ((int32_t)0))? 1 : 0);
 	}
 }
-// Method Definition Index: 45422
+// Method Definition Index: 55158
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_get_sqrMagnitude_m43C27DEC47C4811FB30AB474FF2131A963B66FC8_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, const RuntimeMethod* method) 
 {
 	{
@@ -15402,7 +16691,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_get_sqrMagnitude_m4
 		return ((float)il2cpp_codegen_add(((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_0, L_1)), ((float)il2cpp_codegen_multiply(L_2, L_3)))), ((float)il2cpp_codegen_multiply(L_4, L_5))));
 	}
 }
-// Method Definition Index: 10525
+// Method Definition Index: 10710
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Enumerator_get_Current_m8B42D4B2DE853B9D11B997120CD0228D4780E394_gshared_inline (Enumerator_tF5AC6CD19D283FBD724440520CEE68FE2602F7AF* __this, Il2CppFullySharedGenericAny* il2cppRetVal, const RuntimeMethod* method) 
 {
 	const uint32_t SizeOf_T_t010616E3077234188F9BB4FAF369F8571BC5F2E1 = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(InitializedTypeInfo(method->klass)->rgctx_data, 2));
@@ -15414,7 +16703,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Enumerator_get_Current_m8B42
 		return;
 	}
 }
-// Method Definition Index: 10476
+// Method Definition Index: 10661
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_mD4F3498FBD3BDD3F03CBCFB38041CBAC9C28CAFC_gshared_inline (List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A* __this, Il2CppFullySharedGenericAny ___0_item, const RuntimeMethod* method) 
 {
 	const uint32_t SizeOf_T_t664E2061A913AF1FEE499655BC64F0FDE10D2A5E = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 9));
@@ -15458,7 +16747,7 @@ IL_0034:
 		return;
 	}
 }
-// Method Definition Index: 10466
+// Method Definition Index: 10651
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_mD2ED26ACAF3BAF386FFEA83893BA51DB9FD8BA30_gshared_inline (List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -15467,7 +16756,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_mD2ED26A
 		return L_0;
 	}
 }
-// Method Definition Index: 89755
+// Method Definition Index: 90203
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void BindableVariableBase_1_get_Value_m7B66C304BC784714EFB538482F439D628FD77823_gshared_inline (BindableVariableBase_1_tF075B55161CD973AA28BB081CC7E13F360F44F90* __this, Il2CppFullySharedGenericAny* il2cppRetVal, const RuntimeMethod* method) 
 {
 	const uint32_t SizeOf_T_t251EE36B1C491047F9B6D2029DA030A4C355DA9C = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 3));
@@ -15479,7 +16768,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void BindableVariableBase_1_get_V
 		return;
 	}
 }
-// Method Definition Index: 45412
+// Method Definition Index: 55148
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_Dot_m9B5EBE36643126708DB3F444C59C11FA30803DBB_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___0_lhs, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___1_rhs, const RuntimeMethod* method) 
 {
 	{
@@ -15499,7 +16788,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_Dot_m9B5EBE36643126
 		return ((float)il2cpp_codegen_add(((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_1, L_3)), ((float)il2cpp_codegen_multiply(L_5, L_7)))), ((float)il2cpp_codegen_multiply(L_9, L_11))));
 	}
 }
-// Method Definition Index: 45408
+// Method Definition Index: 55144
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_Normalize_m1DE89849FE2019B6AA0031306896F3B800849399_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15566,7 +16855,7 @@ IL_0050:
 		return L_14;
 	}
 }
-// Method Definition Index: 45535
+// Method Definition Index: 55271
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Clamp01_mA7E048DBDA832D399A581BE4D6DED9FA44CE0F14_inline (float ___0_value, const RuntimeMethod* method) 
 {
 	bool V_0 = false;
@@ -15620,7 +16909,7 @@ IL_002d:
 		return L_5;
 	}
 }
-// Method Definition Index: 1012
+// Method Definition Index: 1014
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t BitConverter_SingleToInt32Bits_mC760C7CFC89725E3CF68DC45BE3A9A42A7E7DA73_inline (float ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -15629,7 +16918,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t BitConverter_SingleToInt3
 		return L_0;
 	}
 }
-// Method Definition Index: 45441
+// Method Definition Index: 55177
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Vector3_op_Equality_mCDCBB8D2EDC3D3BF20F31A25ACB34705D352B479_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_lhs, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_rhs, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;

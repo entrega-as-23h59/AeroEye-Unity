@@ -128,6 +128,11 @@ struct ThreadLocal_1_t57A3702D746737FF774091355851F7F6E967BF54;
 struct ThreadLocal_1_t147954243CB50A72C6ACB748C97A4BCA282F4F64;
 struct ThreadLocal_1_tE778CDE74B6D2A24B1BB4069B959CE39005AC0EE;
 struct ThreadLocal_1_tAC3F42EDBD62D63937FEA3228C049A88854C4C9D;
+struct ValidationUtility_1_t0311D8898915E874336CDAC60FFF15605664DB2E;
+struct ValidationUtility_1_t4071DC84AD0683D4663382F1ED47C6DFFF271FB5;
+struct ValidationUtility_1_tFAF253515DD37CD16020B200BBCC841BBC28190A;
+struct ValidationUtility_1_tC497E899B80A0B87F5AC6C73AB295D6F5B2683EF;
+struct ValidationUtility_1_t341A62AD04111B1E420AF1C31DC2190E708137BE;
 struct SlotU5BU5D_tC4D7CD3E804DC835CCF2F990797BC1D9AE4330D7;
 struct BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4;
 struct CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB;
@@ -296,6 +301,7 @@ IL2CPP_EXTERN_C RuntimeClass* AndroidOpenXRProvider_tB929B2D279D4D7F6A634BA53059
 IL2CPP_EXTERN_C RuntimeClass* AndroidOpenXRSessionSubsystem_t8912D76688205192172362CA2B9A14676513BA0A_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* AndroidXRHandMeshData_t143865FC9EDC52EE729DE508B96ACFCF7C94CC4E_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Assert_tDC16963451AC4364803739B73A4477ADCB365863_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* AwaitableCompletionSource_1_t0BEDCC5779469D35E36F5C23B77A4527CD5D9627_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* AwaitableCompletionSource_1_t189BCE9BA15F90A2F8BA489ED8252445252A9C0C_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* AwaitableCompletionSource_1_t41454950A8A9A293E487983FE098C0C8362FFF0D_il2cpp_TypeInfo_var;
@@ -2332,6 +2338,7 @@ struct XRAnchor_tDD427E66CAA09DE7B058EA76223EF7DC3880FE82
 };
 struct XRAnchorSubsystem_tB8B108EFBD93D4AFD53DCE7BD599009F79D214AF  : public TrackingSubsystem_4_tAE598621837B470F57C1F0867DC899BE9FDE8956
 {
+	ValidationUtility_1_t4071DC84AD0683D4663382F1ED47C6DFFF271FB5* ___m_ValidationUtility;
 };
 struct XRBoundingBox_tF12DE2409AC158AA9821C5F37C76716468FA6F85 
 {
@@ -2345,6 +2352,7 @@ struct XRBoundingBox_tF12DE2409AC158AA9821C5F37C76716468FA6F85
 };
 struct XRBoundingBoxSubsystem_tE7D12319C6C9C6EA35624EBF7F56FCE464201E53  : public TrackingSubsystem_4_t4D0A3964151252967FADFA5CBEB1405B7681AD43
 {
+	ValidationUtility_1_tFAF253515DD37CD16020B200BBCC841BBC28190A* ___m_ValidationUtility;
 };
 struct XRCameraFrameExifData_tCECD90020A07DE4EC65B94AEF60F0E1C5EC0E31E 
 {
@@ -2383,6 +2391,7 @@ struct XRFace_t235F951F4AC7CC6A0CA6829CECA05210D64982FB
 };
 struct XRFaceSubsystem_t93DD9DDD21C06E5A591BB0094512BC8FD8A890D3  : public TrackingSubsystem_4_tEA0279A96F3287722503588C643D03B2C206613A
 {
+	ValidationUtility_1_tC497E899B80A0B87F5AC6C73AB295D6F5B2683EF* ___m_ValidationUtility;
 };
 struct XRHandMeshDataQueryParams_tD2F5B8FA7C69F106E535B66025498042C430A7C9 
 {
@@ -2394,6 +2403,7 @@ struct XRHandSubsystemConfiguration_tD08889BA189D072767D33A6F95E36B6D5894B591
 };
 struct XRPlaneSubsystem_t6FC18D5B1FF10EE9B4A751977B526F44A16EDB62  : public TrackingSubsystem_4_t6A4D8CCD1F1694558E2CC65E84F2376ED1018B1B
 {
+	ValidationUtility_1_t0311D8898915E874336CDAC60FFF15605664DB2E* ___m_ValidationUtility;
 };
 struct XRRaycastHit_t87A29A58C1D41AF1B3995B73777A7494B0695780 
 {
@@ -2404,6 +2414,7 @@ struct XRRaycastHit_t87A29A58C1D41AF1B3995B73777A7494B0695780
 };
 struct XRRaycastSubsystem_t48087E79DE9617C7E866875C8DDD3124C9E068B7  : public TrackingSubsystem_4_t36B7E963263063D29AD906549E77576FAA31C385
 {
+	ValidationUtility_1_t341A62AD04111B1E420AF1C31DC2190E708137BE* ___m_ValidationUtility;
 };
 struct XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 
 {
@@ -2948,6 +2959,9 @@ struct XRSessionSubsystem_t1E6E6CD0C279BA8BC4E4ED94E539552036B9C399  : public Su
 {
 	ConfigurationChooser_t4DFAB6BE3767C3C5DA0E43FA16CD067009A487C2* ___m_ConfigurationChooser;
 	Nullable_1_tD8E0845D8BC45B99C32AB5E8655579F582F62B8D ___U3CcurrentConfigurationU3Ek__BackingField;
+	uint64_t ___m_PreviousDesiredFeatures;
+	Configuration_tF3E68F5793D5A997146A65AEAAC9B062BCAF0947 ___m_PreviousConfiguration;
+	bool ___m_FirstUpdate;
 };
 struct ARTrackable_2_tADB370031FB959281901DE6F1A8E95A7E25E6740  : public ARTrackable_t1D98417758C08E98A333CDEC0C2C1688CE10B2E0
 {
@@ -3615,7 +3629,7 @@ IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void List_1_AddWithResize_mA
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtility_ReadArrayElement_TisIl2CppFullySharedGenericAny_m295186AA082411C57485F8BDB824E4D8AC1C6D93_gshared_inline (void* ___0_source, int32_t ___1_index, Il2CppFullySharedGenericAny* il2cppRetVal, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* OpenXRSettings_GetFeature_TisRuntimeObject_m02D495FEA638A31EB52305C2E1721CB19B84DEAC_gshared (OpenXRSettings_tC785370EE9F65516FED2B31400BF71DC84F94B55* __this, const RuntimeMethod* method) ;
 
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ARCameraFeature_GetPassthrough_mBCAB489AD78BDF1800331A74815BBC7F6472CB29_inline (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ARCameraFeature_GetPassthrough_mBCAB489AD78BDF1800331A74815BBC7F6472CB29 (const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARCameraFeature_SetPassthrough_m860C557076D48A7C6691475385C2A5A7E1DFF6E4 (bool ___0_active, const RuntimeMethod* method) ;
 inline void OpenXRCustomLayerHandler_1_RemoveLayer_mDC568C23B13111FC173955A9BFABCE91ABE3B936 (OpenXRCustomLayerHandler_1_t33CDCC86010A19D4D63D6E2C8C3DBF39D1421772* __this, int32_t ___0_removedLayerId, const RuntimeMethod* method)
 {
@@ -4046,6 +4060,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XrPollEventCallback__ctor_m08507547ADA08
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PollEventRouter_TrySubscribeToEventType_m33A1CBD16FC3F15103DE1A5559DE4419050AB44C (uint32_t ___0_eventType, XrPollEventCallback_tABE701AEF29AE4A723F50F461B4D42CBA6826624* ___1_callback, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OpenXRFeature_OnSessionDestroy_m342B36001F94E8DD461A229683FECFE4552AC48B (OpenXRFeature_tC2F8F480D62C277B2ECDD605F64E45053CD85143* __this, uint64_t ___0_xrSession, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PollEventRouter_TryUnsubscribeFromEventType_m224713A5B995E72AE4324EDECA61E3BD3AAD4CBF (uint32_t ___0_eventType, XrPollEventCallback_tABE701AEF29AE4A723F50F461B4D42CBA6826624* ___1_callback, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Assert_IsTrue_mE42C53B7220324D1FBAFB7AE48A7D8DD7796A663 (bool ___0_condition, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_Invoke_m7126A54DACA72B845424072887B5F3A51FC3808E_inline (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OpenXRFeature_SetEnvironmentBlendMode_m33AC1FB6596D1A464FE1B1A84A33E22D62457315 (int32_t ___0_xrEnvironmentBlendMode, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 ARCameraFeature_ValidateDimmingExtension_m7884243DC5A8706A66776360A45A3F8D760B48F5 (const RuntimeMethod* method) ;
@@ -4788,7 +4803,7 @@ IL2CPP_EXTERN_C void DEFAULT_CALL UnityOpenXRAndroid_XrFuncTable_ClearCachedFunc
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 90580
+// Method Definition Index: 91413
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidOpenXRPassthroughLayer_CreateSwapchain_m688A089D1CE634B2B3A05A96C06BA5BD061FBED3 (AndroidOpenXRPassthroughLayer_t1E6548368499C680754C82ED62637681D02FAD4B* __this, LayerInfo_t6690ECA96F960E4C9998DA5D95D5CCFA3BD96E17 ___0_layerInfo, SwapchainCreateInfo_t6D201078F889BE9A33EC8553E11AFCB3E1D0EC8A* ___1_swapchainCreateInfo, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4797,11 +4812,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidOpenXRPassthroughLayer_CreateSwap
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ARCameraFeature_t1513526CA3DC30EBB0E1A6DFB1CF04884714B72C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/CompositionLayers/AndroidOpenXRPassthroughLayer.cs:20>
 		il2cpp_codegen_runtime_class_init_inline(ARCameraFeature_t1513526CA3DC30EBB0E1A6DFB1CF04884714B72C_il2cpp_TypeInfo_var);
 		bool L_0;
-		L_0 = ARCameraFeature_GetPassthrough_mBCAB489AD78BDF1800331A74815BBC7F6472CB29_inline(NULL);
+		L_0 = ARCameraFeature_GetPassthrough_mBCAB489AD78BDF1800331A74815BBC7F6472CB29(NULL);
 		__this->___m_WasPassthroughEnabled = L_0;
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/CompositionLayers/AndroidOpenXRPassthroughLayer.cs:21>
 		ARCameraFeature_SetPassthrough_m860C557076D48A7C6691475385C2A5A7E1DFF6E4((bool)1, NULL);
@@ -4809,29 +4825,55 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidOpenXRPassthroughLayer_CreateSwap
 		SwapchainCreateInfo_t6D201078F889BE9A33EC8553E11AFCB3E1D0EC8A* L_1 = ___1_swapchainCreateInfo;
 		il2cpp_codegen_initobj(L_1, sizeof(SwapchainCreateInfo_t6D201078F889BE9A33EC8553E11AFCB3E1D0EC8A));
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/CompositionLayers/AndroidOpenXRPassthroughLayer.cs:24>
-		return (bool)0;
+		V_0 = (bool)0;
+		goto IL_001e;
+	}
+
+IL_001e:
+	{
+		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/CompositionLayers/AndroidOpenXRPassthroughLayer.cs:25>
+		bool L_2 = V_0;
+		return L_2;
 	}
 }
-// Method Definition Index: 90581
+// Method Definition Index: 91414
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidOpenXRPassthroughLayer_CreateNativeLayer_mC85FF5060CD273A8DECB54D4B54DC8A945B093AF (AndroidOpenXRPassthroughLayer_t1E6548368499C680754C82ED62637681D02FAD4B* __this, LayerInfo_t6690ECA96F960E4C9998DA5D95D5CCFA3BD96E17 ___0_layerInfo, SwapchainCreatedOutput_tBC4002829B53B79A291FA3AB636E6D7BC283B0EC ___1_swapchainOutput, XrCompositionLayerPassthroughAndroid_t0E74E10DF5EAB23E82BF52773963FAB853056BFC* ___2_nativeLayer, const RuntimeMethod* method) 
 {
+	bool V_0 = false;
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/CompositionLayers/AndroidOpenXRPassthroughLayer.cs:33>
 		XrCompositionLayerPassthroughAndroid_t0E74E10DF5EAB23E82BF52773963FAB853056BFC* L_0 = ___2_nativeLayer;
 		il2cpp_codegen_initobj(L_0, sizeof(XrCompositionLayerPassthroughAndroid_t0E74E10DF5EAB23E82BF52773963FAB853056BFC));
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/CompositionLayers/AndroidOpenXRPassthroughLayer.cs:34>
-		return (bool)0;
+		V_0 = (bool)0;
+		goto IL_000c;
+	}
+
+IL_000c:
+	{
+		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/CompositionLayers/AndroidOpenXRPassthroughLayer.cs:35>
+		bool L_1 = V_0;
+		return L_1;
 	}
 }
-// Method Definition Index: 90582
+// Method Definition Index: 91415
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidOpenXRPassthroughLayer_ModifyNativeLayer_m2371937A537D795BD709D139AA01948B877A2792 (AndroidOpenXRPassthroughLayer_t1E6548368499C680754C82ED62637681D02FAD4B* __this, LayerInfo_t6690ECA96F960E4C9998DA5D95D5CCFA3BD96E17 ___0_layerInfo, XrCompositionLayerPassthroughAndroid_t0E74E10DF5EAB23E82BF52773963FAB853056BFC* ___1_nativeLayer, const RuntimeMethod* method) 
 {
+	bool V_0 = false;
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/CompositionLayers/AndroidOpenXRPassthroughLayer.cs:42>
-		return (bool)1;
+		V_0 = (bool)1;
+		goto IL_0005;
+	}
+
+IL_0005:
+	{
+		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/CompositionLayers/AndroidOpenXRPassthroughLayer.cs:43>
+		bool L_0 = V_0;
+		return L_0;
 	}
 }
-// Method Definition Index: 90583
+// Method Definition Index: 91416
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRPassthroughLayer_RemoveLayer_m38AB79BB7BEFF5E3EB36484FD21D70477C277DF8 (AndroidOpenXRPassthroughLayer_t1E6548368499C680754C82ED62637681D02FAD4B* __this, int32_t ___0_removedLayerId, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4853,7 +4895,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRPassthroughLayer_RemoveLaye
 		return;
 	}
 }
-// Method Definition Index: 90584
+// Method Definition Index: 91417
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRPassthroughLayer__ctor_m9140A688CBB0249B8F6B989FFE912489DDD6BC9A (AndroidOpenXRPassthroughLayer_t1E6548368499C680754C82ED62637681D02FAD4B* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4862,8 +4904,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRPassthroughLayer__ctor_m914
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&OpenXRCustomLayerHandler_1__ctor_m8BCC1DF43CD33521D175BE05D61CC23E8E14A5CD_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/CompositionLayers/AndroidOpenXRPassthroughLayer.cs:13>
+		__this->___m_WasPassthroughEnabled = (bool)0;
 		OpenXRCustomLayerHandler_1__ctor_m8BCC1DF43CD33521D175BE05D61CC23E8E14A5CD(__this, OpenXRCustomLayerHandler_1__ctor_m8BCC1DF43CD33521D175BE05D61CC23E8E14A5CD_RuntimeMethod_var);
 		return;
 	}
@@ -4876,7 +4919,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRPassthroughLayer__ctor_m914
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 90585
+// Method Definition Index: 91418
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PassthroughLayerData__ctor_mFFA3EEC9206ED8B5A0079240A19032BF36093C29 (PassthroughLayerData_t27031DF3DE3D240382CF7BEA0B87A71988F293E8* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4925,7 +4968,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PassthroughLayerData__ctor_mFFA3EEC9206E
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 90586
+// Method Definition Index: 91419
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidXRHandMeshData_TryGetMeshData_mDB7125DE79E97EFA94125BB29049A80B4DF27745 (AndroidXRHandMeshData_t143865FC9EDC52EE729DE508B96ACFCF7C94CC4E* __this, XRHandMeshDataQueryResult_t31A040EB23A57CAAFEC4227E049BA03F8C1638F5* ___0_result, XRHandMeshDataQueryParams_tD2F5B8FA7C69F106E535B66025498042C430A7C9* ___1_queryParams, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
@@ -4945,20 +4988,26 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidXRHandMeshData_TryGetMeshData_mDB
 	void* V_12 = NULL;
 	void* V_13 = NULL;
 	void* V_14 = NULL;
+	bool V_15 = false;
+	bool V_16 = false;
+	bool V_17 = false;
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Features/AndroidXRHandMeshData.cs:49>
 		bool L_0 = __this->___m_SuccessfullyInitialized;
-		if (L_0)
+		V_15 = (bool)((((int32_t)L_0) == ((int32_t)0))? 1 : 0);
+		bool L_1 = V_15;
+		if (!L_1)
 		{
-			goto IL_000a;
+			goto IL_0018;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Features/AndroidXRHandMeshData.cs:50>
-		return (bool)0;
+		V_16 = (bool)0;
+		goto IL_00ab;
 	}
 
-IL_000a:
+IL_0018:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Features/AndroidXRHandMeshData.cs:52>
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Features/AndroidXRHandMeshData.cs:53>
@@ -4968,22 +5017,25 @@ IL_000a:
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Features/AndroidXRHandMeshData.cs:57>
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Features/AndroidXRHandMeshData.cs:58>
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Features/AndroidXRHandMeshData.cs:59>
-		int32_t L_1;
-		L_1 = NativeApi_TryGetHandMeshData_mC1755DDE7537AB366DAA694301C6F076AAA1C9F2((&V_1), (&V_2), (&V_3), (&V_4), (&V_5), (&V_6), (&V_7), (&V_8), (&V_9), (&V_10), (&V_11), (&V_12), (&V_13), (&V_14), NULL);
-		V_0 = L_1;
+		int32_t L_2;
+		L_2 = NativeApi_TryGetHandMeshData_mC1755DDE7537AB366DAA694301C6F076AAA1C9F2((&V_1), (&V_2), (&V_3), (&V_4), (&V_5), (&V_6), (&V_7), (&V_8), (&V_9), (&V_10), (&V_11), (&V_12), (&V_13), (&V_14), NULL);
+		V_0 = L_2;
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Features/AndroidXRHandMeshData.cs:61>
-		int32_t L_2 = V_0;
-		if (L_2)
+		int32_t L_3 = V_0;
+		V_17 = (bool)((((int32_t)L_3) == ((int32_t)0))? 1 : 0);
+		bool L_4 = V_17;
+		if (!L_4)
 		{
-			goto IL_0031;
+			goto IL_0049;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Features/AndroidXRHandMeshData.cs:62>
-		return (bool)0;
+		V_16 = (bool)0;
+		goto IL_00ab;
 	}
 
-IL_0031:
+IL_0049:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Features/AndroidXRHandMeshData.cs:64>
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Features/AndroidXRHandMeshData.cs:65>
@@ -4996,24 +5048,24 @@ IL_0031:
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Features/AndroidXRHandMeshData.cs:72>
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Features/AndroidXRHandMeshData.cs:73>
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Features/AndroidXRHandMeshData.cs:74>
-		XRHandMeshDataQueryResult_t31A040EB23A57CAAFEC4227E049BA03F8C1638F5* L_3 = ___0_result;
-		XRHandMeshDataQueryResult_t31A040EB23A57CAAFEC4227E049BA03F8C1638F5* L_4 = ___0_result;
-		XRHandMeshData_tEFF8D4C31C74592FEC9F6DA672B2AF9B431F4BB6 L_5;
-		L_5 = XRHandMeshDataQueryResult_get_leftHand_m0AF3981474F9C9CFDE7DF92C5D1DF0538E95B10D_inline(L_4, NULL);
-		XRHandMeshDataQueryParams_tD2F5B8FA7C69F106E535B66025498042C430A7C9* L_6 = ___1_queryParams;
-		int32_t L_7;
-		L_7 = XRHandMeshDataQueryParams_get_allocator_mAEC1A96EDDB235C4C9151AEDE3C51647B314A90C_inline(L_6, NULL);
-		void* L_8 = V_3;
-		int32_t L_9 = V_4;
-		int32_t L_10 = V_7;
-		void* L_11 = V_9;
-		void* L_12 = V_11;
-		void* L_13 = V_13;
-		int32_t L_14 = V_0;
-		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_15 = V_1;
-		XRHandMeshData_tEFF8D4C31C74592FEC9F6DA672B2AF9B431F4BB6 L_16;
-		L_16 = AndroidXRHandMeshData_ConvertToMeshData_mD85E542319241C909F3AB9F4D3CAE1C16812FC8E(__this, L_5, L_7, L_8, L_9, L_10, L_11, L_12, L_13, (bool)((!(((uint32_t)((int32_t)((int32_t)L_14&2))) <= ((uint32_t)0)))? 1 : 0), L_15, NULL);
-		XRHandMeshDataQueryResultExtensions_FlushChanges_m9CBCFF91C2694481A2FDA013C6C7E6ACD963D955(L_3, L_16, NULL);
+		XRHandMeshDataQueryResult_t31A040EB23A57CAAFEC4227E049BA03F8C1638F5* L_5 = ___0_result;
+		XRHandMeshDataQueryResult_t31A040EB23A57CAAFEC4227E049BA03F8C1638F5* L_6 = ___0_result;
+		XRHandMeshData_tEFF8D4C31C74592FEC9F6DA672B2AF9B431F4BB6 L_7;
+		L_7 = XRHandMeshDataQueryResult_get_leftHand_m0AF3981474F9C9CFDE7DF92C5D1DF0538E95B10D_inline(L_6, NULL);
+		XRHandMeshDataQueryParams_tD2F5B8FA7C69F106E535B66025498042C430A7C9* L_8 = ___1_queryParams;
+		int32_t L_9;
+		L_9 = XRHandMeshDataQueryParams_get_allocator_mAEC1A96EDDB235C4C9151AEDE3C51647B314A90C_inline(L_8, NULL);
+		void* L_10 = V_3;
+		int32_t L_11 = V_4;
+		int32_t L_12 = V_7;
+		void* L_13 = V_9;
+		void* L_14 = V_11;
+		void* L_15 = V_13;
+		int32_t L_16 = V_0;
+		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_17 = V_1;
+		XRHandMeshData_tEFF8D4C31C74592FEC9F6DA672B2AF9B431F4BB6 L_18;
+		L_18 = AndroidXRHandMeshData_ConvertToMeshData_mD85E542319241C909F3AB9F4D3CAE1C16812FC8E(__this, L_7, L_9, L_10, L_11, L_12, L_13, L_14, L_15, (bool)((!(((uint32_t)((int32_t)((int32_t)L_16&2))) <= ((uint32_t)0)))? 1 : 0), L_17, NULL);
+		XRHandMeshDataQueryResultExtensions_FlushChanges_m9CBCFF91C2694481A2FDA013C6C7E6ACD963D955(L_5, L_18, NULL);
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Features/AndroidXRHandMeshData.cs:76>
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Features/AndroidXRHandMeshData.cs:77>
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Features/AndroidXRHandMeshData.cs:78>
@@ -5025,32 +5077,40 @@ IL_0031:
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Features/AndroidXRHandMeshData.cs:84>
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Features/AndroidXRHandMeshData.cs:85>
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Features/AndroidXRHandMeshData.cs:86>
-		XRHandMeshDataQueryResult_t31A040EB23A57CAAFEC4227E049BA03F8C1638F5* L_17 = ___0_result;
-		XRHandMeshDataQueryResult_t31A040EB23A57CAAFEC4227E049BA03F8C1638F5* L_18 = ___0_result;
-		XRHandMeshData_tEFF8D4C31C74592FEC9F6DA672B2AF9B431F4BB6 L_19;
-		L_19 = XRHandMeshDataQueryResult_get_rightHand_m140AF204DC793948EF032F9218892B205F916AF3_inline(L_18, NULL);
-		XRHandMeshDataQueryParams_tD2F5B8FA7C69F106E535B66025498042C430A7C9* L_20 = ___1_queryParams;
-		int32_t L_21;
-		L_21 = XRHandMeshDataQueryParams_get_allocator_mAEC1A96EDDB235C4C9151AEDE3C51647B314A90C_inline(L_20, NULL);
-		void* L_22 = V_5;
-		int32_t L_23 = V_6;
-		int32_t L_24 = V_8;
-		void* L_25 = V_10;
-		void* L_26 = V_12;
-		void* L_27 = V_14;
-		int32_t L_28 = V_0;
-		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_29 = V_2;
-		XRHandMeshData_tEFF8D4C31C74592FEC9F6DA672B2AF9B431F4BB6 L_30;
-		L_30 = AndroidXRHandMeshData_ConvertToMeshData_mD85E542319241C909F3AB9F4D3CAE1C16812FC8E(__this, L_19, L_21, L_22, L_23, L_24, L_25, L_26, L_27, (bool)((!(((uint32_t)((int32_t)((int32_t)L_28&4))) <= ((uint32_t)0)))? 1 : 0), L_29, NULL);
-		XRHandMeshDataQueryResultExtensions_FlushChanges_m9CBCFF91C2694481A2FDA013C6C7E6ACD963D955(L_17, L_30, NULL);
+		XRHandMeshDataQueryResult_t31A040EB23A57CAAFEC4227E049BA03F8C1638F5* L_19 = ___0_result;
+		XRHandMeshDataQueryResult_t31A040EB23A57CAAFEC4227E049BA03F8C1638F5* L_20 = ___0_result;
+		XRHandMeshData_tEFF8D4C31C74592FEC9F6DA672B2AF9B431F4BB6 L_21;
+		L_21 = XRHandMeshDataQueryResult_get_rightHand_m140AF204DC793948EF032F9218892B205F916AF3_inline(L_20, NULL);
+		XRHandMeshDataQueryParams_tD2F5B8FA7C69F106E535B66025498042C430A7C9* L_22 = ___1_queryParams;
+		int32_t L_23;
+		L_23 = XRHandMeshDataQueryParams_get_allocator_mAEC1A96EDDB235C4C9151AEDE3C51647B314A90C_inline(L_22, NULL);
+		void* L_24 = V_5;
+		int32_t L_25 = V_6;
+		int32_t L_26 = V_8;
+		void* L_27 = V_10;
+		void* L_28 = V_12;
+		void* L_29 = V_14;
+		int32_t L_30 = V_0;
+		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_31 = V_2;
+		XRHandMeshData_tEFF8D4C31C74592FEC9F6DA672B2AF9B431F4BB6 L_32;
+		L_32 = AndroidXRHandMeshData_ConvertToMeshData_mD85E542319241C909F3AB9F4D3CAE1C16812FC8E(__this, L_21, L_23, L_24, L_25, L_26, L_27, L_28, L_29, (bool)((!(((uint32_t)((int32_t)((int32_t)L_30&4))) <= ((uint32_t)0)))? 1 : 0), L_31, NULL);
+		XRHandMeshDataQueryResultExtensions_FlushChanges_m9CBCFF91C2694481A2FDA013C6C7E6ACD963D955(L_19, L_32, NULL);
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Features/AndroidXRHandMeshData.cs:88>
-		int32_t L_31;
-		L_31 = NativeApi_ReleaseConvertedMeshData_m4EE6776CCC8B552CE27424EB8F5B1FF33EEE08BB(NULL);
+		int32_t L_33;
+		L_33 = NativeApi_ReleaseConvertedMeshData_m4EE6776CCC8B552CE27424EB8F5B1FF33EEE08BB(NULL);
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Features/AndroidXRHandMeshData.cs:89>
-		return (bool)1;
+		V_16 = (bool)1;
+		goto IL_00ab;
+	}
+
+IL_00ab:
+	{
+		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Features/AndroidXRHandMeshData.cs:90>
+		bool L_34 = V_16;
+		return L_34;
 	}
 }
-// Method Definition Index: 90587
+// Method Definition Index: 91420
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR XRHandMeshData_tEFF8D4C31C74592FEC9F6DA672B2AF9B431F4BB6 AndroidXRHandMeshData_ConvertToMeshData_mD85E542319241C909F3AB9F4D3CAE1C16812FC8E (AndroidXRHandMeshData_t143865FC9EDC52EE729DE508B96ACFCF7C94CC4E* __this, XRHandMeshData_tEFF8D4C31C74592FEC9F6DA672B2AF9B431F4BB6 ___0_meshData, int32_t ___1_allocator, void* ___2_indicesPtr, int32_t ___3_indicesLength, int32_t ___4_vertexCount, void* ___5_positionsPtr, void* ___6_normalsPtr, void* ___7_uvsPtr, bool ___8_isRootPoseValid, Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 ___9_rootPose, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5068,10 +5128,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR XRHandMeshData_tEFF8D4C31C74592FEC9F6DA672B2A
 	memset((&V_0), 0, sizeof(V_0));
 	NativeArray_1_t97E2BFD61E13EEF2CDE34A313415FAD03AB993FD V_1;
 	memset((&V_1), 0, sizeof(V_1));
-	NativeArray_1_t97E2BFD61E13EEF2CDE34A313415FAD03AB993FD V_2;
-	memset((&V_2), 0, sizeof(V_2));
-	NativeArray_1_t0BB246A2F65C2C705F83BEBE1B62D9543C330B70 V_3;
+	bool V_2 = false;
+	NativeArray_1_t97E2BFD61E13EEF2CDE34A313415FAD03AB993FD V_3;
 	memset((&V_3), 0, sizeof(V_3));
+	bool V_4 = false;
+	NativeArray_1_t0BB246A2F65C2C705F83BEBE1B62D9543C330B70 V_5;
+	memset((&V_5), 0, sizeof(V_5));
+	bool V_6 = false;
+	XRHandMeshData_tEFF8D4C31C74592FEC9F6DA672B2AF9B431F4BB6 V_7;
+	memset((&V_7), 0, sizeof(V_7));
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Features/AndroidXRHandMeshData.cs:104>
 		int32_t L_0 = ___3_indicesLength;
@@ -5104,86 +5169,100 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR XRHandMeshData_tEFF8D4C31C74592FEC9F6DA672B2A
 		XRHandMeshDataExtensions_SetPositions_mB1ACB356A2CB19D881C73E55CA2F6BB33EFE5D44((&___0_meshData), L_14, NULL);
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Features/AndroidXRHandMeshData.cs:112>
 		void* L_15 = ___6_normalsPtr;
-		if ((((intptr_t)L_15) == ((intptr_t)((uintptr_t)0))))
+		V_2 = (bool)((((int32_t)((((intptr_t)L_15) == ((intptr_t)((uintptr_t)0)))? 1 : 0)) == ((int32_t)0))? 1 : 0);
+		bool L_16 = V_2;
+		if (!L_16)
 		{
-			goto IL_007e;
+			goto IL_008e;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Features/AndroidXRHandMeshData.cs:114>
-		int32_t L_16 = ___4_vertexCount;
-		int32_t L_17 = ___1_allocator;
-		NativeArray_1__ctor_mD6D2D9E805E66DA9D5A8766ADB32AE63A4D306D0((&V_2), L_16, L_17, 0, NativeArray_1__ctor_mD6D2D9E805E66DA9D5A8766ADB32AE63A4D306D0_RuntimeMethod_var);
+		int32_t L_17 = ___4_vertexCount;
+		int32_t L_18 = ___1_allocator;
+		NativeArray_1__ctor_mD6D2D9E805E66DA9D5A8766ADB32AE63A4D306D0((&V_3), L_17, L_18, 0, NativeArray_1__ctor_mD6D2D9E805E66DA9D5A8766ADB32AE63A4D306D0_RuntimeMethod_var);
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Features/AndroidXRHandMeshData.cs:115>
-		NativeArray_1_t97E2BFD61E13EEF2CDE34A313415FAD03AB993FD L_18 = V_2;
-		void* L_19;
-		L_19 = NativeArrayUnsafeUtility_GetUnsafePtr_TisVector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_mB893A445FD5C5759C9BEDB2EF5037667D4985897(L_18, NativeArrayUnsafeUtility_GetUnsafePtr_TisVector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_mB893A445FD5C5759C9BEDB2EF5037667D4985897_RuntimeMethod_var);
-		void* L_20 = ___6_normalsPtr;
-		uint32_t L_21 = sizeof(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2);
-		int32_t L_22 = ___4_vertexCount;
-		UnsafeUtility_MemCpy_m5CEA91ACDADC522E584AE3A2AB2B0B74393A9177(L_19, L_20, ((int64_t)((int32_t)il2cpp_codegen_multiply((int32_t)L_21, L_22))), NULL);
+		NativeArray_1_t97E2BFD61E13EEF2CDE34A313415FAD03AB993FD L_19 = V_3;
+		void* L_20;
+		L_20 = NativeArrayUnsafeUtility_GetUnsafePtr_TisVector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_mB893A445FD5C5759C9BEDB2EF5037667D4985897(L_19, NativeArrayUnsafeUtility_GetUnsafePtr_TisVector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_mB893A445FD5C5759C9BEDB2EF5037667D4985897_RuntimeMethod_var);
+		void* L_21 = ___6_normalsPtr;
+		uint32_t L_22 = sizeof(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2);
+		int32_t L_23 = ___4_vertexCount;
+		UnsafeUtility_MemCpy_m5CEA91ACDADC522E584AE3A2AB2B0B74393A9177(L_20, L_21, ((int64_t)((int32_t)il2cpp_codegen_multiply((int32_t)L_22, L_23))), NULL);
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Features/AndroidXRHandMeshData.cs:116>
-		NativeArray_1_t97E2BFD61E13EEF2CDE34A313415FAD03AB993FD L_23 = V_2;
-		XRHandMeshDataExtensions_SetNormals_m09AB2BB89C6B9491FB1074E008A88E4AB2A010ED((&___0_meshData), L_23, NULL);
+		NativeArray_1_t97E2BFD61E13EEF2CDE34A313415FAD03AB993FD L_24 = V_3;
+		XRHandMeshDataExtensions_SetNormals_m09AB2BB89C6B9491FB1074E008A88E4AB2A010ED((&___0_meshData), L_24, NULL);
 	}
 
-IL_007e:
+IL_008e:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Features/AndroidXRHandMeshData.cs:119>
-		void* L_24 = ___7_uvsPtr;
-		if ((((intptr_t)L_24) == ((intptr_t)((uintptr_t)0))))
+		void* L_25 = ___7_uvsPtr;
+		V_4 = (bool)((((int32_t)((((intptr_t)L_25) == ((intptr_t)((uintptr_t)0)))? 1 : 0)) == ((int32_t)0))? 1 : 0);
+		bool L_26 = V_4;
+		if (!L_26)
 		{
-			goto IL_00ae;
+			goto IL_00cd;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Features/AndroidXRHandMeshData.cs:121>
-		int32_t L_25 = ___4_vertexCount;
-		int32_t L_26 = ___1_allocator;
-		NativeArray_1__ctor_mFD9836AFB0757330727FED396E637FB060E30DF5((&V_3), L_25, L_26, 0, NativeArray_1__ctor_mFD9836AFB0757330727FED396E637FB060E30DF5_RuntimeMethod_var);
+		int32_t L_27 = ___4_vertexCount;
+		int32_t L_28 = ___1_allocator;
+		NativeArray_1__ctor_mFD9836AFB0757330727FED396E637FB060E30DF5((&V_5), L_27, L_28, 0, NativeArray_1__ctor_mFD9836AFB0757330727FED396E637FB060E30DF5_RuntimeMethod_var);
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Features/AndroidXRHandMeshData.cs:122>
-		NativeArray_1_t0BB246A2F65C2C705F83BEBE1B62D9543C330B70 L_27 = V_3;
-		void* L_28;
-		L_28 = NativeArrayUnsafeUtility_GetUnsafePtr_TisVector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_m2B0D2CB30FDAA96454AA1E55D86254BBE984DA53(L_27, NativeArrayUnsafeUtility_GetUnsafePtr_TisVector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_m2B0D2CB30FDAA96454AA1E55D86254BBE984DA53_RuntimeMethod_var);
-		void* L_29 = ___7_uvsPtr;
-		uint32_t L_30 = sizeof(Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7);
-		int32_t L_31 = ___4_vertexCount;
-		UnsafeUtility_MemCpy_m5CEA91ACDADC522E584AE3A2AB2B0B74393A9177(L_28, L_29, ((int64_t)((int32_t)il2cpp_codegen_multiply((int32_t)L_30, L_31))), NULL);
+		NativeArray_1_t0BB246A2F65C2C705F83BEBE1B62D9543C330B70 L_29 = V_5;
+		void* L_30;
+		L_30 = NativeArrayUnsafeUtility_GetUnsafePtr_TisVector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_m2B0D2CB30FDAA96454AA1E55D86254BBE984DA53(L_29, NativeArrayUnsafeUtility_GetUnsafePtr_TisVector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_m2B0D2CB30FDAA96454AA1E55D86254BBE984DA53_RuntimeMethod_var);
+		void* L_31 = ___7_uvsPtr;
+		uint32_t L_32 = sizeof(Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7);
+		int32_t L_33 = ___4_vertexCount;
+		UnsafeUtility_MemCpy_m5CEA91ACDADC522E584AE3A2AB2B0B74393A9177(L_30, L_31, ((int64_t)((int32_t)il2cpp_codegen_multiply((int32_t)L_32, L_33))), NULL);
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Features/AndroidXRHandMeshData.cs:123>
-		NativeArray_1_t0BB246A2F65C2C705F83BEBE1B62D9543C330B70 L_32 = V_3;
-		XRHandMeshDataExtensions_SetUVs_m5FAA92024C8CAA55442B72C0AA2A0C5188A0EFE2((&___0_meshData), L_32, NULL);
+		NativeArray_1_t0BB246A2F65C2C705F83BEBE1B62D9543C330B70 L_34 = V_5;
+		XRHandMeshDataExtensions_SetUVs_m5FAA92024C8CAA55442B72C0AA2A0C5188A0EFE2((&___0_meshData), L_34, NULL);
 	}
 
-IL_00ae:
+IL_00cd:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Features/AndroidXRHandMeshData.cs:126>
-		bool L_33 = ___8_isRootPoseValid;
-		if (!L_33)
+		bool L_35 = ___8_isRootPoseValid;
+		V_6 = L_35;
+		bool L_36 = V_6;
+		if (!L_36)
 		{
-			goto IL_00bd;
+			goto IL_00e1;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Features/AndroidXRHandMeshData.cs:127>
-		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_34 = ___9_rootPose;
-		XRHandMeshDataExtensions_SetRootPose_m49EEFB8E127B0DB10E471E61DDA94E2009C2F755((&___0_meshData), L_34, NULL);
-		goto IL_00c4;
+		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_37 = ___9_rootPose;
+		XRHandMeshDataExtensions_SetRootPose_m49EEFB8E127B0DB10E471E61DDA94E2009C2F755((&___0_meshData), L_37, NULL);
+		goto IL_00e9;
 	}
 
-IL_00bd:
+IL_00e1:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Features/AndroidXRHandMeshData.cs:129>
 		XRHandMeshDataExtensions_InvalidateRootPose_mE34A538778D4792BEE9987A7A8C4348B711A8EEA((&___0_meshData), NULL);
 	}
 
-IL_00c4:
+IL_00e9:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Features/AndroidXRHandMeshData.cs:131>
-		XRHandMeshData_tEFF8D4C31C74592FEC9F6DA672B2AF9B431F4BB6 L_35 = ___0_meshData;
-		return L_35;
+		XRHandMeshData_tEFF8D4C31C74592FEC9F6DA672B2AF9B431F4BB6 L_38 = ___0_meshData;
+		V_7 = L_38;
+		goto IL_00ee;
+	}
+
+IL_00ee:
+	{
+		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Features/AndroidXRHandMeshData.cs:132>
+		XRHandMeshData_tEFF8D4C31C74592FEC9F6DA672B2AF9B431F4BB6 L_39 = V_7;
+		return L_39;
 	}
 }
-// Method Definition Index: 90588
+// Method Definition Index: 91421
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidXRHandMeshData_OnSubsystemStart_m89BB70D44F36BA632BBF5C58CEC51394471E8B2A (AndroidXRHandMeshData_t143865FC9EDC52EE729DE508B96ACFCF7C94CC4E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5203,93 +5282,111 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidXRHandMeshData_OnSubsystemStart_m
 		s_Il2CppMethodInitialized = true;
 	}
 	bool V_0 = false;
-	Enumerator_t113DB3F5383D089A36122B57BF9D89584E685717 V_1;
-	memset((&V_1), 0, sizeof(V_1));
-	OpenXRHandProvider_t2C7AE9EA8D6684D804E1EA6CE4060638FFDCEDC1* V_2 = NULL;
+	bool V_1 = false;
+	Enumerator_t113DB3F5383D089A36122B57BF9D89584E685717 V_2;
+	memset((&V_2), 0, sizeof(V_2));
+	XRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C* V_3 = NULL;
+	OpenXRHandProvider_t2C7AE9EA8D6684D804E1EA6CE4060638FFDCEDC1* V_4 = NULL;
+	bool V_5 = false;
+	bool V_6 = false;
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Features/AndroidXRHandMeshData.cs:145>
 		bool L_0 = __this->___m_SuccessfullyInitialized;
-		if (!L_0)
+		V_1 = L_0;
+		bool L_1 = V_1;
+		if (!L_1)
 		{
-			goto IL_0009;
+			goto IL_0010;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Features/AndroidXRHandMeshData.cs:146>
-		return;
+		goto IL_009a;
 	}
 
-IL_0009:
+IL_0010:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Features/AndroidXRHandMeshData.cs:148>
 		V_0 = (bool)0;
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Features/AndroidXRHandMeshData.cs:149>
 		il2cpp_codegen_runtime_class_init_inline(AndroidXRHandMeshData_t143865FC9EDC52EE729DE508B96ACFCF7C94CC4E_il2cpp_TypeInfo_var);
-		List_1_tE4111BEC044D13259EFD4EC5907636C855887179* L_1 = ((AndroidXRHandMeshData_t143865FC9EDC52EE729DE508B96ACFCF7C94CC4E_StaticFields*)il2cpp_codegen_static_fields_for(AndroidXRHandMeshData_t143865FC9EDC52EE729DE508B96ACFCF7C94CC4E_il2cpp_TypeInfo_var))->___s_SubsystemsReuse;
-		il2cpp_codegen_runtime_class_init_inline(SubsystemManager_t9A7261E4D0B53B996F04B8707D8E1C33AB65E824_il2cpp_TypeInfo_var);
-		SubsystemManager_GetSubsystems_TisXRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C_m80B420587E83801A6C5F75FED3B6CEF1693D2C73(L_1, SubsystemManager_GetSubsystems_TisXRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C_m80B420587E83801A6C5F75FED3B6CEF1693D2C73_RuntimeMethod_var);
-		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Features/AndroidXRHandMeshData.cs:150>
 		List_1_tE4111BEC044D13259EFD4EC5907636C855887179* L_2 = ((AndroidXRHandMeshData_t143865FC9EDC52EE729DE508B96ACFCF7C94CC4E_StaticFields*)il2cpp_codegen_static_fields_for(AndroidXRHandMeshData_t143865FC9EDC52EE729DE508B96ACFCF7C94CC4E_il2cpp_TypeInfo_var))->___s_SubsystemsReuse;
-		NullCheck(L_2);
-		Enumerator_t113DB3F5383D089A36122B57BF9D89584E685717 L_3;
-		L_3 = List_1_GetEnumerator_m3B7B2239AF0A875059EB2D6A3C6628DF8BBC3B0A(L_2, List_1_GetEnumerator_m3B7B2239AF0A875059EB2D6A3C6628DF8BBC3B0A_RuntimeMethod_var);
-		V_1 = L_3;
+		il2cpp_codegen_runtime_class_init_inline(SubsystemManager_t9A7261E4D0B53B996F04B8707D8E1C33AB65E824_il2cpp_TypeInfo_var);
+		SubsystemManager_GetSubsystems_TisXRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C_m80B420587E83801A6C5F75FED3B6CEF1693D2C73(L_2, SubsystemManager_GetSubsystems_TisXRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C_m80B420587E83801A6C5F75FED3B6CEF1693D2C73_RuntimeMethod_var);
+		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Features/AndroidXRHandMeshData.cs:150>
+		List_1_tE4111BEC044D13259EFD4EC5907636C855887179* L_3 = ((AndroidXRHandMeshData_t143865FC9EDC52EE729DE508B96ACFCF7C94CC4E_StaticFields*)il2cpp_codegen_static_fields_for(AndroidXRHandMeshData_t143865FC9EDC52EE729DE508B96ACFCF7C94CC4E_il2cpp_TypeInfo_var))->___s_SubsystemsReuse;
+		NullCheck(L_3);
+		Enumerator_t113DB3F5383D089A36122B57BF9D89584E685717 L_4;
+		L_4 = List_1_GetEnumerator_m3B7B2239AF0A875059EB2D6A3C6628DF8BBC3B0A(L_3, List_1_GetEnumerator_m3B7B2239AF0A875059EB2D6A3C6628DF8BBC3B0A_RuntimeMethod_var);
+		V_2 = L_4;
 	}
 	{
 		auto __finallyBlock = il2cpp::utils::Finally([&]
 		{
 
-FINALLY_004d:
+FINALLY_0066:
 			{
-				Enumerator_Dispose_m86E1F3F8308D0DEAD0F6F76BA76F94DC8B2073AE((&V_1), Enumerator_Dispose_m86E1F3F8308D0DEAD0F6F76BA76F94DC8B2073AE_RuntimeMethod_var);
+				Enumerator_Dispose_m86E1F3F8308D0DEAD0F6F76BA76F94DC8B2073AE((&V_2), Enumerator_Dispose_m86E1F3F8308D0DEAD0F6F76BA76F94DC8B2073AE_RuntimeMethod_var);
 				return;
 			}
 		});
 		try
 		{
 			{
-				goto IL_0042_1;
+				goto IL_005b_1;
 			}
 
-IL_0022_1:
+IL_002b_1:
 			{
 				//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Features/AndroidXRHandMeshData.cs:150>
-				XRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C* L_4;
-				L_4 = Enumerator_get_Current_m5C4BDC63A264792548752CA2A57757318F00EF65_inline((&V_1), Enumerator_get_Current_m5C4BDC63A264792548752CA2A57757318F00EF65_RuntimeMethod_var);
+				XRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C* L_5;
+				L_5 = Enumerator_get_Current_m5C4BDC63A264792548752CA2A57757318F00EF65_inline((&V_2), Enumerator_get_Current_m5C4BDC63A264792548752CA2A57757318F00EF65_RuntimeMethod_var);
+				V_3 = L_5;
 				//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Features/AndroidXRHandMeshData.cs:152>
-				XRHandSubsystemProvider_t29FF95FDBBF36BCA83900425EEB9562C6BA31996* L_5;
-				L_5 = SubsystemExtensions_GetProvider_TisXRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C_TisXRHandSubsystemDescriptor_tAA2BE61B3F0591B2679C510BA4880412AEBF0C73_TisXRHandSubsystemProvider_t29FF95FDBBF36BCA83900425EEB9562C6BA31996_m8F07F6B6A9C7F1A8EAD385646EFD6AB36FB64E55(L_4, SubsystemExtensions_GetProvider_TisXRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C_TisXRHandSubsystemDescriptor_tAA2BE61B3F0591B2679C510BA4880412AEBF0C73_TisXRHandSubsystemProvider_t29FF95FDBBF36BCA83900425EEB9562C6BA31996_m8F07F6B6A9C7F1A8EAD385646EFD6AB36FB64E55_RuntimeMethod_var);
-				V_2 = ((OpenXRHandProvider_t2C7AE9EA8D6684D804E1EA6CE4060638FFDCEDC1*)IsInstClass((RuntimeObject*)L_5, OpenXRHandProvider_t2C7AE9EA8D6684D804E1EA6CE4060638FFDCEDC1_il2cpp_TypeInfo_var));
+				XRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C* L_6 = V_3;
+				XRHandSubsystemProvider_t29FF95FDBBF36BCA83900425EEB9562C6BA31996* L_7;
+				L_7 = SubsystemExtensions_GetProvider_TisXRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C_TisXRHandSubsystemDescriptor_tAA2BE61B3F0591B2679C510BA4880412AEBF0C73_TisXRHandSubsystemProvider_t29FF95FDBBF36BCA83900425EEB9562C6BA31996_m8F07F6B6A9C7F1A8EAD385646EFD6AB36FB64E55(L_6, SubsystemExtensions_GetProvider_TisXRHandSubsystem_t0EB20D332ADF52A334449A240A3FDD6844EEA92C_TisXRHandSubsystemDescriptor_tAA2BE61B3F0591B2679C510BA4880412AEBF0C73_TisXRHandSubsystemProvider_t29FF95FDBBF36BCA83900425EEB9562C6BA31996_m8F07F6B6A9C7F1A8EAD385646EFD6AB36FB64E55_RuntimeMethod_var);
+				V_4 = ((OpenXRHandProvider_t2C7AE9EA8D6684D804E1EA6CE4060638FFDCEDC1*)IsInstClass((RuntimeObject*)L_7, OpenXRHandProvider_t2C7AE9EA8D6684D804E1EA6CE4060638FFDCEDC1_il2cpp_TypeInfo_var));
 				//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Features/AndroidXRHandMeshData.cs:153>
-				OpenXRHandProvider_t2C7AE9EA8D6684D804E1EA6CE4060638FFDCEDC1* L_6 = V_2;
-				if (!L_6)
+				OpenXRHandProvider_t2C7AE9EA8D6684D804E1EA6CE4060638FFDCEDC1* L_8 = V_4;
+				V_5 = (bool)((((RuntimeObject*)(OpenXRHandProvider_t2C7AE9EA8D6684D804E1EA6CE4060638FFDCEDC1*)L_8) == ((RuntimeObject*)(RuntimeObject*)NULL))? 1 : 0);
+				bool L_9 = V_5;
+				if (!L_9)
 				{
-					goto IL_0042_1;
+					goto IL_004e_1;
 				}
 			}
 			{
+				//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Features/AndroidXRHandMeshData.cs:154>
+				goto IL_005b_1;
+			}
+
+IL_004e_1:
+			{
 				//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Features/AndroidXRHandMeshData.cs:156>
-				OpenXRHandProvider_t2C7AE9EA8D6684D804E1EA6CE4060638FFDCEDC1* L_7 = V_2;
-				NullCheck(L_7);
-				OpenXRHandProvider_set_handMeshDataSupplier_m90F86479CABEE6580957B4DFA390A3BEC74055FF_inline(L_7, __this, NULL);
+				OpenXRHandProvider_t2C7AE9EA8D6684D804E1EA6CE4060638FFDCEDC1* L_10 = V_4;
+				NullCheck(L_10);
+				OpenXRHandProvider_set_handMeshDataSupplier_m90F86479CABEE6580957B4DFA390A3BEC74055FF_inline(L_10, __this, NULL);
 				//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Features/AndroidXRHandMeshData.cs:157>
 				V_0 = (bool)1;
 				//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Features/AndroidXRHandMeshData.cs:158>
-				goto IL_005b;
+				goto IL_0064_1;
 			}
 
-IL_0042_1:
+IL_005b_1:
 			{
 				//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Features/AndroidXRHandMeshData.cs:150>
-				bool L_8;
-				L_8 = Enumerator_MoveNext_m4BFD43202E0F65FD83D7D593613C1B5FBA029A4B((&V_1), Enumerator_MoveNext_m4BFD43202E0F65FD83D7D593613C1B5FBA029A4B_RuntimeMethod_var);
-				if (L_8)
+				bool L_11;
+				L_11 = Enumerator_MoveNext_m4BFD43202E0F65FD83D7D593613C1B5FBA029A4B((&V_2), Enumerator_MoveNext_m4BFD43202E0F65FD83D7D593613C1B5FBA029A4B_RuntimeMethod_var);
+				if (L_11)
 				{
-					goto IL_0022_1;
+					goto IL_002b_1;
 				}
 			}
+
+IL_0064_1:
 			{
-				goto IL_005b;
+				goto IL_0075;
 			}
 		}
 		catch(Il2CppExceptionWrapper& e)
@@ -5298,13 +5395,15 @@ IL_0042_1:
 		}
 	}
 
-IL_005b:
+IL_0075:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Features/AndroidXRHandMeshData.cs:161>
-		bool L_9 = V_0;
-		if (L_9)
+		bool L_12 = V_0;
+		V_6 = (bool)((((int32_t)L_12) == ((int32_t)0))? 1 : 0);
+		bool L_13 = V_6;
+		if (!L_13)
 		{
-			goto IL_0069;
+			goto IL_008d;
 		}
 	}
 	{
@@ -5312,20 +5411,24 @@ IL_005b:
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_LogWarning_m33EF1B897E0C7C6FF538989610BFAFFEF4628CA9(_stringLiteralFFE607C14C59FCB309C49552E8D59280FD6BB4BB, NULL);
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Features/AndroidXRHandMeshData.cs:164>
-		return;
+		goto IL_009a;
 	}
 
-IL_0069:
+IL_008d:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Features/AndroidXRHandMeshData.cs:167>
 		NativeApi_Create_m6256078678C18AF4A7E766A027CC53F0D2A0DD9D(NULL);
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Features/AndroidXRHandMeshData.cs:168>
 		__this->___m_SuccessfullyInitialized = (bool)1;
+	}
+
+IL_009a:
+	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Features/AndroidXRHandMeshData.cs:169>
 		return;
 	}
 }
-// Method Definition Index: 90589
+// Method Definition Index: 91422
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidXRHandMeshData_OnSessionDestroy_mDD72A93E7D66C0215CB017B10738C25F7D5BC440 (AndroidXRHandMeshData_t143865FC9EDC52EE729DE508B96ACFCF7C94CC4E* __this, uint64_t ___0_xrSession, const RuntimeMethod* method) 
 {
 	{
@@ -5337,7 +5440,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidXRHandMeshData_OnSessionDestroy_m
 		return;
 	}
 }
-// Method Definition Index: 90590
+// Method Definition Index: 91423
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidXRHandMeshData__ctor_m6857CC6B03855F52FB988C6E342FFF9C14A460DD (AndroidXRHandMeshData_t143865FC9EDC52EE729DE508B96ACFCF7C94CC4E* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5346,7 +5449,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidXRHandMeshData__ctor_m6857CC6B038
 		return;
 	}
 }
-// Method Definition Index: 90591
+// Method Definition Index: 91424
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidXRHandMeshData__cctor_mDD340F91585B296CD95DBB486D6B89D18C60FDDB (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5382,7 +5485,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidXRHandMeshData__cctor_mDD340F9158
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 90592
+// Method Definition Index: 91425
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_Create_m6256078678C18AF4A7E766A027CC53F0D2A0DD9D (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5404,7 +5507,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_Create_m6256078678C18AF4A7E766
 	#endif
 
 }
-// Method Definition Index: 90593
+// Method Definition Index: 91426
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_Destroy_mC350CD4FEF5833D9D3EA83C0C0546BA9F96FD5F7 (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5426,7 +5529,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_Destroy_mC350CD4FEF5833D9D3EA8
 	#endif
 
 }
-// Method Definition Index: 90594
+// Method Definition Index: 91427
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t NativeApi_TryGetHandMeshData_mC1755DDE7537AB366DAA694301C6F076AAA1C9F2 (Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971* ___0_leftRootPose, Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971* ___1_rightRootPose, void** ___2_indicesPtrLeft, int32_t* ___3_indicesLengthLeft, void** ___4_indicesPtrRight, int32_t* ___5_indicesLengthRight, int32_t* ___6_vertexCountLeft, int32_t* ___7_vertexCountRight, void** ___8_positionsPtrLeft, void** ___9_positionsPtrRight, void** ___10_normalsPtrLeft, void** ___11_normalsPtrRight, void** ___12_uvsPtrLeft, void** ___13_uvsPtrRight, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5505,7 +5608,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t NativeApi_TryGetHandMeshData_mC1755DD
 
 	return returnValue;
 }
-// Method Definition Index: 90595
+// Method Definition Index: 91428
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t NativeApi_ReleaseConvertedMeshData_m4EE6776CCC8B552CE27424EB8F5B1FF33EEE08BB (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5536,7 +5639,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t NativeApi_ReleaseConvertedMeshData_m4
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 90596
+// Method Definition Index: 91429
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidXROpenXRFeature_OnEnabledChange_m8A5FECD830D3BAA4E3DB82EC23235EAF15DA4D43 (AndroidXROpenXRFeature_tFBF9361F434AB22C46D27704F91458A5EC7D8965* __this, const RuntimeMethod* method) 
 {
 	{
@@ -5544,7 +5647,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidXROpenXRFeature_OnEnabledChange_m
 		return;
 	}
 }
-// Method Definition Index: 90597
+// Method Definition Index: 91430
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidXROpenXRFeature__ctor_m1CC23DAC7C06F7E7B0E92711A7C0112EBA375512 (AndroidXROpenXRFeature_tFBF9361F434AB22C46D27704F91458A5EC7D8965* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5561,7 +5664,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidXROpenXRFeature__ctor_m1CC23DAC7C
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 90598
+// Method Definition Index: 91431
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ReadOnlyList_1_tDB9F1B86B649AE18A33C832AAE8EBB2470C6CDC7* AndroidXRPerformanceMetrics_get_supportedMetricPaths_m68174338C1B38C1A43AF1B72D14970B9AC4F6A2B (AndroidXRPerformanceMetrics_t56078A781233561DB8A2F8C79E96202119DC9B80* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5573,12 +5676,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ReadOnlyList_1_tDB9F1B86B649AE18A33C832AAE8EB
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral18AB18E972DC361884ABA0BE4E1BAD441D19C689);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
+	ReadOnlyList_1_tDB9F1B86B649AE18A33C832AAE8EBB2470C6CDC7* V_1 = NULL;
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Features/AndroidXRPerformanceMetrics.cs:59>
 		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_0 = __this->___m_SupportedMetricPaths;
-		if (L_0)
+		V_0 = (bool)((((RuntimeObject*)(List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD*)L_0) == ((RuntimeObject*)(RuntimeObject*)NULL))? 1 : 0);
+		bool L_1 = V_0;
+		if (!L_1)
 		{
-			goto IL_0014;
+			goto IL_001e;
 		}
 	}
 	{
@@ -5586,19 +5693,28 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ReadOnlyList_1_tDB9F1B86B649AE18A33C832AAE8EB
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_LogWarning_m33EF1B897E0C7C6FF538989610BFAFFEF4628CA9(_stringLiteral18AB18E972DC361884ABA0BE4E1BAD441D19C689, NULL);
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Features/AndroidXRPerformanceMetrics.cs:62>
-		return (ReadOnlyList_1_tDB9F1B86B649AE18A33C832AAE8EBB2470C6CDC7*)NULL;
+		V_1 = (ReadOnlyList_1_tDB9F1B86B649AE18A33C832AAE8EBB2470C6CDC7*)NULL;
+		goto IL_002c;
 	}
 
-IL_0014:
+IL_001e:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Features/AndroidXRPerformanceMetrics.cs:65>
-		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_1 = __this->___m_SupportedMetricPaths;
-		ReadOnlyList_1_tDB9F1B86B649AE18A33C832AAE8EBB2470C6CDC7* L_2 = (ReadOnlyList_1_tDB9F1B86B649AE18A33C832AAE8EBB2470C6CDC7*)il2cpp_codegen_object_new(ReadOnlyList_1_tDB9F1B86B649AE18A33C832AAE8EBB2470C6CDC7_il2cpp_TypeInfo_var);
-		ReadOnlyList_1__ctor_m0B9C4231D72E7D6703F120154034E2A288864535(L_2, L_1, ReadOnlyList_1__ctor_m0B9C4231D72E7D6703F120154034E2A288864535_RuntimeMethod_var);
-		return L_2;
+		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_2 = __this->___m_SupportedMetricPaths;
+		ReadOnlyList_1_tDB9F1B86B649AE18A33C832AAE8EBB2470C6CDC7* L_3 = (ReadOnlyList_1_tDB9F1B86B649AE18A33C832AAE8EBB2470C6CDC7*)il2cpp_codegen_object_new(ReadOnlyList_1_tDB9F1B86B649AE18A33C832AAE8EBB2470C6CDC7_il2cpp_TypeInfo_var);
+		ReadOnlyList_1__ctor_m0B9C4231D72E7D6703F120154034E2A288864535(L_3, L_2, ReadOnlyList_1__ctor_m0B9C4231D72E7D6703F120154034E2A288864535_RuntimeMethod_var);
+		V_1 = L_3;
+		goto IL_002c;
+	}
+
+IL_002c:
+	{
+		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Features/AndroidXRPerformanceMetrics.cs:66>
+		ReadOnlyList_1_tDB9F1B86B649AE18A33C832AAE8EBB2470C6CDC7* L_4 = V_1;
+		return L_4;
 	}
 }
-// Method Definition Index: 90599
+// Method Definition Index: 91432
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidXRPerformanceMetrics_OnSessionCreate_m37484E8810E6DB63B8F1F8B5A387C91534A0DD2C (AndroidXRPerformanceMetrics_t56078A781233561DB8A2F8C79E96202119DC9B80* __this, uint64_t ___0_xrSession, const RuntimeMethod* method) 
 {
 	{
@@ -5608,7 +5724,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidXRPerformanceMetrics_OnSessionCre
 		return;
 	}
 }
-// Method Definition Index: 90600
+// Method Definition Index: 91433
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidXRPerformanceMetrics_InitializeStatProvider_mDFFF9BE389E57BD720D8E07746EC6A3CC360FD15 (AndroidXRPerformanceMetrics_t56078A781233561DB8A2F8C79E96202119DC9B80* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5622,25 +5738,33 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidXRPerformanceMetrics_InitializeSt
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralA0907BD38B37177D3B5340CEC412A41DEE3DE1EC);
 		s_Il2CppMethodInitialized = true;
 	}
-	intptr_t V_0;
-	memset((&V_0), 0, sizeof(V_0));
+	int32_t V_0 = 0;
 	intptr_t V_1;
 	memset((&V_1), 0, sizeof(V_1));
-	int32_t V_2 = 0;
-	List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* V_3 = NULL;
-	NativeArray_1_t453E3DEA4CC9F1056F24E417C3308C35174BC184 V_4;
-	memset((&V_4), 0, sizeof(V_4));
+	intptr_t V_2;
+	memset((&V_2), 0, sizeof(V_2));
+	int32_t V_3 = 0;
+	List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* V_4 = NULL;
 	NativeArray_1_t453E3DEA4CC9F1056F24E417C3308C35174BC184 V_5;
 	memset((&V_5), 0, sizeof(V_5));
-	int32_t V_6 = 0;
+	NativeArray_1_t453E3DEA4CC9F1056F24E417C3308C35174BC184 V_6;
+	memset((&V_6), 0, sizeof(V_6));
+	bool V_7 = false;
+	int32_t V_8 = 0;
+	bool V_9 = false;
+	bool V_10 = false;
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Features/AndroidXRPerformanceMetrics.cs:80>
 		int32_t L_0;
-		L_0 = NativeApi_Create_m935C1E1E6B99B488D460196838288474274ED752((&V_0), (&V_1), (&V_2), NULL);
+		L_0 = NativeApi_Create_m935C1E1E6B99B488D460196838288474274ED752((&V_1), (&V_2), (&V_3), NULL);
+		V_0 = L_0;
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Features/AndroidXRPerformanceMetrics.cs:82>
-		if (!L_0)
+		int32_t L_1 = V_0;
+		V_7 = (bool)((!(((uint32_t)L_1) <= ((uint32_t)0)))? 1 : 0);
+		bool L_2 = V_7;
+		if (!L_2)
 		{
-			goto IL_0018;
+			goto IL_0028;
 		}
 	}
 	{
@@ -5648,123 +5772,131 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidXRPerformanceMetrics_InitializeSt
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_LogError_mB00B2B4468EF3CAF041B038D840820FB84C924B2(_stringLiteralA0907BD38B37177D3B5340CEC412A41DEE3DE1EC, NULL);
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Features/AndroidXRPerformanceMetrics.cs:85>
-		return;
+		goto IL_00f2;
 	}
 
-IL_0018:
+IL_0028:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Features/AndroidXRPerformanceMetrics.cs:88>
-		intptr_t L_1 = V_0;
-		int32_t L_2 = V_2;
-		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_3;
-		L_3 = AndroidXRPerformanceMetrics_ProcessStatKeys_m8CFF89C862E22367246FFB53D48084860715D368(__this, L_1, L_2, NULL);
-		__this->___m_SupportedMetricPaths = L_3;
-		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_SupportedMetricPaths), (void*)L_3);
+		intptr_t L_3 = V_1;
+		int32_t L_4 = V_3;
+		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_5;
+		L_5 = AndroidXRPerformanceMetrics_ProcessStatKeys_m8CFF89C862E22367246FFB53D48084860715D368(__this, L_3, L_4, NULL);
+		__this->___m_SupportedMetricPaths = L_5;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_SupportedMetricPaths), (void*)L_5);
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Features/AndroidXRPerformanceMetrics.cs:89>
-		intptr_t L_4 = V_1;
-		int32_t L_5 = V_2;
-		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_6;
-		L_6 = AndroidXRPerformanceMetrics_ProcessStatKeys_m8CFF89C862E22367246FFB53D48084860715D368(__this, L_4, L_5, NULL);
-		V_3 = L_6;
+		intptr_t L_6 = V_2;
+		int32_t L_7 = V_3;
+		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_8;
+		L_8 = AndroidXRPerformanceMetrics_ProcessStatKeys_m8CFF89C862E22367246FFB53D48084860715D368(__this, L_6, L_7, NULL);
+		V_4 = L_8;
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Features/AndroidXRPerformanceMetrics.cs:91>
-		int32_t L_7 = V_2;
-		NativeArray_1__ctor_m75E60949F4AE81A148CE446B1DC84D8E27C108CD((&V_4), L_7, 2, 1, NativeArray_1__ctor_m75E60949F4AE81A148CE446B1DC84D8E27C108CD_RuntimeMethod_var);
+		int32_t L_9 = V_3;
+		NativeArray_1__ctor_m75E60949F4AE81A148CE446B1DC84D8E27C108CD((&V_5), L_9, 2, 1, NativeArray_1__ctor_m75E60949F4AE81A148CE446B1DC84D8E27C108CD_RuntimeMethod_var);
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Features/AndroidXRPerformanceMetrics.cs:92>
-		int32_t L_8 = V_2;
-		NativeArray_1__ctor_m75E60949F4AE81A148CE446B1DC84D8E27C108CD((&V_5), L_8, 2, 1, NativeArray_1__ctor_m75E60949F4AE81A148CE446B1DC84D8E27C108CD_RuntimeMethod_var);
+		int32_t L_10 = V_3;
+		NativeArray_1__ctor_m75E60949F4AE81A148CE446B1DC84D8E27C108CD((&V_6), L_10, 2, 1, NativeArray_1__ctor_m75E60949F4AE81A148CE446B1DC84D8E27C108CD_RuntimeMethod_var);
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Features/AndroidXRPerformanceMetrics.cs:94>
-		V_6 = 0;
-		goto IL_00a6;
+		V_8 = 0;
+		goto IL_00c9;
 	}
 
-IL_0048:
+IL_0059:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Features/AndroidXRPerformanceMetrics.cs:96>
-		int32_t L_9 = V_6;
-		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_10 = __this->___m_SupportedMetricPaths;
-		int32_t L_11 = V_6;
-		NullCheck(L_10);
-		String_t* L_12;
-		L_12 = List_1_get_Item_m21AEC50E791371101DC22ABCF96A2E46800811F8(L_10, L_11, List_1_get_Item_m21AEC50E791371101DC22ABCF96A2E46800811F8_RuntimeMethod_var);
-		uint64_t L_13;
-		L_13 = OpenXRFeature_RegisterStatsDescriptor_mA793D25ED15B89589F4D229C013A7CB4FD24FE19(L_12, 0, NULL);
+		int32_t L_11 = V_8;
+		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_12 = __this->___m_SupportedMetricPaths;
+		int32_t L_13 = V_8;
+		NullCheck(L_12);
+		String_t* L_14;
+		L_14 = List_1_get_Item_m21AEC50E791371101DC22ABCF96A2E46800811F8(L_12, L_13, List_1_get_Item_m21AEC50E791371101DC22ABCF96A2E46800811F8_RuntimeMethod_var);
+		uint64_t L_15;
+		L_15 = OpenXRFeature_RegisterStatsDescriptor_mA793D25ED15B89589F4D229C013A7CB4FD24FE19(L_14, 0, NULL);
 		il2cpp_codegen_runtime_class_init_inline(Convert_t7097FF336D592F7C06D88A98349A44646F91EFFC_il2cpp_TypeInfo_var);
-		uint32_t L_14;
-		L_14 = Convert_ToUInt32_m32FF6CCC6C935251DD40D88D6ED2C4B39C9CFA0D(L_13, NULL);
-		IL2CPP_NATIVEARRAY_SET_ITEM(uint32_t, ((&V_4))->___m_Buffer, L_9, (L_14));
+		uint32_t L_16;
+		L_16 = Convert_ToUInt32_m32FF6CCC6C935251DD40D88D6ED2C4B39C9CFA0D(L_15, NULL);
+		IL2CPP_NATIVEARRAY_SET_ITEM(uint32_t, ((&V_5))->___m_Buffer, L_11, (L_16));
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Features/AndroidXRPerformanceMetrics.cs:98>
-		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_15 = V_3;
-		int32_t L_16 = V_6;
-		NullCheck(L_15);
-		String_t* L_17;
-		L_17 = List_1_get_Item_m21AEC50E791371101DC22ABCF96A2E46800811F8(L_15, L_16, List_1_get_Item_m21AEC50E791371101DC22ABCF96A2E46800811F8_RuntimeMethod_var);
+		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_17 = V_4;
+		int32_t L_18 = V_8;
 		NullCheck(L_17);
-		int32_t L_18;
-		L_18 = String_get_Length_m42625D67623FA5CC7A44D47425CE86FB946542D2_inline(L_17, NULL);
-		if (!L_18)
+		String_t* L_19;
+		L_19 = List_1_get_Item_m21AEC50E791371101DC22ABCF96A2E46800811F8(L_17, L_18, List_1_get_Item_m21AEC50E791371101DC22ABCF96A2E46800811F8_RuntimeMethod_var);
+		NullCheck(L_19);
+		int32_t L_20;
+		L_20 = String_get_Length_m42625D67623FA5CC7A44D47425CE86FB946542D2_inline(L_19, NULL);
+		V_9 = (bool)((!(((uint32_t)L_20) <= ((uint32_t)0)))? 1 : 0);
+		bool L_21 = V_9;
+		if (!L_21)
 		{
-			goto IL_0096;
+			goto IL_00b5;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Features/AndroidXRPerformanceMetrics.cs:100>
-		int32_t L_19 = V_6;
-		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_20 = V_3;
-		int32_t L_21 = V_6;
-		NullCheck(L_20);
-		String_t* L_22;
-		L_22 = List_1_get_Item_m21AEC50E791371101DC22ABCF96A2E46800811F8(L_20, L_21, List_1_get_Item_m21AEC50E791371101DC22ABCF96A2E46800811F8_RuntimeMethod_var);
-		uint64_t L_23;
-		L_23 = OpenXRFeature_RegisterStatsDescriptor_mA793D25ED15B89589F4D229C013A7CB4FD24FE19(L_22, 0, NULL);
+		int32_t L_22 = V_8;
+		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_23 = V_4;
+		int32_t L_24 = V_8;
+		NullCheck(L_23);
+		String_t* L_25;
+		L_25 = List_1_get_Item_m21AEC50E791371101DC22ABCF96A2E46800811F8(L_23, L_24, List_1_get_Item_m21AEC50E791371101DC22ABCF96A2E46800811F8_RuntimeMethod_var);
+		uint64_t L_26;
+		L_26 = OpenXRFeature_RegisterStatsDescriptor_mA793D25ED15B89589F4D229C013A7CB4FD24FE19(L_25, 0, NULL);
 		il2cpp_codegen_runtime_class_init_inline(Convert_t7097FF336D592F7C06D88A98349A44646F91EFFC_il2cpp_TypeInfo_var);
-		uint32_t L_24;
-		L_24 = Convert_ToUInt32_m32FF6CCC6C935251DD40D88D6ED2C4B39C9CFA0D(L_23, NULL);
-		IL2CPP_NATIVEARRAY_SET_ITEM(uint32_t, ((&V_5))->___m_Buffer, L_19, (L_24));
-		goto IL_00a0;
+		uint32_t L_27;
+		L_27 = Convert_ToUInt32_m32FF6CCC6C935251DD40D88D6ED2C4B39C9CFA0D(L_26, NULL);
+		IL2CPP_NATIVEARRAY_SET_ITEM(uint32_t, ((&V_6))->___m_Buffer, L_22, (L_27));
+		goto IL_00c2;
 	}
 
-IL_0096:
+IL_00b5:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Features/AndroidXRPerformanceMetrics.cs:105>
-		int32_t L_25 = V_6;
-		IL2CPP_NATIVEARRAY_SET_ITEM(uint32_t, ((&V_5))->___m_Buffer, L_25, ((-1)));
+		int32_t L_28 = V_8;
+		IL2CPP_NATIVEARRAY_SET_ITEM(uint32_t, ((&V_6))->___m_Buffer, L_28, ((-1)));
 	}
 
-IL_00a0:
+IL_00c2:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Features/AndroidXRPerformanceMetrics.cs:94>
-		int32_t L_26 = V_6;
-		V_6 = ((int32_t)il2cpp_codegen_add(L_26, 1));
+		int32_t L_29 = V_8;
+		V_8 = ((int32_t)il2cpp_codegen_add(L_29, 1));
 	}
 
-IL_00a6:
+IL_00c9:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Features/AndroidXRPerformanceMetrics.cs:94>
-		int32_t L_27 = V_6;
-		int32_t L_28 = V_2;
-		if ((((int32_t)L_27) < ((int32_t)L_28)))
+		int32_t L_30 = V_8;
+		int32_t L_31 = V_3;
+		V_10 = (bool)((((int32_t)L_30) < ((int32_t)L_31))? 1 : 0);
+		bool L_32 = V_10;
+		if (L_32)
 		{
-			goto IL_0048;
+			goto IL_0059;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Features/AndroidXRPerformanceMetrics.cs:109>
-		NativeArray_1_t453E3DEA4CC9F1056F24E417C3308C35174BC184 L_29 = V_4;
-		void* L_30;
-		L_30 = NativeArrayUnsafeUtility_GetUnsafePtr_TisUInt32_t1833D51FFA667B18A5AA4B8D34DE284F8495D29B_mCF93808CC5FB2F98EFE996D2E958CDB16E0E429D(L_29, NativeArrayUnsafeUtility_GetUnsafePtr_TisUInt32_t1833D51FFA667B18A5AA4B8D34DE284F8495D29B_mCF93808CC5FB2F98EFE996D2E958CDB16E0E429D_RuntimeMethod_var);
-		intptr_t L_31;
-		L_31 = IntPtr_op_Explicit_mE2CEC14C61FD5E2159A03EA2AD97F5CDC5BB9F4D(L_30, NULL);
-		NativeArray_1_t453E3DEA4CC9F1056F24E417C3308C35174BC184 L_32 = V_5;
-		void* L_33;
-		L_33 = NativeArrayUnsafeUtility_GetUnsafePtr_TisUInt32_t1833D51FFA667B18A5AA4B8D34DE284F8495D29B_mCF93808CC5FB2F98EFE996D2E958CDB16E0E429D(L_32, NativeArrayUnsafeUtility_GetUnsafePtr_TisUInt32_t1833D51FFA667B18A5AA4B8D34DE284F8495D29B_mCF93808CC5FB2F98EFE996D2E958CDB16E0E429D_RuntimeMethod_var);
-		intptr_t L_34;
-		L_34 = IntPtr_op_Explicit_mE2CEC14C61FD5E2159A03EA2AD97F5CDC5BB9F4D(L_33, NULL);
-		NativeApi_Initialize_m2E19A7FA4F68AEB3F81E4600EAE16795D5D518E3(L_31, L_34, NULL);
+		NativeArray_1_t453E3DEA4CC9F1056F24E417C3308C35174BC184 L_33 = V_5;
+		void* L_34;
+		L_34 = NativeArrayUnsafeUtility_GetUnsafePtr_TisUInt32_t1833D51FFA667B18A5AA4B8D34DE284F8495D29B_mCF93808CC5FB2F98EFE996D2E958CDB16E0E429D(L_33, NativeArrayUnsafeUtility_GetUnsafePtr_TisUInt32_t1833D51FFA667B18A5AA4B8D34DE284F8495D29B_mCF93808CC5FB2F98EFE996D2E958CDB16E0E429D_RuntimeMethod_var);
+		intptr_t L_35;
+		L_35 = IntPtr_op_Explicit_mE2CEC14C61FD5E2159A03EA2AD97F5CDC5BB9F4D(L_34, NULL);
+		NativeArray_1_t453E3DEA4CC9F1056F24E417C3308C35174BC184 L_36 = V_6;
+		void* L_37;
+		L_37 = NativeArrayUnsafeUtility_GetUnsafePtr_TisUInt32_t1833D51FFA667B18A5AA4B8D34DE284F8495D29B_mCF93808CC5FB2F98EFE996D2E958CDB16E0E429D(L_36, NativeArrayUnsafeUtility_GetUnsafePtr_TisUInt32_t1833D51FFA667B18A5AA4B8D34DE284F8495D29B_mCF93808CC5FB2F98EFE996D2E958CDB16E0E429D_RuntimeMethod_var);
+		intptr_t L_38;
+		L_38 = IntPtr_op_Explicit_mE2CEC14C61FD5E2159A03EA2AD97F5CDC5BB9F4D(L_37, NULL);
+		NativeApi_Initialize_m2E19A7FA4F68AEB3F81E4600EAE16795D5D518E3(L_35, L_38, NULL);
+	}
+
+IL_00f2:
+	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Features/AndroidXRPerformanceMetrics.cs:110>
 		return;
 	}
 }
-// Method Definition Index: 90601
+// Method Definition Index: 91434
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidXRPerformanceMetrics_OnSessionDestroy_mF3FFBDD193121169FA7AACFF8AF43CBD78D9C5C0 (AndroidXRPerformanceMetrics_t56078A781233561DB8A2F8C79E96202119DC9B80* __this, uint64_t ___0_xrSession, const RuntimeMethod* method) 
 {
 	{
@@ -5774,7 +5906,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidXRPerformanceMetrics_OnSessionDes
 		return;
 	}
 }
-// Method Definition Index: 90602
+// Method Definition Index: 91435
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidXRPerformanceMetrics_OnSessionBegin_m660E1908CABB5B7B06E5CD2B4A658A2971696078 (AndroidXRPerformanceMetrics_t56078A781233561DB8A2F8C79E96202119DC9B80* __this, uint64_t ___0_xrSession, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5798,7 +5930,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidXRPerformanceMetrics_OnSessionBeg
 		return;
 	}
 }
-// Method Definition Index: 90603
+// Method Definition Index: 91436
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidXRPerformanceMetrics_OnSessionEnd_m9BAF5B1C0AA922D94ED5B5631DE6FE9F8EFC7664 (AndroidXRPerformanceMetrics_t56078A781233561DB8A2F8C79E96202119DC9B80* __this, uint64_t ___0_xrSession, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5822,7 +5954,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidXRPerformanceMetrics_OnSessionEnd
 		return;
 	}
 }
-// Method Definition Index: 90604
+// Method Definition Index: 91437
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* AndroidXRPerformanceMetrics_ProcessStatKeys_m8CFF89C862E22367246FFB53D48084860715D368 (AndroidXRPerformanceMetrics_t56078A781233561DB8A2F8C79E96202119DC9B80* __this, intptr_t ___0_statKeysPtr, int32_t ___1_keyCount, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5845,6 +5977,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD
 	memset((&V_2), 0, sizeof(V_2));
 	StatKey_tFBC0C9E97F42144729CBEBFDEC477C9BAFC45925 V_3;
 	memset((&V_3), 0, sizeof(V_3));
+	List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* V_4 = NULL;
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Features/AndroidXRPerformanceMetrics.cs:152>
 		int32_t L_0 = ___1_keyCount;
@@ -5869,7 +6002,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD
 		auto __finallyBlock = il2cpp::utils::Finally([&]
 		{
 
-FINALLY_0045:
+FINALLY_004a:
 			{
 				Enumerator_Dispose_mA6A98F701BFCFD5021A386455450E42E635C6230((&V_2), Enumerator_Dispose_mA6A98F701BFCFD5021A386455450E42E635C6230_RuntimeMethod_var);
 				return;
@@ -5878,10 +6011,10 @@ FINALLY_0045:
 		try
 		{
 			{
-				goto IL_003a_1;
+				goto IL_003f_1;
 			}
 
-IL_001f_1:
+IL_0021_1:
 			{
 				//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Features/AndroidXRPerformanceMetrics.cs:157>
 				StatKey_tFBC0C9E97F42144729CBEBFDEC477C9BAFC45925 L_7;
@@ -5895,18 +6028,18 @@ IL_001f_1:
 				List_1_Add_mF10DB1D3CBB0B14215F0E4F8AB4934A1955E5351_inline(L_8, L_9, List_1_Add_mF10DB1D3CBB0B14215F0E4F8AB4934A1955E5351_RuntimeMethod_var);
 			}
 
-IL_003a_1:
+IL_003f_1:
 			{
 				//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Features/AndroidXRPerformanceMetrics.cs:157>
 				bool L_10;
 				L_10 = Enumerator_MoveNext_m365EEB9C6685A7362093618E240FB2B15C49AC32_inline((&V_2), Enumerator_MoveNext_m365EEB9C6685A7362093618E240FB2B15C49AC32_RuntimeMethod_var);
 				if (L_10)
 				{
-					goto IL_001f_1;
+					goto IL_0021_1;
 				}
 			}
 			{
-				goto IL_0053;
+				goto IL_0059;
 			}
 		}
 		catch(Il2CppExceptionWrapper& e)
@@ -5915,14 +6048,22 @@ IL_003a_1:
 		}
 	}
 
-IL_0053:
+IL_0059:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Features/AndroidXRPerformanceMetrics.cs:162>
 		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_11 = V_0;
-		return L_11;
+		V_4 = L_11;
+		goto IL_005e;
+	}
+
+IL_005e:
+	{
+		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Features/AndroidXRPerformanceMetrics.cs:163>
+		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_12 = V_4;
+		return L_12;
 	}
 }
-// Method Definition Index: 90605
+// Method Definition Index: 91438
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidXRPerformanceMetrics__ctor_m368B37008E576BDCF3F4B9281E1F4FC6D58CB451 (AndroidXRPerformanceMetrics_t56078A781233561DB8A2F8C79E96202119DC9B80* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5939,7 +6080,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidXRPerformanceMetrics__ctor_m368B3
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 90606
+// Method Definition Index: 91439
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* StatKey_ToString_m9D36989AE2BE4C472A41CD3C6C46F03E0B18545B (StatKey_tFBC0C9E97F42144729CBEBFDEC477C9BAFC45925* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5948,6 +6089,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* StatKey_ToString_m9D36989AE2BE4C472
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Marshal_tD976A56A90263C3CE2B780D4B1CADADE2E70B4A7_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	String_t* G_B3_0 = NULL;
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Features/AndroidXRPerformanceMetrics.cs:145>
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Features/AndroidXRPerformanceMetrics.cs:146>
@@ -5955,7 +6097,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* StatKey_ToString_m9D36989AE2BE4C472
 		uint8_t* L_0 = __this->___m_Bytes;
 		if ((((intptr_t)L_0) == ((intptr_t)((uintptr_t)0))))
 		{
-			goto IL_001b;
+			goto IL_001c;
 		}
 	}
 	{
@@ -5966,13 +6108,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* StatKey_ToString_m9D36989AE2BE4C472
 		il2cpp_codegen_runtime_class_init_inline(Marshal_tD976A56A90263C3CE2B780D4B1CADADE2E70B4A7_il2cpp_TypeInfo_var);
 		String_t* L_3;
 		L_3 = Marshal_PtrToStringAnsi_m8DF88D9F22FCF791C538A36C9233B3882F579B4A(L_2, NULL);
-		return L_3;
+		G_B3_0 = L_3;
+		goto IL_0021;
 	}
 
-IL_001b:
+IL_001c:
 	{
 		String_t* L_4 = ((String_t_StaticFields*)il2cpp_codegen_static_fields_for(il2cpp_defaults.string_class))->___Empty;
-		return L_4;
+		G_B3_0 = L_4;
+	}
+
+IL_0021:
+	{
+		return G_B3_0;
 	}
 }
 IL2CPP_EXTERN_C  String_t* StatKey_ToString_m9D36989AE2BE4C472A41CD3C6C46F03E0B18545B_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
@@ -5992,7 +6140,7 @@ IL2CPP_EXTERN_C  String_t* StatKey_ToString_m9D36989AE2BE4C472A41CD3C6C46F03E0B1
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 90607
+// Method Definition Index: 91440
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t NativeApi_Create_m935C1E1E6B99B488D460196838288474274ED752 (intptr_t* ___0_androidStatKeysPtr, intptr_t* ___1_unityDisplayStatKeysPtr, int32_t* ___2_pathCount, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6015,7 +6163,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t NativeApi_Create_m935C1E1E6B99B488D46
 
 	return returnValue;
 }
-// Method Definition Index: 90608
+// Method Definition Index: 91441
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_Destroy_m32E68E702FE0EC96D33119216872B763FF56C446 (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6037,7 +6185,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_Destroy_m32E68E702FE0EC96D3311
 	#endif
 
 }
-// Method Definition Index: 90609
+// Method Definition Index: 91442
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t NativeApi_Start_mB32AC25ADA989BD0A44792F0630C0C291C4FA381 (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6060,7 +6208,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t NativeApi_Start_mB32AC25ADA989BD0A447
 
 	return returnValue;
 }
-// Method Definition Index: 90610
+// Method Definition Index: 91443
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t NativeApi_Stop_m40323B0DAD3987E2B113F6A339AA9551C757FEA9 (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6083,7 +6231,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t NativeApi_Stop_m40323B0DAD3987E2B113F
 
 	return returnValue;
 }
-// Method Definition Index: 90611
+// Method Definition Index: 91444
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_UpdateStats_m9F4827AC8D54D53ABA353D046DA5540A714FD6E1 (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6105,7 +6253,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_UpdateStats_m9F4827AC8D54D53AB
 	#endif
 
 }
-// Method Definition Index: 90612
+// Method Definition Index: 91445
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_Initialize_m2E19A7FA4F68AEB3F81E4600EAE16795D5D518E3 (intptr_t ___0_androidStatIdsPtr, intptr_t ___1_unityStatIdsPtr, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6135,7 +6283,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_Initialize_m2E19A7FA4F68AEB3F8
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 90613
+// Method Definition Index: 91446
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidXRSupportFeature__ctor_m9BD8C376F7F758C963E1EE47EC5463258AA4D364 (AndroidXRSupportFeature_t6DFD49E7FA55A1F73A363350C8D118B27E77E4F2* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6162,7 +6310,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidXRSupportFeature__ctor_m9BD8C376F
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 90614
+// Method Definition Index: 91447
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* OptionalFeatureItem_get_FeatureId_mA3CC3FBFE5966F0BB7FDCCA53E65887C9B8FF4F1 (OptionalFeatureItem_tD81125294CE8165C18328CCEA7EC3DE0CB738AE2* __this, const RuntimeMethod* method) 
 {
 	{
@@ -6171,7 +6319,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* OptionalFeatureItem_get_FeatureId_m
 		return L_0;
 	}
 }
-// Method Definition Index: 90615
+// Method Definition Index: 91448
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OptionalFeatureItem__ctor_m602C2FBC011E532E1EE0F17F5A3AB35C5D0E3666 (OptionalFeatureItem_tD81125294CE8165C18328CCEA7EC3DE0CB738AE2* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6188,7 +6336,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OptionalFeatureItem__ctor_m602C2FBC011E5
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 90616
+// Method Definition Index: 91449
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t OpenXRLifeCycleFeature_HookGetInstanceProcAddr_m9E01AB3D6EDFCCC85ACAD5D6E290788DB4CB62EC (OpenXRLifeCycleFeature_tFFF0B274E55700A05DA5B980C547F265356D5CA8* __this, intptr_t ___0_func, const RuntimeMethod* method) 
 {
 	{
@@ -6199,7 +6347,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t OpenXRLifeCycleFeature_HookGetInstan
 		return L_1;
 	}
 }
-// Method Definition Index: 90617
+// Method Definition Index: 91450
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool OpenXRLifeCycleFeature_OnInstanceCreate_mB7F5180A612969C4F21F46476A53C7A76BD5CF02 (OpenXRLifeCycleFeature_tFFF0B274E55700A05DA5B980C547F265356D5CA8* __this, uint64_t ___0_xrInstance, const RuntimeMethod* method) 
 {
 	{
@@ -6212,7 +6360,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool OpenXRLifeCycleFeature_OnInstanceCreate_
 		return L_2;
 	}
 }
-// Method Definition Index: 90618
+// Method Definition Index: 91451
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OpenXRLifeCycleFeature_OnSystemChange_m8031B2378922D7840058FD63FBB5E044C27FCF36 (OpenXRLifeCycleFeature_tFFF0B274E55700A05DA5B980C547F265356D5CA8* __this, uint64_t ___0_xrSystem, const RuntimeMethod* method) 
 {
 	{
@@ -6222,7 +6370,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OpenXRLifeCycleFeature_OnSystemChange_m8
 		return;
 	}
 }
-// Method Definition Index: 90619
+// Method Definition Index: 91452
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OpenXRLifeCycleFeature_OnSessionCreate_m1803A3E32D15731F54016180A5D3B2523C405E52 (OpenXRLifeCycleFeature_tFFF0B274E55700A05DA5B980C547F265356D5CA8* __this, uint64_t ___0_xrSession, const RuntimeMethod* method) 
 {
 	{
@@ -6232,7 +6380,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OpenXRLifeCycleFeature_OnSessionCreate_m
 		return;
 	}
 }
-// Method Definition Index: 90620
+// Method Definition Index: 91453
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OpenXRLifeCycleFeature_OnAppSpaceChange_m6119361748D9334801D6B3A743ACD41216B7ABF9 (OpenXRLifeCycleFeature_tFFF0B274E55700A05DA5B980C547F265356D5CA8* __this, uint64_t ___0_xrSpace, const RuntimeMethod* method) 
 {
 	{
@@ -6242,7 +6390,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OpenXRLifeCycleFeature_OnAppSpaceChange_
 		return;
 	}
 }
-// Method Definition Index: 90621
+// Method Definition Index: 91454
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OpenXRLifeCycleFeature_OnSessionDestroy_mC7681CA01F6065726CFF9FC77B88F456267E6776 (OpenXRLifeCycleFeature_tFFF0B274E55700A05DA5B980C547F265356D5CA8* __this, uint64_t ___0_xrSession, const RuntimeMethod* method) 
 {
 	{
@@ -6252,7 +6400,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OpenXRLifeCycleFeature_OnSessionDestroy_
 		return;
 	}
 }
-// Method Definition Index: 90622
+// Method Definition Index: 91455
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OpenXRLifeCycleFeature_OnInstanceDestroy_mEEFBB603A20D4FF7A68D728CB9FC8F36464C0A63 (OpenXRLifeCycleFeature_tFFF0B274E55700A05DA5B980C547F265356D5CA8* __this, uint64_t ___0_xrInstance, const RuntimeMethod* method) 
 {
 	{
@@ -6262,7 +6410,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OpenXRLifeCycleFeature_OnInstanceDestroy
 		return;
 	}
 }
-// Method Definition Index: 90623
+// Method Definition Index: 91456
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OpenXRLifeCycleFeature__ctor_m9750464E32456C8836F77B880B8F79B79ACCA492 (OpenXRLifeCycleFeature_tFFF0B274E55700A05DA5B980C547F265356D5CA8* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6279,7 +6427,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OpenXRLifeCycleFeature__ctor_m9750464E32
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 90624
+// Method Definition Index: 91457
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t NativeApi_UnityOpenXRAndroidXR_OpenXRLifeCycle_HookGetInstanceProcAddr_mE0013D4A350C868CDEE4DC578082332BB6AB8188 (intptr_t ___0_func, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6302,7 +6450,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t NativeApi_UnityOpenXRAndroidXR_OpenX
 
 	return returnValue;
 }
-// Method Definition Index: 90625
+// Method Definition Index: 91458
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NativeApi_UnityOpenXRAndroidXR_OpenXRLifeCycle_OnInstanceCreate_m1FA3BECAF32DB8F4D69AF017B4457B208742FD01 (uint64_t ___0_xrInstance, intptr_t ___1_xrGetInstanceProcAddr, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6325,7 +6473,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NativeApi_UnityOpenXRAndroidXR_OpenXRLif
 
 	return static_cast<bool>(returnValue);
 }
-// Method Definition Index: 90626
+// Method Definition Index: 91459
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_UnityOpenXRAndroidXR_OpenXRLifeCycle_OnSystemChange_m5764BE13E0811E74CFFAED9F92643CF35F24214C (uint64_t ___0_xrSystem, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6347,7 +6495,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_UnityOpenXRAndroidXR_OpenXRLif
 	#endif
 
 }
-// Method Definition Index: 90627
+// Method Definition Index: 91460
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_UnityOpenXRAndroidXR_OpenXRLifeCycle_OnSessionCreate_mC3C019E6D6D5844CB6A8E4A1395F3136A5914331 (uint64_t ___0_xrSession, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6369,7 +6517,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_UnityOpenXRAndroidXR_OpenXRLif
 	#endif
 
 }
-// Method Definition Index: 90628
+// Method Definition Index: 91461
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_UnityOpenXRAndroidXR_OpenXRLifeCycle_OnAppSpaceChange_m8A4569A8CDBB5531AFC861E01B52193817814B31 (uint64_t ___0_xrSpace, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6391,7 +6539,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_UnityOpenXRAndroidXR_OpenXRLif
 	#endif
 
 }
-// Method Definition Index: 90629
+// Method Definition Index: 91462
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_UnityOpenXRAndroidXR_OpenXRLifeCycle_OnSessionDestroy_m8A7B8135E91AD9633056967F921B9F5BADF88EF6 (uint64_t ___0_xrSession, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6413,7 +6561,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_UnityOpenXRAndroidXR_OpenXRLif
 	#endif
 
 }
-// Method Definition Index: 90630
+// Method Definition Index: 91463
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_UnityOpenXRAndroidXR_OpenXRLifeCycle_OnInstanceDestroy_m3438C38EB488651381EE87B07FB31DB6BC2F3ED7 (uint64_t ___0_xrInstance, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6451,7 +6599,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_UnityOpenXRAndroidXR_OpenXRLif
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 90631
+// Method Definition Index: 91464
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t XrEventDataGlobalDimmingLevelChangedANDROID_get_type_m0DD3BF0D2775F48A1408D372C2A867834720F163 (XrEventDataGlobalDimmingLevelChangedANDROID_t0187011B96BB74EEAE527B18D8E00801570742DF* __this, const RuntimeMethod* method) 
 {
 	{
@@ -6469,7 +6617,7 @@ IL2CPP_EXTERN_C  uint32_t XrEventDataGlobalDimmingLevelChangedANDROID_get_type_m
 	_returnValue = XrEventDataGlobalDimmingLevelChangedANDROID_get_type_m0DD3BF0D2775F48A1408D372C2A867834720F163_inline(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 90632
+// Method Definition Index: 91465
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void* XrEventDataGlobalDimmingLevelChangedANDROID_get_next_m74FBE4E720870F66C330885C49389AEBD122FD63 (XrEventDataGlobalDimmingLevelChangedANDROID_t0187011B96BB74EEAE527B18D8E00801570742DF* __this, const RuntimeMethod* method) 
 {
 	{
@@ -6487,7 +6635,7 @@ IL2CPP_EXTERN_C  void* XrEventDataGlobalDimmingLevelChangedANDROID_get_next_m74F
 	_returnValue = XrEventDataGlobalDimmingLevelChangedANDROID_get_next_m74FBE4E720870F66C330885C49389AEBD122FD63_inline(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 90633
+// Method Definition Index: 91466
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint64_t XrEventDataGlobalDimmingLevelChangedANDROID_get_session_mD91CCBEEA63F67BED27EA1F428A36E0BEE00EE25 (XrEventDataGlobalDimmingLevelChangedANDROID_t0187011B96BB74EEAE527B18D8E00801570742DF* __this, const RuntimeMethod* method) 
 {
 	{
@@ -6521,7 +6669,7 @@ IL2CPP_EXTERN_C  uint64_t XrEventDataGlobalDimmingLevelChangedANDROID_get_sessio
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 90635
+// Method Definition Index: 91468
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARAnchorFeature_OnSubsystemCreate_m368CBBC3AE642E8FD8D07941B2FD4FACBB2192E7 (ARAnchorFeature_t341B37DE9F1F7050FC06F67A60E95D50EA029B8B* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6543,7 +6691,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARAnchorFeature_OnSubsystemCreate_m368CB
 		return;
 	}
 }
-// Method Definition Index: 90636
+// Method Definition Index: 91469
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARAnchorFeature_OnSubsystemDestroy_m37CE883513A3406012FBCD2A37B2A6EDD1A33D45 (ARAnchorFeature_t341B37DE9F1F7050FC06F67A60E95D50EA029B8B* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6559,7 +6707,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARAnchorFeature_OnSubsystemDestroy_m37CE
 		return;
 	}
 }
-// Method Definition Index: 90637
+// Method Definition Index: 91470
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARAnchorFeature__ctor_mEA144E0D48B49180803077373DD369E234849303 (ARAnchorFeature_t341B37DE9F1F7050FC06F67A60E95D50EA029B8B* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6568,7 +6716,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARAnchorFeature__ctor_mEA144E0D48B491808
 		return;
 	}
 }
-// Method Definition Index: 90638
+// Method Definition Index: 91471
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARAnchorFeature__cctor_m3438BB76E03E32905F8A83A194658D107755627D (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6596,7 +6744,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARAnchorFeature__cctor_m3438BB76E03E3290
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 90639
+// Method Definition Index: 91472
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRAnchorSubsystem__ctor_mE35EDA0651352FD6B2F3EA330A8CC86F7DAADCE0 (AndroidOpenXRAnchorSubsystem_tFA579EFC19EE21EC803E8F6A5F6563C0632B7619* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6613,7 +6761,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRAnchorSubsystem__ctor_mE35E
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 90640
+// Method Definition Index: 91473
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidOpenXRAnchorProvider_TryInitialize_m1E05F9BDE967F5914DF4589FB68C089505BE074C (AndroidOpenXRAnchorProvider_t0968B782CCA9A0ADFBA0B39768F7E40D06CD41B3* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6622,29 +6770,42 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidOpenXRAnchorProvider_TryInitializ
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralFDAE851BD228E48F68BCDEC4B299EB870F8DE60B);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
+	bool V_1 = false;
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Anchor/AndroidOpenXRAnchorSubsystem.cs:44>
 		bool L_0;
 		L_0 = OpenXRRuntime_IsExtensionEnabled_mF0C6FC95EDFD8DA6C5A838EA2053C06F657A2EE5(_stringLiteralFDAE851BD228E48F68BCDEC4B299EB870F8DE60B, NULL);
-		if (!L_0)
+		V_0 = L_0;
+		bool L_1 = V_0;
+		if (!L_1)
 		{
-			goto IL_0013;
+			goto IL_001a;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Anchor/AndroidOpenXRAnchorSubsystem.cs:46>
 		NativeApi_Create_m516005000195272075BA46F12DA739895D8AF4C1(NULL);
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Anchor/AndroidOpenXRAnchorSubsystem.cs:47>
-		return (bool)1;
+		V_1 = (bool)1;
+		goto IL_001e;
 	}
 
-IL_0013:
+IL_001a:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Anchor/AndroidOpenXRAnchorSubsystem.cs:50>
-		return (bool)0;
+		V_1 = (bool)0;
+		goto IL_001e;
+	}
+
+IL_001e:
+	{
+		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Anchor/AndroidOpenXRAnchorSubsystem.cs:51>
+		bool L_2 = V_1;
+		return L_2;
 	}
 }
-// Method Definition Index: 90641
+// Method Definition Index: 91474
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRAnchorProvider_Start_mF6003109EF4D76D21807907829C72B5E261A1A06 (AndroidOpenXRAnchorProvider_t0968B782CCA9A0ADFBA0B39768F7E40D06CD41B3* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6656,6 +6817,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRAnchorProvider_Start_mF6003
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralF98B2C87D9D006ED40D563B91290962A6ADC8BDB);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
+	int32_t G_B3_0 = 0;
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Anchor/AndroidOpenXRAnchorSubsystem.cs:56>
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Anchor/AndroidOpenXRAnchorSubsystem.cs:57>
@@ -6663,15 +6826,28 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRAnchorProvider_Start_mF6003
 		L_0 = Permission_HasUserAuthorizedPermission_mF4C90E13124E28F6F672200E489CC25A9B645B8B(_stringLiteral9B64E391D40F533D34FB26039288C12DB26E71F2, NULL);
 		if (L_0)
 		{
-			goto IL_0022;
+			goto IL_001c;
 		}
 	}
 	{
 		bool L_1;
 		L_1 = Permission_HasUserAuthorizedPermission_mF4C90E13124E28F6F672200E489CC25A9B645B8B(_stringLiteral3ED92656BD23CD0345330DD9288F3F1208486820, NULL);
-		if (L_1)
+		G_B3_0 = ((((int32_t)L_1) == ((int32_t)0))? 1 : 0);
+		goto IL_001d;
+	}
+
+IL_001c:
+	{
+		G_B3_0 = 0;
+	}
+
+IL_001d:
+	{
+		V_0 = (bool)G_B3_0;
+		bool L_2 = V_0;
+		if (!L_2)
 		{
-			goto IL_0022;
+			goto IL_002e;
 		}
 	}
 	{
@@ -6680,7 +6856,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRAnchorProvider_Start_mF6003
 		Debug_LogWarning_m33EF1B897E0C7C6FF538989610BFAFFEF4628CA9(_stringLiteralF98B2C87D9D006ED40D563B91290962A6ADC8BDB, NULL);
 	}
 
-IL_0022:
+IL_002e:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Anchor/AndroidOpenXRAnchorSubsystem.cs:65>
 		NativeApi_Start_mC1B3F3A549D0B3CBD8158A6BA1036466363F24DE(NULL);
@@ -6688,7 +6864,7 @@ IL_0022:
 		return;
 	}
 }
-// Method Definition Index: 90642
+// Method Definition Index: 91475
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRAnchorProvider_Stop_m55A8972789350E1D0DE3AF0377298E5B6D0B11E1 (AndroidOpenXRAnchorProvider_t0968B782CCA9A0ADFBA0B39768F7E40D06CD41B3* __this, const RuntimeMethod* method) 
 {
 	{
@@ -6696,7 +6872,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRAnchorProvider_Stop_m55A897
 		return;
 	}
 }
-// Method Definition Index: 90643
+// Method Definition Index: 91476
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRAnchorProvider_Destroy_mC98CC397718A6F7E41E256E0723A792FE104187F (AndroidOpenXRAnchorProvider_t0968B782CCA9A0ADFBA0B39768F7E40D06CD41B3* __this, const RuntimeMethod* method) 
 {
 	{
@@ -6705,7 +6881,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRAnchorProvider_Destroy_mC98
 		return;
 	}
 }
-// Method Definition Index: 90645
+// Method Definition Index: 91478
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TrackableChanges_1_t6971CD7F709E7353F4365FE06A109B21A0F0C931 AndroidOpenXRAnchorProvider_GetChanges_m27AAD33B47D32A5E6D85099807D649885686CD25 (AndroidOpenXRAnchorProvider_t0968B782CCA9A0ADFBA0B39768F7E40D06CD41B3* __this, XRAnchor_tDD427E66CAA09DE7B058EA76223EF7DC3880FE82 ___0_defaultAnchor, int32_t ___1_allocator, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6751,11 +6927,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TrackableChanges_1_t6971CD7F709E7353F4365FE06
 		auto __finallyBlock = il2cpp::utils::Finally([&]
 		{
 
-FINALLY_0054:
+FINALLY_005b:
 			{
 				//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Anchor/AndroidOpenXRAnchorSubsystem.cs:148>
 				NativeApi_ClearChanges_mA636DCC7BBE2BD08A6CFE7F39D1E5E3279C1EA4B(NULL);
-				//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Anchor/AndroidOpenXRAnchorSubsystem.cs:149>
 				return;
 			}
 		});
@@ -6780,7 +6955,7 @@ FINALLY_0054:
 			memset((&L_13), 0, sizeof(L_13));
 			TrackableChanges_1__ctor_mF0606DD2BB9C43B53F65F857EC829D41C7745A0A((&L_13), L_4, L_5, L_6, L_7, L_8, L_9, L_10, L_11, L_12, TrackableChanges_1__ctor_mF0606DD2BB9C43B53F65F857EC829D41C7745A0A_RuntimeMethod_var);
 			V_7 = L_13;
-			goto IL_005a;
+			goto IL_0064;
 		}
 		catch(Il2CppExceptionWrapper& e)
 		{
@@ -6788,48 +6963,75 @@ FINALLY_0054:
 		}
 	}
 
-IL_005a:
+IL_0064:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Anchor/AndroidOpenXRAnchorSubsystem.cs:150>
 		TrackableChanges_1_t6971CD7F709E7353F4365FE06A109B21A0F0C931 L_14 = V_7;
 		return L_14;
 	}
 }
-// Method Definition Index: 90646
+// Method Definition Index: 91479
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidOpenXRAnchorProvider_TryAddAnchor_m32DFD51D25A042390D4E3A229F3ABF3458258A3E (AndroidOpenXRAnchorProvider_t0968B782CCA9A0ADFBA0B39768F7E40D06CD41B3* __this, Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 ___0_pose, XRAnchor_tDD427E66CAA09DE7B058EA76223EF7DC3880FE82* ___1_anchor, const RuntimeMethod* method) 
 {
+	bool V_0 = false;
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Anchor/AndroidOpenXRAnchorSubsystem.cs:156>
 		XRAnchor_tDD427E66CAA09DE7B058EA76223EF7DC3880FE82* L_0 = ___1_anchor;
 		bool L_1;
 		L_1 = NativeApi_TryAdd_m3B1FE30FF0616964630C59F127DF6552BAD894C1((&___0_pose), L_0, NULL);
-		return L_1;
+		V_0 = L_1;
+		goto IL_000c;
+	}
+
+IL_000c:
+	{
+		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Anchor/AndroidOpenXRAnchorSubsystem.cs:157>
+		bool L_2 = V_0;
+		return L_2;
 	}
 }
-// Method Definition Index: 90647
+// Method Definition Index: 91480
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidOpenXRAnchorProvider_TryAttachAnchor_m65CF9366EA7389EF631DA133676A3A2180F1DA36 (AndroidOpenXRAnchorProvider_t0968B782CCA9A0ADFBA0B39768F7E40D06CD41B3* __this, TrackableId_t49EAE8AA4B9584E314518723DC22B66496D47AD7 ___0_attachedToId, Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 ___1_pose, XRAnchor_tDD427E66CAA09DE7B058EA76223EF7DC3880FE82* ___2_anchor, const RuntimeMethod* method) 
 {
+	bool V_0 = false;
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Anchor/AndroidOpenXRAnchorSubsystem.cs:164>
 		TrackableId_t49EAE8AA4B9584E314518723DC22B66496D47AD7 L_0 = ___0_attachedToId;
 		XRAnchor_tDD427E66CAA09DE7B058EA76223EF7DC3880FE82* L_1 = ___2_anchor;
 		bool L_2;
 		L_2 = NativeApi_TryAttach_m71038A178F5C5AAF02F9B68A02637EB14F513A28(L_0, (&___1_pose), L_1, NULL);
-		return L_2;
+		V_0 = L_2;
+		goto IL_000d;
+	}
+
+IL_000d:
+	{
+		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Anchor/AndroidOpenXRAnchorSubsystem.cs:165>
+		bool L_3 = V_0;
+		return L_3;
 	}
 }
-// Method Definition Index: 90648
+// Method Definition Index: 91481
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidOpenXRAnchorProvider_TryRemoveAnchor_m0F6A3ECB89ED0209645A0FA44DEC1E9B3DD9A6C4 (AndroidOpenXRAnchorProvider_t0968B782CCA9A0ADFBA0B39768F7E40D06CD41B3* __this, TrackableId_t49EAE8AA4B9584E314518723DC22B66496D47AD7 ___0_anchorId, const RuntimeMethod* method) 
 {
+	bool V_0 = false;
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Anchor/AndroidOpenXRAnchorSubsystem.cs:169>
 		TrackableId_t49EAE8AA4B9584E314518723DC22B66496D47AD7 L_0 = ___0_anchorId;
 		bool L_1;
 		L_1 = NativeApi_TryRemove_mD34A11494CD100C767616241B59FCE0EC4A985F3(L_0, NULL);
-		return L_1;
+		V_0 = L_1;
+		goto IL_000a;
+	}
+
+IL_000a:
+	{
+		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Anchor/AndroidOpenXRAnchorSubsystem.cs:170>
+		bool L_2 = V_0;
+		return L_2;
 	}
 }
-// Method Definition Index: 90649
+// Method Definition Index: 91482
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Awaitable_1_t5DD9557B7D1C4D2D2EAC079140B3FC8250957077* AndroidOpenXRAnchorProvider_TrySaveAnchorAsync_m448AF1C5046FB61CE92A46460137AD57DAC55ABA (AndroidOpenXRAnchorProvider_t0968B782CCA9A0ADFBA0B39768F7E40D06CD41B3* __this, TrackableId_t49EAE8AA4B9584E314518723DC22B66496D47AD7 ___0_anchorId, CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED ___1_cancellationToken, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6846,6 +7048,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Awaitable_1_t5DD9557B7D1C4D2D2EAC079140B3FC82
 	AwaitableCompletionSource_1_t7276D0270B46DB581BD8F5BFC9F952135A454A08* V_0 = NULL;
 	RetryableTaskData_1_tD70F7E2CC45147467FDC8BE3B7F77FE001E44925 V_1;
 	memset((&V_1), 0, sizeof(V_1));
+	Awaitable_1_t5DD9557B7D1C4D2D2EAC079140B3FC8250957077* V_2 = NULL;
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Anchor/AndroidOpenXRAnchorSubsystem.cs:175>
 		AwaitableCompletionSource_1_t7276D0270B46DB581BD8F5BFC9F952135A454A08* L_0 = (AwaitableCompletionSource_1_t7276D0270B46DB581BD8F5BFC9F952135A454A08*)il2cpp_codegen_object_new(AwaitableCompletionSource_1_t7276D0270B46DB581BD8F5BFC9F952135A454A08_il2cpp_TypeInfo_var);
@@ -6887,10 +7090,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Awaitable_1_t5DD9557B7D1C4D2D2EAC079140B3FC82
 		NullCheck(L_10);
 		Awaitable_1_t5DD9557B7D1C4D2D2EAC079140B3FC8250957077* L_11;
 		L_11 = AwaitableCompletionSource_1_get_Awaitable_m386608C7C9C7BA0166F320195B4BFB88116625F0_inline(L_10, AwaitableCompletionSource_1_get_Awaitable_m386608C7C9C7BA0166F320195B4BFB88116625F0_RuntimeMethod_var);
-		return L_11;
+		V_2 = L_11;
+		goto IL_006f;
+	}
+
+IL_006f:
+	{
+		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Anchor/AndroidOpenXRAnchorSubsystem.cs:189>
+		Awaitable_1_t5DD9557B7D1C4D2D2EAC079140B3FC8250957077* L_12 = V_2;
+		return L_12;
 	}
 }
-// Method Definition Index: 90650
+// Method Definition Index: 91483
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Awaitable_1_t825EAF106AF1AA7C375CF2D4C95236079AF79E5D* AndroidOpenXRAnchorProvider_TryLoadAnchorAsync_mA4D5E50813A76DB8D0253A4780C0259ACE5B1A2D (AndroidOpenXRAnchorProvider_t0968B782CCA9A0ADFBA0B39768F7E40D06CD41B3* __this, SerializableGuid_tCEABDCED6CD954AC100159BDEFC5D414049C0378 ___0_savedAnchorGuid, CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED ___1_cancellationToken, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6907,6 +7118,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Awaitable_1_t825EAF106AF1AA7C375CF2D4C9523607
 	AwaitableCompletionSource_1_t189BCE9BA15F90A2F8BA489ED8252445252A9C0C* V_0 = NULL;
 	RetryableTaskData_1_tE58EC8E0207A9ABAE7A65C40F92303648EC38A44 V_1;
 	memset((&V_1), 0, sizeof(V_1));
+	Awaitable_1_t825EAF106AF1AA7C375CF2D4C95236079AF79E5D* V_2 = NULL;
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Anchor/AndroidOpenXRAnchorSubsystem.cs:194>
 		AwaitableCompletionSource_1_t189BCE9BA15F90A2F8BA489ED8252445252A9C0C* L_0 = (AwaitableCompletionSource_1_t189BCE9BA15F90A2F8BA489ED8252445252A9C0C*)il2cpp_codegen_object_new(AwaitableCompletionSource_1_t189BCE9BA15F90A2F8BA489ED8252445252A9C0C_il2cpp_TypeInfo_var);
@@ -6945,10 +7157,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Awaitable_1_t825EAF106AF1AA7C375CF2D4C9523607
 		NullCheck(L_9);
 		Awaitable_1_t825EAF106AF1AA7C375CF2D4C95236079AF79E5D* L_10;
 		L_10 = AwaitableCompletionSource_1_get_Awaitable_mD1E3511F8EFB5FC15C53B557816CD3BA202A5628_inline(L_9, AwaitableCompletionSource_1_get_Awaitable_mD1E3511F8EFB5FC15C53B557816CD3BA202A5628_RuntimeMethod_var);
-		return L_10;
+		V_2 = L_10;
+		goto IL_0062;
+	}
+
+IL_0062:
+	{
+		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Anchor/AndroidOpenXRAnchorSubsystem.cs:207>
+		Awaitable_1_t825EAF106AF1AA7C375CF2D4C95236079AF79E5D* L_11 = V_2;
+		return L_11;
 	}
 }
-// Method Definition Index: 90651
+// Method Definition Index: 91484
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Awaitable_1_t372AD450BB1B48C220F72AD0234E19E2722C759A* AndroidOpenXRAnchorProvider_TryGetSavedAnchorIdsAsync_m81B41BF75722DBF34538F31F10CC54E044678C13 (AndroidOpenXRAnchorProvider_t0968B782CCA9A0ADFBA0B39768F7E40D06CD41B3* __this, int32_t ___0_allocator, CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED ___1_cancellationToken, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6965,6 +7185,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Awaitable_1_t372AD450BB1B48C220F72AD0234E19E2
 	AwaitableCompletionSource_1_t0BEDCC5779469D35E36F5C23B77A4527CD5D9627* V_0 = NULL;
 	RetryableTaskData_1_t28D5A999AF4E9F3C2C60B52F42E7C8FFD86C6259 V_1;
 	memset((&V_1), 0, sizeof(V_1));
+	Awaitable_1_t372AD450BB1B48C220F72AD0234E19E2722C759A* V_2 = NULL;
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Anchor/AndroidOpenXRAnchorSubsystem.cs:212>
 		AwaitableCompletionSource_1_t0BEDCC5779469D35E36F5C23B77A4527CD5D9627* L_0 = (AwaitableCompletionSource_1_t0BEDCC5779469D35E36F5C23B77A4527CD5D9627*)il2cpp_codegen_object_new(AwaitableCompletionSource_1_t0BEDCC5779469D35E36F5C23B77A4527CD5D9627_il2cpp_TypeInfo_var);
@@ -7003,10 +7224,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Awaitable_1_t372AD450BB1B48C220F72AD0234E19E2
 		NullCheck(L_9);
 		Awaitable_1_t372AD450BB1B48C220F72AD0234E19E2722C759A* L_10;
 		L_10 = AwaitableCompletionSource_1_get_Awaitable_mAA9729280B2996FAFDEF11BDB5E9A3FCF88DFCCB_inline(L_9, AwaitableCompletionSource_1_get_Awaitable_mAA9729280B2996FAFDEF11BDB5E9A3FCF88DFCCB_RuntimeMethod_var);
-		return L_10;
+		V_2 = L_10;
+		goto IL_0062;
+	}
+
+IL_0062:
+	{
+		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Anchor/AndroidOpenXRAnchorSubsystem.cs:225>
+		Awaitable_1_t372AD450BB1B48C220F72AD0234E19E2722C759A* L_11 = V_2;
+		return L_11;
 	}
 }
-// Method Definition Index: 90652
+// Method Definition Index: 91485
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Awaitable_1_t9A35C3CFA6CF88CE75E68EB053253B574AF23EB7* AndroidOpenXRAnchorProvider_TryEraseAnchorAsync_m1E7FFB996DDA3BDBF39551810DC8B7986053CB22 (AndroidOpenXRAnchorProvider_t0968B782CCA9A0ADFBA0B39768F7E40D06CD41B3* __this, SerializableGuid_tCEABDCED6CD954AC100159BDEFC5D414049C0378 ___0_anchorId, CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED ___1_cancellationToken, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7022,6 +7251,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Awaitable_1_t9A35C3CFA6CF88CE75E68EB053253B57
 	AwaitableCompletionSource_1_t41454950A8A9A293E487983FE098C0C8362FFF0D* V_0 = NULL;
 	RetryableTaskData_1_t07DECEB6F8D9F880212BD10FBF941300DC10DF46 V_1;
 	memset((&V_1), 0, sizeof(V_1));
+	Awaitable_1_t9A35C3CFA6CF88CE75E68EB053253B574AF23EB7* V_2 = NULL;
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Anchor/AndroidOpenXRAnchorSubsystem.cs:230>
 		AwaitableCompletionSource_1_t41454950A8A9A293E487983FE098C0C8362FFF0D* L_0 = (AwaitableCompletionSource_1_t41454950A8A9A293E487983FE098C0C8362FFF0D*)il2cpp_codegen_object_new(AwaitableCompletionSource_1_t41454950A8A9A293E487983FE098C0C8362FFF0D_il2cpp_TypeInfo_var);
@@ -7057,10 +7287,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Awaitable_1_t9A35C3CFA6CF88CE75E68EB053253B57
 		NullCheck(L_8);
 		Awaitable_1_t9A35C3CFA6CF88CE75E68EB053253B574AF23EB7* L_9;
 		L_9 = AwaitableCompletionSource_1_get_Awaitable_m3CEBFFD3A4DBBC3BA71D517D6E6E12857C990DBB_inline(L_8, AwaitableCompletionSource_1_get_Awaitable_m3CEBFFD3A4DBBC3BA71D517D6E6E12857C990DBB_RuntimeMethod_var);
-		return L_9;
+		V_2 = L_9;
+		goto IL_0056;
+	}
+
+IL_0056:
+	{
+		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Anchor/AndroidOpenXRAnchorSubsystem.cs:241>
+		Awaitable_1_t9A35C3CFA6CF88CE75E68EB053253B574AF23EB7* L_10 = V_2;
+		return L_10;
 	}
 }
-// Method Definition Index: 90653
+// Method Definition Index: 91486
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRAnchorProvider_RegisterDescriptor_m76D11C7665B104035CE1A8CB0956B1F4A737FECB (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7129,7 +7367,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRAnchorProvider_RegisterDesc
 		{
 			G_B2_0 = L_5;
 			G_B2_1 = (&V_0);
-			goto IL_0067;
+			goto IL_006d;
 		}
 		G_B1_0 = L_5;
 		G_B1_1 = (&V_0);
@@ -7146,7 +7384,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRAnchorProvider_RegisterDesc
 		G_B2_1 = G_B1_1;
 	}
 
-IL_0067:
+IL_006d:
 	{
 		Cinfo_set_supportsSaveAnchorDelegate_mA7D4D7C53E5BD766D2F0FCAD2EB476ED8B503DBC_inline(G_B2_1, G_B2_0, NULL);
 		il2cpp_codegen_runtime_class_init_inline(U3CU3Ec_t4377A53116BE12CF4AB8FCEBCE06493D417313C1_il2cpp_TypeInfo_var);
@@ -7156,7 +7394,7 @@ IL_0067:
 		{
 			G_B4_0 = L_10;
 			G_B4_1 = (&V_0);
-			goto IL_008d;
+			goto IL_0094;
 		}
 		G_B3_0 = L_10;
 		G_B3_1 = (&V_0);
@@ -7173,7 +7411,7 @@ IL_0067:
 		G_B4_1 = G_B3_1;
 	}
 
-IL_008d:
+IL_0094:
 	{
 		Cinfo_set_supportsLoadAnchorDelegate_m4C897F705CFDE76AE534D17D2265DBEEFD3838AE_inline(G_B4_1, G_B4_0, NULL);
 		il2cpp_codegen_runtime_class_init_inline(U3CU3Ec_t4377A53116BE12CF4AB8FCEBCE06493D417313C1_il2cpp_TypeInfo_var);
@@ -7183,7 +7421,7 @@ IL_008d:
 		{
 			G_B6_0 = L_15;
 			G_B6_1 = (&V_0);
-			goto IL_00b3;
+			goto IL_00bb;
 		}
 		G_B5_0 = L_15;
 		G_B5_1 = (&V_0);
@@ -7200,7 +7438,7 @@ IL_008d:
 		G_B6_1 = G_B5_1;
 	}
 
-IL_00b3:
+IL_00bb:
 	{
 		Cinfo_set_supportsEraseAnchorDelegate_m25A4569298598CA2682F6C7DCF9953E0C4F825FE_inline(G_B6_1, G_B6_0, NULL);
 		il2cpp_codegen_runtime_class_init_inline(U3CU3Ec_t4377A53116BE12CF4AB8FCEBCE06493D417313C1_il2cpp_TypeInfo_var);
@@ -7210,7 +7448,7 @@ IL_00b3:
 		{
 			G_B8_0 = L_20;
 			G_B8_1 = (&V_0);
-			goto IL_00d9;
+			goto IL_00e2;
 		}
 		G_B7_0 = L_20;
 		G_B7_1 = (&V_0);
@@ -7227,7 +7465,7 @@ IL_00b3:
 		G_B8_1 = G_B7_1;
 	}
 
-IL_00d9:
+IL_00e2:
 	{
 		Cinfo_set_supportsGetSavedAnchorIdsDelegate_m6314B843F350838434A2F8156E0768B176352A81_inline(G_B8_1, G_B8_0, NULL);
 		Cinfo_set_supportsAsyncCancellation_m4209A908D8C293DAD9F2AFB7157E8004A9E6D96C_inline((&V_0), (bool)0, NULL);
@@ -7237,7 +7475,7 @@ IL_00d9:
 		return;
 	}
 }
-// Method Definition Index: 90654
+// Method Definition Index: 91487
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRAnchorProvider__ctor_mE809248222F6C5D653AC552CF6B83164084875F6 (AndroidOpenXRAnchorProvider_t0968B782CCA9A0ADFBA0B39768F7E40D06CD41B3* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7284,7 +7522,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRAnchorProvider__ctor_mE8092
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 90655
+// Method Definition Index: 91488
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__cctor_mECF97B610AA1AE4D3266973B8CE5AEBBC2C1FFB9 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7302,7 +7540,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__cctor_mECF97B610AA1AE4D3266973B
 		return;
 	}
 }
-// Method Definition Index: 90656
+// Method Definition Index: 91489
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__ctor_m97C9FFFF32459C62DD41A52137DBE2AB5002334F (U3CU3Ec_t4377A53116BE12CF4AB8FCEBCE06493D417313C1* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7311,7 +7549,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__ctor_m97C9FFFF32459C62DD41A5213
 		return;
 	}
 }
-// Method Definition Index: 90657
+// Method Definition Index: 91490
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CU3Ec_U3CRegisterDescriptorU3Eb__19_0_m7AD939FBCAF63D14AACC4AECA3370E91158BEBFF (U3CU3Ec_t4377A53116BE12CF4AB8FCEBCE06493D417313C1* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7327,7 +7565,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CU3Ec_U3CRegisterDescriptorU3Eb__19_0_
 		return L_0;
 	}
 }
-// Method Definition Index: 90658
+// Method Definition Index: 91491
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CU3Ec_U3CRegisterDescriptorU3Eb__19_1_m33F2FEDD02B57F6E4505EEFE020E5258BC8A3C1A (U3CU3Ec_t4377A53116BE12CF4AB8FCEBCE06493D417313C1* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7343,7 +7581,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CU3Ec_U3CRegisterDescriptorU3Eb__19_1_
 		return L_0;
 	}
 }
-// Method Definition Index: 90659
+// Method Definition Index: 91492
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CU3Ec_U3CRegisterDescriptorU3Eb__19_2_m8ADC8FD02D1E56636EFDFD44CC6A74C96CAC3FDA (U3CU3Ec_t4377A53116BE12CF4AB8FCEBCE06493D417313C1* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7359,7 +7597,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CU3Ec_U3CRegisterDescriptorU3Eb__19_2_
 		return L_0;
 	}
 }
-// Method Definition Index: 90660
+// Method Definition Index: 91493
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CU3Ec_U3CRegisterDescriptorU3Eb__19_3_mC26A5B8E41DB2E3E7AA03556DDC54BFDAE4937FA (U3CU3Ec_t4377A53116BE12CF4AB8FCEBCE06493D417313C1* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7383,7 +7621,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CU3Ec_U3CRegisterDescriptorU3Eb__19_3_
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 90661
+// Method Definition Index: 91494
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_Create_m516005000195272075BA46F12DA739895D8AF4C1 (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7405,7 +7643,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_Create_m516005000195272075BA46
 	#endif
 
 }
-// Method Definition Index: 90662
+// Method Definition Index: 91495
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_Start_mC1B3F3A549D0B3CBD8158A6BA1036466363F24DE (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7427,7 +7665,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_Start_mC1B3F3A549D0B3CBD8158A6
 	#endif
 
 }
-// Method Definition Index: 90663
+// Method Definition Index: 91496
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_Destroy_m144E90C3D030C669BC23821C0586C3E9F805AC39 (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7449,7 +7687,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_Destroy_m144E90C3D030C669BC238
 	#endif
 
 }
-// Method Definition Index: 90664
+// Method Definition Index: 91497
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_GetChanges_m341D637B85E5AA1CA41141C59100EE59FF8EDC60 (void** ___0_addedPtr, int32_t* ___1_addedCount, void** ___2_updatedPtr, int32_t* ___3_updatedCount, void** ___4_removedPtr, int32_t* ___5_removedCount, int32_t* ___6_elementSize, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7492,7 +7730,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_GetChanges_m341D637B85E5AA1CA4
 	*___4_removedPtr = _____4_removedPtr_marshaled_unmarshaled_dereferenced;
 
 }
-// Method Definition Index: 90665
+// Method Definition Index: 91498
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NativeApi_TryAdd_m3B1FE30FF0616964630C59F127DF6552BAD894C1 (Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971* ___0_pose, XRAnchor_tDD427E66CAA09DE7B058EA76223EF7DC3880FE82* ___1_anchor, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7515,7 +7753,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NativeApi_TryAdd_m3B1FE30FF0616964630C59
 
 	return static_cast<bool>(returnValue);
 }
-// Method Definition Index: 90666
+// Method Definition Index: 91499
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NativeApi_TryAttach_m71038A178F5C5AAF02F9B68A02637EB14F513A28 (TrackableId_t49EAE8AA4B9584E314518723DC22B66496D47AD7 ___0_trackableToAffix, Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971* ___1_pose, XRAnchor_tDD427E66CAA09DE7B058EA76223EF7DC3880FE82* ___2_anchor, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7538,7 +7776,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NativeApi_TryAttach_m71038A178F5C5AAF02F
 
 	return static_cast<bool>(returnValue);
 }
-// Method Definition Index: 90667
+// Method Definition Index: 91500
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NativeApi_TryRemove_mD34A11494CD100C767616241B59FCE0EC4A985F3 (TrackableId_t49EAE8AA4B9584E314518723DC22B66496D47AD7 ___0_anchorId, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7561,7 +7799,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NativeApi_TryRemove_mD34A11494CD100C7676
 
 	return static_cast<bool>(returnValue);
 }
-// Method Definition Index: 90668
+// Method Definition Index: 91501
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_ClearChanges_mA636DCC7BBE2BD08A6CFE7F39D1E5E3279C1EA4B (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7583,7 +7821,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_ClearChanges_mA636DCC7BBE2BD08
 	#endif
 
 }
-// Method Definition Index: 90669
+// Method Definition Index: 91502
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_TrySaveAnchor_m93B4104B37903FFE47D40468F82F2F7805D367C9 (TrackableId_t49EAE8AA4B9584E314518723DC22B66496D47AD7 ___0_anchorId, SerializableGuid_tCEABDCED6CD954AC100159BDEFC5D414049C0378* ___1_anchorGuid, XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941* ___2_synchronousResultStatus, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7605,7 +7843,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_TrySaveAnchor_m93B4104B37903FF
 	#endif
 
 }
-// Method Definition Index: 90670
+// Method Definition Index: 91503
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_TryLoadAnchor_mC0CF0EDA96D81F983BE6F6DD82598C91F32A17D1 (SerializableGuid_tCEABDCED6CD954AC100159BDEFC5D414049C0378 ___0_anchorId, XRAnchor_tDD427E66CAA09DE7B058EA76223EF7DC3880FE82* ___1_anchor, XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941* ___2_synchronousResultStatus, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7627,7 +7865,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_TryLoadAnchor_mC0CF0EDA96D81F9
 	#endif
 
 }
-// Method Definition Index: 90671
+// Method Definition Index: 91504
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t NativeApi_GetCurrentTime_m6946DC88B52F8F97243634D438E4ECEE79CF0EAE (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7650,7 +7888,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t NativeApi_GetCurrentTime_m6946DC88B52
 
 	return returnValue;
 }
-// Method Definition Index: 90672
+// Method Definition Index: 91505
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t NativeApi_GetSavedIdCount_m7F995BA214B3DA457CC2EED1643A410B6137C6AA (XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941* ___0_synchronousResultStatus, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7673,7 +7911,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t NativeApi_GetSavedIdCount_m7F995BA21
 
 	return returnValue;
 }
-// Method Definition Index: 90673
+// Method Definition Index: 91506
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_GetSavedIds_m4A53FD798A008F1FB49ED8D96E8D2EE588B7408C (int32_t ___0_idCount, void* ___1_savedIds, XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941* ___2_synchronousResultStatus, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7695,7 +7933,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_GetSavedIds_m4A53FD798A008F1FB
 	#endif
 
 }
-// Method Definition Index: 90674
+// Method Definition Index: 91507
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NativeApi_TryEraseAnchor_m73105D2A9B276CBE5B1B6FB2768A78A517EEE646 (TrackableId_t49EAE8AA4B9584E314518723DC22B66496D47AD7 ___0_anchorId, XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941* ___1_synchronousResultStatus, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7718,7 +7956,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NativeApi_TryEraseAnchor_m73105D2A9B276C
 
 	return static_cast<bool>(returnValue);
 }
-// Method Definition Index: 90675
+// Method Definition Index: 91508
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 NativeApi_IsPersistedAnchor_m1DF0E6110C90321CAEB770FC7A70883FB6615DA8 (TrackableId_t49EAE8AA4B9584E314518723DC22B66496D47AD7 ___0_anchorId, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7749,7 +7987,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DE
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 90676
+// Method Definition Index: 91509
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR LinkedList_1_t45E48C7C4A8132408575F661EF1F05AA6A9B21F9* EraseAnchorProcessor_get_TasksData_m180064D083C7ED3523B267C37C12DDAAE21E033E (EraseAnchorProcessor_t1C9F6764658B743C90A882F2CC4A9B3F5DFC30E0* __this, const RuntimeMethod* method) 
 {
 	{
@@ -7758,7 +7996,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR LinkedList_1_t45E48C7C4A8132408575F661EF1F05A
 		return L_0;
 	}
 }
-// Method Definition Index: 90677
+// Method Definition Index: 91510
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EraseAnchorProcessor_UnityEngine_XR_OpenXR_Features_Android_IRetryableTaskProcessorU3CUnityEngine_XR_ARSubsystems_XRResultStatusU3E_OnTimeOut_m6D79C123E5D73735D4BD6FE3E33A4CEACC897339 (EraseAnchorProcessor_t1C9F6764658B743C90A882F2CC4A9B3F5DFC30E0* __this, RetryableTaskData_1_t07DECEB6F8D9F880212BD10FBF941300DC10DF46* ___0_taskData, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7783,7 +8021,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EraseAnchorProcessor_UnityEngine_XR_Open
 		return;
 	}
 }
-// Method Definition Index: 90678
+// Method Definition Index: 91511
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool EraseAnchorProcessor_UnityEngine_XR_OpenXR_Features_Android_IRetryableTaskProcessorU3CUnityEngine_XR_ARSubsystems_XRResultStatusU3E_TryNativeApiRequest_m98D949B20279A379CAD50F1C50D42C002EFB5642 (EraseAnchorProcessor_t1C9F6764658B743C90A882F2CC4A9B3F5DFC30E0* __this, LinkedListNode_1_tF482FF7B8AAD29BE5EBD8A8134C619505C30CE15* ___0_node, RetryableTaskData_1_t07DECEB6F8D9F880212BD10FBF941300DC10DF46* ___1_taskData, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7802,7 +8040,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool EraseAnchorProcessor_UnityEngine_XR_Open
 	}
 	XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 V_0;
 	memset((&V_0), 0, sizeof(V_0));
-	String_t* V_1 = NULL;
+	bool V_1 = false;
+	bool V_2 = false;
+	bool V_3 = false;
+	String_t* V_4 = NULL;
 	String_t* G_B6_0 = NULL;
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Anchor/EraseAnchorProcessor.cs:21>
@@ -7818,112 +8059,125 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool EraseAnchorProcessor_UnityEngine_XR_Open
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Anchor/EraseAnchorProcessor.cs:24>
 		int32_t L_4;
 		L_4 = XRResultStatus_get_nativeStatusCode_m58E220BF58FFB6EAEDF2D30F00803726FC23F948_inline((&V_0), NULL);
-		if ((!(((uint32_t)L_4) == ((uint32_t)((int32_t)-1000457003)))))
+		V_1 = (bool)((((int32_t)L_4) == ((int32_t)((int32_t)-1000457003)))? 1 : 0);
+		bool L_5 = V_1;
+		if (!L_5)
 		{
-			goto IL_002b;
+			goto IL_0036;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Anchor/EraseAnchorProcessor.cs:26>
-		return (bool)0;
+		V_2 = (bool)0;
+		goto IL_00db;
 	}
 
-IL_002b:
+IL_0036:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Anchor/EraseAnchorProcessor.cs:29>
-		bool L_5;
-		L_5 = XRResultStatus_IsError_m6C0D2364D12EC6616288E7CFD60A9537C58D6FE8((&V_0), NULL);
-		if (!L_5)
+		bool L_6;
+		L_6 = XRResultStatus_IsError_m6C0D2364D12EC6616288E7CFD60A9537C58D6FE8((&V_0), NULL);
+		V_3 = L_6;
+		bool L_7 = V_3;
+		if (!L_7)
 		{
-			goto IL_00b7;
+			goto IL_00c9;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Anchor/EraseAnchorProcessor.cs:31>
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Anchor/EraseAnchorProcessor.cs:32>
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Anchor/EraseAnchorProcessor.cs:33>
-		int32_t L_6;
-		L_6 = XRResultStatus_get_nativeStatusCode_m58E220BF58FFB6EAEDF2D30F00803726FC23F948_inline((&V_0), NULL);
-		if ((((int32_t)L_6) == ((int32_t)((int32_t)-1000457000))))
+		int32_t L_8;
+		L_8 = XRResultStatus_get_nativeStatusCode_m58E220BF58FFB6EAEDF2D30F00803726FC23F948_inline((&V_0), NULL);
+		if ((((int32_t)L_8) == ((int32_t)((int32_t)-1000457000))))
 		{
-			goto IL_005c;
+			goto IL_006a;
 		}
 	}
 	{
-		RetryableTaskData_1_t07DECEB6F8D9F880212BD10FBF941300DC10DF46* L_7 = ___1_taskData;
-		SerializableGuid_tCEABDCED6CD954AC100159BDEFC5D414049C0378 L_8 = L_7->___Guid;
-		SerializableGuid_tCEABDCED6CD954AC100159BDEFC5D414049C0378 L_9 = L_8;
-		RuntimeObject* L_10 = Box(SerializableGuid_tCEABDCED6CD954AC100159BDEFC5D414049C0378_il2cpp_TypeInfo_var, &L_9);
-		String_t* L_11;
-		L_11 = String_Format_mA8DBB4C2516B9723C5A41E6CB1E2FAF4BBE96DD8(_stringLiteral87EB32F4A1B33EA9F4B70A316B90BF1ED7C63532, L_10, NULL);
-		G_B6_0 = L_11;
-		goto IL_0071;
+		RetryableTaskData_1_t07DECEB6F8D9F880212BD10FBF941300DC10DF46* L_9 = ___1_taskData;
+		SerializableGuid_tCEABDCED6CD954AC100159BDEFC5D414049C0378 L_10 = L_9->___Guid;
+		SerializableGuid_tCEABDCED6CD954AC100159BDEFC5D414049C0378 L_11 = L_10;
+		RuntimeObject* L_12 = Box(SerializableGuid_tCEABDCED6CD954AC100159BDEFC5D414049C0378_il2cpp_TypeInfo_var, &L_11);
+		String_t* L_13;
+		L_13 = String_Format_mA8DBB4C2516B9723C5A41E6CB1E2FAF4BBE96DD8(_stringLiteral87EB32F4A1B33EA9F4B70A316B90BF1ED7C63532, L_12, NULL);
+		G_B6_0 = L_13;
+		goto IL_007f;
 	}
 
-IL_005c:
+IL_006a:
 	{
-		RetryableTaskData_1_t07DECEB6F8D9F880212BD10FBF941300DC10DF46* L_12 = ___1_taskData;
-		SerializableGuid_tCEABDCED6CD954AC100159BDEFC5D414049C0378 L_13 = L_12->___Guid;
-		SerializableGuid_tCEABDCED6CD954AC100159BDEFC5D414049C0378 L_14 = L_13;
-		RuntimeObject* L_15 = Box(SerializableGuid_tCEABDCED6CD954AC100159BDEFC5D414049C0378_il2cpp_TypeInfo_var, &L_14);
-		String_t* L_16;
-		L_16 = String_Format_mA8DBB4C2516B9723C5A41E6CB1E2FAF4BBE96DD8(_stringLiteral1E8497458B78179DF85391C27CF3CA4F775C7151, L_15, NULL);
-		G_B6_0 = L_16;
+		RetryableTaskData_1_t07DECEB6F8D9F880212BD10FBF941300DC10DF46* L_14 = ___1_taskData;
+		SerializableGuid_tCEABDCED6CD954AC100159BDEFC5D414049C0378 L_15 = L_14->___Guid;
+		SerializableGuid_tCEABDCED6CD954AC100159BDEFC5D414049C0378 L_16 = L_15;
+		RuntimeObject* L_17 = Box(SerializableGuid_tCEABDCED6CD954AC100159BDEFC5D414049C0378_il2cpp_TypeInfo_var, &L_16);
+		String_t* L_18;
+		L_18 = String_Format_mA8DBB4C2516B9723C5A41E6CB1E2FAF4BBE96DD8(_stringLiteral1E8497458B78179DF85391C27CF3CA4F775C7151, L_17, NULL);
+		G_B6_0 = L_18;
 	}
 
-IL_0071:
+IL_007f:
 	{
-		V_1 = G_B6_0;
+		V_4 = G_B6_0;
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Anchor/EraseAnchorProcessor.cs:34>
-		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_17 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)4);
-		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_18 = L_17;
-		Type_t* L_19;
-		L_19 = Object_GetType_mE10A8FC1E57F3DF29972CCBC026C2DC3942263B3(__this, NULL);
-		NullCheck(L_19);
-		String_t* L_20;
-		L_20 = VirtualFuncInvoker0< String_t* >::Invoke(7, L_19);
-		NullCheck(L_18);
-		ArrayElementTypeCheck (L_18, L_20);
-		(L_18)->SetAt(static_cast<il2cpp_array_size_t>(0), (RuntimeObject*)L_20);
-		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_21 = L_18;
-		String_t* L_22 = V_1;
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_19 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)4);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_20 = L_19;
+		Type_t* L_21;
+		L_21 = Object_GetType_mE10A8FC1E57F3DF29972CCBC026C2DC3942263B3(__this, NULL);
 		NullCheck(L_21);
-		ArrayElementTypeCheck (L_21, L_22);
-		(L_21)->SetAt(static_cast<il2cpp_array_size_t>(1), (RuntimeObject*)L_22);
-		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_23 = L_21;
-		int32_t L_24;
-		L_24 = XRResultStatus_get_statusCode_m2E3CD927B0CCE57E915A7CC4EE384EB84B44D1AA_inline((&V_0), NULL);
-		int32_t L_25 = L_24;
-		RuntimeObject* L_26 = Box(StatusCode_tB2BCF980A5E9E723CE4E05146B7F9CC89EB5BF4B_il2cpp_TypeInfo_var, &L_25);
+		String_t* L_22;
+		L_22 = VirtualFuncInvoker0< String_t* >::Invoke(7, L_21);
+		NullCheck(L_20);
+		ArrayElementTypeCheck (L_20, L_22);
+		(L_20)->SetAt(static_cast<il2cpp_array_size_t>(0), (RuntimeObject*)L_22);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_23 = L_20;
+		String_t* L_24 = V_4;
 		NullCheck(L_23);
-		ArrayElementTypeCheck (L_23, L_26);
-		(L_23)->SetAt(static_cast<il2cpp_array_size_t>(2), (RuntimeObject*)L_26);
-		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_27 = L_23;
-		int32_t L_28;
-		L_28 = XRResultStatus_get_nativeStatusCode_m58E220BF58FFB6EAEDF2D30F00803726FC23F948_inline((&V_0), NULL);
-		int32_t L_29 = L_28;
-		RuntimeObject* L_30 = Box(il2cpp_defaults.int32_class, &L_29);
-		NullCheck(L_27);
-		ArrayElementTypeCheck (L_27, L_30);
-		(L_27)->SetAt(static_cast<il2cpp_array_size_t>(3), (RuntimeObject*)L_30);
-		String_t* L_31;
-		L_31 = String_Format_m918500C1EFB475181349A79989BB79BB36102894(_stringLiteral58922E70BC6E56B4F150C4668E24C3956B91BB6F, L_27, NULL);
+		ArrayElementTypeCheck (L_23, L_24);
+		(L_23)->SetAt(static_cast<il2cpp_array_size_t>(1), (RuntimeObject*)L_24);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_25 = L_23;
+		int32_t L_26;
+		L_26 = XRResultStatus_get_statusCode_m2E3CD927B0CCE57E915A7CC4EE384EB84B44D1AA_inline((&V_0), NULL);
+		int32_t L_27 = L_26;
+		RuntimeObject* L_28 = Box(StatusCode_tB2BCF980A5E9E723CE4E05146B7F9CC89EB5BF4B_il2cpp_TypeInfo_var, &L_27);
+		NullCheck(L_25);
+		ArrayElementTypeCheck (L_25, L_28);
+		(L_25)->SetAt(static_cast<il2cpp_array_size_t>(2), (RuntimeObject*)L_28);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_29 = L_25;
+		int32_t L_30;
+		L_30 = XRResultStatus_get_nativeStatusCode_m58E220BF58FFB6EAEDF2D30F00803726FC23F948_inline((&V_0), NULL);
+		int32_t L_31 = L_30;
+		RuntimeObject* L_32 = Box(il2cpp_defaults.int32_class, &L_31);
+		NullCheck(L_29);
+		ArrayElementTypeCheck (L_29, L_32);
+		(L_29)->SetAt(static_cast<il2cpp_array_size_t>(3), (RuntimeObject*)L_32);
+		String_t* L_33;
+		L_33 = String_Format_m918500C1EFB475181349A79989BB79BB36102894(_stringLiteral58922E70BC6E56B4F150C4668E24C3956B91BB6F, L_29, NULL);
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
-		Debug_LogWarning_m33EF1B897E0C7C6FF538989610BFAFFEF4628CA9(L_31, NULL);
+		Debug_LogWarning_m33EF1B897E0C7C6FF538989610BFAFFEF4628CA9(L_33, NULL);
 	}
 
-IL_00b7:
+IL_00c9:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Anchor/EraseAnchorProcessor.cs:37>
-		RetryableTaskData_1_t07DECEB6F8D9F880212BD10FBF941300DC10DF46* L_32 = ___1_taskData;
-		AwaitableCompletionSource_1_t41454950A8A9A293E487983FE098C0C8362FFF0D* L_33 = L_32->___CompletionSource;
-		NullCheck(L_33);
-		AwaitableCompletionSource_1_SetResult_mE282BB9913B69D0421B1C08B189950425990D1A2(L_33, (&V_0), AwaitableCompletionSource_1_SetResult_mE282BB9913B69D0421B1C08B189950425990D1A2_RuntimeMethod_var);
+		RetryableTaskData_1_t07DECEB6F8D9F880212BD10FBF941300DC10DF46* L_34 = ___1_taskData;
+		AwaitableCompletionSource_1_t41454950A8A9A293E487983FE098C0C8362FFF0D* L_35 = L_34->___CompletionSource;
+		NullCheck(L_35);
+		AwaitableCompletionSource_1_SetResult_mE282BB9913B69D0421B1C08B189950425990D1A2(L_35, (&V_0), AwaitableCompletionSource_1_SetResult_mE282BB9913B69D0421B1C08B189950425990D1A2_RuntimeMethod_var);
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Anchor/EraseAnchorProcessor.cs:38>
-		return (bool)1;
+		V_2 = (bool)1;
+		goto IL_00db;
+	}
+
+IL_00db:
+	{
+		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Anchor/EraseAnchorProcessor.cs:39>
+		bool L_36 = V_2;
+		return L_36;
 	}
 }
-// Method Definition Index: 90679
+// Method Definition Index: 91512
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EraseAnchorProcessor__ctor_m7CD24F60CBC1A2ECE4960B64D50503322E37EDF3 (EraseAnchorProcessor_t1C9F6764658B743C90A882F2CC4A9B3F5DFC30E0* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7951,7 +8205,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EraseAnchorProcessor__ctor_m7CD24F60CBC1
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 90683
+// Method Definition Index: 91516
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR LinkedList_1_tAB7E8C27E72FBEA65124D488BED96615D9DCB544* LoadAllAnchorIdsProcessor_get_TasksData_m10986061DD0925456D43F716A46E5FFF13275F39 (LoadAllAnchorIdsProcessor_t9537E12883D262279D81BFD661A01FE6605A95F6* __this, const RuntimeMethod* method) 
 {
 	{
@@ -7960,7 +8214,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR LinkedList_1_tAB7E8C27E72FBEA65124D488BED9661
 		return L_0;
 	}
 }
-// Method Definition Index: 90684
+// Method Definition Index: 91517
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LoadAllAnchorIdsProcessor_UnityEngine_XR_OpenXR_Features_Android_IRetryableTaskProcessorU3CUnityEngine_XR_ARSubsystems_ResultU3CUnity_Collections_NativeArrayU3CUnityEngine_XR_ARSubsystems_SerializableGuidU3EU3EU3E_OnTimeOut_mBF11DBFC42E49B591D51DC8ACDD568C9FC51EAA7 (LoadAllAnchorIdsProcessor_t9537E12883D262279D81BFD661A01FE6605A95F6* __this, RetryableTaskData_1_t28D5A999AF4E9F3C2C60B52F42E7C8FFD86C6259* ___0_taskData, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7994,7 +8248,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LoadAllAnchorIdsProcessor_UnityEngine_XR
 		return;
 	}
 }
-// Method Definition Index: 90685
+// Method Definition Index: 91518
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool LoadAllAnchorIdsProcessor_UnityEngine_XR_OpenXR_Features_Android_IRetryableTaskProcessorU3CUnityEngine_XR_ARSubsystems_ResultU3CUnity_Collections_NativeArrayU3CUnityEngine_XR_ARSubsystems_SerializableGuidU3EU3EU3E_TryNativeApiRequest_mD408C1301E1B86094D328FB573770A19E4491116 (LoadAllAnchorIdsProcessor_t9537E12883D262279D81BFD661A01FE6605A95F6* __this, LinkedListNode_1_t51501F58855FA73CD1641121067F8B4C5DCA8E9D* ___0_node, RetryableTaskData_1_t28D5A999AF4E9F3C2C60B52F42E7C8FFD86C6259* ___1_taskData, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8013,10 +8267,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool LoadAllAnchorIdsProcessor_UnityEngine_XR
 	XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	int32_t V_1 = 0;
-	Result_1_t32DAF666E2729CF2AEF89BB678B41AB32A6F7503 V_2;
-	memset((&V_2), 0, sizeof(V_2));
-	NativeArray_1_t7D6948788C35D98BD9D24CA0B43DB0DB0EBA19B1 V_3;
-	memset((&V_3), 0, sizeof(V_3));
+	bool V_2 = false;
+	bool V_3 = false;
+	bool V_4 = false;
+	Result_1_t32DAF666E2729CF2AEF89BB678B41AB32A6F7503 V_5;
+	memset((&V_5), 0, sizeof(V_5));
+	bool V_6 = false;
+	NativeArray_1_t7D6948788C35D98BD9D24CA0B43DB0DB0EBA19B1 V_7;
+	memset((&V_7), 0, sizeof(V_7));
+	bool V_8 = false;
+	bool V_9 = false;
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Anchor/LoadAllAnchorIdsProcessor.cs:25>
 		il2cpp_codegen_initobj((&V_0), sizeof(XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941));
@@ -8027,187 +8287,210 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool LoadAllAnchorIdsProcessor_UnityEngine_XR
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Anchor/LoadAllAnchorIdsProcessor.cs:28>
 		int32_t L_1;
 		L_1 = XRResultStatus_get_nativeStatusCode_m58E220BF58FFB6EAEDF2D30F00803726FC23F948_inline((&V_0), NULL);
-		if ((!(((uint32_t)L_1) == ((uint32_t)((int32_t)-1000457003)))))
+		V_2 = (bool)((((int32_t)L_1) == ((int32_t)((int32_t)-1000457003)))? 1 : 0);
+		bool L_2 = V_2;
+		if (!L_2)
 		{
-			goto IL_0020;
+			goto IL_002b;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Anchor/LoadAllAnchorIdsProcessor.cs:30>
-		return (bool)0;
+		V_3 = (bool)0;
+		goto IL_0193;
 	}
 
-IL_0020:
+IL_002b:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Anchor/LoadAllAnchorIdsProcessor.cs:33>
-		bool L_2;
-		L_2 = XRResultStatus_IsError_m6C0D2364D12EC6616288E7CFD60A9537C58D6FE8((&V_0), NULL);
-		if (!L_2)
+		bool L_3;
+		L_3 = XRResultStatus_IsError_m6C0D2364D12EC6616288E7CFD60A9537C58D6FE8((&V_0), NULL);
+		V_4 = L_3;
+		bool L_4 = V_4;
+		if (!L_4)
 		{
-			goto IL_007e;
+			goto IL_0096;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Anchor/LoadAllAnchorIdsProcessor.cs:35>
-		Type_t* L_3;
-		L_3 = Object_GetType_mE10A8FC1E57F3DF29972CCBC026C2DC3942263B3(__this, NULL);
-		NullCheck(L_3);
-		String_t* L_4;
-		L_4 = VirtualFuncInvoker0< String_t* >::Invoke(7, L_3);
-		int32_t L_5;
-		L_5 = XRResultStatus_get_statusCode_m2E3CD927B0CCE57E915A7CC4EE384EB84B44D1AA_inline((&V_0), NULL);
-		int32_t L_6 = L_5;
-		RuntimeObject* L_7 = Box(StatusCode_tB2BCF980A5E9E723CE4E05146B7F9CC89EB5BF4B_il2cpp_TypeInfo_var, &L_6);
-		int32_t L_8;
-		L_8 = XRResultStatus_get_nativeStatusCode_m58E220BF58FFB6EAEDF2D30F00803726FC23F948_inline((&V_0), NULL);
-		int32_t L_9 = L_8;
-		RuntimeObject* L_10 = Box(il2cpp_defaults.int32_class, &L_9);
-		String_t* L_11;
-		L_11 = String_Format_mA0534D6E2AE4D67A6BD8D45B3321323930EB930C(_stringLiteralEA6066016430283038557CD9F18D85A5B5C791BD, L_4, L_7, L_10, NULL);
+		Type_t* L_5;
+		L_5 = Object_GetType_mE10A8FC1E57F3DF29972CCBC026C2DC3942263B3(__this, NULL);
+		NullCheck(L_5);
+		String_t* L_6;
+		L_6 = VirtualFuncInvoker0< String_t* >::Invoke(7, L_5);
+		int32_t L_7;
+		L_7 = XRResultStatus_get_statusCode_m2E3CD927B0CCE57E915A7CC4EE384EB84B44D1AA_inline((&V_0), NULL);
+		int32_t L_8 = L_7;
+		RuntimeObject* L_9 = Box(StatusCode_tB2BCF980A5E9E723CE4E05146B7F9CC89EB5BF4B_il2cpp_TypeInfo_var, &L_8);
+		int32_t L_10;
+		L_10 = XRResultStatus_get_nativeStatusCode_m58E220BF58FFB6EAEDF2D30F00803726FC23F948_inline((&V_0), NULL);
+		int32_t L_11 = L_10;
+		RuntimeObject* L_12 = Box(il2cpp_defaults.int32_class, &L_11);
+		String_t* L_13;
+		L_13 = String_Format_mA0534D6E2AE4D67A6BD8D45B3321323930EB930C(_stringLiteralEA6066016430283038557CD9F18D85A5B5C791BD, L_6, L_9, L_12, NULL);
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
-		Debug_LogWarning_m33EF1B897E0C7C6FF538989610BFAFFEF4628CA9(L_11, NULL);
+		Debug_LogWarning_m33EF1B897E0C7C6FF538989610BFAFFEF4628CA9(L_13, NULL);
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Anchor/LoadAllAnchorIdsProcessor.cs:36>
-		RetryableTaskData_1_t28D5A999AF4E9F3C2C60B52F42E7C8FFD86C6259* L_12 = ___1_taskData;
-		AwaitableCompletionSource_1_t0BEDCC5779469D35E36F5C23B77A4527CD5D9627* L_13 = L_12->___CompletionSource;
-		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_14 = V_0;
-		RetryableTaskData_1_t28D5A999AF4E9F3C2C60B52F42E7C8FFD86C6259* L_15 = ___1_taskData;
-		int32_t L_16 = L_15->___Allocator;
-		NativeArray_1_t7D6948788C35D98BD9D24CA0B43DB0DB0EBA19B1 L_17;
-		memset((&L_17), 0, sizeof(L_17));
-		NativeArray_1__ctor_m845E220C572CADA2C892C37228204EC7E468CB13((&L_17), 0, L_16, 1, NativeArray_1__ctor_m845E220C572CADA2C892C37228204EC7E468CB13_RuntimeMethod_var);
-		Result_1_t32DAF666E2729CF2AEF89BB678B41AB32A6F7503 L_18;
-		memset((&L_18), 0, sizeof(L_18));
-		Result_1__ctor_m42B028AA0743E9751E31CF58B4C0C1EC63942C4F((&L_18), L_14, L_17, Result_1__ctor_m42B028AA0743E9751E31CF58B4C0C1EC63942C4F_RuntimeMethod_var);
-		V_2 = L_18;
-		NullCheck(L_13);
-		AwaitableCompletionSource_1_SetResult_m3AC5C871A64692D4A17ECC2895A9D6DEE71B21EA(L_13, (&V_2), AwaitableCompletionSource_1_SetResult_m3AC5C871A64692D4A17ECC2895A9D6DEE71B21EA_RuntimeMethod_var);
+		RetryableTaskData_1_t28D5A999AF4E9F3C2C60B52F42E7C8FFD86C6259* L_14 = ___1_taskData;
+		AwaitableCompletionSource_1_t0BEDCC5779469D35E36F5C23B77A4527CD5D9627* L_15 = L_14->___CompletionSource;
+		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_16 = V_0;
+		RetryableTaskData_1_t28D5A999AF4E9F3C2C60B52F42E7C8FFD86C6259* L_17 = ___1_taskData;
+		int32_t L_18 = L_17->___Allocator;
+		NativeArray_1_t7D6948788C35D98BD9D24CA0B43DB0DB0EBA19B1 L_19;
+		memset((&L_19), 0, sizeof(L_19));
+		NativeArray_1__ctor_m845E220C572CADA2C892C37228204EC7E468CB13((&L_19), 0, L_18, 1, NativeArray_1__ctor_m845E220C572CADA2C892C37228204EC7E468CB13_RuntimeMethod_var);
+		Result_1_t32DAF666E2729CF2AEF89BB678B41AB32A6F7503 L_20;
+		memset((&L_20), 0, sizeof(L_20));
+		Result_1__ctor_m42B028AA0743E9751E31CF58B4C0C1EC63942C4F((&L_20), L_16, L_19, Result_1__ctor_m42B028AA0743E9751E31CF58B4C0C1EC63942C4F_RuntimeMethod_var);
+		V_5 = L_20;
+		NullCheck(L_15);
+		AwaitableCompletionSource_1_SetResult_m3AC5C871A64692D4A17ECC2895A9D6DEE71B21EA(L_15, (&V_5), AwaitableCompletionSource_1_SetResult_m3AC5C871A64692D4A17ECC2895A9D6DEE71B21EA_RuntimeMethod_var);
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Anchor/LoadAllAnchorIdsProcessor.cs:37>
-		return (bool)1;
+		V_3 = (bool)1;
+		goto IL_0193;
 	}
 
-IL_007e:
+IL_0096:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Anchor/LoadAllAnchorIdsProcessor.cs:40>
-		int32_t L_19 = V_1;
-		if (L_19)
+		int32_t L_21 = V_1;
+		V_6 = (bool)((((int32_t)L_21) == ((int32_t)0))? 1 : 0);
+		bool L_22 = V_6;
+		if (!L_22)
 		{
-			goto IL_00a4;
+			goto IL_00cb;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Anchor/LoadAllAnchorIdsProcessor.cs:42>
-		RetryableTaskData_1_t28D5A999AF4E9F3C2C60B52F42E7C8FFD86C6259* L_20 = ___1_taskData;
-		AwaitableCompletionSource_1_t0BEDCC5779469D35E36F5C23B77A4527CD5D9627* L_21 = L_20->___CompletionSource;
-		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_22 = V_0;
 		RetryableTaskData_1_t28D5A999AF4E9F3C2C60B52F42E7C8FFD86C6259* L_23 = ___1_taskData;
-		int32_t L_24 = L_23->___Allocator;
-		NativeArray_1_t7D6948788C35D98BD9D24CA0B43DB0DB0EBA19B1 L_25;
-		memset((&L_25), 0, sizeof(L_25));
-		NativeArray_1__ctor_m845E220C572CADA2C892C37228204EC7E468CB13((&L_25), 0, L_24, 1, NativeArray_1__ctor_m845E220C572CADA2C892C37228204EC7E468CB13_RuntimeMethod_var);
-		Result_1_t32DAF666E2729CF2AEF89BB678B41AB32A6F7503 L_26;
-		memset((&L_26), 0, sizeof(L_26));
-		Result_1__ctor_m42B028AA0743E9751E31CF58B4C0C1EC63942C4F((&L_26), L_22, L_25, Result_1__ctor_m42B028AA0743E9751E31CF58B4C0C1EC63942C4F_RuntimeMethod_var);
-		V_2 = L_26;
-		NullCheck(L_21);
-		AwaitableCompletionSource_1_SetResult_m3AC5C871A64692D4A17ECC2895A9D6DEE71B21EA(L_21, (&V_2), AwaitableCompletionSource_1_SetResult_m3AC5C871A64692D4A17ECC2895A9D6DEE71B21EA_RuntimeMethod_var);
+		AwaitableCompletionSource_1_t0BEDCC5779469D35E36F5C23B77A4527CD5D9627* L_24 = L_23->___CompletionSource;
+		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_25 = V_0;
+		RetryableTaskData_1_t28D5A999AF4E9F3C2C60B52F42E7C8FFD86C6259* L_26 = ___1_taskData;
+		int32_t L_27 = L_26->___Allocator;
+		NativeArray_1_t7D6948788C35D98BD9D24CA0B43DB0DB0EBA19B1 L_28;
+		memset((&L_28), 0, sizeof(L_28));
+		NativeArray_1__ctor_m845E220C572CADA2C892C37228204EC7E468CB13((&L_28), 0, L_27, 1, NativeArray_1__ctor_m845E220C572CADA2C892C37228204EC7E468CB13_RuntimeMethod_var);
+		Result_1_t32DAF666E2729CF2AEF89BB678B41AB32A6F7503 L_29;
+		memset((&L_29), 0, sizeof(L_29));
+		Result_1__ctor_m42B028AA0743E9751E31CF58B4C0C1EC63942C4F((&L_29), L_25, L_28, Result_1__ctor_m42B028AA0743E9751E31CF58B4C0C1EC63942C4F_RuntimeMethod_var);
+		V_5 = L_29;
+		NullCheck(L_24);
+		AwaitableCompletionSource_1_SetResult_m3AC5C871A64692D4A17ECC2895A9D6DEE71B21EA(L_24, (&V_5), AwaitableCompletionSource_1_SetResult_m3AC5C871A64692D4A17ECC2895A9D6DEE71B21EA_RuntimeMethod_var);
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Anchor/LoadAllAnchorIdsProcessor.cs:43>
-		return (bool)1;
+		V_3 = (bool)1;
+		goto IL_0193;
 	}
 
-IL_00a4:
+IL_00cb:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Anchor/LoadAllAnchorIdsProcessor.cs:48>
-		int32_t L_27 = V_1;
-		RetryableTaskData_1_t28D5A999AF4E9F3C2C60B52F42E7C8FFD86C6259* L_28 = ___1_taskData;
-		int32_t L_29 = L_28->___Allocator;
-		NativeArray_1__ctor_m845E220C572CADA2C892C37228204EC7E468CB13((&V_3), L_27, L_29, 1, NativeArray_1__ctor_m845E220C572CADA2C892C37228204EC7E468CB13_RuntimeMethod_var);
+		int32_t L_30 = V_1;
+		RetryableTaskData_1_t28D5A999AF4E9F3C2C60B52F42E7C8FFD86C6259* L_31 = ___1_taskData;
+		int32_t L_32 = L_31->___Allocator;
+		NativeArray_1__ctor_m845E220C572CADA2C892C37228204EC7E468CB13((&V_7), L_30, L_32, 1, NativeArray_1__ctor_m845E220C572CADA2C892C37228204EC7E468CB13_RuntimeMethod_var);
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Anchor/LoadAllAnchorIdsProcessor.cs:49>
 		il2cpp_codegen_initobj((&V_0), sizeof(XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941));
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Anchor/LoadAllAnchorIdsProcessor.cs:50>
-		int32_t L_30 = V_1;
-		NativeArray_1_t7D6948788C35D98BD9D24CA0B43DB0DB0EBA19B1 L_31 = V_3;
-		void* L_32;
-		L_32 = NativeArrayUnsafeUtility_GetUnsafePtr_TisSerializableGuid_tCEABDCED6CD954AC100159BDEFC5D414049C0378_m127AF9E6A44B43C3E725FA7C1B5A0B3894BFA6A0(L_31, NativeArrayUnsafeUtility_GetUnsafePtr_TisSerializableGuid_tCEABDCED6CD954AC100159BDEFC5D414049C0378_m127AF9E6A44B43C3E725FA7C1B5A0B3894BFA6A0_RuntimeMethod_var);
-		NativeApi_GetSavedIds_m4A53FD798A008F1FB49ED8D96E8D2EE588B7408C(L_30, L_32, (&V_0), NULL);
+		int32_t L_33 = V_1;
+		NativeArray_1_t7D6948788C35D98BD9D24CA0B43DB0DB0EBA19B1 L_34 = V_7;
+		void* L_35;
+		L_35 = NativeArrayUnsafeUtility_GetUnsafePtr_TisSerializableGuid_tCEABDCED6CD954AC100159BDEFC5D414049C0378_m127AF9E6A44B43C3E725FA7C1B5A0B3894BFA6A0(L_34, NativeArrayUnsafeUtility_GetUnsafePtr_TisSerializableGuid_tCEABDCED6CD954AC100159BDEFC5D414049C0378_m127AF9E6A44B43C3E725FA7C1B5A0B3894BFA6A0_RuntimeMethod_var);
+		NativeApi_GetSavedIds_m4A53FD798A008F1FB49ED8D96E8D2EE588B7408C(L_33, L_35, (&V_0), NULL);
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Anchor/LoadAllAnchorIdsProcessor.cs:52>
-		int32_t L_33;
-		L_33 = XRResultStatus_get_nativeStatusCode_m58E220BF58FFB6EAEDF2D30F00803726FC23F948_inline((&V_0), NULL);
-		if ((!(((uint32_t)L_33) == ((uint32_t)((int32_t)-1000457003)))))
+		int32_t L_36;
+		L_36 = XRResultStatus_get_nativeStatusCode_m58E220BF58FFB6EAEDF2D30F00803726FC23F948_inline((&V_0), NULL);
+		V_8 = (bool)((((int32_t)L_36) == ((int32_t)((int32_t)-1000457003)))? 1 : 0);
+		bool L_37 = V_8;
+		if (!L_37)
 		{
-			goto IL_00d9;
+			goto IL_010f;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Anchor/LoadAllAnchorIdsProcessor.cs:54>
-		return (bool)0;
+		V_3 = (bool)0;
+		goto IL_0193;
 	}
 
-IL_00d9:
+IL_010f:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Anchor/LoadAllAnchorIdsProcessor.cs:57>
-		bool L_34;
-		L_34 = XRResultStatus_IsError_m6C0D2364D12EC6616288E7CFD60A9537C58D6FE8((&V_0), NULL);
-		if (!L_34)
+		bool L_38;
+		L_38 = XRResultStatus_IsError_m6C0D2364D12EC6616288E7CFD60A9537C58D6FE8((&V_0), NULL);
+		V_9 = L_38;
+		bool L_39 = V_9;
+		if (!L_39)
 		{
-			goto IL_0137;
+			goto IL_0177;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Anchor/LoadAllAnchorIdsProcessor.cs:59>
-		Type_t* L_35;
-		L_35 = Object_GetType_mE10A8FC1E57F3DF29972CCBC026C2DC3942263B3(__this, NULL);
-		NullCheck(L_35);
-		String_t* L_36;
-		L_36 = VirtualFuncInvoker0< String_t* >::Invoke(7, L_35);
-		int32_t L_37;
-		L_37 = XRResultStatus_get_statusCode_m2E3CD927B0CCE57E915A7CC4EE384EB84B44D1AA_inline((&V_0), NULL);
-		int32_t L_38 = L_37;
-		RuntimeObject* L_39 = Box(StatusCode_tB2BCF980A5E9E723CE4E05146B7F9CC89EB5BF4B_il2cpp_TypeInfo_var, &L_38);
-		int32_t L_40;
-		L_40 = XRResultStatus_get_nativeStatusCode_m58E220BF58FFB6EAEDF2D30F00803726FC23F948_inline((&V_0), NULL);
-		int32_t L_41 = L_40;
-		RuntimeObject* L_42 = Box(il2cpp_defaults.int32_class, &L_41);
-		String_t* L_43;
-		L_43 = String_Format_mA0534D6E2AE4D67A6BD8D45B3321323930EB930C(_stringLiteralFFF19B533E84C2879001F3EF0135F9A1CF1E63EC, L_36, L_39, L_42, NULL);
+		Type_t* L_40;
+		L_40 = Object_GetType_mE10A8FC1E57F3DF29972CCBC026C2DC3942263B3(__this, NULL);
+		NullCheck(L_40);
+		String_t* L_41;
+		L_41 = VirtualFuncInvoker0< String_t* >::Invoke(7, L_40);
+		int32_t L_42;
+		L_42 = XRResultStatus_get_statusCode_m2E3CD927B0CCE57E915A7CC4EE384EB84B44D1AA_inline((&V_0), NULL);
+		int32_t L_43 = L_42;
+		RuntimeObject* L_44 = Box(StatusCode_tB2BCF980A5E9E723CE4E05146B7F9CC89EB5BF4B_il2cpp_TypeInfo_var, &L_43);
+		int32_t L_45;
+		L_45 = XRResultStatus_get_nativeStatusCode_m58E220BF58FFB6EAEDF2D30F00803726FC23F948_inline((&V_0), NULL);
+		int32_t L_46 = L_45;
+		RuntimeObject* L_47 = Box(il2cpp_defaults.int32_class, &L_46);
+		String_t* L_48;
+		L_48 = String_Format_mA0534D6E2AE4D67A6BD8D45B3321323930EB930C(_stringLiteralFFF19B533E84C2879001F3EF0135F9A1CF1E63EC, L_41, L_44, L_47, NULL);
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
-		Debug_LogWarning_m33EF1B897E0C7C6FF538989610BFAFFEF4628CA9(L_43, NULL);
+		Debug_LogWarning_m33EF1B897E0C7C6FF538989610BFAFFEF4628CA9(L_48, NULL);
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Anchor/LoadAllAnchorIdsProcessor.cs:60>
-		RetryableTaskData_1_t28D5A999AF4E9F3C2C60B52F42E7C8FFD86C6259* L_44 = ___1_taskData;
-		AwaitableCompletionSource_1_t0BEDCC5779469D35E36F5C23B77A4527CD5D9627* L_45 = L_44->___CompletionSource;
-		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_46 = V_0;
-		RetryableTaskData_1_t28D5A999AF4E9F3C2C60B52F42E7C8FFD86C6259* L_47 = ___1_taskData;
-		int32_t L_48 = L_47->___Allocator;
-		NativeArray_1_t7D6948788C35D98BD9D24CA0B43DB0DB0EBA19B1 L_49;
-		memset((&L_49), 0, sizeof(L_49));
-		NativeArray_1__ctor_m845E220C572CADA2C892C37228204EC7E468CB13((&L_49), 0, L_48, 1, NativeArray_1__ctor_m845E220C572CADA2C892C37228204EC7E468CB13_RuntimeMethod_var);
-		Result_1_t32DAF666E2729CF2AEF89BB678B41AB32A6F7503 L_50;
-		memset((&L_50), 0, sizeof(L_50));
-		Result_1__ctor_m42B028AA0743E9751E31CF58B4C0C1EC63942C4F((&L_50), L_46, L_49, Result_1__ctor_m42B028AA0743E9751E31CF58B4C0C1EC63942C4F_RuntimeMethod_var);
-		V_2 = L_50;
-		NullCheck(L_45);
-		AwaitableCompletionSource_1_SetResult_m3AC5C871A64692D4A17ECC2895A9D6DEE71B21EA(L_45, (&V_2), AwaitableCompletionSource_1_SetResult_m3AC5C871A64692D4A17ECC2895A9D6DEE71B21EA_RuntimeMethod_var);
-		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Anchor/LoadAllAnchorIdsProcessor.cs:61>
-		return (bool)1;
-	}
-
-IL_0137:
-	{
-		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Anchor/LoadAllAnchorIdsProcessor.cs:64>
-		RetryableTaskData_1_t28D5A999AF4E9F3C2C60B52F42E7C8FFD86C6259* L_51 = ___1_taskData;
-		AwaitableCompletionSource_1_t0BEDCC5779469D35E36F5C23B77A4527CD5D9627* L_52 = L_51->___CompletionSource;
-		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_53 = V_0;
-		NativeArray_1_t7D6948788C35D98BD9D24CA0B43DB0DB0EBA19B1 L_54 = V_3;
+		RetryableTaskData_1_t28D5A999AF4E9F3C2C60B52F42E7C8FFD86C6259* L_49 = ___1_taskData;
+		AwaitableCompletionSource_1_t0BEDCC5779469D35E36F5C23B77A4527CD5D9627* L_50 = L_49->___CompletionSource;
+		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_51 = V_0;
+		RetryableTaskData_1_t28D5A999AF4E9F3C2C60B52F42E7C8FFD86C6259* L_52 = ___1_taskData;
+		int32_t L_53 = L_52->___Allocator;
+		NativeArray_1_t7D6948788C35D98BD9D24CA0B43DB0DB0EBA19B1 L_54;
+		memset((&L_54), 0, sizeof(L_54));
+		NativeArray_1__ctor_m845E220C572CADA2C892C37228204EC7E468CB13((&L_54), 0, L_53, 1, NativeArray_1__ctor_m845E220C572CADA2C892C37228204EC7E468CB13_RuntimeMethod_var);
 		Result_1_t32DAF666E2729CF2AEF89BB678B41AB32A6F7503 L_55;
 		memset((&L_55), 0, sizeof(L_55));
-		Result_1__ctor_m42B028AA0743E9751E31CF58B4C0C1EC63942C4F((&L_55), L_53, L_54, Result_1__ctor_m42B028AA0743E9751E31CF58B4C0C1EC63942C4F_RuntimeMethod_var);
-		V_2 = L_55;
-		NullCheck(L_52);
-		AwaitableCompletionSource_1_SetResult_m3AC5C871A64692D4A17ECC2895A9D6DEE71B21EA(L_52, (&V_2), AwaitableCompletionSource_1_SetResult_m3AC5C871A64692D4A17ECC2895A9D6DEE71B21EA_RuntimeMethod_var);
+		Result_1__ctor_m42B028AA0743E9751E31CF58B4C0C1EC63942C4F((&L_55), L_51, L_54, Result_1__ctor_m42B028AA0743E9751E31CF58B4C0C1EC63942C4F_RuntimeMethod_var);
+		V_5 = L_55;
+		NullCheck(L_50);
+		AwaitableCompletionSource_1_SetResult_m3AC5C871A64692D4A17ECC2895A9D6DEE71B21EA(L_50, (&V_5), AwaitableCompletionSource_1_SetResult_m3AC5C871A64692D4A17ECC2895A9D6DEE71B21EA_RuntimeMethod_var);
+		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Anchor/LoadAllAnchorIdsProcessor.cs:61>
+		V_3 = (bool)1;
+		goto IL_0193;
+	}
+
+IL_0177:
+	{
+		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Anchor/LoadAllAnchorIdsProcessor.cs:64>
+		RetryableTaskData_1_t28D5A999AF4E9F3C2C60B52F42E7C8FFD86C6259* L_56 = ___1_taskData;
+		AwaitableCompletionSource_1_t0BEDCC5779469D35E36F5C23B77A4527CD5D9627* L_57 = L_56->___CompletionSource;
+		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_58 = V_0;
+		NativeArray_1_t7D6948788C35D98BD9D24CA0B43DB0DB0EBA19B1 L_59 = V_7;
+		Result_1_t32DAF666E2729CF2AEF89BB678B41AB32A6F7503 L_60;
+		memset((&L_60), 0, sizeof(L_60));
+		Result_1__ctor_m42B028AA0743E9751E31CF58B4C0C1EC63942C4F((&L_60), L_58, L_59, Result_1__ctor_m42B028AA0743E9751E31CF58B4C0C1EC63942C4F_RuntimeMethod_var);
+		V_5 = L_60;
+		NullCheck(L_57);
+		AwaitableCompletionSource_1_SetResult_m3AC5C871A64692D4A17ECC2895A9D6DEE71B21EA(L_57, (&V_5), AwaitableCompletionSource_1_SetResult_m3AC5C871A64692D4A17ECC2895A9D6DEE71B21EA_RuntimeMethod_var);
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Anchor/LoadAllAnchorIdsProcessor.cs:65>
-		return (bool)1;
+		V_3 = (bool)1;
+		goto IL_0193;
+	}
+
+IL_0193:
+	{
+		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Anchor/LoadAllAnchorIdsProcessor.cs:67>
+		bool L_61 = V_3;
+		return L_61;
 	}
 }
-// Method Definition Index: 90686
+// Method Definition Index: 91519
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LoadAllAnchorIdsProcessor__ctor_m753F9F7FD4C208C92974A7B4F37967733BB396B0 (LoadAllAnchorIdsProcessor_t9537E12883D262279D81BFD661A01FE6605A95F6* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8235,7 +8518,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LoadAllAnchorIdsProcessor__ctor_m753F9F7
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 90687
+// Method Definition Index: 91520
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR LinkedList_1_tCDC3506721B7ED8CD7F22CFF9A18AFEB4F971ABA* LoadAnchorProcessor_get_TasksData_mBA4A974B297B286177D95A06D7696B468FE42655 (LoadAnchorProcessor_tAA722D6547AC6375F74C0BDDCAEA5E258BFEBFDE* __this, const RuntimeMethod* method) 
 {
 	{
@@ -8244,7 +8527,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR LinkedList_1_tCDC3506721B7ED8CD7F22CFF9A18AFE
 		return L_0;
 	}
 }
-// Method Definition Index: 90688
+// Method Definition Index: 91521
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LoadAnchorProcessor_UnityEngine_XR_OpenXR_Features_Android_IRetryableTaskProcessorU3CUnityEngine_XR_ARSubsystems_ResultU3CUnityEngine_XR_ARSubsystems_XRAnchorU3EU3E_OnTimeOut_mC3136B213B3802DB16CCF814B51B01AA96CB0338 (LoadAnchorProcessor_tAA722D6547AC6375F74C0BDDCAEA5E258BFEBFDE* __this, RetryableTaskData_1_tE58EC8E0207A9ABAE7A65C40F92303648EC38A44* ___0_taskData, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8277,7 +8560,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LoadAnchorProcessor_UnityEngine_XR_OpenX
 		return;
 	}
 }
-// Method Definition Index: 90689
+// Method Definition Index: 91522
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool LoadAnchorProcessor_UnityEngine_XR_OpenXR_Features_Android_IRetryableTaskProcessorU3CUnityEngine_XR_ARSubsystems_ResultU3CUnityEngine_XR_ARSubsystems_XRAnchorU3EU3E_TryNativeApiRequest_mE0FF07DE19A5DF7F2F59E9BF6DFBE6BD1DF7D664 (LoadAnchorProcessor_tAA722D6547AC6375F74C0BDDCAEA5E258BFEBFDE* __this, LinkedListNode_1_t5CB4B24497A60B3F9F5AFD36A05D0641112F00E5* ___0_node, RetryableTaskData_1_tE58EC8E0207A9ABAE7A65C40F92303648EC38A44* ___1_taskData, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8300,10 +8583,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool LoadAnchorProcessor_UnityEngine_XR_OpenX
 	memset((&V_1), 0, sizeof(V_1));
 	XRAnchor_tDD427E66CAA09DE7B058EA76223EF7DC3880FE82 V_2;
 	memset((&V_2), 0, sizeof(V_2));
-	XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 V_3;
-	memset((&V_3), 0, sizeof(V_3));
-	Result_1_t677BFA3D17CB836EB7595003E5C41EE4F4544DA5 V_4;
+	bool V_3 = false;
+	XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 V_4;
 	memset((&V_4), 0, sizeof(V_4));
+	bool V_5 = false;
+	bool V_6 = false;
+	bool V_7 = false;
+	Result_1_t677BFA3D17CB836EB7595003E5C41EE4F4544DA5 V_8;
+	memset((&V_8), 0, sizeof(V_8));
+	bool V_9 = false;
+	bool V_10 = false;
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Anchor/LoadAnchorProcessor.cs:26>
 		V_0 = (bool)0;
@@ -8321,164 +8610,186 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool LoadAnchorProcessor_UnityEngine_XR_OpenX
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Anchor/LoadAnchorProcessor.cs:30>
 		bool L_4;
 		L_4 = XRResultStatus_IsSuccess_m85AEB334B3BE189C80E9A7111E469DF1A8EB9599((&V_1), NULL);
-		if (!L_4)
+		V_3 = L_4;
+		bool L_5 = V_3;
+		if (!L_5)
 		{
-			goto IL_00cb;
+			goto IL_00e6;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Anchor/LoadAnchorProcessor.cs:32>
-		il2cpp_codegen_initobj((&V_3), sizeof(XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941));
+		il2cpp_codegen_initobj((&V_4), sizeof(XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941));
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Anchor/LoadAnchorProcessor.cs:33>
-		RetryableTaskData_1_tE58EC8E0207A9ABAE7A65C40F92303648EC38A44* L_5 = ___1_taskData;
-		SerializableGuid_tCEABDCED6CD954AC100159BDEFC5D414049C0378 L_6 = L_5->___Guid;
-		NativeApi_TryLoadAnchor_mC0CF0EDA96D81F983BE6F6DD82598C91F32A17D1(L_6, (&V_2), (&V_3), NULL);
+		RetryableTaskData_1_tE58EC8E0207A9ABAE7A65C40F92303648EC38A44* L_6 = ___1_taskData;
+		SerializableGuid_tCEABDCED6CD954AC100159BDEFC5D414049C0378 L_7 = L_6->___Guid;
+		NativeApi_TryLoadAnchor_mC0CF0EDA96D81F983BE6F6DD82598C91F32A17D1(L_7, (&V_2), (&V_4), NULL);
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Anchor/LoadAnchorProcessor.cs:35>
-		bool L_7;
-		L_7 = XRResultStatus_IsSuccess_m85AEB334B3BE189C80E9A7111E469DF1A8EB9599((&V_3), NULL);
-		if (!L_7)
+		bool L_8;
+		L_8 = XRResultStatus_IsSuccess_m85AEB334B3BE189C80E9A7111E469DF1A8EB9599((&V_4), NULL);
+		V_5 = L_8;
+		bool L_9 = V_5;
+		if (!L_9)
 		{
-			goto IL_004b;
+			goto IL_0056;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Anchor/LoadAnchorProcessor.cs:37>
 		V_0 = (bool)1;
-		goto IL_00b0;
+		goto IL_00c2;
 	}
 
-IL_004b:
+IL_0056:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Anchor/LoadAnchorProcessor.cs:39>
-		HashSet_1_t4A2F2B74276D0AD3ED0F873045BD61E9504ECAE2* L_8 = __this->___m_BreakingErrorCodes;
-		int32_t L_9;
-		L_9 = XRResultStatus_get_nativeStatusCode_m58E220BF58FFB6EAEDF2D30F00803726FC23F948_inline((&V_3), NULL);
-		NullCheck(L_8);
-		bool L_10;
-		L_10 = HashSet_1_Contains_m98A9F88FF94538B5EECB0F87E1E3B3572E02ACA1(L_8, L_9, HashSet_1_Contains_m98A9F88FF94538B5EECB0F87E1E3B3572E02ACA1_RuntimeMethod_var);
-		if (!L_10)
+		HashSet_1_t4A2F2B74276D0AD3ED0F873045BD61E9504ECAE2* L_10 = __this->___m_BreakingErrorCodes;
+		int32_t L_11;
+		L_11 = XRResultStatus_get_nativeStatusCode_m58E220BF58FFB6EAEDF2D30F00803726FC23F948_inline((&V_4), NULL);
+		NullCheck(L_10);
+		bool L_12;
+		L_12 = HashSet_1_Contains_m98A9F88FF94538B5EECB0F87E1E3B3572E02ACA1(L_10, L_11, HashSet_1_Contains_m98A9F88FF94538B5EECB0F87E1E3B3572E02ACA1_RuntimeMethod_var);
+		V_6 = L_12;
+		bool L_13 = V_6;
+		if (!L_13)
 		{
-			goto IL_00b0;
+			goto IL_00c2;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Anchor/LoadAnchorProcessor.cs:41>
-		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_11 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)4);
-		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_12 = L_11;
-		Type_t* L_13;
-		L_13 = Object_GetType_mE10A8FC1E57F3DF29972CCBC026C2DC3942263B3(__this, NULL);
-		NullCheck(L_13);
-		String_t* L_14;
-		L_14 = VirtualFuncInvoker0< String_t* >::Invoke(7, L_13);
-		NullCheck(L_12);
-		ArrayElementTypeCheck (L_12, L_14);
-		(L_12)->SetAt(static_cast<il2cpp_array_size_t>(0), (RuntimeObject*)L_14);
-		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_15 = L_12;
-		RetryableTaskData_1_tE58EC8E0207A9ABAE7A65C40F92303648EC38A44* L_16 = ___1_taskData;
-		SerializableGuid_tCEABDCED6CD954AC100159BDEFC5D414049C0378 L_17 = L_16->___Guid;
-		SerializableGuid_tCEABDCED6CD954AC100159BDEFC5D414049C0378 L_18 = L_17;
-		RuntimeObject* L_19 = Box(SerializableGuid_tCEABDCED6CD954AC100159BDEFC5D414049C0378_il2cpp_TypeInfo_var, &L_18);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_14 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)4);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_15 = L_14;
+		Type_t* L_16;
+		L_16 = Object_GetType_mE10A8FC1E57F3DF29972CCBC026C2DC3942263B3(__this, NULL);
+		NullCheck(L_16);
+		String_t* L_17;
+		L_17 = VirtualFuncInvoker0< String_t* >::Invoke(7, L_16);
 		NullCheck(L_15);
-		ArrayElementTypeCheck (L_15, L_19);
-		(L_15)->SetAt(static_cast<il2cpp_array_size_t>(1), (RuntimeObject*)L_19);
-		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_20 = L_15;
-		int32_t L_21;
-		L_21 = XRResultStatus_get_statusCode_m2E3CD927B0CCE57E915A7CC4EE384EB84B44D1AA_inline((&V_3), NULL);
-		int32_t L_22 = L_21;
-		RuntimeObject* L_23 = Box(StatusCode_tB2BCF980A5E9E723CE4E05146B7F9CC89EB5BF4B_il2cpp_TypeInfo_var, &L_22);
-		NullCheck(L_20);
-		ArrayElementTypeCheck (L_20, L_23);
-		(L_20)->SetAt(static_cast<il2cpp_array_size_t>(2), (RuntimeObject*)L_23);
-		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_24 = L_20;
-		int32_t L_25;
-		L_25 = XRResultStatus_get_nativeStatusCode_m58E220BF58FFB6EAEDF2D30F00803726FC23F948_inline((&V_3), NULL);
-		int32_t L_26 = L_25;
-		RuntimeObject* L_27 = Box(il2cpp_defaults.int32_class, &L_26);
-		NullCheck(L_24);
-		ArrayElementTypeCheck (L_24, L_27);
-		(L_24)->SetAt(static_cast<il2cpp_array_size_t>(3), (RuntimeObject*)L_27);
-		String_t* L_28;
-		L_28 = String_Format_m918500C1EFB475181349A79989BB79BB36102894(_stringLiteralB72909DF017A0A435BAC90B3AEB97E582BCC1B9F, L_24, NULL);
+		ArrayElementTypeCheck (L_15, L_17);
+		(L_15)->SetAt(static_cast<il2cpp_array_size_t>(0), (RuntimeObject*)L_17);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_18 = L_15;
+		RetryableTaskData_1_tE58EC8E0207A9ABAE7A65C40F92303648EC38A44* L_19 = ___1_taskData;
+		SerializableGuid_tCEABDCED6CD954AC100159BDEFC5D414049C0378 L_20 = L_19->___Guid;
+		SerializableGuid_tCEABDCED6CD954AC100159BDEFC5D414049C0378 L_21 = L_20;
+		RuntimeObject* L_22 = Box(SerializableGuid_tCEABDCED6CD954AC100159BDEFC5D414049C0378_il2cpp_TypeInfo_var, &L_21);
+		NullCheck(L_18);
+		ArrayElementTypeCheck (L_18, L_22);
+		(L_18)->SetAt(static_cast<il2cpp_array_size_t>(1), (RuntimeObject*)L_22);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_23 = L_18;
+		int32_t L_24;
+		L_24 = XRResultStatus_get_statusCode_m2E3CD927B0CCE57E915A7CC4EE384EB84B44D1AA_inline((&V_4), NULL);
+		int32_t L_25 = L_24;
+		RuntimeObject* L_26 = Box(StatusCode_tB2BCF980A5E9E723CE4E05146B7F9CC89EB5BF4B_il2cpp_TypeInfo_var, &L_25);
+		NullCheck(L_23);
+		ArrayElementTypeCheck (L_23, L_26);
+		(L_23)->SetAt(static_cast<il2cpp_array_size_t>(2), (RuntimeObject*)L_26);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_27 = L_23;
+		int32_t L_28;
+		L_28 = XRResultStatus_get_nativeStatusCode_m58E220BF58FFB6EAEDF2D30F00803726FC23F948_inline((&V_4), NULL);
+		int32_t L_29 = L_28;
+		RuntimeObject* L_30 = Box(il2cpp_defaults.int32_class, &L_29);
+		NullCheck(L_27);
+		ArrayElementTypeCheck (L_27, L_30);
+		(L_27)->SetAt(static_cast<il2cpp_array_size_t>(3), (RuntimeObject*)L_30);
+		String_t* L_31;
+		L_31 = String_Format_m918500C1EFB475181349A79989BB79BB36102894(_stringLiteralB72909DF017A0A435BAC90B3AEB97E582BCC1B9F, L_27, NULL);
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
-		Debug_LogWarning_m33EF1B897E0C7C6FF538989610BFAFFEF4628CA9(L_28, NULL);
+		Debug_LogWarning_m33EF1B897E0C7C6FF538989610BFAFFEF4628CA9(L_31, NULL);
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Anchor/LoadAnchorProcessor.cs:42>
 		V_0 = (bool)1;
 	}
 
-IL_00b0:
+IL_00c2:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Anchor/LoadAnchorProcessor.cs:45>
-		bool L_29 = V_0;
-		if (!L_29)
+		bool L_32 = V_0;
+		V_7 = L_32;
+		bool L_33 = V_7;
+		if (!L_33)
 		{
-			goto IL_011b;
+			goto IL_00e3;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Anchor/LoadAnchorProcessor.cs:47>
-		RetryableTaskData_1_tE58EC8E0207A9ABAE7A65C40F92303648EC38A44* L_30 = ___1_taskData;
-		AwaitableCompletionSource_1_t189BCE9BA15F90A2F8BA489ED8252445252A9C0C* L_31 = L_30->___CompletionSource;
-		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_32 = V_3;
-		XRAnchor_tDD427E66CAA09DE7B058EA76223EF7DC3880FE82 L_33 = V_2;
-		Result_1_t677BFA3D17CB836EB7595003E5C41EE4F4544DA5 L_34;
-		memset((&L_34), 0, sizeof(L_34));
-		Result_1__ctor_m1DA124ADDCF3950B7F3E44501E7CEAB99D1A4229((&L_34), L_32, L_33, Result_1__ctor_m1DA124ADDCF3950B7F3E44501E7CEAB99D1A4229_RuntimeMethod_var);
-		V_4 = L_34;
-		NullCheck(L_31);
-		AwaitableCompletionSource_1_SetResult_mF74BCBBDB1137A4122467200E661B1B9006DA0FD(L_31, (&V_4), AwaitableCompletionSource_1_SetResult_mF74BCBBDB1137A4122467200E661B1B9006DA0FD_RuntimeMethod_var);
-		goto IL_011b;
+		RetryableTaskData_1_tE58EC8E0207A9ABAE7A65C40F92303648EC38A44* L_34 = ___1_taskData;
+		AwaitableCompletionSource_1_t189BCE9BA15F90A2F8BA489ED8252445252A9C0C* L_35 = L_34->___CompletionSource;
+		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_36 = V_4;
+		XRAnchor_tDD427E66CAA09DE7B058EA76223EF7DC3880FE82 L_37 = V_2;
+		Result_1_t677BFA3D17CB836EB7595003E5C41EE4F4544DA5 L_38;
+		memset((&L_38), 0, sizeof(L_38));
+		Result_1__ctor_m1DA124ADDCF3950B7F3E44501E7CEAB99D1A4229((&L_38), L_36, L_37, Result_1__ctor_m1DA124ADDCF3950B7F3E44501E7CEAB99D1A4229_RuntimeMethod_var);
+		V_8 = L_38;
+		NullCheck(L_35);
+		AwaitableCompletionSource_1_SetResult_mF74BCBBDB1137A4122467200E661B1B9006DA0FD(L_35, (&V_8), AwaitableCompletionSource_1_SetResult_mF74BCBBDB1137A4122467200E661B1B9006DA0FD_RuntimeMethod_var);
 	}
 
-IL_00cb:
+IL_00e3:
+	{
+		goto IL_0143;
+	}
+
+IL_00e6:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Anchor/LoadAnchorProcessor.cs:50>
-		int32_t L_35;
-		L_35 = XRResultStatus_get_nativeStatusCode_m58E220BF58FFB6EAEDF2D30F00803726FC23F948_inline((&V_1), NULL);
-		if ((((int32_t)L_35) == ((int32_t)((int32_t)-1000457003))))
+		int32_t L_39;
+		L_39 = XRResultStatus_get_nativeStatusCode_m58E220BF58FFB6EAEDF2D30F00803726FC23F948_inline((&V_1), NULL);
+		V_9 = (bool)((((int32_t)((((int32_t)L_39) == ((int32_t)((int32_t)-1000457003)))? 1 : 0)) == ((int32_t)0))? 1 : 0);
+		bool L_40 = V_9;
+		if (!L_40)
 		{
-			goto IL_011b;
+			goto IL_0143;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Anchor/LoadAnchorProcessor.cs:52>
-		Type_t* L_36;
-		L_36 = Object_GetType_mE10A8FC1E57F3DF29972CCBC026C2DC3942263B3(__this, NULL);
-		NullCheck(L_36);
-		String_t* L_37;
-		L_37 = VirtualFuncInvoker0< String_t* >::Invoke(7, L_36);
-		RetryableTaskData_1_tE58EC8E0207A9ABAE7A65C40F92303648EC38A44* L_38 = ___1_taskData;
-		SerializableGuid_tCEABDCED6CD954AC100159BDEFC5D414049C0378 L_39 = L_38->___Guid;
-		SerializableGuid_tCEABDCED6CD954AC100159BDEFC5D414049C0378 L_40 = L_39;
-		RuntimeObject* L_41 = Box(SerializableGuid_tCEABDCED6CD954AC100159BDEFC5D414049C0378_il2cpp_TypeInfo_var, &L_40);
+		Type_t* L_41;
+		L_41 = Object_GetType_mE10A8FC1E57F3DF29972CCBC026C2DC3942263B3(__this, NULL);
+		NullCheck(L_41);
 		String_t* L_42;
-		L_42 = String_Format_mFB7DA489BD99F4670881FF50EC017BFB0A5C0987(_stringLiteral5386606D79964861AE332BF9E7D9A81921530207, L_37, L_41, NULL);
-		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
-		Debug_LogWarning_m33EF1B897E0C7C6FF538989610BFAFFEF4628CA9(L_42, NULL);
-		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Anchor/LoadAnchorProcessor.cs:53>
+		L_42 = VirtualFuncInvoker0< String_t* >::Invoke(7, L_41);
 		RetryableTaskData_1_tE58EC8E0207A9ABAE7A65C40F92303648EC38A44* L_43 = ___1_taskData;
-		AwaitableCompletionSource_1_t189BCE9BA15F90A2F8BA489ED8252445252A9C0C* L_44 = L_43->___CompletionSource;
-		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_45;
-		memset((&L_45), 0, sizeof(L_45));
-		XRResultStatus__ctor_mCC2BBF9A244BBB1CE5B45B68947F66685CE6CD54((&L_45), (bool)0, NULL);
-		XRAnchor_tDD427E66CAA09DE7B058EA76223EF7DC3880FE82 L_46 = V_2;
-		Result_1_t677BFA3D17CB836EB7595003E5C41EE4F4544DA5 L_47;
-		memset((&L_47), 0, sizeof(L_47));
-		Result_1__ctor_m1DA124ADDCF3950B7F3E44501E7CEAB99D1A4229((&L_47), L_45, L_46, Result_1__ctor_m1DA124ADDCF3950B7F3E44501E7CEAB99D1A4229_RuntimeMethod_var);
-		V_4 = L_47;
-		NullCheck(L_44);
-		AwaitableCompletionSource_1_SetResult_mF74BCBBDB1137A4122467200E661B1B9006DA0FD(L_44, (&V_4), AwaitableCompletionSource_1_SetResult_mF74BCBBDB1137A4122467200E661B1B9006DA0FD_RuntimeMethod_var);
+		SerializableGuid_tCEABDCED6CD954AC100159BDEFC5D414049C0378 L_44 = L_43->___Guid;
+		SerializableGuid_tCEABDCED6CD954AC100159BDEFC5D414049C0378 L_45 = L_44;
+		RuntimeObject* L_46 = Box(SerializableGuid_tCEABDCED6CD954AC100159BDEFC5D414049C0378_il2cpp_TypeInfo_var, &L_45);
+		String_t* L_47;
+		L_47 = String_Format_mFB7DA489BD99F4670881FF50EC017BFB0A5C0987(_stringLiteral5386606D79964861AE332BF9E7D9A81921530207, L_42, L_46, NULL);
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_LogWarning_m33EF1B897E0C7C6FF538989610BFAFFEF4628CA9(L_47, NULL);
+		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Anchor/LoadAnchorProcessor.cs:53>
+		RetryableTaskData_1_tE58EC8E0207A9ABAE7A65C40F92303648EC38A44* L_48 = ___1_taskData;
+		AwaitableCompletionSource_1_t189BCE9BA15F90A2F8BA489ED8252445252A9C0C* L_49 = L_48->___CompletionSource;
+		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_50;
+		memset((&L_50), 0, sizeof(L_50));
+		XRResultStatus__ctor_mCC2BBF9A244BBB1CE5B45B68947F66685CE6CD54((&L_50), (bool)0, NULL);
+		XRAnchor_tDD427E66CAA09DE7B058EA76223EF7DC3880FE82 L_51 = V_2;
+		Result_1_t677BFA3D17CB836EB7595003E5C41EE4F4544DA5 L_52;
+		memset((&L_52), 0, sizeof(L_52));
+		Result_1__ctor_m1DA124ADDCF3950B7F3E44501E7CEAB99D1A4229((&L_52), L_50, L_51, Result_1__ctor_m1DA124ADDCF3950B7F3E44501E7CEAB99D1A4229_RuntimeMethod_var);
+		V_8 = L_52;
+		NullCheck(L_49);
+		AwaitableCompletionSource_1_SetResult_mF74BCBBDB1137A4122467200E661B1B9006DA0FD(L_49, (&V_8), AwaitableCompletionSource_1_SetResult_mF74BCBBDB1137A4122467200E661B1B9006DA0FD_RuntimeMethod_var);
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Anchor/LoadAnchorProcessor.cs:54>
 		V_0 = (bool)1;
 	}
 
-IL_011b:
+IL_0143:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Anchor/LoadAnchorProcessor.cs:57>
-		bool L_48 = V_0;
-		return L_48;
+		bool L_53 = V_0;
+		V_10 = L_53;
+		goto IL_0148;
+	}
+
+IL_0148:
+	{
+		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Anchor/LoadAnchorProcessor.cs:58>
+		bool L_54 = V_10;
+		return L_54;
 	}
 }
-// Method Definition Index: 90690
+// Method Definition Index: 91523
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LoadAnchorProcessor__ctor_mE825064314474F90EA55BE3F844841F1F6DFBDF0 (LoadAnchorProcessor_tAA722D6547AC6375F74C0BDDCAEA5E258BFEBFDE* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8526,7 +8837,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LoadAnchorProcessor__ctor_mE825064314474
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 90691
+// Method Definition Index: 91524
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR LinkedList_1_t49DAA9E870B70FFCD7EAE14FF0FCC3BF1EC6FB39* SaveAnchorProcessor_get_TasksData_m00E40638998D84491C219BC2AEE1DCC293B21F1A (SaveAnchorProcessor_t701BC97869E607320D739765CE739744A8981228* __this, const RuntimeMethod* method) 
 {
 	{
@@ -8535,7 +8846,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR LinkedList_1_t49DAA9E870B70FFCD7EAE14FF0FCC3B
 		return L_0;
 	}
 }
-// Method Definition Index: 90692
+// Method Definition Index: 91525
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SaveAnchorProcessor_UnityEngine_XR_OpenXR_Features_Android_IRetryableTaskProcessorU3CUnityEngine_XR_ARSubsystems_ResultU3CUnityEngine_XR_ARSubsystems_SerializableGuidU3EU3E_OnTimeOut_mDA5DCCA2F9183304B5EF7CCC84310BD292477942 (SaveAnchorProcessor_t701BC97869E607320D739765CE739744A8981228* __this, RetryableTaskData_1_tD70F7E2CC45147467FDC8BE3B7F77FE001E44925* ___0_taskData, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8566,7 +8877,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SaveAnchorProcessor_UnityEngine_XR_OpenX
 		return;
 	}
 }
-// Method Definition Index: 90693
+// Method Definition Index: 91526
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SaveAnchorProcessor_UnityEngine_XR_OpenXR_Features_Android_IRetryableTaskProcessorU3CUnityEngine_XR_ARSubsystems_ResultU3CUnityEngine_XR_ARSubsystems_SerializableGuidU3EU3E_TryNativeApiRequest_m793EBB9BBEA925A733D4D8E799DB20DF5EA2A918 (SaveAnchorProcessor_t701BC97869E607320D739765CE739744A8981228* __this, LinkedListNode_1_t45C499B4293398C404AB39F4736D1B048B47B8BB* ___0_node, RetryableTaskData_1_tD70F7E2CC45147467FDC8BE3B7F77FE001E44925* ___1_taskData, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8586,8 +8897,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SaveAnchorProcessor_UnityEngine_XR_OpenX
 	memset((&V_0), 0, sizeof(V_0));
 	XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 V_1;
 	memset((&V_1), 0, sizeof(V_1));
-	Result_1_t111D8607A9C5C521EC7548CFF8FF071ED1C5528C V_2;
-	memset((&V_2), 0, sizeof(V_2));
+	bool V_2 = false;
+	bool V_3 = false;
+	bool V_4 = false;
+	bool V_5 = false;
+	Result_1_t111D8607A9C5C521EC7548CFF8FF071ED1C5528C V_6;
+	memset((&V_6), 0, sizeof(V_6));
+	bool V_7 = false;
+	bool V_8 = false;
+	bool V_9 = false;
+	int32_t G_B8_0 = 0;
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Anchor/SaveAnchorProcessor.cs:21>
 		il2cpp_codegen_initobj((&V_0), sizeof(XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941));
@@ -8599,174 +8918,210 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SaveAnchorProcessor_UnityEngine_XR_OpenX
 		L_2 = SerializableGuid_get_empty_m4E3F843DBDDCC5A4B19A19FBDF2F9B53EEAA0073_inline(NULL);
 		bool L_3;
 		L_3 = SerializableGuid_op_Equality_mC3A84DAC77870811207A9D06CF5DF9C145EF400F(L_1, L_2, NULL);
-		if (!L_3)
+		V_2 = L_3;
+		bool L_4 = V_2;
+		if (!L_4)
 		{
-			goto IL_00c0;
+			goto IL_00eb;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Anchor/SaveAnchorProcessor.cs:26>
-		RetryableTaskData_1_tD70F7E2CC45147467FDC8BE3B7F77FE001E44925* L_4 = ___1_taskData;
-		TrackableId_t49EAE8AA4B9584E314518723DC22B66496D47AD7 L_5 = L_4->___TrackableId;
-		RetryableTaskData_1_tD70F7E2CC45147467FDC8BE3B7F77FE001E44925* L_6 = ___1_taskData;
-		SerializableGuid_tCEABDCED6CD954AC100159BDEFC5D414049C0378* L_7 = (SerializableGuid_tCEABDCED6CD954AC100159BDEFC5D414049C0378*)(&L_6->___Guid);
-		NativeApi_TrySaveAnchor_m93B4104B37903FFE47D40468F82F2F7805D367C9(L_5, L_7, (&V_0), NULL);
+		RetryableTaskData_1_tD70F7E2CC45147467FDC8BE3B7F77FE001E44925* L_5 = ___1_taskData;
+		TrackableId_t49EAE8AA4B9584E314518723DC22B66496D47AD7 L_6 = L_5->___TrackableId;
+		RetryableTaskData_1_tD70F7E2CC45147467FDC8BE3B7F77FE001E44925* L_7 = ___1_taskData;
+		SerializableGuid_tCEABDCED6CD954AC100159BDEFC5D414049C0378* L_8 = (SerializableGuid_tCEABDCED6CD954AC100159BDEFC5D414049C0378*)(&L_7->___Guid);
+		NativeApi_TrySaveAnchor_m93B4104B37903FFE47D40468F82F2F7805D367C9(L_6, L_8, (&V_0), NULL);
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Anchor/SaveAnchorProcessor.cs:28>
-		int32_t L_8;
-		L_8 = XRResultStatus_get_nativeStatusCode_m58E220BF58FFB6EAEDF2D30F00803726FC23F948_inline((&V_0), NULL);
-		if ((!(((uint32_t)L_8) == ((uint32_t)((int32_t)-1000457003)))))
+		int32_t L_9;
+		L_9 = XRResultStatus_get_nativeStatusCode_m58E220BF58FFB6EAEDF2D30F00803726FC23F948_inline((&V_0), NULL);
+		V_3 = (bool)((((int32_t)L_9) == ((int32_t)((int32_t)-1000457003)))? 1 : 0);
+		bool L_10 = V_3;
+		if (!L_10)
 		{
-			goto IL_0040;
+			goto IL_0050;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Anchor/SaveAnchorProcessor.cs:30>
-		return (bool)0;
+		V_4 = (bool)0;
+		goto IL_014f;
 	}
 
-IL_0040:
+IL_0050:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Anchor/SaveAnchorProcessor.cs:33>
-		bool L_9;
-		L_9 = XRResultStatus_IsError_m6C0D2364D12EC6616288E7CFD60A9537C58D6FE8((&V_0), NULL);
-		if (!L_9)
+		bool L_11;
+		L_11 = XRResultStatus_IsError_m6C0D2364D12EC6616288E7CFD60A9537C58D6FE8((&V_0), NULL);
+		V_5 = L_11;
+		bool L_12 = V_5;
+		if (!L_12)
 		{
-			goto IL_0097;
+			goto IL_00b5;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Anchor/SaveAnchorProcessor.cs:35>
-		Type_t* L_10;
-		L_10 = Object_GetType_mE10A8FC1E57F3DF29972CCBC026C2DC3942263B3(__this, NULL);
-		NullCheck(L_10);
-		String_t* L_11;
-		L_11 = VirtualFuncInvoker0< String_t* >::Invoke(7, L_10);
-		int32_t L_12;
-		L_12 = XRResultStatus_get_statusCode_m2E3CD927B0CCE57E915A7CC4EE384EB84B44D1AA_inline((&V_0), NULL);
-		int32_t L_13 = L_12;
-		RuntimeObject* L_14 = Box(StatusCode_tB2BCF980A5E9E723CE4E05146B7F9CC89EB5BF4B_il2cpp_TypeInfo_var, &L_13);
+		Type_t* L_13;
+		L_13 = Object_GetType_mE10A8FC1E57F3DF29972CCBC026C2DC3942263B3(__this, NULL);
+		NullCheck(L_13);
+		String_t* L_14;
+		L_14 = VirtualFuncInvoker0< String_t* >::Invoke(7, L_13);
 		int32_t L_15;
-		L_15 = XRResultStatus_get_nativeStatusCode_m58E220BF58FFB6EAEDF2D30F00803726FC23F948_inline((&V_0), NULL);
+		L_15 = XRResultStatus_get_statusCode_m2E3CD927B0CCE57E915A7CC4EE384EB84B44D1AA_inline((&V_0), NULL);
 		int32_t L_16 = L_15;
-		RuntimeObject* L_17 = Box(il2cpp_defaults.int32_class, &L_16);
-		String_t* L_18;
-		L_18 = String_Format_mA0534D6E2AE4D67A6BD8D45B3321323930EB930C(_stringLiteral482A86AFF125463725B60E052C5344012C835BF6, L_11, L_14, L_17, NULL);
+		RuntimeObject* L_17 = Box(StatusCode_tB2BCF980A5E9E723CE4E05146B7F9CC89EB5BF4B_il2cpp_TypeInfo_var, &L_16);
+		int32_t L_18;
+		L_18 = XRResultStatus_get_nativeStatusCode_m58E220BF58FFB6EAEDF2D30F00803726FC23F948_inline((&V_0), NULL);
+		int32_t L_19 = L_18;
+		RuntimeObject* L_20 = Box(il2cpp_defaults.int32_class, &L_19);
+		String_t* L_21;
+		L_21 = String_Format_mA0534D6E2AE4D67A6BD8D45B3321323930EB930C(_stringLiteral482A86AFF125463725B60E052C5344012C835BF6, L_14, L_17, L_20, NULL);
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
-		Debug_LogWarning_m33EF1B897E0C7C6FF538989610BFAFFEF4628CA9(L_18, NULL);
+		Debug_LogWarning_m33EF1B897E0C7C6FF538989610BFAFFEF4628CA9(L_21, NULL);
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Anchor/SaveAnchorProcessor.cs:36>
-		RetryableTaskData_1_tD70F7E2CC45147467FDC8BE3B7F77FE001E44925* L_19 = ___1_taskData;
-		AwaitableCompletionSource_1_t7276D0270B46DB581BD8F5BFC9F952135A454A08* L_20 = L_19->___CompletionSource;
-		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_21 = V_0;
 		RetryableTaskData_1_tD70F7E2CC45147467FDC8BE3B7F77FE001E44925* L_22 = ___1_taskData;
-		SerializableGuid_tCEABDCED6CD954AC100159BDEFC5D414049C0378 L_23 = L_22->___Guid;
-		Result_1_t111D8607A9C5C521EC7548CFF8FF071ED1C5528C L_24;
-		memset((&L_24), 0, sizeof(L_24));
-		Result_1__ctor_mB5BC917FBE1AC2074C7121BA62574AAC8BFAC59E((&L_24), L_21, L_23, Result_1__ctor_mB5BC917FBE1AC2074C7121BA62574AAC8BFAC59E_RuntimeMethod_var);
-		V_2 = L_24;
-		NullCheck(L_20);
-		AwaitableCompletionSource_1_SetResult_mF5ECFC376219A94A46C22298A01788FCA55C424A(L_20, (&V_2), AwaitableCompletionSource_1_SetResult_mF5ECFC376219A94A46C22298A01788FCA55C424A_RuntimeMethod_var);
+		AwaitableCompletionSource_1_t7276D0270B46DB581BD8F5BFC9F952135A454A08* L_23 = L_22->___CompletionSource;
+		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_24 = V_0;
+		RetryableTaskData_1_tD70F7E2CC45147467FDC8BE3B7F77FE001E44925* L_25 = ___1_taskData;
+		SerializableGuid_tCEABDCED6CD954AC100159BDEFC5D414049C0378 L_26 = L_25->___Guid;
+		Result_1_t111D8607A9C5C521EC7548CFF8FF071ED1C5528C L_27;
+		memset((&L_27), 0, sizeof(L_27));
+		Result_1__ctor_mB5BC917FBE1AC2074C7121BA62574AAC8BFAC59E((&L_27), L_24, L_26, Result_1__ctor_mB5BC917FBE1AC2074C7121BA62574AAC8BFAC59E_RuntimeMethod_var);
+		V_6 = L_27;
+		NullCheck(L_23);
+		AwaitableCompletionSource_1_SetResult_mF5ECFC376219A94A46C22298A01788FCA55C424A(L_23, (&V_6), AwaitableCompletionSource_1_SetResult_mF5ECFC376219A94A46C22298A01788FCA55C424A_RuntimeMethod_var);
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Anchor/SaveAnchorProcessor.cs:37>
-		return (bool)1;
+		V_4 = (bool)1;
+		goto IL_014f;
 	}
 
-IL_0097:
+IL_00b5:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Anchor/SaveAnchorProcessor.cs:40>
-		bool L_25;
-		L_25 = XRResultStatus_IsSuccess_m85AEB334B3BE189C80E9A7111E469DF1A8EB9599((&V_0), NULL);
-		if (!L_25)
+		bool L_28;
+		L_28 = XRResultStatus_IsSuccess_m85AEB334B3BE189C80E9A7111E469DF1A8EB9599((&V_0), NULL);
+		if (!L_28)
 		{
-			goto IL_00be;
+			goto IL_00d0;
 		}
 	}
 	{
-		RetryableTaskData_1_tD70F7E2CC45147467FDC8BE3B7F77FE001E44925* L_26 = ___1_taskData;
-		SerializableGuid_tCEABDCED6CD954AC100159BDEFC5D414049C0378 L_27 = L_26->___Guid;
+		RetryableTaskData_1_tD70F7E2CC45147467FDC8BE3B7F77FE001E44925* L_29 = ___1_taskData;
+		SerializableGuid_tCEABDCED6CD954AC100159BDEFC5D414049C0378 L_30 = L_29->___Guid;
 		il2cpp_codegen_runtime_class_init_inline(SerializableGuid_tCEABDCED6CD954AC100159BDEFC5D414049C0378_il2cpp_TypeInfo_var);
-		SerializableGuid_tCEABDCED6CD954AC100159BDEFC5D414049C0378 L_28;
-		L_28 = SerializableGuid_get_empty_m4E3F843DBDDCC5A4B19A19FBDF2F9B53EEAA0073_inline(NULL);
-		bool L_29;
-		L_29 = SerializableGuid_op_Inequality_m563816F2887AEBAB0CD1F8DDFD08282B1DB4B3AF(L_27, L_28, NULL);
-		if (!L_29)
+		SerializableGuid_tCEABDCED6CD954AC100159BDEFC5D414049C0378 L_31;
+		L_31 = SerializableGuid_get_empty_m4E3F843DBDDCC5A4B19A19FBDF2F9B53EEAA0073_inline(NULL);
+		bool L_32;
+		L_32 = SerializableGuid_op_Inequality_m563816F2887AEBAB0CD1F8DDFD08282B1DB4B3AF(L_30, L_31, NULL);
+		G_B8_0 = ((int32_t)(L_32));
+		goto IL_00d1;
+	}
+
+IL_00d0:
+	{
+		G_B8_0 = 0;
+	}
+
+IL_00d1:
+	{
+		V_7 = (bool)G_B8_0;
+		bool L_33 = V_7;
+		if (!L_33)
 		{
-			goto IL_00be;
+			goto IL_00e6;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Anchor/SaveAnchorProcessor.cs:43>
-		LinkedListNode_1_t45C499B4293398C404AB39F4736D1B048B47B8BB* L_30 = ___0_node;
-		RetryableTaskData_1_tD70F7E2CC45147467FDC8BE3B7F77FE001E44925* L_31 = ___1_taskData;
-		RetryableTaskData_1_tD70F7E2CC45147467FDC8BE3B7F77FE001E44925 L_32 = (*(RetryableTaskData_1_tD70F7E2CC45147467FDC8BE3B7F77FE001E44925*)L_31);
-		NullCheck(L_30);
-		LinkedListNode_1_set_Value_m9A26E6732C9E61B29DEB5A0588070DB19E3F7DEA_inline(L_30, L_32, LinkedListNode_1_set_Value_m9A26E6732C9E61B29DEB5A0588070DB19E3F7DEA_RuntimeMethod_var);
+		LinkedListNode_1_t45C499B4293398C404AB39F4736D1B048B47B8BB* L_34 = ___0_node;
+		RetryableTaskData_1_tD70F7E2CC45147467FDC8BE3B7F77FE001E44925* L_35 = ___1_taskData;
+		RetryableTaskData_1_tD70F7E2CC45147467FDC8BE3B7F77FE001E44925 L_36 = (*(RetryableTaskData_1_tD70F7E2CC45147467FDC8BE3B7F77FE001E44925*)L_35);
+		NullCheck(L_34);
+		LinkedListNode_1_set_Value_m9A26E6732C9E61B29DEB5A0588070DB19E3F7DEA_inline(L_34, L_36, LinkedListNode_1_set_Value_m9A26E6732C9E61B29DEB5A0588070DB19E3F7DEA_RuntimeMethod_var);
 	}
 
-IL_00be:
+IL_00e6:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Anchor/SaveAnchorProcessor.cs:45>
-		return (bool)0;
+		V_4 = (bool)0;
+		goto IL_014f;
 	}
 
-IL_00c0:
+IL_00eb:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Anchor/SaveAnchorProcessor.cs:49>
-		RetryableTaskData_1_tD70F7E2CC45147467FDC8BE3B7F77FE001E44925* L_33 = ___1_taskData;
-		SerializableGuid_tCEABDCED6CD954AC100159BDEFC5D414049C0378 L_34 = L_33->___Guid;
+		RetryableTaskData_1_tD70F7E2CC45147467FDC8BE3B7F77FE001E44925* L_37 = ___1_taskData;
+		SerializableGuid_tCEABDCED6CD954AC100159BDEFC5D414049C0378 L_38 = L_37->___Guid;
 		il2cpp_codegen_runtime_class_init_inline(TrackableId_t49EAE8AA4B9584E314518723DC22B66496D47AD7_il2cpp_TypeInfo_var);
-		TrackableId_t49EAE8AA4B9584E314518723DC22B66496D47AD7 L_35;
-		L_35 = TrackableId_op_Implicit_mD9E1532321EC27C4D92FCB22F2979AFC32220D17(L_34, NULL);
-		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_36;
-		L_36 = NativeApi_IsPersistedAnchor_m1DF0E6110C90321CAEB770FC7A70883FB6615DA8(L_35, NULL);
-		V_1 = L_36;
+		TrackableId_t49EAE8AA4B9584E314518723DC22B66496D47AD7 L_39;
+		L_39 = TrackableId_op_Implicit_mD9E1532321EC27C4D92FCB22F2979AFC32220D17(L_38, NULL);
+		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_40;
+		L_40 = NativeApi_IsPersistedAnchor_m1DF0E6110C90321CAEB770FC7A70883FB6615DA8(L_39, NULL);
+		V_1 = L_40;
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Anchor/SaveAnchorProcessor.cs:51>
-		int32_t L_37;
-		L_37 = XRResultStatus_get_nativeStatusCode_m58E220BF58FFB6EAEDF2D30F00803726FC23F948_inline((&V_1), NULL);
-		if ((!(((uint32_t)L_37) == ((uint32_t)((int32_t)-1000457003)))))
+		int32_t L_41;
+		L_41 = XRResultStatus_get_nativeStatusCode_m58E220BF58FFB6EAEDF2D30F00803726FC23F948_inline((&V_1), NULL);
+		V_8 = (bool)((((int32_t)L_41) == ((int32_t)((int32_t)-1000457003)))? 1 : 0);
+		bool L_42 = V_8;
+		if (!L_42)
 		{
-			goto IL_00e1;
+			goto IL_0116;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Anchor/SaveAnchorProcessor.cs:53>
-		return (bool)0;
+		V_4 = (bool)0;
+		goto IL_014f;
 	}
 
-IL_00e1:
+IL_0116:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Anchor/SaveAnchorProcessor.cs:56>
-		bool L_38;
-		L_38 = XRResultStatus_IsSuccess_m85AEB334B3BE189C80E9A7111E469DF1A8EB9599((&V_1), NULL);
-		if (!L_38)
+		bool L_43;
+		L_43 = XRResultStatus_IsSuccess_m85AEB334B3BE189C80E9A7111E469DF1A8EB9599((&V_1), NULL);
+		V_9 = L_43;
+		bool L_44 = V_9;
+		if (!L_44)
 		{
-			goto IL_010b;
+			goto IL_014a;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Anchor/SaveAnchorProcessor.cs:58>
-		RetryableTaskData_1_tD70F7E2CC45147467FDC8BE3B7F77FE001E44925* L_39 = ___1_taskData;
-		AwaitableCompletionSource_1_t7276D0270B46DB581BD8F5BFC9F952135A454A08* L_40 = L_39->___CompletionSource;
-		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_41;
-		memset((&L_41), 0, sizeof(L_41));
-		XRResultStatus__ctor_mCC2BBF9A244BBB1CE5B45B68947F66685CE6CD54((&L_41), (bool)1, NULL);
-		RetryableTaskData_1_tD70F7E2CC45147467FDC8BE3B7F77FE001E44925* L_42 = ___1_taskData;
-		SerializableGuid_tCEABDCED6CD954AC100159BDEFC5D414049C0378 L_43 = L_42->___Guid;
-		Result_1_t111D8607A9C5C521EC7548CFF8FF071ED1C5528C L_44;
-		memset((&L_44), 0, sizeof(L_44));
-		Result_1__ctor_mB5BC917FBE1AC2074C7121BA62574AAC8BFAC59E((&L_44), L_41, L_43, Result_1__ctor_mB5BC917FBE1AC2074C7121BA62574AAC8BFAC59E_RuntimeMethod_var);
-		V_2 = L_44;
-		NullCheck(L_40);
-		AwaitableCompletionSource_1_SetResult_mF5ECFC376219A94A46C22298A01788FCA55C424A(L_40, (&V_2), AwaitableCompletionSource_1_SetResult_mF5ECFC376219A94A46C22298A01788FCA55C424A_RuntimeMethod_var);
+		RetryableTaskData_1_tD70F7E2CC45147467FDC8BE3B7F77FE001E44925* L_45 = ___1_taskData;
+		AwaitableCompletionSource_1_t7276D0270B46DB581BD8F5BFC9F952135A454A08* L_46 = L_45->___CompletionSource;
+		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_47;
+		memset((&L_47), 0, sizeof(L_47));
+		XRResultStatus__ctor_mCC2BBF9A244BBB1CE5B45B68947F66685CE6CD54((&L_47), (bool)1, NULL);
+		RetryableTaskData_1_tD70F7E2CC45147467FDC8BE3B7F77FE001E44925* L_48 = ___1_taskData;
+		SerializableGuid_tCEABDCED6CD954AC100159BDEFC5D414049C0378 L_49 = L_48->___Guid;
+		Result_1_t111D8607A9C5C521EC7548CFF8FF071ED1C5528C L_50;
+		memset((&L_50), 0, sizeof(L_50));
+		Result_1__ctor_mB5BC917FBE1AC2074C7121BA62574AAC8BFAC59E((&L_50), L_47, L_49, Result_1__ctor_mB5BC917FBE1AC2074C7121BA62574AAC8BFAC59E_RuntimeMethod_var);
+		V_6 = L_50;
+		NullCheck(L_46);
+		AwaitableCompletionSource_1_SetResult_mF5ECFC376219A94A46C22298A01788FCA55C424A(L_46, (&V_6), AwaitableCompletionSource_1_SetResult_mF5ECFC376219A94A46C22298A01788FCA55C424A_RuntimeMethod_var);
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Anchor/SaveAnchorProcessor.cs:59>
-		return (bool)1;
+		V_4 = (bool)1;
+		goto IL_014f;
 	}
 
-IL_010b:
+IL_014a:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Anchor/SaveAnchorProcessor.cs:62>
-		return (bool)0;
+		V_4 = (bool)0;
+		goto IL_014f;
+	}
+
+IL_014f:
+	{
+		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Anchor/SaveAnchorProcessor.cs:63>
+		bool L_51 = V_4;
+		return L_51;
 	}
 }
-// Method Definition Index: 90694
+// Method Definition Index: 91527
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SaveAnchorProcessor__ctor_m4838216EEB59D2551CB8130E7B9FD20DF3CFC515 (SaveAnchorProcessor_t701BC97869E607320D739765CE739744A8981228* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8794,7 +9149,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SaveAnchorProcessor__ctor_m4838216EEB59D
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 90695
+// Method Definition Index: 91528
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARBoundingBoxFeature_OnSubsystemCreate_m1C0F4C71F8CF66FE1FB150D9E31E4ABE8D46DD0E (ARBoundingBoxFeature_tDDE28488A84CBA8DA121E0656DE59B8915A2BFA6* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8816,7 +9171,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARBoundingBoxFeature_OnSubsystemCreate_m
 		return;
 	}
 }
-// Method Definition Index: 90696
+// Method Definition Index: 91529
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARBoundingBoxFeature_OnSubsystemDestroy_m110C3ADDA26698C1A4630D5E521C59D2AF595513 (ARBoundingBoxFeature_tDDE28488A84CBA8DA121E0656DE59B8915A2BFA6* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8832,7 +9187,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARBoundingBoxFeature_OnSubsystemDestroy_
 		return;
 	}
 }
-// Method Definition Index: 90697
+// Method Definition Index: 91530
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARBoundingBoxFeature__ctor_mC86E2C9DFE5CAD65F37AD1C688D3E847EE8570F8 (ARBoundingBoxFeature_tDDE28488A84CBA8DA121E0656DE59B8915A2BFA6* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -8841,7 +9196,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARBoundingBoxFeature__ctor_mC86E2C9DFE5C
 		return;
 	}
 }
-// Method Definition Index: 90698
+// Method Definition Index: 91531
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARBoundingBoxFeature__cctor_m9E2978B41CD947094913BE902159635DC1765A6A (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8869,7 +9224,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARBoundingBoxFeature__cctor_m9E2978B41CD
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 90699
+// Method Definition Index: 91532
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 AndroidOpenXRBoundingBoxSubsystem_TrySetBoundingBoxDetectionMode_m971C2C3929868F5C09BE386F395A9B8D9FDD0B62 (AndroidOpenXRBoundingBoxSubsystem_t44ABF9F352385FB24121165667930FA1E7B18355* __this, uint32_t ___0_detectionMode, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8879,6 +9234,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DE
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SubsystemWithProvider_3_get_provider_m296BFD07594B24A0768E35CAC843DA6490972ABC_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 V_0;
+	memset((&V_0), 0, sizeof(V_0));
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Bounding Box/AndroidOpenXRBoundingBoxSubsystem.cs:24>
 		Provider_tEE33D025EE18410F47828C1DD21622753EB795C8* L_0;
@@ -8887,10 +9244,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DE
 		NullCheck(((AndroidOpenXRBoundingBoxPovider_t819CAD6EA5D5144055D84E14ACD44BECBC786D68*)CastclassClass((RuntimeObject*)L_0, AndroidOpenXRBoundingBoxPovider_t819CAD6EA5D5144055D84E14ACD44BECBC786D68_il2cpp_TypeInfo_var)));
 		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_2;
 		L_2 = AndroidOpenXRBoundingBoxPovider_TrySetBoundingBoxDetectionMode_m02EC429823D0EE3671ECFEB30653037F18A835FC(((AndroidOpenXRBoundingBoxPovider_t819CAD6EA5D5144055D84E14ACD44BECBC786D68*)CastclassClass((RuntimeObject*)L_0, AndroidOpenXRBoundingBoxPovider_t819CAD6EA5D5144055D84E14ACD44BECBC786D68_il2cpp_TypeInfo_var)), L_1, NULL);
-		return L_2;
+		V_0 = L_2;
+		goto IL_0015;
+	}
+
+IL_0015:
+	{
+		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Bounding Box/AndroidOpenXRBoundingBoxSubsystem.cs:25>
+		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_3 = V_0;
+		return L_3;
 	}
 }
-// Method Definition Index: 90700
+// Method Definition Index: 91533
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t AndroidOpenXRBoundingBoxSubsystem_GetBoundingBoxDetectionMode_m102D7A57BC2C12264DD0E8475FEF0F76C6E5FDA0 (AndroidOpenXRBoundingBoxSubsystem_t44ABF9F352385FB24121165667930FA1E7B18355* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8900,6 +9265,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t AndroidOpenXRBoundingBoxSubsystem_Ge
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SubsystemWithProvider_3_get_provider_m296BFD07594B24A0768E35CAC843DA6490972ABC_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	uint32_t V_0 = 0;
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Bounding Box/AndroidOpenXRBoundingBoxSubsystem.cs:33>
 		Provider_tEE33D025EE18410F47828C1DD21622753EB795C8* L_0;
@@ -8907,10 +9273,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t AndroidOpenXRBoundingBoxSubsystem_Ge
 		NullCheck(((AndroidOpenXRBoundingBoxPovider_t819CAD6EA5D5144055D84E14ACD44BECBC786D68*)CastclassClass((RuntimeObject*)L_0, AndroidOpenXRBoundingBoxPovider_t819CAD6EA5D5144055D84E14ACD44BECBC786D68_il2cpp_TypeInfo_var)));
 		uint32_t L_1;
 		L_1 = AndroidOpenXRBoundingBoxPovider_GetBoundingBoxDetectionMode_m146FC1740EEC7A2839EFBE5907370FDADC32C0D0(((AndroidOpenXRBoundingBoxPovider_t819CAD6EA5D5144055D84E14ACD44BECBC786D68*)CastclassClass((RuntimeObject*)L_0, AndroidOpenXRBoundingBoxPovider_t819CAD6EA5D5144055D84E14ACD44BECBC786D68_il2cpp_TypeInfo_var)), NULL);
-		return L_1;
+		V_0 = L_1;
+		goto IL_0014;
+	}
+
+IL_0014:
+	{
+		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Bounding Box/AndroidOpenXRBoundingBoxSubsystem.cs:34>
+		uint32_t L_2 = V_0;
+		return L_2;
 	}
 }
-// Method Definition Index: 90701
+// Method Definition Index: 91534
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t AndroidOpenXRBoundingBoxSubsystem_GetSupportedBoundingBoxDetectionModes_m88B92583F99F11F444FC0AFA8A474183C18AE05E (AndroidOpenXRBoundingBoxSubsystem_t44ABF9F352385FB24121165667930FA1E7B18355* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8920,6 +9294,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t AndroidOpenXRBoundingBoxSubsystem_Ge
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SubsystemWithProvider_3_get_provider_m296BFD07594B24A0768E35CAC843DA6490972ABC_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	uint32_t V_0 = 0;
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Bounding Box/AndroidOpenXRBoundingBoxSubsystem.cs:42>
 		Provider_tEE33D025EE18410F47828C1DD21622753EB795C8* L_0;
@@ -8927,10 +9302,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t AndroidOpenXRBoundingBoxSubsystem_Ge
 		NullCheck(((AndroidOpenXRBoundingBoxPovider_t819CAD6EA5D5144055D84E14ACD44BECBC786D68*)CastclassClass((RuntimeObject*)L_0, AndroidOpenXRBoundingBoxPovider_t819CAD6EA5D5144055D84E14ACD44BECBC786D68_il2cpp_TypeInfo_var)));
 		uint32_t L_1;
 		L_1 = AndroidOpenXRBoundingBoxPovider_GetSupportedBoundingBoxDetectionModes_m7F0DD679F56FDD7A95906CAC03D116FB471DFF62(((AndroidOpenXRBoundingBoxPovider_t819CAD6EA5D5144055D84E14ACD44BECBC786D68*)CastclassClass((RuntimeObject*)L_0, AndroidOpenXRBoundingBoxPovider_t819CAD6EA5D5144055D84E14ACD44BECBC786D68_il2cpp_TypeInfo_var)), NULL);
-		return L_1;
+		V_0 = L_1;
+		goto IL_0014;
+	}
+
+IL_0014:
+	{
+		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Bounding Box/AndroidOpenXRBoundingBoxSubsystem.cs:43>
+		uint32_t L_2 = V_0;
+		return L_2;
 	}
 }
-// Method Definition Index: 90702
+// Method Definition Index: 91535
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRBoundingBoxSubsystem__ctor_m05ABFAB99CCE0A973FB7310F01CC8C87AC8E0C7F (AndroidOpenXRBoundingBoxSubsystem_t44ABF9F352385FB24121165667930FA1E7B18355* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -8947,7 +9330,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRBoundingBoxSubsystem__ctor_
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 90703
+// Method Definition Index: 91536
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidOpenXRBoundingBoxPovider_TryInitialize_mCBC9B7B901E4BC747906E0469039959BACC178C2 (AndroidOpenXRBoundingBoxPovider_t819CAD6EA5D5144055D84E14ACD44BECBC786D68* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8957,6 +9340,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidOpenXRBoundingBoxPovider_TryIniti
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralFDAE851BD228E48F68BCDEC4B299EB870F8DE60B);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
+	bool V_1 = false;
+	int32_t G_B3_0 = 0;
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Bounding Box/AndroidOpenXRBoundingBoxSubsystem.cs:50>
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Bounding Box/AndroidOpenXRBoundingBoxSubsystem.cs:51>
@@ -8964,31 +9350,53 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidOpenXRBoundingBoxPovider_TryIniti
 		L_0 = OpenXRRuntime_IsExtensionEnabled_mF0C6FC95EDFD8DA6C5A838EA2053C06F657A2EE5(_stringLiteralFDAE851BD228E48F68BCDEC4B299EB870F8DE60B, NULL);
 		if (!L_0)
 		{
-			goto IL_001f;
+			goto IL_0019;
 		}
 	}
 	{
 		bool L_1;
 		L_1 = OpenXRRuntime_IsExtensionEnabled_mF0C6FC95EDFD8DA6C5A838EA2053C06F657A2EE5(_stringLiteral649DA8A263ED25E166146C15C91FBBB647068770, NULL);
-		if (!L_1)
+		G_B3_0 = ((int32_t)(L_1));
+		goto IL_001a;
+	}
+
+IL_0019:
+	{
+		G_B3_0 = 0;
+	}
+
+IL_001a:
+	{
+		V_0 = (bool)G_B3_0;
+		bool L_2 = V_0;
+		if (!L_2)
 		{
-			goto IL_001f;
+			goto IL_0029;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Bounding Box/AndroidOpenXRBoundingBoxSubsystem.cs:53>
 		NativeApi_Create_mA919135811F6DEE7517CDCDBF270AF114ABD00A1(NULL);
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Bounding Box/AndroidOpenXRBoundingBoxSubsystem.cs:54>
-		return (bool)1;
+		V_1 = (bool)1;
+		goto IL_002d;
 	}
 
-IL_001f:
+IL_0029:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Bounding Box/AndroidOpenXRBoundingBoxSubsystem.cs:56>
-		return (bool)0;
+		V_1 = (bool)0;
+		goto IL_002d;
+	}
+
+IL_002d:
+	{
+		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Bounding Box/AndroidOpenXRBoundingBoxSubsystem.cs:57>
+		bool L_3 = V_1;
+		return L_3;
 	}
 }
-// Method Definition Index: 90704
+// Method Definition Index: 91537
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRBoundingBoxPovider_Start_m2FB80C63F18BFCD16684CEE3D5AD2C701610F30E (AndroidOpenXRBoundingBoxPovider_t819CAD6EA5D5144055D84E14ACD44BECBC786D68* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9000,6 +9408,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRBoundingBoxPovider_Start_m2
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral9B64E391D40F533D34FB26039288C12DB26E71F2);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
+	int32_t G_B3_0 = 0;
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Bounding Box/AndroidOpenXRBoundingBoxSubsystem.cs:62>
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Bounding Box/AndroidOpenXRBoundingBoxSubsystem.cs:63>
@@ -9007,15 +9417,28 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRBoundingBoxPovider_Start_m2
 		L_0 = Permission_HasUserAuthorizedPermission_mF4C90E13124E28F6F672200E489CC25A9B645B8B(_stringLiteral3ED92656BD23CD0345330DD9288F3F1208486820, NULL);
 		if (L_0)
 		{
-			goto IL_0022;
+			goto IL_001c;
 		}
 	}
 	{
 		bool L_1;
 		L_1 = Permission_HasUserAuthorizedPermission_mF4C90E13124E28F6F672200E489CC25A9B645B8B(_stringLiteral9B64E391D40F533D34FB26039288C12DB26E71F2, NULL);
-		if (L_1)
+		G_B3_0 = ((((int32_t)L_1) == ((int32_t)0))? 1 : 0);
+		goto IL_001d;
+	}
+
+IL_001c:
+	{
+		G_B3_0 = 0;
+	}
+
+IL_001d:
+	{
+		V_0 = (bool)G_B3_0;
+		bool L_2 = V_0;
+		if (!L_2)
 		{
-			goto IL_0022;
+			goto IL_002e;
 		}
 	}
 	{
@@ -9024,13 +9447,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRBoundingBoxPovider_Start_m2
 		Debug_LogWarning_m33EF1B897E0C7C6FF538989610BFAFFEF4628CA9(_stringLiteral5153F3ABDCFE072A8C4A55F8EAE1DBB6D9D0B502, NULL);
 	}
 
-IL_0022:
+IL_002e:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Bounding Box/AndroidOpenXRBoundingBoxSubsystem.cs:68>
 		return;
 	}
 }
-// Method Definition Index: 90705
+// Method Definition Index: 91538
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRBoundingBoxPovider_Stop_mD12FB54246B1A5B855825AF22FB8E43138747EEE (AndroidOpenXRBoundingBoxPovider_t819CAD6EA5D5144055D84E14ACD44BECBC786D68* __this, const RuntimeMethod* method) 
 {
 	{
@@ -9038,7 +9461,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRBoundingBoxPovider_Stop_mD1
 		return;
 	}
 }
-// Method Definition Index: 90706
+// Method Definition Index: 91539
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRBoundingBoxPovider_Destroy_m28221259BCECBD4B05E0756D0FE3C6FDFBDEE1A4 (AndroidOpenXRBoundingBoxPovider_t819CAD6EA5D5144055D84E14ACD44BECBC786D68* __this, const RuntimeMethod* method) 
 {
 	{
@@ -9047,7 +9470,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRBoundingBoxPovider_Destroy_
 		return;
 	}
 }
-// Method Definition Index: 90707
+// Method Definition Index: 91540
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TrackableChanges_1_tF1EF405BDA66D5E67EA993C7A9C0FF1F8A736FA9 AndroidOpenXRBoundingBoxPovider_GetChanges_mC8CB0A466B155104ADEADE654459CCAAD4765749 (AndroidOpenXRBoundingBoxPovider_t819CAD6EA5D5144055D84E14ACD44BECBC786D68* __this, XRBoundingBox_tF12DE2409AC158AA9821C5F37C76716468FA6F85 ___0_defaultBoundingBox, int32_t ___1_allocator, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9077,11 +9500,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TrackableChanges_1_tF1EF405BDA66D5E67EA993C7A
 		auto __finallyBlock = il2cpp::utils::Finally([&]
 		{
 
-FINALLY_0028:
+FINALLY_002b:
 			{
 				//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Bounding Box/AndroidOpenXRBoundingBoxSubsystem.cs:92>
 				NativeApi_ClearChanges_mDBA33BD7B59A27AADC2558A26189C1E3D5C51E20(NULL);
-				//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Bounding Box/AndroidOpenXRBoundingBoxSubsystem.cs:93>
 				return;
 			}
 		});
@@ -9106,7 +9528,7 @@ FINALLY_0028:
 			memset((&L_9), 0, sizeof(L_9));
 			TrackableChanges_1__ctor_mC88642198C8B81072D17F9B8633494834C1E9C43((&L_9), L_0, L_1, L_2, L_3, L_4, L_5, L_6, L_7, L_8, TrackableChanges_1__ctor_mC88642198C8B81072D17F9B8633494834C1E9C43_RuntimeMethod_var);
 			V_7 = L_9;
-			goto IL_002e;
+			goto IL_0034;
 		}
 		catch(Il2CppExceptionWrapper& e)
 		{
@@ -9114,18 +9536,20 @@ FINALLY_0028:
 		}
 	}
 
-IL_002e:
+IL_0034:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Bounding Box/AndroidOpenXRBoundingBoxSubsystem.cs:94>
 		TrackableChanges_1_tF1EF405BDA66D5E67EA993C7A9C0FF1F8A736FA9 L_10 = V_7;
 		return L_10;
 	}
 }
-// Method Definition Index: 90708
+// Method Definition Index: 91541
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 AndroidOpenXRBoundingBoxPovider_TrySetBoundingBoxDetectionMode_m02EC429823D0EE3671ECFEB30653037F18A835FC (AndroidOpenXRBoundingBoxPovider_t819CAD6EA5D5144055D84E14ACD44BECBC786D68* __this, uint32_t ___0_detectionMode, const RuntimeMethod* method) 
 {
 	XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 V_0;
 	memset((&V_0), 0, sizeof(V_0));
+	XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 V_1;
+	memset((&V_1), 0, sizeof(V_1));
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Bounding Box/AndroidOpenXRBoundingBoxSubsystem.cs:98>
 		il2cpp_codegen_initobj((&V_0), sizeof(XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941));
@@ -9134,30 +9558,56 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DE
 		NativeApi_TrySetBoundingBoxDetectionMode_mF4E8F7355A784E72C3DAAB2840DCB8D5C54F8A88(L_0, (&V_0), NULL);
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Bounding Box/AndroidOpenXRBoundingBoxSubsystem.cs:100>
 		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_1 = V_0;
-		return L_1;
+		V_1 = L_1;
+		goto IL_0016;
+	}
+
+IL_0016:
+	{
+		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Bounding Box/AndroidOpenXRBoundingBoxSubsystem.cs:101>
+		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_2 = V_1;
+		return L_2;
 	}
 }
-// Method Definition Index: 90709
+// Method Definition Index: 91542
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t AndroidOpenXRBoundingBoxPovider_GetBoundingBoxDetectionMode_m146FC1740EEC7A2839EFBE5907370FDADC32C0D0 (AndroidOpenXRBoundingBoxPovider_t819CAD6EA5D5144055D84E14ACD44BECBC786D68* __this, const RuntimeMethod* method) 
 {
+	uint32_t V_0 = 0;
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Bounding Box/AndroidOpenXRBoundingBoxSubsystem.cs:105>
 		uint32_t L_0;
 		L_0 = NativeApi_GetBoundingBoxDetectionMode_mE95EBA6959CDC7CCF7D7F9608502CFBB7D7BDDBC(NULL);
-		return L_0;
+		V_0 = L_0;
+		goto IL_0009;
+	}
+
+IL_0009:
+	{
+		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Bounding Box/AndroidOpenXRBoundingBoxSubsystem.cs:106>
+		uint32_t L_1 = V_0;
+		return L_1;
 	}
 }
-// Method Definition Index: 90710
+// Method Definition Index: 91543
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t AndroidOpenXRBoundingBoxPovider_GetSupportedBoundingBoxDetectionModes_m7F0DD679F56FDD7A95906CAC03D116FB471DFF62 (AndroidOpenXRBoundingBoxPovider_t819CAD6EA5D5144055D84E14ACD44BECBC786D68* __this, const RuntimeMethod* method) 
 {
+	uint32_t V_0 = 0;
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Bounding Box/AndroidOpenXRBoundingBoxSubsystem.cs:110>
 		uint32_t L_0;
 		L_0 = NativeApi_GetSupportedBoundingBoxDetectionModes_m8036AD3B1348EC0A2613DD380A13DA707D0B4895(NULL);
-		return L_0;
+		V_0 = L_0;
+		goto IL_0009;
+	}
+
+IL_0009:
+	{
+		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Bounding Box/AndroidOpenXRBoundingBoxSubsystem.cs:111>
+		uint32_t L_1 = V_0;
+		return L_1;
 	}
 }
-// Method Definition Index: 90711
+// Method Definition Index: 91544
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRBoundingBoxPovider_RegisterDescriptor_mBCC5E7A67B824EB08EA46CDFDA68FF660E01DD8A (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9196,7 +9646,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRBoundingBoxPovider_Register
 		return;
 	}
 }
-// Method Definition Index: 90712
+// Method Definition Index: 91545
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRBoundingBoxPovider__ctor_m4A50E479EDA8C12189CBB8380A455742BEE5B6C5 (AndroidOpenXRBoundingBoxPovider_t819CAD6EA5D5144055D84E14ACD44BECBC786D68* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9213,7 +9663,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRBoundingBoxPovider__ctor_m4
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 90713
+// Method Definition Index: 91546
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_Create_mA919135811F6DEE7517CDCDBF270AF114ABD00A1 (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9235,7 +9685,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_Create_mA919135811F6DEE7517CDC
 	#endif
 
 }
-// Method Definition Index: 90714
+// Method Definition Index: 91547
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_Destroy_m325AC647E00AF764DBE00E82F6284C50444E3FD0 (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9257,7 +9707,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_Destroy_m325AC647E00AF764DBE00
 	#endif
 
 }
-// Method Definition Index: 90715
+// Method Definition Index: 91548
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_GetChanges_m966D1F48DEFFBBA2F25F17E3D4B8770176AAB308 (void** ___0_addedPtr, int32_t* ___1_addedCount, void** ___2_updatedPtr, int32_t* ___3_updatedCount, void** ___4_removedPtr, int32_t* ___5_removedCount, int32_t* ___6_elementSize, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9300,7 +9750,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_GetChanges_m966D1F48DEFFBBA2F2
 	*___4_removedPtr = _____4_removedPtr_marshaled_unmarshaled_dereferenced;
 
 }
-// Method Definition Index: 90716
+// Method Definition Index: 91549
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_ClearChanges_mDBA33BD7B59A27AADC2558A26189C1E3D5C51E20 (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9322,7 +9772,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_ClearChanges_mDBA33BD7B59A27AA
 	#endif
 
 }
-// Method Definition Index: 90717
+// Method Definition Index: 91550
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t NativeApi_GetBoundingBoxDetectionMode_mE95EBA6959CDC7CCF7D7F9608502CFBB7D7BDDBC (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9345,7 +9795,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t NativeApi_GetBoundingBoxDetectionMod
 
 	return returnValue;
 }
-// Method Definition Index: 90718
+// Method Definition Index: 91551
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t NativeApi_GetSupportedBoundingBoxDetectionModes_m8036AD3B1348EC0A2613DD380A13DA707D0B4895 (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9368,7 +9818,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t NativeApi_GetSupportedBoundingBoxDet
 
 	return returnValue;
 }
-// Method Definition Index: 90719
+// Method Definition Index: 91552
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_TrySetBoundingBoxDetectionMode_mF4E8F7355A784E72C3DAAB2840DCB8D5C54F8A88 (uint32_t ___0_detectionMode, XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941* ___1_resultStatus, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9398,7 +9848,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_TrySetBoundingBoxDetectionMode
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 90720
+// Method Definition Index: 91553
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARCameraFeature_add_dimmingLevelChanged_m6E9AF872E726F7AB49A42AFB25DBFC304665393D (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9444,7 +9894,7 @@ IL_0006:
 		return;
 	}
 }
-// Method Definition Index: 90721
+// Method Definition Index: 91554
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARCameraFeature_remove_dimmingLevelChanged_m471A1539EDCBF7DCD1148D714FD8CB38B69B9F69 (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9490,7 +9940,7 @@ IL_0006:
 		return;
 	}
 }
-// Method Definition Index: 90722
+// Method Definition Index: 91555
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARCameraFeature_OnSubsystemCreate_mAA5B6544832C9C82B21896098A9F037B072F71A1 (ARCameraFeature_t1513526CA3DC30EBB0E1A6DFB1CF04884714B72C* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9512,7 +9962,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARCameraFeature_OnSubsystemCreate_mAA5B6
 		return;
 	}
 }
-// Method Definition Index: 90723
+// Method Definition Index: 91556
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARCameraFeature_OnSubsystemDestroy_m60A98BC97027DCFC351684BF06E05D79E3C077B0 (ARCameraFeature_t1513526CA3DC30EBB0E1A6DFB1CF04884714B72C* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9528,7 +9978,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARCameraFeature_OnSubsystemDestroy_m60A9
 		return;
 	}
 }
-// Method Definition Index: 90724
+// Method Definition Index: 91557
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARCameraFeature_OnSessionCreate_m21E387359386FD6B9125B6FE854AE7C112491692 (ARCameraFeature_t1513526CA3DC30EBB0E1A6DFB1CF04884714B72C* __this, uint64_t ___0_xrSession, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9553,7 +10003,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARCameraFeature_OnSessionCreate_m21E3873
 		return;
 	}
 }
-// Method Definition Index: 90725
+// Method Definition Index: 91558
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARCameraFeature_OnSessionDestroy_m11CB3C4A405CF737397D8CE0A1C4C49AD13D5874 (ARCameraFeature_t1513526CA3DC30EBB0E1A6DFB1CF04884714B72C* __this, uint64_t ___0_xrSession, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9578,29 +10028,38 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARCameraFeature_OnSessionDestroy_m11CB3C
 		return;
 	}
 }
-// Method Definition Index: 90726
+// Method Definition Index: 91559
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARCameraFeature_OnDimmingLevelChanged_m8BF10408703F6C1C83F26D2BD647AEE02630005A (XrEventDataBaseHeader_t405805FB5A43E3AEB9E98DA2A69EB755995FA3CA* ___0_baseHeader, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
 	if (!s_Il2CppMethodInitialized)
 	{
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ARCameraFeature_t1513526CA3DC30EBB0E1A6DFB1CF04884714B72C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Assert_tDC16963451AC4364803739B73A4477ADCB365863_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	XrEventDataGlobalDimmingLevelChangedANDROID_t0187011B96BB74EEAE527B18D8E00801570742DF V_0;
+	memset((&V_0), 0, sizeof(V_0));
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Camera/ARCameraFeature.cs:105>
 		XrEventDataBaseHeader_t405805FB5A43E3AEB9E98DA2A69EB755995FA3CA* L_0 = ___0_baseHeader;
 		XrEventDataGlobalDimmingLevelChangedANDROID_t0187011B96BB74EEAE527B18D8E00801570742DF L_1 = (*(XrEventDataGlobalDimmingLevelChangedANDROID_t0187011B96BB74EEAE527B18D8E00801570742DF*)L_0);
+		V_0 = L_1;
+		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Camera/ARCameraFeature.cs:106>
+		uint32_t L_2;
+		L_2 = XrEventDataGlobalDimmingLevelChangedANDROID_get_type_m0DD3BF0D2775F48A1408D372C2A867834720F163_inline((&V_0), NULL);
+		il2cpp_codegen_runtime_class_init_inline(Assert_tDC16963451AC4364803739B73A4477ADCB365863_il2cpp_TypeInfo_var);
+		Assert_IsTrue_mE42C53B7220324D1FBAFB7AE48A7D8DD7796A663((bool)((((int32_t)L_2) == ((int32_t)((int32_t)1000796001)))? 1 : 0), NULL);
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Camera/ARCameraFeature.cs:107>
 		il2cpp_codegen_runtime_class_init_inline(ARCameraFeature_t1513526CA3DC30EBB0E1A6DFB1CF04884714B72C_il2cpp_TypeInfo_var);
-		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_2 = ((ARCameraFeature_t1513526CA3DC30EBB0E1A6DFB1CF04884714B72C_StaticFields*)il2cpp_codegen_static_fields_for(ARCameraFeature_t1513526CA3DC30EBB0E1A6DFB1CF04884714B72C_il2cpp_TypeInfo_var))->___dimmingLevelChanged;
-		NullCheck(L_2);
-		Action_Invoke_m7126A54DACA72B845424072887B5F3A51FC3808E_inline(L_2, NULL);
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_3 = ((ARCameraFeature_t1513526CA3DC30EBB0E1A6DFB1CF04884714B72C_StaticFields*)il2cpp_codegen_static_fields_for(ARCameraFeature_t1513526CA3DC30EBB0E1A6DFB1CF04884714B72C_il2cpp_TypeInfo_var))->___dimmingLevelChanged;
+		NullCheck(L_3);
+		Action_Invoke_m7126A54DACA72B845424072887B5F3A51FC3808E_inline(L_3, NULL);
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Camera/ARCameraFeature.cs:108>
 		return;
 	}
 }
-// Method Definition Index: 90727
+// Method Definition Index: 91560
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARCameraFeature_OnEnvironmentBlendModeChange_mBDE4F33543F59B4EF58B122E06194E551704E1BD (ARCameraFeature_t1513526CA3DC30EBB0E1A6DFB1CF04884714B72C* __this, int32_t ___0_xrEnvironmentBlendMode, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9609,43 +10068,73 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARCameraFeature_OnEnvironmentBlendModeCh
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ARCameraFeature_t1513526CA3DC30EBB0E1A6DFB1CF04884714B72C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
+	bool V_1 = false;
+	int32_t G_B3_0 = 0;
+	int32_t G_B8_0 = 0;
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Camera/ARCameraFeature.cs:116>
 		il2cpp_codegen_runtime_class_init_inline(ARCameraFeature_t1513526CA3DC30EBB0E1A6DFB1CF04884714B72C_il2cpp_TypeInfo_var);
 		bool L_0 = ((ARCameraFeature_t1513526CA3DC30EBB0E1A6DFB1CF04884714B72C_StaticFields*)il2cpp_codegen_static_fields_for(ARCameraFeature_t1513526CA3DC30EBB0E1A6DFB1CF04884714B72C_il2cpp_TypeInfo_var))->___s_PassthroughEnabled;
 		if (!L_0)
 		{
-			goto IL_0012;
+			goto IL_0011;
 		}
 	}
 	{
 		int32_t L_1 = ___0_xrEnvironmentBlendMode;
-		if ((((int32_t)L_1) == ((int32_t)3)))
+		G_B3_0 = ((((int32_t)((((int32_t)L_1) == ((int32_t)3))? 1 : 0)) == ((int32_t)0))? 1 : 0);
+		goto IL_0012;
+	}
+
+IL_0011:
+	{
+		G_B3_0 = 0;
+	}
+
+IL_0012:
+	{
+		V_0 = (bool)G_B3_0;
+		bool L_2 = V_0;
+		if (!L_2)
 		{
-			goto IL_0012;
+			goto IL_001f;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Camera/ARCameraFeature.cs:117>
 		OpenXRFeature_SetEnvironmentBlendMode_m33AC1FB6596D1A464FE1B1A84A33E22D62457315(3, NULL);
-		return;
+		goto IL_003b;
 	}
 
-IL_0012:
+IL_001f:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Camera/ARCameraFeature.cs:119>
 		il2cpp_codegen_runtime_class_init_inline(ARCameraFeature_t1513526CA3DC30EBB0E1A6DFB1CF04884714B72C_il2cpp_TypeInfo_var);
-		bool L_2 = ((ARCameraFeature_t1513526CA3DC30EBB0E1A6DFB1CF04884714B72C_StaticFields*)il2cpp_codegen_static_fields_for(ARCameraFeature_t1513526CA3DC30EBB0E1A6DFB1CF04884714B72C_il2cpp_TypeInfo_var))->___s_PassthroughEnabled;
-		if (L_2)
+		bool L_3 = ((ARCameraFeature_t1513526CA3DC30EBB0E1A6DFB1CF04884714B72C_StaticFields*)il2cpp_codegen_static_fields_for(ARCameraFeature_t1513526CA3DC30EBB0E1A6DFB1CF04884714B72C_il2cpp_TypeInfo_var))->___s_PassthroughEnabled;
+		if (L_3)
 		{
-			goto IL_0023;
+			goto IL_002f;
 		}
 	}
 	{
-		int32_t L_3 = ___0_xrEnvironmentBlendMode;
-		if ((((int32_t)L_3) == ((int32_t)1)))
+		int32_t L_4 = ___0_xrEnvironmentBlendMode;
+		G_B8_0 = ((((int32_t)((((int32_t)L_4) == ((int32_t)1))? 1 : 0)) == ((int32_t)0))? 1 : 0);
+		goto IL_0030;
+	}
+
+IL_002f:
+	{
+		G_B8_0 = 0;
+	}
+
+IL_0030:
+	{
+		V_1 = (bool)G_B8_0;
+		bool L_5 = V_1;
+		if (!L_5)
 		{
-			goto IL_0023;
+			goto IL_003b;
 		}
 	}
 	{
@@ -9653,13 +10142,13 @@ IL_0012:
 		OpenXRFeature_SetEnvironmentBlendMode_m33AC1FB6596D1A464FE1B1A84A33E22D62457315(1, NULL);
 	}
 
-IL_0023:
+IL_003b:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Camera/ARCameraFeature.cs:121>
 		return;
 	}
 }
-// Method Definition Index: 90728
+// Method Definition Index: 91561
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARCameraFeature_SetPassthrough_m860C557076D48A7C6691475385C2A5A7E1DFF6E4 (bool ___0_active, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9678,27 +10167,27 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARCameraFeature_SetPassthrough_m860C5570
 		bool L_1 = ___0_active;
 		if (L_1)
 		{
-			goto IL_000c;
+			goto IL_000d;
 		}
 	}
 	{
 		G_B3_0 = 1;
-		goto IL_000d;
+		goto IL_000e;
 	}
 
-IL_000c:
+IL_000d:
 	{
 		G_B3_0 = 3;
 	}
 
-IL_000d:
+IL_000e:
 	{
 		OpenXRFeature_SetEnvironmentBlendMode_m33AC1FB6596D1A464FE1B1A84A33E22D62457315(G_B3_0, NULL);
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Camera/ARCameraFeature.cs:130>
 		return;
 	}
 }
-// Method Definition Index: 90729
+// Method Definition Index: 91562
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ARCameraFeature_GetPassthrough_mBCAB489AD78BDF1800331A74815BBC7F6472CB29 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9707,14 +10196,23 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ARCameraFeature_GetPassthrough_mBCAB489A
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ARCameraFeature_t1513526CA3DC30EBB0E1A6DFB1CF04884714B72C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Camera/ARCameraFeature.cs:134>
 		il2cpp_codegen_runtime_class_init_inline(ARCameraFeature_t1513526CA3DC30EBB0E1A6DFB1CF04884714B72C_il2cpp_TypeInfo_var);
 		bool L_0 = ((ARCameraFeature_t1513526CA3DC30EBB0E1A6DFB1CF04884714B72C_StaticFields*)il2cpp_codegen_static_fields_for(ARCameraFeature_t1513526CA3DC30EBB0E1A6DFB1CF04884714B72C_il2cpp_TypeInfo_var))->___s_PassthroughEnabled;
-		return L_0;
+		V_0 = L_0;
+		goto IL_0009;
+	}
+
+IL_0009:
+	{
+		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Camera/ARCameraFeature.cs:135>
+		bool L_1 = V_0;
+		return L_1;
 	}
 }
-// Method Definition Index: 90730
+// Method Definition Index: 91563
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 ARCameraFeature_ValidateDimmingExtension_m7884243DC5A8706A66776360A45A3F8D760B48F5 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9725,13 +10223,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DE
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralA7CC228A897216EE04E888F5852E7E6FF7826A84);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
+	XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 V_1;
+	memset((&V_1), 0, sizeof(V_1));
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Camera/ARCameraFeature.cs:139>
 		bool L_0;
 		L_0 = OpenXRRuntime_IsExtensionEnabled_mF0C6FC95EDFD8DA6C5A838EA2053C06F657A2EE5(_stringLiteral75DA89072AB5F270E299F56AD47A87259F2F1A30, NULL);
-		if (L_0)
+		V_0 = (bool)((((int32_t)L_0) == ((int32_t)0))? 1 : 0);
+		bool L_1 = V_0;
+		if (!L_1)
 		{
-			goto IL_001e;
+			goto IL_0028;
 		}
 	}
 	{
@@ -9739,22 +10242,31 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DE
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_LogWarning_m33EF1B897E0C7C6FF538989610BFAFFEF4628CA9(_stringLiteralA7CC228A897216EE04E888F5852E7E6FF7826A84, NULL);
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Camera/ARCameraFeature.cs:142>
-		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_1;
-		memset((&L_1), 0, sizeof(L_1));
-		XRResultStatus__ctor_m975A0ECD0F8CD81851F734A4421021FA780715A8((&L_1), ((int32_t)-6), NULL);
-		return L_1;
-	}
-
-IL_001e:
-	{
-		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Camera/ARCameraFeature.cs:144>
 		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_2;
 		memset((&L_2), 0, sizeof(L_2));
-		XRResultStatus__ctor_m975A0ECD0F8CD81851F734A4421021FA780715A8((&L_2), 0, NULL);
-		return L_2;
+		XRResultStatus__ctor_m975A0ECD0F8CD81851F734A4421021FA780715A8((&L_2), ((int32_t)-6), NULL);
+		V_1 = L_2;
+		goto IL_0031;
+	}
+
+IL_0028:
+	{
+		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Camera/ARCameraFeature.cs:144>
+		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_3;
+		memset((&L_3), 0, sizeof(L_3));
+		XRResultStatus__ctor_m975A0ECD0F8CD81851F734A4421021FA780715A8((&L_3), 0, NULL);
+		V_1 = L_3;
+		goto IL_0031;
+	}
+
+IL_0031:
+	{
+		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Camera/ARCameraFeature.cs:145>
+		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_4 = V_1;
+		return L_4;
 	}
 }
-// Method Definition Index: 90731
+// Method Definition Index: 91564
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Result_1_tD43552713867C6F85601E60D2DD4A0F75528EB44 ARCameraFeature_TryGetSupportedDimmingLevels_m33A2E3314D37011C65B52FAA8AA98BFAAC76FBA4 (int32_t ___0_allocator, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9779,8 +10291,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Result_1_tD43552713867C6F85601E60D2DD4A0F7552
 	memset((&V_2), 0, sizeof(V_2));
 	NativeArray_1_t3848EE4B6647317212A754634DE6DBC90B99FBEF V_3;
 	memset((&V_3), 0, sizeof(V_3));
-	NativeArray_1_t3848EE4B6647317212A754634DE6DBC90B99FBEF V_4;
-	memset((&V_4), 0, sizeof(V_4));
+	bool V_4 = false;
+	NativeArray_1_t3848EE4B6647317212A754634DE6DBC90B99FBEF V_5;
+	memset((&V_5), 0, sizeof(V_5));
+	Result_1_tD43552713867C6F85601E60D2DD4A0F75528EB44 V_6;
+	memset((&V_6), 0, sizeof(V_6));
+	bool V_7 = false;
+	bool V_8 = false;
+	bool V_9 = false;
+	bool V_10 = false;
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Camera/ARCameraFeature.cs:159>
 		il2cpp_codegen_runtime_class_init_inline(ARCameraFeature_t1513526CA3DC30EBB0E1A6DFB1CF04884714B72C_il2cpp_TypeInfo_var);
@@ -9790,176 +10309,199 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Result_1_tD43552713867C6F85601E60D2DD4A0F7552
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Camera/ARCameraFeature.cs:160>
 		bool L_1;
 		L_1 = XRResultStatus_IsError_m6C0D2364D12EC6616288E7CFD60A9537C58D6FE8((&V_0), NULL);
-		if (!L_1)
+		V_4 = L_1;
+		bool L_2 = V_4;
+		if (!L_2)
 		{
-			goto IL_0020;
+			goto IL_002b;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Camera/ARCameraFeature.cs:161>
-		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_2 = V_0;
-		il2cpp_codegen_initobj((&V_4), sizeof(NativeArray_1_t3848EE4B6647317212A754634DE6DBC90B99FBEF));
-		NativeArray_1_t3848EE4B6647317212A754634DE6DBC90B99FBEF L_3 = V_4;
-		Result_1_tD43552713867C6F85601E60D2DD4A0F75528EB44 L_4;
-		memset((&L_4), 0, sizeof(L_4));
-		Result_1__ctor_mBFB10FF6AFF0364621880C49574B92A3A950B309((&L_4), L_2, L_3, Result_1__ctor_mBFB10FF6AFF0364621880C49574B92A3A950B309_RuntimeMethod_var);
-		return L_4;
+		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_3 = V_0;
+		il2cpp_codegen_initobj((&V_5), sizeof(NativeArray_1_t3848EE4B6647317212A754634DE6DBC90B99FBEF));
+		NativeArray_1_t3848EE4B6647317212A754634DE6DBC90B99FBEF L_4 = V_5;
+		Result_1_tD43552713867C6F85601E60D2DD4A0F75528EB44 L_5;
+		memset((&L_5), 0, sizeof(L_5));
+		Result_1__ctor_mBFB10FF6AFF0364621880C49574B92A3A950B309((&L_5), L_3, L_4, Result_1__ctor_mBFB10FF6AFF0364621880C49574B92A3A950B309_RuntimeMethod_var);
+		V_6 = L_5;
+		goto IL_015e;
 	}
 
-IL_0020:
+IL_002b:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Camera/ARCameraFeature.cs:163>
 		V_1 = 0;
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Camera/ARCameraFeature.cs:164>
-		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_5;
-		L_5 = NativeApi_TryGetSupportedDimmingLevelsCount_m3F68C485BC8412DDBA85A925AA85FF35AC63F97A((&V_1), NULL);
-		V_2 = L_5;
+		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_6;
+		L_6 = NativeApi_TryGetSupportedDimmingLevelsCount_m3F68C485BC8412DDBA85A925AA85FF35AC63F97A((&V_1), NULL);
+		V_2 = L_6;
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Camera/ARCameraFeature.cs:165>
-		bool L_6;
-		L_6 = XRResultStatus_IsError_m6C0D2364D12EC6616288E7CFD60A9537C58D6FE8((&V_2), NULL);
-		if (!L_6)
+		bool L_7;
+		L_7 = XRResultStatus_IsError_m6C0D2364D12EC6616288E7CFD60A9537C58D6FE8((&V_2), NULL);
+		V_7 = L_7;
+		bool L_8 = V_7;
+		if (!L_8)
 		{
-			goto IL_006b;
+			goto IL_0082;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Camera/ARCameraFeature.cs:167>
-		int32_t L_7;
-		L_7 = XRResultStatus_get_statusCode_m2E3CD927B0CCE57E915A7CC4EE384EB84B44D1AA_inline((&V_2), NULL);
-		int32_t L_8 = L_7;
-		RuntimeObject* L_9 = Box(StatusCode_tB2BCF980A5E9E723CE4E05146B7F9CC89EB5BF4B_il2cpp_TypeInfo_var, &L_8);
-		int32_t L_10;
-		L_10 = XRResultStatus_get_nativeStatusCode_m58E220BF58FFB6EAEDF2D30F00803726FC23F948_inline((&V_2), NULL);
-		int32_t L_11 = L_10;
-		RuntimeObject* L_12 = Box(il2cpp_defaults.int32_class, &L_11);
-		String_t* L_13;
-		L_13 = String_Format_mFB7DA489BD99F4670881FF50EC017BFB0A5C0987(_stringLiteral0D93EC61DB39BA814E3ED0FDDAFE225C5133F768, L_9, L_12, NULL);
+		int32_t L_9;
+		L_9 = XRResultStatus_get_statusCode_m2E3CD927B0CCE57E915A7CC4EE384EB84B44D1AA_inline((&V_2), NULL);
+		int32_t L_10 = L_9;
+		RuntimeObject* L_11 = Box(StatusCode_tB2BCF980A5E9E723CE4E05146B7F9CC89EB5BF4B_il2cpp_TypeInfo_var, &L_10);
+		int32_t L_12;
+		L_12 = XRResultStatus_get_nativeStatusCode_m58E220BF58FFB6EAEDF2D30F00803726FC23F948_inline((&V_2), NULL);
+		int32_t L_13 = L_12;
+		RuntimeObject* L_14 = Box(il2cpp_defaults.int32_class, &L_13);
+		String_t* L_15;
+		L_15 = String_Format_mFB7DA489BD99F4670881FF50EC017BFB0A5C0987(_stringLiteral0D93EC61DB39BA814E3ED0FDDAFE225C5133F768, L_11, L_14, NULL);
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
-		Debug_LogError_mB00B2B4468EF3CAF041B038D840820FB84C924B2(L_13, NULL);
+		Debug_LogError_mB00B2B4468EF3CAF041B038D840820FB84C924B2(L_15, NULL);
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Camera/ARCameraFeature.cs:168>
-		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_14 = V_2;
-		il2cpp_codegen_initobj((&V_4), sizeof(NativeArray_1_t3848EE4B6647317212A754634DE6DBC90B99FBEF));
-		NativeArray_1_t3848EE4B6647317212A754634DE6DBC90B99FBEF L_15 = V_4;
-		Result_1_tD43552713867C6F85601E60D2DD4A0F75528EB44 L_16;
-		memset((&L_16), 0, sizeof(L_16));
-		Result_1__ctor_mBFB10FF6AFF0364621880C49574B92A3A950B309((&L_16), L_14, L_15, Result_1__ctor_mBFB10FF6AFF0364621880C49574B92A3A950B309_RuntimeMethod_var);
-		return L_16;
+		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_16 = V_2;
+		il2cpp_codegen_initobj((&V_5), sizeof(NativeArray_1_t3848EE4B6647317212A754634DE6DBC90B99FBEF));
+		NativeArray_1_t3848EE4B6647317212A754634DE6DBC90B99FBEF L_17 = V_5;
+		Result_1_tD43552713867C6F85601E60D2DD4A0F75528EB44 L_18;
+		memset((&L_18), 0, sizeof(L_18));
+		Result_1__ctor_mBFB10FF6AFF0364621880C49574B92A3A950B309((&L_18), L_16, L_17, Result_1__ctor_mBFB10FF6AFF0364621880C49574B92A3A950B309_RuntimeMethod_var);
+		V_6 = L_18;
+		goto IL_015e;
 	}
 
-IL_006b:
+IL_0082:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Camera/ARCameraFeature.cs:171>
-		uint32_t L_17 = V_1;
-		if (L_17)
+		uint32_t L_19 = V_1;
+		V_8 = (bool)((((int32_t)L_19) == ((int32_t)0))? 1 : 0);
+		bool L_20 = V_8;
+		if (!L_20)
 		{
-			goto IL_007d;
+			goto IL_00a1;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Camera/ARCameraFeature.cs:172>
-		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_18 = V_2;
-		int32_t L_19 = ___0_allocator;
-		NativeArray_1_t3848EE4B6647317212A754634DE6DBC90B99FBEF L_20;
-		memset((&L_20), 0, sizeof(L_20));
-		NativeArray_1__ctor_m4D540A81E1062EEC2C4B0697A34A4EEFB9BC9004((&L_20), 0, L_19, 1, NativeArray_1__ctor_m4D540A81E1062EEC2C4B0697A34A4EEFB9BC9004_RuntimeMethod_var);
-		Result_1_tD43552713867C6F85601E60D2DD4A0F75528EB44 L_21;
-		memset((&L_21), 0, sizeof(L_21));
-		Result_1__ctor_mBFB10FF6AFF0364621880C49574B92A3A950B309((&L_21), L_18, L_20, Result_1__ctor_mBFB10FF6AFF0364621880C49574B92A3A950B309_RuntimeMethod_var);
-		return L_21;
+		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_21 = V_2;
+		int32_t L_22 = ___0_allocator;
+		NativeArray_1_t3848EE4B6647317212A754634DE6DBC90B99FBEF L_23;
+		memset((&L_23), 0, sizeof(L_23));
+		NativeArray_1__ctor_m4D540A81E1062EEC2C4B0697A34A4EEFB9BC9004((&L_23), 0, L_22, 1, NativeArray_1__ctor_m4D540A81E1062EEC2C4B0697A34A4EEFB9BC9004_RuntimeMethod_var);
+		Result_1_tD43552713867C6F85601E60D2DD4A0F75528EB44 L_24;
+		memset((&L_24), 0, sizeof(L_24));
+		Result_1__ctor_mBFB10FF6AFF0364621880C49574B92A3A950B309((&L_24), L_21, L_23, Result_1__ctor_mBFB10FF6AFF0364621880C49574B92A3A950B309_RuntimeMethod_var);
+		V_6 = L_24;
+		goto IL_015e;
 	}
 
-IL_007d:
+IL_00a1:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Camera/ARCameraFeature.cs:174>
-		uint32_t L_22 = V_1;
-		if ((!(((uint32_t)L_22) > ((uint32_t)((int32_t)2147483647LL)))))
+		uint32_t L_25 = V_1;
+		V_9 = (bool)((!(((uint32_t)L_25) <= ((uint32_t)((int32_t)2147483647LL))))? 1 : 0);
+		bool L_26 = V_9;
+		if (!L_26)
 		{
-			goto IL_00bb;
+			goto IL_00ea;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Camera/ARCameraFeature.cs:176>
-		uint32_t L_23 = V_1;
-		uint32_t L_24 = L_23;
-		RuntimeObject* L_25 = Box(il2cpp_defaults.uint32_class, &L_24);
-		int32_t L_26 = ((int32_t)2147483647LL);
-		RuntimeObject* L_27 = Box(il2cpp_defaults.int32_class, &L_26);
-		String_t* L_28;
-		L_28 = String_Format_mFB7DA489BD99F4670881FF50EC017BFB0A5C0987(_stringLiteral025F74F57D2C5AF1C2B1960748F17CE287ADDC5D, L_25, L_27, NULL);
+		uint32_t L_27 = V_1;
+		uint32_t L_28 = L_27;
+		RuntimeObject* L_29 = Box(il2cpp_defaults.uint32_class, &L_28);
+		int32_t L_30 = ((int32_t)2147483647LL);
+		RuntimeObject* L_31 = Box(il2cpp_defaults.int32_class, &L_30);
+		String_t* L_32;
+		L_32 = String_Format_mFB7DA489BD99F4670881FF50EC017BFB0A5C0987(_stringLiteral025F74F57D2C5AF1C2B1960748F17CE287ADDC5D, L_29, L_31, NULL);
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
-		Debug_LogError_mB00B2B4468EF3CAF041B038D840820FB84C924B2(L_28, NULL);
+		Debug_LogError_mB00B2B4468EF3CAF041B038D840820FB84C924B2(L_32, NULL);
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Camera/ARCameraFeature.cs:177>
-		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_29;
-		memset((&L_29), 0, sizeof(L_29));
-		XRResultStatus__ctor_m975A0ECD0F8CD81851F734A4421021FA780715A8((&L_29), ((int32_t)-2), NULL);
-		il2cpp_codegen_initobj((&V_4), sizeof(NativeArray_1_t3848EE4B6647317212A754634DE6DBC90B99FBEF));
-		NativeArray_1_t3848EE4B6647317212A754634DE6DBC90B99FBEF L_30 = V_4;
-		Result_1_tD43552713867C6F85601E60D2DD4A0F75528EB44 L_31;
-		memset((&L_31), 0, sizeof(L_31));
-		Result_1__ctor_mBFB10FF6AFF0364621880C49574B92A3A950B309((&L_31), L_29, L_30, Result_1__ctor_mBFB10FF6AFF0364621880C49574B92A3A950B309_RuntimeMethod_var);
-		return L_31;
+		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_33;
+		memset((&L_33), 0, sizeof(L_33));
+		XRResultStatus__ctor_m975A0ECD0F8CD81851F734A4421021FA780715A8((&L_33), ((int32_t)-2), NULL);
+		il2cpp_codegen_initobj((&V_5), sizeof(NativeArray_1_t3848EE4B6647317212A754634DE6DBC90B99FBEF));
+		NativeArray_1_t3848EE4B6647317212A754634DE6DBC90B99FBEF L_34 = V_5;
+		Result_1_tD43552713867C6F85601E60D2DD4A0F75528EB44 L_35;
+		memset((&L_35), 0, sizeof(L_35));
+		Result_1__ctor_mBFB10FF6AFF0364621880C49574B92A3A950B309((&L_35), L_33, L_34, Result_1__ctor_mBFB10FF6AFF0364621880C49574B92A3A950B309_RuntimeMethod_var);
+		V_6 = L_35;
+		goto IL_015e;
 	}
 
-IL_00bb:
+IL_00ea:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Camera/ARCameraFeature.cs:180>
-		uint32_t L_32 = V_1;
-		int32_t L_33 = ___0_allocator;
-		NativeArray_1__ctor_m4D540A81E1062EEC2C4B0697A34A4EEFB9BC9004((&V_3), L_32, L_33, 1, NativeArray_1__ctor_m4D540A81E1062EEC2C4B0697A34A4EEFB9BC9004_RuntimeMethod_var);
-		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Camera/ARCameraFeature.cs:181>
-		NativeArray_1_t3848EE4B6647317212A754634DE6DBC90B99FBEF L_34 = V_3;
-		void* L_35;
-		L_35 = NativeArrayUnsafeUtility_GetUnsafePtr_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_m390EFBCA8A0D0562B6B28C5CFE8947408E4DC14F(L_34, NativeArrayUnsafeUtility_GetUnsafePtr_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_m390EFBCA8A0D0562B6B28C5CFE8947408E4DC14F_RuntimeMethod_var);
 		uint32_t L_36 = V_1;
-		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_37;
-		L_37 = NativeApi_TryGetSupportedDimmingLevels_mBEF9B9319AACDFC69F609D98188E5492CB540BDF(L_35, L_36, NULL);
-		V_2 = L_37;
+		int32_t L_37 = ___0_allocator;
+		NativeArray_1__ctor_m4D540A81E1062EEC2C4B0697A34A4EEFB9BC9004((&V_3), L_36, L_37, 1, NativeArray_1__ctor_m4D540A81E1062EEC2C4B0697A34A4EEFB9BC9004_RuntimeMethod_var);
+		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Camera/ARCameraFeature.cs:181>
+		NativeArray_1_t3848EE4B6647317212A754634DE6DBC90B99FBEF L_38 = V_3;
+		void* L_39;
+		L_39 = NativeArrayUnsafeUtility_GetUnsafePtr_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_m390EFBCA8A0D0562B6B28C5CFE8947408E4DC14F(L_38, NativeArrayUnsafeUtility_GetUnsafePtr_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_m390EFBCA8A0D0562B6B28C5CFE8947408E4DC14F_RuntimeMethod_var);
+		uint32_t L_40 = V_1;
+		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_41;
+		L_41 = NativeApi_TryGetSupportedDimmingLevels_mBEF9B9319AACDFC69F609D98188E5492CB540BDF(L_39, L_40, NULL);
+		V_2 = L_41;
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Camera/ARCameraFeature.cs:182>
-		bool L_38;
-		L_38 = XRResultStatus_IsError_m6C0D2364D12EC6616288E7CFD60A9537C58D6FE8((&V_2), NULL);
-		if (!L_38)
+		bool L_42;
+		L_42 = XRResultStatus_IsError_m6C0D2364D12EC6616288E7CFD60A9537C58D6FE8((&V_2), NULL);
+		V_10 = L_42;
+		bool L_43 = V_10;
+		if (!L_43)
 		{
-			goto IL_011a;
+			goto IL_0153;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Camera/ARCameraFeature.cs:184>
-		int32_t L_39;
-		L_39 = XRResultStatus_get_statusCode_m2E3CD927B0CCE57E915A7CC4EE384EB84B44D1AA_inline((&V_2), NULL);
-		int32_t L_40 = L_39;
-		RuntimeObject* L_41 = Box(StatusCode_tB2BCF980A5E9E723CE4E05146B7F9CC89EB5BF4B_il2cpp_TypeInfo_var, &L_40);
-		int32_t L_42;
-		L_42 = XRResultStatus_get_nativeStatusCode_m58E220BF58FFB6EAEDF2D30F00803726FC23F948_inline((&V_2), NULL);
-		int32_t L_43 = L_42;
-		RuntimeObject* L_44 = Box(il2cpp_defaults.int32_class, &L_43);
-		String_t* L_45;
-		L_45 = String_Format_mFB7DA489BD99F4670881FF50EC017BFB0A5C0987(_stringLiteral6F954E9FA419C9516E0E6E55B2F99D5977BB949C, L_41, L_44, NULL);
+		int32_t L_44;
+		L_44 = XRResultStatus_get_statusCode_m2E3CD927B0CCE57E915A7CC4EE384EB84B44D1AA_inline((&V_2), NULL);
+		int32_t L_45 = L_44;
+		RuntimeObject* L_46 = Box(StatusCode_tB2BCF980A5E9E723CE4E05146B7F9CC89EB5BF4B_il2cpp_TypeInfo_var, &L_45);
+		int32_t L_47;
+		L_47 = XRResultStatus_get_nativeStatusCode_m58E220BF58FFB6EAEDF2D30F00803726FC23F948_inline((&V_2), NULL);
+		int32_t L_48 = L_47;
+		RuntimeObject* L_49 = Box(il2cpp_defaults.int32_class, &L_48);
+		String_t* L_50;
+		L_50 = String_Format_mFB7DA489BD99F4670881FF50EC017BFB0A5C0987(_stringLiteral6F954E9FA419C9516E0E6E55B2F99D5977BB949C, L_46, L_49, NULL);
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
-		Debug_LogError_mB00B2B4468EF3CAF041B038D840820FB84C924B2(L_45, NULL);
+		Debug_LogError_mB00B2B4468EF3CAF041B038D840820FB84C924B2(L_50, NULL);
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Camera/ARCameraFeature.cs:185>
 		NativeArray_1_Dispose_mC07280A768D065A052D995F3E6175A27CD62E1F6((&V_3), NativeArray_1_Dispose_mC07280A768D065A052D995F3E6175A27CD62E1F6_RuntimeMethod_var);
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Camera/ARCameraFeature.cs:186>
-		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_46 = V_2;
-		il2cpp_codegen_initobj((&V_4), sizeof(NativeArray_1_t3848EE4B6647317212A754634DE6DBC90B99FBEF));
-		NativeArray_1_t3848EE4B6647317212A754634DE6DBC90B99FBEF L_47 = V_4;
-		Result_1_tD43552713867C6F85601E60D2DD4A0F75528EB44 L_48;
-		memset((&L_48), 0, sizeof(L_48));
-		Result_1__ctor_mBFB10FF6AFF0364621880C49574B92A3A950B309((&L_48), L_46, L_47, Result_1__ctor_mBFB10FF6AFF0364621880C49574B92A3A950B309_RuntimeMethod_var);
-		return L_48;
+		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_51 = V_2;
+		il2cpp_codegen_initobj((&V_5), sizeof(NativeArray_1_t3848EE4B6647317212A754634DE6DBC90B99FBEF));
+		NativeArray_1_t3848EE4B6647317212A754634DE6DBC90B99FBEF L_52 = V_5;
+		Result_1_tD43552713867C6F85601E60D2DD4A0F75528EB44 L_53;
+		memset((&L_53), 0, sizeof(L_53));
+		Result_1__ctor_mBFB10FF6AFF0364621880C49574B92A3A950B309((&L_53), L_51, L_52, Result_1__ctor_mBFB10FF6AFF0364621880C49574B92A3A950B309_RuntimeMethod_var);
+		V_6 = L_53;
+		goto IL_015e;
 	}
 
-IL_011a:
+IL_0153:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Camera/ARCameraFeature.cs:189>
-		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_49 = V_2;
-		NativeArray_1_t3848EE4B6647317212A754634DE6DBC90B99FBEF L_50 = V_3;
-		Result_1_tD43552713867C6F85601E60D2DD4A0F75528EB44 L_51;
-		memset((&L_51), 0, sizeof(L_51));
-		Result_1__ctor_mBFB10FF6AFF0364621880C49574B92A3A950B309((&L_51), L_49, L_50, Result_1__ctor_mBFB10FF6AFF0364621880C49574B92A3A950B309_RuntimeMethod_var);
-		return L_51;
+		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_54 = V_2;
+		NativeArray_1_t3848EE4B6647317212A754634DE6DBC90B99FBEF L_55 = V_3;
+		Result_1_tD43552713867C6F85601E60D2DD4A0F75528EB44 L_56;
+		memset((&L_56), 0, sizeof(L_56));
+		Result_1__ctor_mBFB10FF6AFF0364621880C49574B92A3A950B309((&L_56), L_54, L_55, Result_1__ctor_mBFB10FF6AFF0364621880C49574B92A3A950B309_RuntimeMethod_var);
+		V_6 = L_56;
+		goto IL_015e;
+	}
+
+IL_015e:
+	{
+		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Camera/ARCameraFeature.cs:190>
+		Result_1_tD43552713867C6F85601E60D2DD4A0F75528EB44 L_57 = V_6;
+		return L_57;
 	}
 }
-// Method Definition Index: 90732
+// Method Definition Index: 91565
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Result_1_t1FB62058B8E64118FD873FA88B25AF873665520D ARCameraFeature_TryGetGlobalDimmingLevel_mCA366524553319F2F92C2445584FEF3931D41C2B (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9972,6 +10514,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Result_1_t1FB62058B8E64118FD873FA88B25AF87366
 	XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	float V_1 = 0.0f;
+	XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 V_2;
+	memset((&V_2), 0, sizeof(V_2));
+	bool V_3 = false;
+	Result_1_t1FB62058B8E64118FD873FA88B25AF873665520D V_4;
+	memset((&V_4), 0, sizeof(V_4));
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Camera/ARCameraFeature.cs:201>
 		il2cpp_codegen_runtime_class_init_inline(ARCameraFeature_t1513526CA3DC30EBB0E1A6DFB1CF04884714B72C_il2cpp_TypeInfo_var);
@@ -9981,36 +10528,49 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Result_1_t1FB62058B8E64118FD873FA88B25AF87366
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Camera/ARCameraFeature.cs:202>
 		bool L_1;
 		L_1 = XRResultStatus_IsError_m6C0D2364D12EC6616288E7CFD60A9537C58D6FE8((&V_0), NULL);
-		if (!L_1)
+		V_3 = L_1;
+		bool L_2 = V_3;
+		if (!L_2)
 		{
-			goto IL_001b;
+			goto IL_0022;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Camera/ARCameraFeature.cs:204>
-		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_2 = V_0;
-		Result_1_t1FB62058B8E64118FD873FA88B25AF873665520D L_3;
-		memset((&L_3), 0, sizeof(L_3));
-		Result_1__ctor_m917907E7D8346F1C3DEBE3C6BA5D2D0911C1FDEC((&L_3), L_2, (0.0f), Result_1__ctor_m917907E7D8346F1C3DEBE3C6BA5D2D0911C1FDEC_RuntimeMethod_var);
-		return L_3;
+		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_3 = V_0;
+		Result_1_t1FB62058B8E64118FD873FA88B25AF873665520D L_4;
+		memset((&L_4), 0, sizeof(L_4));
+		Result_1__ctor_m917907E7D8346F1C3DEBE3C6BA5D2D0911C1FDEC((&L_4), L_3, (0.0f), Result_1__ctor_m917907E7D8346F1C3DEBE3C6BA5D2D0911C1FDEC_RuntimeMethod_var);
+		V_4 = L_4;
+		goto IL_003b;
 	}
 
-IL_001b:
+IL_0022:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Camera/ARCameraFeature.cs:207>
 		V_1 = (0.0f);
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Camera/ARCameraFeature.cs:208>
-		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_4;
-		L_4 = NativeApi_TryGetGlobalDimmingLevelNative_m511D7790F950DB8AD1086A7F3015278DDB14E13B((&V_1), NULL);
+		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_5;
+		L_5 = NativeApi_TryGetGlobalDimmingLevelNative_m511D7790F950DB8AD1086A7F3015278DDB14E13B((&V_1), NULL);
+		V_2 = L_5;
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Camera/ARCameraFeature.cs:209>
-		float L_5 = V_1;
-		Result_1_t1FB62058B8E64118FD873FA88B25AF873665520D L_6;
-		memset((&L_6), 0, sizeof(L_6));
-		Result_1__ctor_m917907E7D8346F1C3DEBE3C6BA5D2D0911C1FDEC((&L_6), L_4, L_5, Result_1__ctor_m917907E7D8346F1C3DEBE3C6BA5D2D0911C1FDEC_RuntimeMethod_var);
-		return L_6;
+		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_6 = V_2;
+		float L_7 = V_1;
+		Result_1_t1FB62058B8E64118FD873FA88B25AF873665520D L_8;
+		memset((&L_8), 0, sizeof(L_8));
+		Result_1__ctor_m917907E7D8346F1C3DEBE3C6BA5D2D0911C1FDEC((&L_8), L_6, L_7, Result_1__ctor_m917907E7D8346F1C3DEBE3C6BA5D2D0911C1FDEC_RuntimeMethod_var);
+		V_4 = L_8;
+		goto IL_003b;
+	}
+
+IL_003b:
+	{
+		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Camera/ARCameraFeature.cs:210>
+		Result_1_t1FB62058B8E64118FD873FA88B25AF873665520D L_9 = V_4;
+		return L_9;
 	}
 }
-// Method Definition Index: 90733
+// Method Definition Index: 91566
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 ARCameraFeature_TryRequestGlobalDimmingLevel_m6B9695E0E458AF04F95AC21E9032DD7988FFC435 (float ___0_dimmingLevel, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10021,6 +10581,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DE
 	}
 	XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 V_0;
 	memset((&V_0), 0, sizeof(V_0));
+	bool V_1 = false;
+	XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 V_2;
+	memset((&V_2), 0, sizeof(V_2));
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Camera/ARCameraFeature.cs:227>
 		il2cpp_codegen_runtime_class_init_inline(ARCameraFeature_t1513526CA3DC30EBB0E1A6DFB1CF04884714B72C_il2cpp_TypeInfo_var);
@@ -10030,29 +10593,40 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DE
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Camera/ARCameraFeature.cs:228>
 		bool L_1;
 		L_1 = XRResultStatus_IsError_m6C0D2364D12EC6616288E7CFD60A9537C58D6FE8((&V_0), NULL);
-		if (!L_1)
+		V_1 = L_1;
+		bool L_2 = V_1;
+		if (!L_2)
 		{
-			goto IL_0011;
+			goto IL_0016;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Camera/ARCameraFeature.cs:229>
-		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_2 = V_0;
-		return L_2;
+		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_3 = V_0;
+		V_2 = L_3;
+		goto IL_0024;
 	}
 
-IL_0011:
+IL_0016:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Camera/ARCameraFeature.cs:231>
-		float L_3 = ___0_dimmingLevel;
-		float L_4;
-		L_4 = Mathf_Clamp01_mA7E048DBDA832D399A581BE4D6DED9FA44CE0F14_inline(L_3, NULL);
-		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_5;
-		L_5 = NativeApi_TryRequestGlobalDimmingLevelNative_m432AAD2DCC9FFADEEB024E94204987136B74BD20(L_4, NULL);
-		return L_5;
+		float L_4 = ___0_dimmingLevel;
+		float L_5;
+		L_5 = Mathf_Clamp01_mA7E048DBDA832D399A581BE4D6DED9FA44CE0F14_inline(L_4, NULL);
+		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_6;
+		L_6 = NativeApi_TryRequestGlobalDimmingLevelNative_m432AAD2DCC9FFADEEB024E94204987136B74BD20(L_5, NULL);
+		V_2 = L_6;
+		goto IL_0024;
+	}
+
+IL_0024:
+	{
+		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Camera/ARCameraFeature.cs:232>
+		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_7 = V_2;
+		return L_7;
 	}
 }
-// Method Definition Index: 90734
+// Method Definition Index: 91567
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARCameraFeature__ctor_mDBB2FB4F93B9478BC8B3C9D95CC95A71FBBC068D (ARCameraFeature_t1513526CA3DC30EBB0E1A6DFB1CF04884714B72C* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10061,7 +10635,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARCameraFeature__ctor_mDBB2FB4F93B9478BC
 		return;
 	}
 }
-// Method Definition Index: 90735
+// Method Definition Index: 91568
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARCameraFeature__cctor_m3209FE4C00803FF91F58727B4C6798A2DBE8CE60 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10101,7 +10675,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARCameraFeature__cctor_m3209FE4C00803FF9
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 90736
+// Method Definition Index: 91569
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 NativeApi_TryGetSupportedDimmingLevelsCount_m3F68C485BC8412DDBA85A925AA85FF35AC63F97A (uint32_t* ___0_levelsCount, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10124,7 +10698,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DE
 
 	return returnValue;
 }
-// Method Definition Index: 90737
+// Method Definition Index: 91570
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 NativeApi_TryGetSupportedDimmingLevels_mBEF9B9319AACDFC69F609D98188E5492CB540BDF (void* ___0_dimmingLevels, uint32_t ___1_levelCount, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10147,7 +10721,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DE
 
 	return returnValue;
 }
-// Method Definition Index: 90738
+// Method Definition Index: 91571
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 NativeApi_TryGetGlobalDimmingLevelNative_m511D7790F950DB8AD1086A7F3015278DDB14E13B (float* ___0_currentDimmingLevel, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10170,7 +10744,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DE
 
 	return returnValue;
 }
-// Method Definition Index: 90739
+// Method Definition Index: 91572
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 NativeApi_TryRequestGlobalDimmingLevelNative_m432AAD2DCC9FFADEEB024E94204987136B74BD20 (float ___0_dimmingLevel, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10201,7 +10775,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DE
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 90740
+// Method Definition Index: 91573
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__cctor_m61FFD52106D82FFE78AE3C0B2AF5A14AF849ACE2 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10219,7 +10793,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__cctor_m61FFD52106D82FFE78AE3C0B
 		return;
 	}
 }
-// Method Definition Index: 90741
+// Method Definition Index: 91574
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__ctor_m50EDE288572FA04C74A0A82378D9BA80793B9976 (U3CU3Ec_t6FDBBF49122AD7EC153BA52EFEB6287B92981614* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10228,7 +10802,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__ctor_m50EDE288572FA04C74A0A8237
 		return;
 	}
 }
-// Method Definition Index: 90742
+// Method Definition Index: 91575
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec_U3C_cctorU3Eb__21_0_m320C655818E65178FE3E4627668CEB166229B126 (U3CU3Ec_t6FDBBF49122AD7EC153BA52EFEB6287B92981614* __this, const RuntimeMethod* method) 
 {
 	{
@@ -10244,7 +10818,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec_U3C_cctorU3Eb__21_0_m320C655818E
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 90743
+// Method Definition Index: 91576
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Result_1_tA755AC977AC2B1086181BF9CF6FAB2B83A1FEEF9 AndroidOpenXRCameraSubsystem_GetPassthroughCameraState_m41D957B68DDE3E945FDF04B58F5890D4E6DB938C (AndroidOpenXRCameraSubsystem_tE56B8946FBB8FE7BAF566E99DC7FF9C41D8BD463* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10256,25 +10830,38 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Result_1_tA755AC977AC2B1086181BF9CF6FAB2B83A1
 		s_Il2CppMethodInitialized = true;
 	}
 	int32_t V_0 = 0;
+	int32_t V_1 = 0;
+	Result_1_tA755AC977AC2B1086181BF9CF6FAB2B83A1FEEF9 V_2;
+	memset((&V_2), 0, sizeof(V_2));
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Camera/AndroidOpenXRCameraSubsystem.cs:28>
 		Provider_tC76B85B1D0C70B70C5FC6B9E92C0C2C5EF31A26C* L_0;
 		L_0 = SubsystemWithProvider_3_get_provider_mFDB85E5829443B9119306CA6A743398B2B7A29E7_inline(__this, SubsystemWithProvider_3_get_provider_mFDB85E5829443B9119306CA6A743398B2B7A29E7_RuntimeMethod_var);
 		NullCheck(((AndroidOpenXRProvider_tB929B2D279D4D7F6A634BA53059A22CE17264F33*)CastclassClass((RuntimeObject*)L_0, AndroidOpenXRProvider_tB929B2D279D4D7F6A634BA53059A22CE17264F33_il2cpp_TypeInfo_var)));
 		int32_t L_1;
-		L_1 = AndroidOpenXRProvider_GetPassthroughCameraState_mC2276EBF9D18754C07725B6FEEAE87E3DBC15093(((AndroidOpenXRProvider_tB929B2D279D4D7F6A634BA53059A22CE17264F33*)CastclassClass((RuntimeObject*)L_0, AndroidOpenXRProvider_tB929B2D279D4D7F6A634BA53059A22CE17264F33_il2cpp_TypeInfo_var)), (&V_0), NULL);
+		L_1 = AndroidOpenXRProvider_GetPassthroughCameraState_mC2276EBF9D18754C07725B6FEEAE87E3DBC15093(((AndroidOpenXRProvider_tB929B2D279D4D7F6A634BA53059A22CE17264F33*)CastclassClass((RuntimeObject*)L_0, AndroidOpenXRProvider_tB929B2D279D4D7F6A634BA53059A22CE17264F33_il2cpp_TypeInfo_var)), (&V_1), NULL);
+		V_0 = L_1;
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Camera/AndroidOpenXRCameraSubsystem.cs:29>
-		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_2;
-		memset((&L_2), 0, sizeof(L_2));
-		XRResultStatus__ctor_m3BD9DE4A1AF908DA587BBDB67585B29B843C802E((&L_2), L_1, NULL);
-		int32_t L_3 = V_0;
-		Result_1_tA755AC977AC2B1086181BF9CF6FAB2B83A1FEEF9 L_4;
-		memset((&L_4), 0, sizeof(L_4));
-		Result_1__ctor_mA34DBD154F752AE6C4A07CA6AB6B38C93CE368A9((&L_4), L_2, L_3, Result_1__ctor_mA34DBD154F752AE6C4A07CA6AB6B38C93CE368A9_RuntimeMethod_var);
-		return L_4;
+		int32_t L_2 = V_0;
+		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_3;
+		memset((&L_3), 0, sizeof(L_3));
+		XRResultStatus__ctor_m3BD9DE4A1AF908DA587BBDB67585B29B843C802E((&L_3), L_2, NULL);
+		int32_t L_4 = V_1;
+		Result_1_tA755AC977AC2B1086181BF9CF6FAB2B83A1FEEF9 L_5;
+		memset((&L_5), 0, sizeof(L_5));
+		Result_1__ctor_mA34DBD154F752AE6C4A07CA6AB6B38C93CE368A9((&L_5), L_3, L_4, Result_1__ctor_mA34DBD154F752AE6C4A07CA6AB6B38C93CE368A9_RuntimeMethod_var);
+		V_2 = L_5;
+		goto IL_0023;
+	}
+
+IL_0023:
+	{
+		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Camera/AndroidOpenXRCameraSubsystem.cs:30>
+		Result_1_tA755AC977AC2B1086181BF9CF6FAB2B83A1FEEF9 L_6 = V_2;
+		return L_6;
 	}
 }
-// Method Definition Index: 90744
+// Method Definition Index: 91577
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRCameraSubsystem_RegisterDescriptor_m5A7880F2EAD7310ECA9405D2B3D5C0C1509E46F3 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10341,7 +10928,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRCameraSubsystem_RegisterDes
 		return;
 	}
 }
-// Method Definition Index: 90745
+// Method Definition Index: 91578
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRCameraSubsystem__ctor_mE2A1021999AF898F1FC19DBBFB551DD52857FD45 (AndroidOpenXRCameraSubsystem_tE56B8946FBB8FE7BAF566E99DC7FF9C41D8BD463* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10350,7 +10937,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRCameraSubsystem__ctor_mE2A1
 		return;
 	}
 }
-// Method Definition Index: 90746
+// Method Definition Index: 91579
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRCameraSubsystem__cctor_m8BBA0453BA2D3CEABACFCC093003A890C4DDA939 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10377,7 +10964,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRCameraSubsystem__cctor_m8BB
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 90747
+// Method Definition Index: 91580
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint64_t AndroidOpenXRProvider_get_requestedLightEstimation_mE315A8476DBC6DEBE86A23181A9F28A1FE05A854 (AndroidOpenXRProvider_tB929B2D279D4D7F6A634BA53059A22CE17264F33* __this, const RuntimeMethod* method) 
 {
 	{
@@ -10387,7 +10974,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint64_t AndroidOpenXRProvider_get_requestedL
 		return L_0;
 	}
 }
-// Method Definition Index: 90748
+// Method Definition Index: 91581
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRProvider_set_requestedLightEstimation_m9C135C96111E6B4F89FA69352AFE8133655E6D51 (AndroidOpenXRProvider_tB929B2D279D4D7F6A634BA53059A22CE17264F33* __this, uint64_t ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -10398,7 +10985,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRProvider_set_requestedLight
 		return;
 	}
 }
-// Method Definition Index: 90749
+// Method Definition Index: 91582
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint64_t AndroidOpenXRProvider_get_currentLightEstimation_m079FBFB83A02D1B04740E62257F6CB073A417116 (AndroidOpenXRProvider_tB929B2D279D4D7F6A634BA53059A22CE17264F33* __this, const RuntimeMethod* method) 
 {
 	{
@@ -10408,7 +10995,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint64_t AndroidOpenXRProvider_get_currentLig
 		return L_0;
 	}
 }
-// Method Definition Index: 90750
+// Method Definition Index: 91583
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRProvider__ctor_mE267AE3D2DB2AFA3EA4230B88DBF8035DB8D23DE (AndroidOpenXRProvider_tB929B2D279D4D7F6A634BA53059A22CE17264F33* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10429,7 +11016,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRProvider__ctor_mE267AE3D2DB
 		return;
 	}
 }
-// Method Definition Index: 90751
+// Method Definition Index: 91584
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidOpenXRProvider_TryInitialize_mC32119D7E49400B3693C937CBFDF84BBC80C2798 (AndroidOpenXRProvider_tB929B2D279D4D7F6A634BA53059A22CE17264F33* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10441,6 +11028,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidOpenXRProvider_TryInitialize_mC32
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SubsystemProvider_1_TryInitialize_m4556CC5EBAF859BBC13A9B9CE58F572EE06FE9E9_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Camera/AndroidOpenXRCameraSubsystem.cs:86>
 		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_0 = (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)il2cpp_codegen_object_new(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
@@ -10450,10 +11038,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidOpenXRProvider_TryInitialize_mC32
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Camera/AndroidOpenXRCameraSubsystem.cs:87>
 		bool L_1;
 		L_1 = SubsystemProvider_1_TryInitialize_m4556CC5EBAF859BBC13A9B9CE58F572EE06FE9E9(__this, SubsystemProvider_1_TryInitialize_m4556CC5EBAF859BBC13A9B9CE58F572EE06FE9E9_RuntimeMethod_var);
-		return L_1;
+		V_0 = L_1;
+		goto IL_001c;
+	}
+
+IL_001c:
+	{
+		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Camera/AndroidOpenXRCameraSubsystem.cs:88>
+		bool L_2 = V_0;
+		return L_2;
 	}
 }
-// Method Definition Index: 90752
+// Method Definition Index: 91585
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRProvider_Destroy_m8F3E5523C3CBCF8C6174142530235586FC80692B (AndroidOpenXRProvider_tB929B2D279D4D7F6A634BA53059A22CE17264F33* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10476,7 +11072,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRProvider_Destroy_m8F3E5523C
 		return;
 	}
 }
-// Method Definition Index: 90753
+// Method Definition Index: 91586
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRProvider_Start_m272230346D32CF49F1471F2145A4BA4B2E456F55 (AndroidOpenXRProvider_tB929B2D279D4D7F6A634BA53059A22CE17264F33* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10489,6 +11085,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRProvider_Start_m272230346D3
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral9B64E391D40F533D34FB26039288C12DB26E71F2);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
+	int32_t G_B3_0 = 0;
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Camera/AndroidOpenXRCameraSubsystem.cs:101>
 		il2cpp_codegen_runtime_class_init_inline(ARCameraFeature_t1513526CA3DC30EBB0E1A6DFB1CF04884714B72C_il2cpp_TypeInfo_var);
@@ -10499,15 +11097,28 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRProvider_Start_m272230346D3
 		L_0 = Permission_HasUserAuthorizedPermission_mF4C90E13124E28F6F672200E489CC25A9B645B8B(_stringLiteral9B64E391D40F533D34FB26039288C12DB26E71F2, NULL);
 		if (L_0)
 		{
-			goto IL_0028;
+			goto IL_0023;
 		}
 	}
 	{
 		bool L_1;
 		L_1 = Permission_HasUserAuthorizedPermission_mF4C90E13124E28F6F672200E489CC25A9B645B8B(_stringLiteral3ED92656BD23CD0345330DD9288F3F1208486820, NULL);
-		if (L_1)
+		G_B3_0 = ((((int32_t)L_1) == ((int32_t)0))? 1 : 0);
+		goto IL_0024;
+	}
+
+IL_0023:
+	{
+		G_B3_0 = 0;
+	}
+
+IL_0024:
+	{
+		V_0 = (bool)G_B3_0;
+		bool L_2 = V_0;
+		if (!L_2)
 		{
-			goto IL_0028;
+			goto IL_0035;
 		}
 	}
 	{
@@ -10517,13 +11128,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRProvider_Start_m272230346D3
 		Debug_LogWarning_m33EF1B897E0C7C6FF538989610BFAFFEF4628CA9(_stringLiteral7E4CCF19CF032DF18610918F18B32988C444B864, NULL);
 	}
 
-IL_0028:
+IL_0035:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Camera/AndroidOpenXRCameraSubsystem.cs:110>
 		return;
 	}
 }
-// Method Definition Index: 90754
+// Method Definition Index: 91587
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRProvider_Stop_mFDC183FCE69D29204848E018196662CC4BBF4473 (AndroidOpenXRProvider_tB929B2D279D4D7F6A634BA53059A22CE17264F33* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10540,7 +11151,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRProvider_Stop_mFDC183FCE69D
 		return;
 	}
 }
-// Method Definition Index: 90755
+// Method Definition Index: 91588
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidOpenXRProvider_GetPassthroughCameraState_mC2276EBF9D18754C07725B6FEEAE87E3DBC15093 (AndroidOpenXRProvider_tB929B2D279D4D7F6A634BA53059A22CE17264F33* __this, int32_t* ___0_cameraState, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10550,46 +11161,62 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidOpenXRProvider_GetPassthroughC
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral385CC1D81A22E6342847FF9E8BDFE8022BC9F735);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
+	int32_t V_1 = 0;
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Camera/AndroidOpenXRCameraSubsystem.cs:122>
 		bool L_0;
 		L_0 = OpenXRRuntime_IsExtensionEnabled_mF0C6FC95EDFD8DA6C5A838EA2053C06F657A2EE5(_stringLiteral385CC1D81A22E6342847FF9E8BDFE8022BC9F735, NULL);
-		if (L_0)
+		V_0 = (bool)((((int32_t)L_0) == ((int32_t)0))? 1 : 0);
+		bool L_1 = V_0;
+		if (!L_1)
 		{
-			goto IL_001d;
+			goto IL_0027;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Camera/AndroidOpenXRCameraSubsystem.cs:124>
-		String_t* L_1 = __this->___k_CameraStateNotAvailableError;
+		String_t* L_2 = __this->___k_CameraStateNotAvailableError;
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
-		Debug_LogError_mB00B2B4468EF3CAF041B038D840820FB84C924B2(L_1, NULL);
+		Debug_LogError_mB00B2B4468EF3CAF041B038D840820FB84C924B2(L_2, NULL);
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Camera/AndroidOpenXRCameraSubsystem.cs:126>
-		int32_t* L_2 = ___0_cameraState;
-		*((int32_t*)L_2) = (int32_t)0;
+		int32_t* L_3 = ___0_cameraState;
+		*((int32_t*)L_3) = (int32_t)0;
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Camera/AndroidOpenXRCameraSubsystem.cs:127>
-		return (int32_t)(((int32_t)-9));
+		V_1 = ((int32_t)-9);
+		goto IL_0030;
 	}
 
-IL_001d:
+IL_0027:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Camera/AndroidOpenXRCameraSubsystem.cs:130>
-		int32_t* L_3 = ___0_cameraState;
-		int32_t L_4;
-		L_4 = NativeApi_GetPassthroughCameraState_m2DA98744DC67B2C93F1C4EEA1A8F88ADB910A570(L_3, NULL);
-		return L_4;
+		int32_t* L_4 = ___0_cameraState;
+		int32_t L_5;
+		L_5 = NativeApi_GetPassthroughCameraState_m2DA98744DC67B2C93F1C4EEA1A8F88ADB910A570(L_4, NULL);
+		V_1 = L_5;
+		goto IL_0030;
+	}
+
+IL_0030:
+	{
+		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Camera/AndroidOpenXRCameraSubsystem.cs:131>
+		int32_t L_6 = V_1;
+		return L_6;
 	}
 }
-// Method Definition Index: 90756
+// Method Definition Index: 91589
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidOpenXRProvider_TryGetFrame_m049948720BA369F66F793CD67B9295C115CDD19C (AndroidOpenXRProvider_tB929B2D279D4D7F6A634BA53059A22CE17264F33* __this, XRCameraParams_t2EBCCDA7FA502A7BDA940461C44C7817E5B44B40 ___0_cameraParams, XRCameraFrame_t8F64F0595266C7D47FA9A4FE9C5933371026A531* ___1_cameraFrame, const RuntimeMethod* method) 
 {
+	bool V_0 = false;
+	bool V_1 = false;
+	int32_t G_B3_0 = 0;
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Camera/AndroidOpenXRCameraSubsystem.cs:141>
 		bool L_0;
 		L_0 = SubsystemProvider_get_running_m0331B5275B76BA00ACD2635216B455B599E41420_inline(__this, NULL);
 		if (!L_0)
 		{
-			goto IL_0013;
+			goto IL_0012;
 		}
 	}
 	{
@@ -10597,26 +11224,48 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidOpenXRProvider_TryGetFrame_m04994
 		XRCameraFrame_t8F64F0595266C7D47FA9A4FE9C5933371026A531* L_2 = ___1_cameraFrame;
 		bool L_3;
 		L_3 = NativeApi_TryGetFrame_mB36B2FD68A4FFA6371886D476C037B2A3C20EAC4(L_1, L_2, NULL);
-		if (!L_3)
-		{
-			goto IL_0013;
-		}
+		G_B3_0 = ((int32_t)(L_3));
+		goto IL_0013;
 	}
+
+IL_0012:
 	{
-		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Camera/AndroidOpenXRCameraSubsystem.cs:143>
-		return (bool)1;
+		G_B3_0 = 0;
 	}
 
 IL_0013:
 	{
+		V_0 = (bool)G_B3_0;
+		bool L_4 = V_0;
+		if (!L_4)
+		{
+			goto IL_001c;
+		}
+	}
+	{
+		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Camera/AndroidOpenXRCameraSubsystem.cs:143>
+		V_1 = (bool)1;
+		goto IL_0027;
+	}
+
+IL_001c:
+	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Camera/AndroidOpenXRCameraSubsystem.cs:146>
-		XRCameraFrame_t8F64F0595266C7D47FA9A4FE9C5933371026A531* L_4 = ___1_cameraFrame;
-		il2cpp_codegen_initobj(L_4, sizeof(XRCameraFrame_t8F64F0595266C7D47FA9A4FE9C5933371026A531));
+		XRCameraFrame_t8F64F0595266C7D47FA9A4FE9C5933371026A531* L_5 = ___1_cameraFrame;
+		il2cpp_codegen_initobj(L_5, sizeof(XRCameraFrame_t8F64F0595266C7D47FA9A4FE9C5933371026A531));
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Camera/AndroidOpenXRCameraSubsystem.cs:147>
-		return (bool)0;
+		V_1 = (bool)0;
+		goto IL_0027;
+	}
+
+IL_0027:
+	{
+		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Camera/AndroidOpenXRCameraSubsystem.cs:148>
+		bool L_6 = V_1;
+		return L_6;
 	}
 }
-// Method Definition Index: 90757
+// Method Definition Index: 91590
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRProvider_CreateAndRegisterLayerHandler_m62FE18DB3708EE5476310C75AD58A166392EDE1B (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10656,7 +11305,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRProvider_CreateAndRegisterL
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 90758
+// Method Definition Index: 91591
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_Create_m3F11AC89C2154946973900DEA1A0DA43173187C1 (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10678,7 +11327,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_Create_m3F11AC89C2154946973900
 	#endif
 
 }
-// Method Definition Index: 90759
+// Method Definition Index: 91592
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_Destroy_m8E4EDA35D249A03418DAEE186D237D5B8CF1E376 (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10700,7 +11349,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_Destroy_m8E4EDA35D249A03418DAE
 	#endif
 
 }
-// Method Definition Index: 90760
+// Method Definition Index: 91593
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NativeApi_TryGetFrame_mB36B2FD68A4FFA6371886D476C037B2A3C20EAC4 (XRCameraParams_t2EBCCDA7FA502A7BDA940461C44C7817E5B44B40 ___0_cameraParams, XRCameraFrame_t8F64F0595266C7D47FA9A4FE9C5933371026A531* ___1_cameraFrame, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10723,7 +11372,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NativeApi_TryGetFrame_mB36B2FD68A4FFA637
 
 	return static_cast<bool>(returnValue);
 }
-// Method Definition Index: 90761
+// Method Definition Index: 91594
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t NativeApi_GetPassthroughCameraState_m2DA98744DC67B2C93F1C4EEA1A8F88ADB910A570 (int32_t* ___0_cameraState, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10746,7 +11395,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t NativeApi_GetPassthroughCameraState_m
 
 	return returnValue;
 }
-// Method Definition Index: 90762
+// Method Definition Index: 91595
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint64_t NativeApi_GetCurrentLightEstimation_m7883DDE94156A03DE24CFBD10CB536BFCC710913 (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10769,7 +11418,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint64_t NativeApi_GetCurrentLightEstimation_
 
 	return returnValue;
 }
-// Method Definition Index: 90763
+// Method Definition Index: 91596
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint64_t NativeApi_GetRequestedLightEstimation_m45A47285D21B212E4F106DD6DF48E0411341DC32 (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10792,7 +11441,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint64_t NativeApi_GetRequestedLightEstimatio
 
 	return returnValue;
 }
-// Method Definition Index: 90764
+// Method Definition Index: 91597
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_SetRequestedLightEstimation_m470E8AB5FB5244E2050EAD724990556BC32E3FE5 (uint64_t ___0_requestedLightEstimation, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -10822,7 +11471,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_SetRequestedLightEstimation_m4
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 90765
+// Method Definition Index: 91598
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 AndroidOpenXRDisplaySubsystemExtensions_TryGetSupportedDisplayRefreshRates_m6D659683A3D3339504537BD72D306D5DDF5CE319 (XRDisplaySubsystem_t4B00B0BF1894A039ACFA8DDC2C2EB9301118C1F1* ___0_subsystem, int32_t ___1_allocator, NativeArray_1_t3848EE4B6647317212A754634DE6DBC90B99FBEF* ___2_refreshRates, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10840,6 +11489,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DE
 	XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	int32_t V_1 = 0;
+	bool V_2 = false;
+	XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 V_3;
+	memset((&V_3), 0, sizeof(V_3));
+	bool V_4 = false;
+	bool V_5 = false;
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Display/AndroidOpenXRDisplaySubsystemExtensions.cs:39>
 		NativeArray_1_t3848EE4B6647317212A754634DE6DBC90B99FBEF* L_0 = ___2_refreshRates;
@@ -10849,9 +11503,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DE
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Display/AndroidOpenXRDisplaySubsystemExtensions.cs:42>
 		bool L_1;
 		L_1 = OpenXRRuntime_IsExtensionEnabled_mF0C6FC95EDFD8DA6C5A838EA2053C06F657A2EE5(_stringLiteralE6EA7FF948AB5BE031E2873BD6E14995538C3317, NULL);
-		if (L_1)
+		V_2 = (bool)((((int32_t)L_1) == ((int32_t)0))? 1 : 0);
+		bool L_2 = V_2;
+		if (!L_2)
 		{
-			goto IL_0030;
+			goto IL_003a;
 		}
 	}
 	{
@@ -10861,21 +11517,24 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DE
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Display/AndroidOpenXRDisplaySubsystemExtensions.cs:45>
 		XRResultStatus__ctor_m975A0ECD0F8CD81851F734A4421021FA780715A8((&V_0), ((int32_t)-3), NULL);
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Display/AndroidOpenXRDisplaySubsystemExtensions.cs:46>
-		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_2 = V_0;
-		return L_2;
+		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_3 = V_0;
+		V_3 = L_3;
+		goto IL_00a6;
 	}
 
-IL_0030:
+IL_003a:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Display/AndroidOpenXRDisplaySubsystemExtensions.cs:49>
-		int32_t L_3;
-		L_3 = NativeApi_GetDisplayRefreshRateCount_mB6420F1C8B8F6EF3B387E453460D8EF4985CAB4C(NULL);
-		V_1 = L_3;
+		int32_t L_4;
+		L_4 = NativeApi_GetDisplayRefreshRateCount_mB6420F1C8B8F6EF3B387E453460D8EF4985CAB4C(NULL);
+		V_1 = L_4;
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Display/AndroidOpenXRDisplaySubsystemExtensions.cs:50>
-		int32_t L_4 = V_1;
-		if (L_4)
+		int32_t L_5 = V_1;
+		V_4 = (bool)((((int32_t)L_5) == ((int32_t)0))? 1 : 0);
+		bool L_6 = V_4;
+		if (!L_6)
 		{
-			goto IL_004e;
+			goto IL_0063;
 		}
 	}
 	{
@@ -10885,56 +11544,68 @@ IL_0030:
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Display/AndroidOpenXRDisplaySubsystemExtensions.cs:53>
 		XRResultStatus__ctor_m975A0ECD0F8CD81851F734A4421021FA780715A8((&V_0), ((int32_t)-2), NULL);
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Display/AndroidOpenXRDisplaySubsystemExtensions.cs:54>
-		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_5 = V_0;
-		return L_5;
+		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_7 = V_0;
+		V_3 = L_7;
+		goto IL_00a6;
 	}
 
-IL_004e:
+IL_0063:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Display/AndroidOpenXRDisplaySubsystemExtensions.cs:59>
-		NativeArray_1_t3848EE4B6647317212A754634DE6DBC90B99FBEF* L_6 = ___2_refreshRates;
-		int32_t L_7 = V_1;
-		int32_t L_8 = ___1_allocator;
-		NativeArray_1_t3848EE4B6647317212A754634DE6DBC90B99FBEF L_9;
-		memset((&L_9), 0, sizeof(L_9));
-		NativeArray_1__ctor_m4D540A81E1062EEC2C4B0697A34A4EEFB9BC9004((&L_9), L_7, L_8, 1, NativeArray_1__ctor_m4D540A81E1062EEC2C4B0697A34A4EEFB9BC9004_RuntimeMethod_var);
-		*(NativeArray_1_t3848EE4B6647317212A754634DE6DBC90B99FBEF*)L_6 = L_9;
+		NativeArray_1_t3848EE4B6647317212A754634DE6DBC90B99FBEF* L_8 = ___2_refreshRates;
+		int32_t L_9 = V_1;
+		int32_t L_10 = ___1_allocator;
+		NativeArray_1_t3848EE4B6647317212A754634DE6DBC90B99FBEF L_11;
+		memset((&L_11), 0, sizeof(L_11));
+		NativeArray_1__ctor_m4D540A81E1062EEC2C4B0697A34A4EEFB9BC9004((&L_11), L_9, L_10, 1, NativeArray_1__ctor_m4D540A81E1062EEC2C4B0697A34A4EEFB9BC9004_RuntimeMethod_var);
+		*(NativeArray_1_t3848EE4B6647317212A754634DE6DBC90B99FBEF*)L_8 = L_11;
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Display/AndroidOpenXRDisplaySubsystemExtensions.cs:60>
-		NativeArray_1_t3848EE4B6647317212A754634DE6DBC90B99FBEF* L_10 = ___2_refreshRates;
-		bool L_11;
-		L_11 = NativeArray_1_get_IsCreated_m318928FA479173AFA6DEB47FF3B9D54868151D87_inline(L_10, NativeArray_1_get_IsCreated_m318928FA479173AFA6DEB47FF3B9D54868151D87_RuntimeMethod_var);
-		if (L_11)
+		NativeArray_1_t3848EE4B6647317212A754634DE6DBC90B99FBEF* L_12 = ___2_refreshRates;
+		bool L_13;
+		L_13 = NativeArray_1_get_IsCreated_m318928FA479173AFA6DEB47FF3B9D54868151D87_inline(L_12, NativeArray_1_get_IsCreated_m318928FA479173AFA6DEB47FF3B9D54868151D87_RuntimeMethod_var);
+		V_5 = (bool)((((int32_t)L_13) == ((int32_t)0))? 1 : 0);
+		bool L_14 = V_5;
+		if (!L_14)
 		{
-			goto IL_006f;
+			goto IL_008f;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Display/AndroidOpenXRDisplaySubsystemExtensions.cs:62>
 		XRResultStatus__ctor_m975A0ECD0F8CD81851F734A4421021FA780715A8((&V_0), ((int32_t)-2), NULL);
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Display/AndroidOpenXRDisplaySubsystemExtensions.cs:63>
-		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_12 = V_0;
-		return L_12;
+		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_15 = V_0;
+		V_3 = L_15;
+		goto IL_00a6;
 	}
 
-IL_006f:
+IL_008f:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Display/AndroidOpenXRDisplaySubsystemExtensions.cs:66>
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Display/AndroidOpenXRDisplaySubsystemExtensions.cs:67>
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Display/AndroidOpenXRDisplaySubsystemExtensions.cs:68>
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Display/AndroidOpenXRDisplaySubsystemExtensions.cs:69>
-		NativeArray_1_t3848EE4B6647317212A754634DE6DBC90B99FBEF* L_13 = ___2_refreshRates;
-		NativeArray_1_t3848EE4B6647317212A754634DE6DBC90B99FBEF L_14 = (*(NativeArray_1_t3848EE4B6647317212A754634DE6DBC90B99FBEF*)L_13);
-		void* L_15;
-		L_15 = NativeArrayUnsafeUtility_GetUnsafeBufferPointerWithoutChecks_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_m57AACCB0FE0890343B17F331E71703A87788F853(L_14, NativeArrayUnsafeUtility_GetUnsafeBufferPointerWithoutChecks_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_m57AACCB0FE0890343B17F331E71703A87788F853_RuntimeMethod_var);
-		int32_t L_16 = V_1;
-		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_17 = V_0;
-		NativeApi_TryGetDisplayRefreshRates_m0EC2FAD8DA44BDD93B6120FDFDFCEE81595648B4(L_15, L_16, L_17, NULL);
+		NativeArray_1_t3848EE4B6647317212A754634DE6DBC90B99FBEF* L_16 = ___2_refreshRates;
+		NativeArray_1_t3848EE4B6647317212A754634DE6DBC90B99FBEF L_17 = (*(NativeArray_1_t3848EE4B6647317212A754634DE6DBC90B99FBEF*)L_16);
+		void* L_18;
+		L_18 = NativeArrayUnsafeUtility_GetUnsafeBufferPointerWithoutChecks_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_m57AACCB0FE0890343B17F331E71703A87788F853(L_17, NativeArrayUnsafeUtility_GetUnsafeBufferPointerWithoutChecks_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_m57AACCB0FE0890343B17F331E71703A87788F853_RuntimeMethod_var);
+		int32_t L_19 = V_1;
+		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_20 = V_0;
+		NativeApi_TryGetDisplayRefreshRates_m0EC2FAD8DA44BDD93B6120FDFDFCEE81595648B4(L_18, L_19, L_20, NULL);
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Display/AndroidOpenXRDisplaySubsystemExtensions.cs:70>
-		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_18 = V_0;
-		return L_18;
+		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_21 = V_0;
+		V_3 = L_21;
+		goto IL_00a6;
+	}
+
+IL_00a6:
+	{
+		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Display/AndroidOpenXRDisplaySubsystemExtensions.cs:72>
+		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_22 = V_3;
+		return L_22;
 	}
 }
-// Method Definition Index: 90766
+// Method Definition Index: 91599
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 AndroidOpenXRDisplaySubsystemExtensions_TrySetDisplayRefreshRate_mFE87647E82BC5E8162DFEB528AC85B4B8EDA70CD (XRDisplaySubsystem_t4B00B0BF1894A039ACFA8DDC2C2EB9301118C1F1* ___0_subsystem, float ___1_refreshRate, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10947,15 +11618,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DE
 	}
 	XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 V_0;
 	memset((&V_0), 0, sizeof(V_0));
+	bool V_1 = false;
+	XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 V_2;
+	memset((&V_2), 0, sizeof(V_2));
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Display/AndroidOpenXRDisplaySubsystemExtensions.cs:91>
 		il2cpp_codegen_initobj((&V_0), sizeof(XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941));
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Display/AndroidOpenXRDisplaySubsystemExtensions.cs:92>
 		bool L_0;
 		L_0 = OpenXRUtility_IsOpenXRFeatureEnabled_TisDisplayUtilitiesFeature_t3A05F0A89BC1BF09D565E8A020EAD9C3E276BEDB_m0423D03C8FCDD17B66A5A1325B9BD6701A4A53D2_inline(OpenXRUtility_IsOpenXRFeatureEnabled_TisDisplayUtilitiesFeature_t3A05F0A89BC1BF09D565E8A020EAD9C3E276BEDB_m0423D03C8FCDD17B66A5A1325B9BD6701A4A53D2_RuntimeMethod_var);
-		if (L_0)
+		V_1 = (bool)((((int32_t)L_0) == ((int32_t)0))? 1 : 0);
+		bool L_1 = V_1;
+		if (!L_1)
 		{
-			goto IL_0024;
+			goto IL_002e;
 		}
 	}
 	{
@@ -10965,19 +11641,28 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DE
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Display/AndroidOpenXRDisplaySubsystemExtensions.cs:95>
 		XRResultStatus__ctor_m975A0ECD0F8CD81851F734A4421021FA780715A8((&V_0), ((int32_t)-3), NULL);
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Display/AndroidOpenXRDisplaySubsystemExtensions.cs:96>
-		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_1 = V_0;
-		return L_1;
+		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_2 = V_0;
+		V_2 = L_2;
+		goto IL_003a;
 	}
 
-IL_0024:
+IL_002e:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Display/AndroidOpenXRDisplaySubsystemExtensions.cs:99>
-		float L_2 = ___1_refreshRate;
-		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_3 = V_0;
-		NativeApi_TryRequestDisplayRefreshRate_mB4732EAC4AC4FF60E0A696954DED0DFD0D794F91(L_2, L_3, NULL);
-		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Display/AndroidOpenXRDisplaySubsystemExtensions.cs:100>
+		float L_3 = ___1_refreshRate;
 		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_4 = V_0;
-		return L_4;
+		NativeApi_TryRequestDisplayRefreshRate_mB4732EAC4AC4FF60E0A696954DED0DFD0D794F91(L_3, L_4, NULL);
+		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Display/AndroidOpenXRDisplaySubsystemExtensions.cs:100>
+		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_5 = V_0;
+		V_2 = L_5;
+		goto IL_003a;
+	}
+
+IL_003a:
+	{
+		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Display/AndroidOpenXRDisplaySubsystemExtensions.cs:101>
+		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_6 = V_2;
+		return L_6;
 	}
 }
 #ifdef __clang__
@@ -10988,7 +11673,7 @@ IL_0024:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 90767
+// Method Definition Index: 91600
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t NativeApi_GetDisplayRefreshRateCount_mB6420F1C8B8F6EF3B387E453460D8EF4985CAB4C (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -11011,7 +11696,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t NativeApi_GetDisplayRefreshRateCount_
 
 	return returnValue;
 }
-// Method Definition Index: 90768
+// Method Definition Index: 91601
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_TryGetDisplayRefreshRates_m0EC2FAD8DA44BDD93B6120FDFDFCEE81595648B4 (void* ___0_refreshRates, uint32_t ___1_capacity, XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 ___2_resultStatus, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -11033,7 +11718,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_TryGetDisplayRefreshRates_m0EC
 	#endif
 
 }
-// Method Definition Index: 90769
+// Method Definition Index: 91602
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_TryRequestDisplayRefreshRate_mB4732EAC4AC4FF60E0A696954DED0DFD0D794F91 (float ___0_refreshRate, XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 ___1_resultStatus, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -11063,7 +11748,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_TryRequestDisplayRefreshRate_m
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 90770
+// Method Definition Index: 91603
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DisplayUtilitiesFeature__ctor_m7805C5AD75AAF675B2F0CDA4A17429D93D83E241 (DisplayUtilitiesFeature_t3A05F0A89BC1BF09D565E8A020EAD9C3E276BEDB* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -11080,7 +11765,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DisplayUtilitiesFeature__ctor_m7805C5AD7
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 90771
+// Method Definition Index: 91604
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARFaceFeature_OnSubsystemCreate_mD40701FD66AAD8E1AFA6ED9F68088DCCB921A7F2 (ARFaceFeature_t2CADB82BDB1E28444C1BA5354BFD8B9B0C02617B* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11102,7 +11787,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARFaceFeature_OnSubsystemCreate_mD40701F
 		return;
 	}
 }
-// Method Definition Index: 90772
+// Method Definition Index: 91605
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARFaceFeature_OnSubsystemDestroy_m057E8025D32EEE6306E3653846E8AFF145560293 (ARFaceFeature_t2CADB82BDB1E28444C1BA5354BFD8B9B0C02617B* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11118,7 +11803,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARFaceFeature_OnSubsystemDestroy_m057E80
 		return;
 	}
 }
-// Method Definition Index: 90773
+// Method Definition Index: 91606
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARFaceFeature_OnSessionStateChange_mEEE25EA8929A53C7E0F21D3B4A0C17820EEEFF8F (ARFaceFeature_t2CADB82BDB1E28444C1BA5354BFD8B9B0C02617B* __this, int32_t ___0_oldState, int32_t ___1_newState, const RuntimeMethod* method) 
 {
 	{
@@ -11130,7 +11815,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARFaceFeature_OnSessionStateChange_mEEE2
 		return;
 	}
 }
-// Method Definition Index: 90774
+// Method Definition Index: 91607
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARFaceFeature_OnSessionBegin_m32A3234646D73653B40964F0ADC2ADE142FEF98E (ARFaceFeature_t2CADB82BDB1E28444C1BA5354BFD8B9B0C02617B* __this, uint64_t ___0_xrSession, const RuntimeMethod* method) 
 {
 	{
@@ -11141,7 +11826,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARFaceFeature_OnSessionBegin_m32A3234646
 		return;
 	}
 }
-// Method Definition Index: 90775
+// Method Definition Index: 91608
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARFaceFeature_OnSessionEnd_mBEB3D49F6797EB780B6C326617FC0F5A69002C19 (ARFaceFeature_t2CADB82BDB1E28444C1BA5354BFD8B9B0C02617B* __this, uint64_t ___0_xrSession, const RuntimeMethod* method) 
 {
 	{
@@ -11152,7 +11837,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARFaceFeature_OnSessionEnd_mBEB3D49F6797
 		return;
 	}
 }
-// Method Definition Index: 90776
+// Method Definition Index: 91609
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARFaceFeature__ctor_m53F0D8A0BF7CD932F429EDB4F6BFED90EF61D8E4 (ARFaceFeature_t2CADB82BDB1E28444C1BA5354BFD8B9B0C02617B* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -11161,7 +11846,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARFaceFeature__ctor_m53F0D8A0BF7CD932F42
 		return;
 	}
 }
-// Method Definition Index: 90777
+// Method Definition Index: 91610
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARFaceFeature__cctor_mF37076215503816B6DE9C6931F04060093E3874B (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11189,7 +11874,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARFaceFeature__cctor_mF37076215503816B6D
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 90778
+// Method Definition Index: 91611
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_OnSessionBegin_mFD20EA7F5B6EE131A2DE1F71E5309D811FF511CC (uint64_t ___0_xrSession, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -11211,7 +11896,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_OnSessionBegin_mFD20EA7F5B6EE1
 	#endif
 
 }
-// Method Definition Index: 90779
+// Method Definition Index: 91612
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_OnSessionEnd_m566184760E548ED7A7BC22CB857AD1142FC9B7BD (uint64_t ___0_xrSession, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -11233,7 +11918,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_OnSessionEnd_m566184760E548ED7
 	#endif
 
 }
-// Method Definition Index: 90780
+// Method Definition Index: 91613
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_OnSessionStateChange_mD879BC8AE0A28113F0A8E28892FB304463FA5399 (int32_t ___0_oldState, int32_t ___1_newState, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -11279,7 +11964,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_OnSessionStateChange_mD879BC8A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 90781
+// Method Definition Index: 91614
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidOpenXRFaceExtensions_TryGetAndroidOpenXRFaceTrackingStates_m63E3E4EC16F974AA59B86D6ECA985FC384109A89 (XRFace_t235F951F4AC7CC6A0CA6829CECA05210D64982FB ___0_xrFace, int32_t* ___1_states, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11288,23 +11973,35 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidOpenXRFaceExtensions_TryGetAndroi
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&XRFace_t235F951F4AC7CC6A0CA6829CECA05210D64982FB_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	int32_t V_0 = 0;
+	bool V_0 = false;
+	int32_t V_1 = 0;
+	bool V_2 = false;
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Face/AndroidOpenXRFaceExtensions.cs:31>
 		il2cpp_codegen_runtime_class_init_inline(XRFace_t235F951F4AC7CC6A0CA6829CECA05210D64982FB_il2cpp_TypeInfo_var);
 		TrackableId_t49EAE8AA4B9584E314518723DC22B66496D47AD7 L_0;
 		L_0 = XRFace_get_trackableId_m9FC29FB643FFBAB989AB8179F57CDB52D14737B3_inline((&___0_xrFace), NULL);
 		bool L_1;
-		L_1 = AndroidOpenXRFaceExtensions_TryGetAndroidOpenXREyeTrackingStates_mBE020E2F85F86DB08CE12FF423E2825831A8D2F4((&V_0), L_0, NULL);
+		L_1 = AndroidOpenXRFaceExtensions_TryGetAndroidOpenXREyeTrackingStates_mBE020E2F85F86DB08CE12FF423E2825831A8D2F4((&V_1), L_0, NULL);
+		V_0 = L_1;
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Face/AndroidOpenXRFaceExtensions.cs:33>
 		int32_t* L_2 = ___1_states;
-		int32_t L_3 = V_0;
+		int32_t L_3 = V_1;
 		*((int32_t*)L_2) = (int32_t)L_3;
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Face/AndroidOpenXRFaceExtensions.cs:34>
-		return L_1;
+		bool L_4 = V_0;
+		V_2 = L_4;
+		goto IL_0017;
+	}
+
+IL_0017:
+	{
+		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Face/AndroidOpenXRFaceExtensions.cs:35>
+		bool L_5 = V_2;
+		return L_5;
 	}
 }
-// Method Definition Index: 90782
+// Method Definition Index: 91615
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidOpenXRFaceExtensions_TryGetAndroidOpenXREyeTrackingStates_m81D5336A3B560EE7647066E280F5D9143E43B481 (XRFace_t235F951F4AC7CC6A0CA6829CECA05210D64982FB ___0_xrFace, int32_t* ___1_states, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11324,10 +12021,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidOpenXRFaceExtensions_TryGetAndroi
 		return L_2;
 	}
 }
-// Method Definition Index: 90783
+// Method Definition Index: 91616
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidOpenXRFaceExtensions_TryGetAndroidOpenXRFaceTrackingStates_mB8490D077ED1C8D39CF1FE029967DA3BEDF5ED18 (ARFace_t73C068C9C8422F79A858EC41C322D399305B8453* ___0_arFace, int32_t* ___1_states, const RuntimeMethod* method) 
 {
-	int32_t V_0 = 0;
+	bool V_0 = false;
+	int32_t V_1 = 0;
+	bool V_2 = false;
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Face/AndroidOpenXRFaceExtensions.cs:73>
 		ARFace_t73C068C9C8422F79A858EC41C322D399305B8453* L_0 = ___0_arFace;
@@ -11335,16 +12034,26 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidOpenXRFaceExtensions_TryGetAndroi
 		TrackableId_t49EAE8AA4B9584E314518723DC22B66496D47AD7 L_1;
 		L_1 = VirtualFuncInvoker0< TrackableId_t49EAE8AA4B9584E314518723DC22B66496D47AD7 >::Invoke(9, L_0);
 		bool L_2;
-		L_2 = AndroidOpenXRFaceExtensions_TryGetAndroidOpenXREyeTrackingStates_mBE020E2F85F86DB08CE12FF423E2825831A8D2F4((&V_0), L_1, NULL);
+		L_2 = AndroidOpenXRFaceExtensions_TryGetAndroidOpenXREyeTrackingStates_mBE020E2F85F86DB08CE12FF423E2825831A8D2F4((&V_1), L_1, NULL);
+		V_0 = L_2;
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Face/AndroidOpenXRFaceExtensions.cs:75>
 		int32_t* L_3 = ___1_states;
-		int32_t L_4 = V_0;
+		int32_t L_4 = V_1;
 		*((int32_t*)L_3) = (int32_t)L_4;
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Face/AndroidOpenXRFaceExtensions.cs:76>
-		return L_2;
+		bool L_5 = V_0;
+		V_2 = L_5;
+		goto IL_0016;
+	}
+
+IL_0016:
+	{
+		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Face/AndroidOpenXRFaceExtensions.cs:77>
+		bool L_6 = V_2;
+		return L_6;
 	}
 }
-// Method Definition Index: 90784
+// Method Definition Index: 91617
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidOpenXRFaceExtensions_TryGetAndroidOpenXREyeTrackingStates_m1E5EB98782F0A654D493FC1BAF46E92D34E42566 (ARFace_t73C068C9C8422F79A858EC41C322D399305B8453* ___0_arFace, int32_t* ___1_states, const RuntimeMethod* method) 
 {
 	{
@@ -11359,37 +12068,50 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidOpenXRFaceExtensions_TryGetAndroi
 		return L_3;
 	}
 }
-// Method Definition Index: 90785
+// Method Definition Index: 91618
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidOpenXRFaceExtensions_TryGetAndroidOpenXREyeTrackingStates_mBE020E2F85F86DB08CE12FF423E2825831A8D2F4 (int32_t* ___0_states, TrackableId_t49EAE8AA4B9584E314518723DC22B66496D47AD7 ___1_id, const RuntimeMethod* method) 
 {
+	bool V_0 = false;
+	bool V_1 = false;
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Face/AndroidOpenXRFaceExtensions.cs:99>
 		AndroidOpenXRFaceSubsystem_t9DCB8E183906E88899FC5209262515BDB9ED3A8F* L_0;
 		L_0 = AndroidOpenXRFaceSubsystem_get_instance_m655A28F328451F88664505529D7F6BC35ADDCCA4_inline(NULL);
-		if (L_0)
+		V_0 = (bool)((((RuntimeObject*)(AndroidOpenXRFaceSubsystem_t9DCB8E183906E88899FC5209262515BDB9ED3A8F*)L_0) == ((RuntimeObject*)(RuntimeObject*)NULL))? 1 : 0);
+		bool L_1 = V_0;
+		if (!L_1)
 		{
-			goto IL_000c;
+			goto IL_0015;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Face/AndroidOpenXRFaceExtensions.cs:101>
-		int32_t* L_1 = ___0_states;
-		*((int32_t*)L_1) = (int32_t)0;
+		int32_t* L_2 = ___0_states;
+		*((int32_t*)L_2) = (int32_t)0;
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Face/AndroidOpenXRFaceExtensions.cs:102>
-		return (bool)0;
+		V_1 = (bool)0;
+		goto IL_0024;
 	}
 
-IL_000c:
+IL_0015:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Face/AndroidOpenXRFaceExtensions.cs:105>
-		AndroidOpenXRFaceSubsystem_t9DCB8E183906E88899FC5209262515BDB9ED3A8F* L_2;
-		L_2 = AndroidOpenXRFaceSubsystem_get_instance_m655A28F328451F88664505529D7F6BC35ADDCCA4_inline(NULL);
-		int32_t* L_3 = ___0_states;
-		TrackableId_t49EAE8AA4B9584E314518723DC22B66496D47AD7 L_4 = ___1_id;
-		NullCheck(L_2);
-		bool L_5;
-		L_5 = AndroidOpenXRFaceSubsystem_TryGetEyeTrackingStates_mBF0958E2372C578D02A60453F75872EE035A82DB(L_2, L_3, L_4, NULL);
-		return L_5;
+		AndroidOpenXRFaceSubsystem_t9DCB8E183906E88899FC5209262515BDB9ED3A8F* L_3;
+		L_3 = AndroidOpenXRFaceSubsystem_get_instance_m655A28F328451F88664505529D7F6BC35ADDCCA4_inline(NULL);
+		int32_t* L_4 = ___0_states;
+		TrackableId_t49EAE8AA4B9584E314518723DC22B66496D47AD7 L_5 = ___1_id;
+		NullCheck(L_3);
+		bool L_6;
+		L_6 = AndroidOpenXRFaceSubsystem_TryGetEyeTrackingStates_mBF0958E2372C578D02A60453F75872EE035A82DB(L_3, L_4, L_5, NULL);
+		V_1 = L_6;
+		goto IL_0024;
+	}
+
+IL_0024:
+	{
+		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Face/AndroidOpenXRFaceExtensions.cs:106>
+		bool L_7 = V_1;
+		return L_7;
 	}
 }
 #ifdef __clang__
@@ -11400,7 +12122,7 @@ IL_000c:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 90786
+// Method Definition Index: 91619
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRFaceSubsystem__ctor_m696C14650F747D002348BBFD63F76E426E201212 (AndroidOpenXRFaceSubsystem_t9DCB8E183906E88899FC5209262515BDB9ED3A8F* __this, const RuntimeMethod* method) 
 {
 	{
@@ -11411,7 +12133,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRFaceSubsystem__ctor_m696C14
 		return;
 	}
 }
-// Method Definition Index: 90787
+// Method Definition Index: 91620
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TrackableId_t49EAE8AA4B9584E314518723DC22B66496D47AD7 AndroidOpenXRFaceSubsystem_get_inwardID_m5E1440F5F49AEF6B6586CE94F62B5A7A7501AF25 (AndroidOpenXRFaceSubsystem_t9DCB8E183906E88899FC5209262515BDB9ED3A8F* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11423,6 +12145,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TrackableId_t49EAE8AA4B9584E314518723DC22B664
 		s_Il2CppMethodInitialized = true;
 	}
 	AndroidOpenXRFaceProvider_t8E6A90E02807D926411AE1FA3971DA6605A1675E* V_0 = NULL;
+	bool V_1 = false;
+	TrackableId_t49EAE8AA4B9584E314518723DC22B66496D47AD7 V_2;
+	memset((&V_2), 0, sizeof(V_2));
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Face/AndroidOpenXRFaceSubsystem.cs:29>
 		Provider_t7030F6D06C0B37E868033A148F7C8615413D5322* L_0;
@@ -11430,30 +12155,41 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TrackableId_t49EAE8AA4B9584E314518723DC22B664
 		V_0 = ((AndroidOpenXRFaceProvider_t8E6A90E02807D926411AE1FA3971DA6605A1675E*)IsInstClass((RuntimeObject*)L_0, AndroidOpenXRFaceProvider_t8E6A90E02807D926411AE1FA3971DA6605A1675E_il2cpp_TypeInfo_var));
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Face/AndroidOpenXRFaceSubsystem.cs:30>
 		AndroidOpenXRFaceProvider_t8E6A90E02807D926411AE1FA3971DA6605A1675E* L_1 = V_0;
-		if (L_1)
+		V_1 = (bool)((((RuntimeObject*)(AndroidOpenXRFaceProvider_t8E6A90E02807D926411AE1FA3971DA6605A1675E*)L_1) == ((RuntimeObject*)(RuntimeObject*)NULL))? 1 : 0);
+		bool L_2 = V_1;
+		if (!L_2)
 		{
-			goto IL_0015;
+			goto IL_001d;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Face/AndroidOpenXRFaceSubsystem.cs:31>
 		il2cpp_codegen_runtime_class_init_inline(TrackableId_t49EAE8AA4B9584E314518723DC22B66496D47AD7_il2cpp_TypeInfo_var);
-		TrackableId_t49EAE8AA4B9584E314518723DC22B66496D47AD7 L_2;
-		L_2 = TrackableId_get_invalidId_mDAEC47FD9C1E08B9D5752DA8F185E7A783DBE494(NULL);
-		return L_2;
+		TrackableId_t49EAE8AA4B9584E314518723DC22B66496D47AD7 L_3;
+		L_3 = TrackableId_get_invalidId_mDAEC47FD9C1E08B9D5752DA8F185E7A783DBE494(NULL);
+		V_2 = L_3;
+		goto IL_0026;
 	}
 
-IL_0015:
+IL_001d:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Face/AndroidOpenXRFaceSubsystem.cs:33>
-		AndroidOpenXRFaceProvider_t8E6A90E02807D926411AE1FA3971DA6605A1675E* L_3 = V_0;
-		NullCheck(L_3);
-		TrackableId_t49EAE8AA4B9584E314518723DC22B66496D47AD7 L_4;
-		L_4 = AndroidOpenXRFaceProvider_get_inwardID_m27F3EAD9E212C3670AF433B0EEDC6224C08BF7C4_inline(L_3, NULL);
-		return L_4;
+		AndroidOpenXRFaceProvider_t8E6A90E02807D926411AE1FA3971DA6605A1675E* L_4 = V_0;
+		NullCheck(L_4);
+		TrackableId_t49EAE8AA4B9584E314518723DC22B66496D47AD7 L_5;
+		L_5 = AndroidOpenXRFaceProvider_get_inwardID_m27F3EAD9E212C3670AF433B0EEDC6224C08BF7C4_inline(L_4, NULL);
+		V_2 = L_5;
+		goto IL_0026;
+	}
+
+IL_0026:
+	{
+		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Face/AndroidOpenXRFaceSubsystem.cs:34>
+		TrackableId_t49EAE8AA4B9584E314518723DC22B66496D47AD7 L_6 = V_2;
+		return L_6;
 	}
 }
-// Method Definition Index: 90788
+// Method Definition Index: 91621
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidOpenXRFaceSubsystem_TryGetEyeTrackingStates_mBF0958E2372C578D02A60453F75872EE035A82DB (AndroidOpenXRFaceSubsystem_t9DCB8E183906E88899FC5209262515BDB9ED3A8F* __this, int32_t* ___0_states, TrackableId_t49EAE8AA4B9584E314518723DC22B66496D47AD7 ___1_id, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11465,6 +12201,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidOpenXRFaceSubsystem_TryGetEyeTrac
 		s_Il2CppMethodInitialized = true;
 	}
 	AndroidOpenXRFaceProvider_t8E6A90E02807D926411AE1FA3971DA6605A1675E* V_0 = NULL;
+	bool V_1 = false;
+	bool V_2 = false;
+	int32_t G_B3_0 = 0;
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Face/AndroidOpenXRFaceSubsystem.cs:39>
 		Provider_t7030F6D06C0B37E868033A148F7C8615413D5322* L_0;
@@ -11474,7 +12213,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidOpenXRFaceSubsystem_TryGetEyeTrac
 		AndroidOpenXRFaceProvider_t8E6A90E02807D926411AE1FA3971DA6605A1675E* L_1 = V_0;
 		if (!L_1)
 		{
-			goto IL_001d;
+			goto IL_001e;
 		}
 	}
 	{
@@ -11486,37 +12225,59 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidOpenXRFaceSubsystem_TryGetEyeTrac
 		il2cpp_codegen_runtime_class_init_inline(TrackableId_t49EAE8AA4B9584E314518723DC22B66496D47AD7_il2cpp_TypeInfo_var);
 		bool L_5;
 		L_5 = TrackableId_op_Inequality_mBEED941F67FCF17377C6F01882CBA551B47246D4(L_2, L_4, NULL);
-		if (!L_5)
+		G_B3_0 = ((int32_t)(L_5));
+		goto IL_001f;
+	}
+
+IL_001e:
+	{
+		G_B3_0 = 1;
+	}
+
+IL_001f:
+	{
+		V_1 = (bool)G_B3_0;
+		bool L_6 = V_1;
+		if (!L_6)
 		{
-			goto IL_0022;
+			goto IL_002b;
 		}
 	}
-
-IL_001d:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Face/AndroidOpenXRFaceSubsystem.cs:42>
-		int32_t* L_6 = ___0_states;
-		*((int32_t*)L_6) = (int32_t)0;
+		int32_t* L_7 = ___0_states;
+		*((int32_t*)L_7) = (int32_t)0;
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Face/AndroidOpenXRFaceSubsystem.cs:43>
-		return (bool)0;
+		V_2 = (bool)0;
+		goto IL_0037;
 	}
 
-IL_0022:
+IL_002b:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Face/AndroidOpenXRFaceSubsystem.cs:46>
-		int32_t* L_7 = ___0_states;
-		AndroidOpenXRFaceProvider_t8E6A90E02807D926411AE1FA3971DA6605A1675E* L_8 = V_0;
-		NullCheck(L_8);
-		int32_t L_9;
-		L_9 = AndroidOpenXRFaceProvider_get_eyeTrackingStates_m24834E7192FF106DF049BE5FC6DB64B2E9F59C72_inline(L_8, NULL);
-		*((int32_t*)L_7) = (int32_t)L_9;
+		int32_t* L_8 = ___0_states;
+		AndroidOpenXRFaceProvider_t8E6A90E02807D926411AE1FA3971DA6605A1675E* L_9 = V_0;
+		NullCheck(L_9);
+		int32_t L_10;
+		L_10 = AndroidOpenXRFaceProvider_get_eyeTrackingStates_m24834E7192FF106DF049BE5FC6DB64B2E9F59C72_inline(L_9, NULL);
+		*((int32_t*)L_8) = (int32_t)L_10;
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Face/AndroidOpenXRFaceSubsystem.cs:47>
-		return (bool)1;
+		V_2 = (bool)1;
+		goto IL_0037;
+	}
+
+IL_0037:
+	{
+		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Face/AndroidOpenXRFaceSubsystem.cs:48>
+		bool L_11 = V_2;
+		return L_11;
 	}
 }
-// Method Definition Index: 90789
+// Method Definition Index: 91622
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Result_1_t34B05C490974B4D32D6E4C46CD4A482CE0B163FB AndroidOpenXRFaceSubsystem_TryGetInwardBlendShapes_m71542165B105D61809731DB9D5333E8EE427A2ED (AndroidOpenXRFaceSubsystem_t9DCB8E183906E88899FC5209262515BDB9ED3A8F* __this, int32_t ___0_allocator, const RuntimeMethod* method) 
 {
+	Result_1_t34B05C490974B4D32D6E4C46CD4A482CE0B163FB V_0;
+	memset((&V_0), 0, sizeof(V_0));
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Face/AndroidOpenXRFaceSubsystem.cs:60>
 		TrackableId_t49EAE8AA4B9584E314518723DC22B66496D47AD7 L_0;
@@ -11524,10 +12285,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Result_1_t34B05C490974B4D32D6E4C46CD4A482CE0B
 		int32_t L_1 = ___0_allocator;
 		Result_1_t34B05C490974B4D32D6E4C46CD4A482CE0B163FB L_2;
 		L_2 = XRFaceSubsystem_TryGetBlendShapes_m9FB49EEEE307DEEDF4001A0A061B22C0D2CEAC85(__this, L_0, L_1, NULL);
-		return L_2;
+		V_0 = L_2;
+		goto IL_0011;
+	}
+
+IL_0011:
+	{
+		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Face/AndroidOpenXRFaceSubsystem.cs:61>
+		Result_1_t34B05C490974B4D32D6E4C46CD4A482CE0B163FB L_3 = V_0;
+		return L_3;
 	}
 }
-// Method Definition Index: 90790
+// Method Definition Index: 91623
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Result_1_tD43552713867C6F85601E60D2DD4A0F75528EB44 AndroidOpenXRFaceSubsystem_TryGetInwardRegionConfidences_m0B4DEECE9392C0B7CC4C2B512A6B483B07013E19 (AndroidOpenXRFaceSubsystem_t9DCB8E183906E88899FC5209262515BDB9ED3A8F* __this, int32_t ___0_allocator, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11537,6 +12306,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Result_1_tD43552713867C6F85601E60D2DD4A0F7552
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SubsystemWithProvider_3_get_provider_m39D80D114A86564B0C1395567AC96DE2C8FFC987_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	Result_1_tD43552713867C6F85601E60D2DD4A0F75528EB44 V_0;
+	memset((&V_0), 0, sizeof(V_0));
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Face/AndroidOpenXRFaceSubsystem.cs:73>
 		Provider_t7030F6D06C0B37E868033A148F7C8615413D5322* L_0;
@@ -11545,10 +12316,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Result_1_tD43552713867C6F85601E60D2DD4A0F7552
 		NullCheck(((AndroidOpenXRFaceProvider_t8E6A90E02807D926411AE1FA3971DA6605A1675E*)CastclassClass((RuntimeObject*)L_0, AndroidOpenXRFaceProvider_t8E6A90E02807D926411AE1FA3971DA6605A1675E_il2cpp_TypeInfo_var)));
 		Result_1_tD43552713867C6F85601E60D2DD4A0F75528EB44 L_2;
 		L_2 = AndroidOpenXRFaceProvider_TryGetInwardRegionConfidences_m3DC966E9323340644AE313EC4B2364C11B3B9DF4(((AndroidOpenXRFaceProvider_t8E6A90E02807D926411AE1FA3971DA6605A1675E*)CastclassClass((RuntimeObject*)L_0, AndroidOpenXRFaceProvider_t8E6A90E02807D926411AE1FA3971DA6605A1675E_il2cpp_TypeInfo_var)), L_1, NULL);
-		return L_2;
+		V_0 = L_2;
+		goto IL_0015;
+	}
+
+IL_0015:
+	{
+		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Face/AndroidOpenXRFaceSubsystem.cs:74>
+		Result_1_tD43552713867C6F85601E60D2DD4A0F75528EB44 L_3 = V_0;
+		return L_3;
 	}
 }
-// Method Definition Index: 90791
+// Method Definition Index: 91624
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Result_1_t32660709C0F519CE73F57D913821B78C18D1BA19 AndroidOpenXRFaceSubsystem_TryGetIsFaceTrackingCalibrated_mF7E6D3C89B023FC9E9FE6D0EF75C43419A5E1102 (AndroidOpenXRFaceSubsystem_t9DCB8E183906E88899FC5209262515BDB9ED3A8F* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11558,6 +12337,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Result_1_t32660709C0F519CE73F57D913821B78C18D
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SubsystemWithProvider_3_get_provider_m39D80D114A86564B0C1395567AC96DE2C8FFC987_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	Result_1_t32660709C0F519CE73F57D913821B78C18D1BA19 V_0;
+	memset((&V_0), 0, sizeof(V_0));
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Face/AndroidOpenXRFaceSubsystem.cs:85>
 		Provider_t7030F6D06C0B37E868033A148F7C8615413D5322* L_0;
@@ -11565,10 +12346,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Result_1_t32660709C0F519CE73F57D913821B78C18D
 		NullCheck(((AndroidOpenXRFaceProvider_t8E6A90E02807D926411AE1FA3971DA6605A1675E*)CastclassClass((RuntimeObject*)L_0, AndroidOpenXRFaceProvider_t8E6A90E02807D926411AE1FA3971DA6605A1675E_il2cpp_TypeInfo_var)));
 		Result_1_t32660709C0F519CE73F57D913821B78C18D1BA19 L_1;
 		L_1 = AndroidOpenXRFaceProvider_TryGetIsFaceTrackingCalibrated_mF3441A9C46BE99566165CCBEC00A567A761A2D98(((AndroidOpenXRFaceProvider_t8E6A90E02807D926411AE1FA3971DA6605A1675E*)CastclassClass((RuntimeObject*)L_0, AndroidOpenXRFaceProvider_t8E6A90E02807D926411AE1FA3971DA6605A1675E_il2cpp_TypeInfo_var)), NULL);
-		return L_1;
+		V_0 = L_1;
+		goto IL_0014;
+	}
+
+IL_0014:
+	{
+		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Face/AndroidOpenXRFaceSubsystem.cs:86>
+		Result_1_t32660709C0F519CE73F57D913821B78C18D1BA19 L_2 = V_0;
+		return L_2;
 	}
 }
-// Method Definition Index: 90792
+// Method Definition Index: 91625
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AndroidOpenXRFaceSubsystem_t9DCB8E183906E88899FC5209262515BDB9ED3A8F* AndroidOpenXRFaceSubsystem_get_instance_m655A28F328451F88664505529D7F6BC35ADDCCA4 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11583,7 +12372,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AndroidOpenXRFaceSubsystem_t9DCB8E183906E8889
 		return L_0;
 	}
 }
-// Method Definition Index: 90793
+// Method Definition Index: 91626
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRFaceSubsystem_set_instance_m580DD733A29E7AF24DE646BBF36BEED9149B268F (AndroidOpenXRFaceSubsystem_t9DCB8E183906E88899FC5209262515BDB9ED3A8F* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11608,7 +12397,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRFaceSubsystem_set_instance_
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 90794
+// Method Definition Index: 91627
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidOpenXRFaceProvider_TryInitialize_m20BADF12C0C6AF5A2E67F91CFCF029DA359D44B8 (AndroidOpenXRFaceProvider_t8E6A90E02807D926411AE1FA3971DA6605A1675E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11618,6 +12407,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidOpenXRFaceProvider_TryInitialize_
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralA92EC3C9BCC323763FA2E4F7B13901CDB86B2B25);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
+	bool V_1 = false;
+	int32_t G_B3_0 = 0;
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Face/AndroidOpenXRFaceSubsystem.cs:96>
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Face/AndroidOpenXRFaceSubsystem.cs:97>
@@ -11625,31 +12417,53 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidOpenXRFaceProvider_TryInitialize_
 		L_0 = OpenXRRuntime_IsExtensionEnabled_mF0C6FC95EDFD8DA6C5A838EA2053C06F657A2EE5(_stringLiteral07E82592EA1A98BDFC778F6421B539D388240290, NULL);
 		if (L_0)
 		{
-			goto IL_001a;
+			goto IL_001c;
 		}
 	}
 	{
 		bool L_1;
 		L_1 = OpenXRRuntime_IsExtensionEnabled_mF0C6FC95EDFD8DA6C5A838EA2053C06F657A2EE5(_stringLiteralA92EC3C9BCC323763FA2E4F7B13901CDB86B2B25, NULL);
-		if (L_1)
+		G_B3_0 = ((((int32_t)L_1) == ((int32_t)0))? 1 : 0);
+		goto IL_001d;
+	}
+
+IL_001c:
+	{
+		G_B3_0 = 0;
+	}
+
+IL_001d:
+	{
+		V_0 = (bool)G_B3_0;
+		bool L_2 = V_0;
+		if (!L_2)
 		{
-			goto IL_001a;
+			goto IL_0026;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Face/AndroidOpenXRFaceSubsystem.cs:99>
-		return (bool)0;
+		V_1 = (bool)0;
+		goto IL_0030;
 	}
 
-IL_001a:
+IL_0026:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Face/AndroidOpenXRFaceSubsystem.cs:102>
 		NativeApi_Create_m029B3C8B131BD7BAE10A46023B47290BE35572D2(NULL);
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Face/AndroidOpenXRFaceSubsystem.cs:103>
-		return (bool)1;
+		V_1 = (bool)1;
+		goto IL_0030;
+	}
+
+IL_0030:
+	{
+		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Face/AndroidOpenXRFaceSubsystem.cs:104>
+		bool L_3 = V_1;
+		return L_3;
 	}
 }
-// Method Definition Index: 90795
+// Method Definition Index: 91628
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRFaceProvider_Start_mF58CDA23ED25FFB4FEE54C1B98A0CFA271181CBC (AndroidOpenXRFaceProvider_t8E6A90E02807D926411AE1FA3971DA6605A1675E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11663,6 +12477,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRFaceProvider_Start_mF58CDA2
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralECE8D30A42C76BCF3F96FF6E98CD2D658F6930BE);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
+	bool V_1 = false;
+	int32_t G_B3_0 = 0;
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Face/AndroidOpenXRFaceSubsystem.cs:109>
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Face/AndroidOpenXRFaceSubsystem.cs:110>
@@ -11670,15 +12487,28 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRFaceProvider_Start_mF58CDA2
 		L_0 = Permission_HasUserAuthorizedPermission_mF4C90E13124E28F6F672200E489CC25A9B645B8B(_stringLiteralACE18BF391189339940954797278519DF92365F2, NULL);
 		if (L_0)
 		{
-			goto IL_0023;
+			goto IL_001c;
 		}
 	}
 	{
 		bool L_1;
 		L_1 = Permission_HasUserAuthorizedPermission_mF4C90E13124E28F6F672200E489CC25A9B645B8B(_stringLiteralECE8D30A42C76BCF3F96FF6E98CD2D658F6930BE, NULL);
-		if (L_1)
+		G_B3_0 = ((((int32_t)L_1) == ((int32_t)0))? 1 : 0);
+		goto IL_001d;
+	}
+
+IL_001c:
+	{
+		G_B3_0 = 0;
+	}
+
+IL_001d:
+	{
+		V_0 = (bool)G_B3_0;
+		bool L_2 = V_0;
+		if (!L_2)
 		{
-			goto IL_0023;
+			goto IL_002f;
 		}
 	}
 	{
@@ -11686,17 +12516,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRFaceProvider_Start_mF58CDA2
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_LogWarning_m33EF1B897E0C7C6FF538989610BFAFFEF4628CA9(_stringLiteral304DE7EED49371424566BCDE49BF43D8B25E92CB, NULL);
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Face/AndroidOpenXRFaceSubsystem.cs:113>
-		return;
+		goto IL_0059;
 	}
 
-IL_0023:
+IL_002f:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Face/AndroidOpenXRFaceSubsystem.cs:116>
-		bool L_2;
-		L_2 = Permission_HasUserAuthorizedPermission_mF4C90E13124E28F6F672200E489CC25A9B645B8B(_stringLiteral4F4A0186718978D47546D649B38898246E5F4166, NULL);
-		if (L_2)
+		bool L_3;
+		L_3 = Permission_HasUserAuthorizedPermission_mF4C90E13124E28F6F672200E489CC25A9B645B8B(_stringLiteral4F4A0186718978D47546D649B38898246E5F4166, NULL);
+		V_1 = (bool)((((int32_t)L_3) == ((int32_t)0))? 1 : 0);
+		bool L_4 = V_1;
+		if (!L_4)
 		{
-			goto IL_003a;
+			goto IL_004e;
 		}
 	}
 	{
@@ -11704,20 +12536,24 @@ IL_0023:
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_LogWarning_m33EF1B897E0C7C6FF538989610BFAFFEF4628CA9(_stringLiteral5C19CE55B83FB1B3A1FBBBF516BEE7BE70A30481, NULL);
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Face/AndroidOpenXRFaceSubsystem.cs:119>
-		return;
+		goto IL_0059;
 	}
 
-IL_003a:
+IL_004e:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Face/AndroidOpenXRFaceSubsystem.cs:123>
-		TrackableId_t49EAE8AA4B9584E314518723DC22B66496D47AD7 L_3;
-		L_3 = NativeApi_StartAndGetInwardID_m5A2B61B8AEF4FDC799DA9E7604C770F3642E5213(NULL);
-		__this->___m_InwardID = L_3;
+		TrackableId_t49EAE8AA4B9584E314518723DC22B66496D47AD7 L_5;
+		L_5 = NativeApi_StartAndGetInwardID_m5A2B61B8AEF4FDC799DA9E7604C770F3642E5213(NULL);
+		__this->___m_InwardID = L_5;
+	}
+
+IL_0059:
+	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Face/AndroidOpenXRFaceSubsystem.cs:124>
 		return;
 	}
 }
-// Method Definition Index: 90796
+// Method Definition Index: 91629
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRFaceProvider_Stop_mC0EC0905E3EEF82CCB01BE76CD51D254B0BF5EBC (AndroidOpenXRFaceProvider_t8E6A90E02807D926411AE1FA3971DA6605A1675E* __this, const RuntimeMethod* method) 
 {
 	{
@@ -11725,7 +12561,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRFaceProvider_Stop_mC0EC0905
 		return;
 	}
 }
-// Method Definition Index: 90797
+// Method Definition Index: 91630
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRFaceProvider_Destroy_mB0CE90482CAB21635B806472D07364987AF733FC (AndroidOpenXRFaceProvider_t8E6A90E02807D926411AE1FA3971DA6605A1675E* __this, const RuntimeMethod* method) 
 {
 	{
@@ -11734,7 +12570,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRFaceProvider_Destroy_mB0CE9
 		return;
 	}
 }
-// Method Definition Index: 90798
+// Method Definition Index: 91631
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TrackableChanges_1_t244050823CF4D8F3C9DFAE4AB0CEFA639C719119 AndroidOpenXRFaceProvider_GetChanges_mDB96CEE4B81FD7AAF870824E08106C785906CF31 (AndroidOpenXRFaceProvider_t8E6A90E02807D926411AE1FA3971DA6605A1675E* __this, XRFace_t235F951F4AC7CC6A0CA6829CECA05210D64982FB ___0_defaultFace, int32_t ___1_allocator, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11766,11 +12602,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TrackableChanges_1_t244050823CF4D8F3C9DFAE4AB
 		auto __finallyBlock = il2cpp::utils::Finally([&]
 		{
 
-FINALLY_002e:
+FINALLY_0031:
 			{
 				//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Face/AndroidOpenXRFaceSubsystem.cs:150>
 				NativeApi_ReleaseChanges_mBBA00D1D74F31B3FC71590C18305C97DBFE361BF(NULL);
-				//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Face/AndroidOpenXRFaceSubsystem.cs:151>
 				return;
 			}
 		});
@@ -11795,7 +12630,7 @@ FINALLY_002e:
 			memset((&L_10), 0, sizeof(L_10));
 			TrackableChanges_1__ctor_mB6C11A3B1AA676D62783C7DAF2BE0BBA80D7874B((&L_10), L_1, L_2, L_3, L_4, L_5, L_6, L_7, L_8, L_9, TrackableChanges_1__ctor_mB6C11A3B1AA676D62783C7DAF2BE0BBA80D7874B_RuntimeMethod_var);
 			V_7 = L_10;
-			goto IL_0034;
+			goto IL_003a;
 		}
 		catch(Il2CppExceptionWrapper& e)
 		{
@@ -11803,14 +12638,14 @@ FINALLY_002e:
 		}
 	}
 
-IL_0034:
+IL_003a:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Face/AndroidOpenXRFaceSubsystem.cs:152>
 		TrackableChanges_1_t244050823CF4D8F3C9DFAE4AB0CEFA639C719119 L_11 = V_7;
 		return L_11;
 	}
 }
-// Method Definition Index: 90799
+// Method Definition Index: 91632
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Result_1_t34B05C490974B4D32D6E4C46CD4A482CE0B163FB AndroidOpenXRFaceProvider_TryGetBlendShapes_mAD12C756E82BB067F894E9033F85DE0284D306EB (AndroidOpenXRFaceProvider_t8E6A90E02807D926411AE1FA3971DA6605A1675E* __this, TrackableId_t49EAE8AA4B9584E314518723DC22B66496D47AD7 ___0_faceId, int32_t ___1_allocator, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11829,12 +12664,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Result_1_t34B05C490974B4D32D6E4C46CD4A482CE0B
 	memset((&V_1), 0, sizeof(V_1));
 	int32_t V_2 = 0;
 	int32_t V_3 = 0;
-	NativeArray_1_t0B00BCF635A2D57560C3201B063649E2F1E28FAA V_4;
-	memset((&V_4), 0, sizeof(V_4));
+	bool V_4 = false;
 	NativeArray_1_t0B00BCF635A2D57560C3201B063649E2F1E28FAA V_5;
 	memset((&V_5), 0, sizeof(V_5));
-	XRFaceBlendShape_t403DA07D5C73FA8BC6E1C63C1F47045997BD8052 V_6;
+	Result_1_t34B05C490974B4D32D6E4C46CD4A482CE0B163FB V_6;
 	memset((&V_6), 0, sizeof(V_6));
+	bool V_7 = false;
+	NativeArray_1_t0B00BCF635A2D57560C3201B063649E2F1E28FAA V_8;
+	memset((&V_8), 0, sizeof(V_8));
+	XRFaceBlendShape_t403DA07D5C73FA8BC6E1C63C1F47045997BD8052 V_9;
+	memset((&V_9), 0, sizeof(V_9));
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Face/AndroidOpenXRFaceSubsystem.cs:159>
 		TrackableId_t49EAE8AA4B9584E314518723DC22B66496D47AD7 L_0 = ___0_faceId;
@@ -11842,82 +12681,96 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Result_1_t34B05C490974B4D32D6E4C46CD4A482CE0B
 		il2cpp_codegen_runtime_class_init_inline(TrackableId_t49EAE8AA4B9584E314518723DC22B66496D47AD7_il2cpp_TypeInfo_var);
 		bool L_2;
 		L_2 = TrackableId_op_Inequality_mBEED941F67FCF17377C6F01882CBA551B47246D4(L_0, L_1, NULL);
-		if (!L_2)
+		V_4 = L_2;
+		bool L_3 = V_4;
+		if (!L_3)
 		{
-			goto IL_003d;
+			goto IL_0047;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Face/AndroidOpenXRFaceSubsystem.cs:161>
-		TrackableId_t49EAE8AA4B9584E314518723DC22B66496D47AD7 L_3 = ___0_faceId;
-		TrackableId_t49EAE8AA4B9584E314518723DC22B66496D47AD7 L_4 = L_3;
-		RuntimeObject* L_5 = Box(TrackableId_t49EAE8AA4B9584E314518723DC22B66496D47AD7_il2cpp_TypeInfo_var, &L_4);
-		String_t* L_6;
-		L_6 = String_Format_mA8DBB4C2516B9723C5A41E6CB1E2FAF4BBE96DD8(_stringLiteral317CE69B8DF58E0EF95087233E0566A2111F7C75, L_5, NULL);
+		TrackableId_t49EAE8AA4B9584E314518723DC22B66496D47AD7 L_4 = ___0_faceId;
+		TrackableId_t49EAE8AA4B9584E314518723DC22B66496D47AD7 L_5 = L_4;
+		RuntimeObject* L_6 = Box(TrackableId_t49EAE8AA4B9584E314518723DC22B66496D47AD7_il2cpp_TypeInfo_var, &L_5);
+		String_t* L_7;
+		L_7 = String_Format_mA8DBB4C2516B9723C5A41E6CB1E2FAF4BBE96DD8(_stringLiteral317CE69B8DF58E0EF95087233E0566A2111F7C75, L_6, NULL);
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
-		Debug_LogError_mB00B2B4468EF3CAF041B038D840820FB84C924B2(L_6, NULL);
+		Debug_LogError_mB00B2B4468EF3CAF041B038D840820FB84C924B2(L_7, NULL);
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Face/AndroidOpenXRFaceSubsystem.cs:162>
 		XRResultStatus__ctor_m975A0ECD0F8CD81851F734A4421021FA780715A8((&V_0), ((int32_t)-5), NULL);
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Face/AndroidOpenXRFaceSubsystem.cs:163>
-		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_7 = V_0;
-		il2cpp_codegen_initobj((&V_4), sizeof(NativeArray_1_t0B00BCF635A2D57560C3201B063649E2F1E28FAA));
-		NativeArray_1_t0B00BCF635A2D57560C3201B063649E2F1E28FAA L_8 = V_4;
-		Result_1_t34B05C490974B4D32D6E4C46CD4A482CE0B163FB L_9;
-		memset((&L_9), 0, sizeof(L_9));
-		Result_1__ctor_mC573D4646DBF8FC11F65D7BCD08E0EFB5B26513E((&L_9), L_7, L_8, Result_1__ctor_mC573D4646DBF8FC11F65D7BCD08E0EFB5B26513E_RuntimeMethod_var);
-		return L_9;
+		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_8 = V_0;
+		il2cpp_codegen_initobj((&V_5), sizeof(NativeArray_1_t0B00BCF635A2D57560C3201B063649E2F1E28FAA));
+		NativeArray_1_t0B00BCF635A2D57560C3201B063649E2F1E28FAA L_9 = V_5;
+		Result_1_t34B05C490974B4D32D6E4C46CD4A482CE0B163FB L_10;
+		memset((&L_10), 0, sizeof(L_10));
+		Result_1__ctor_mC573D4646DBF8FC11F65D7BCD08E0EFB5B26513E((&L_10), L_8, L_9, Result_1__ctor_mC573D4646DBF8FC11F65D7BCD08E0EFB5B26513E_RuntimeMethod_var);
+		V_6 = L_10;
+		goto IL_009c;
 	}
 
-IL_003d:
+IL_0047:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Face/AndroidOpenXRFaceSubsystem.cs:166>
-		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_10;
-		L_10 = NativeApi_TryGetInwardFaceBlendShapes_mCCE247B167D26ECCD1120B7215E3F1F71E350A82((&V_1), (&V_2), (&V_3), NULL);
-		V_0 = L_10;
+		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_11;
+		L_11 = NativeApi_TryGetInwardFaceBlendShapes_mCCE247B167D26ECCD1120B7215E3F1F71E350A82((&V_1), (&V_2), (&V_3), NULL);
+		V_0 = L_11;
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Face/AndroidOpenXRFaceSubsystem.cs:168>
-		bool L_11;
-		L_11 = XRResultStatus_IsError_m6C0D2364D12EC6616288E7CFD60A9537C58D6FE8((&V_0), NULL);
-		if (!L_11)
+		bool L_12;
+		L_12 = XRResultStatus_IsError_m6C0D2364D12EC6616288E7CFD60A9537C58D6FE8((&V_0), NULL);
+		V_7 = L_12;
+		bool L_13 = V_7;
+		if (!L_13)
 		{
-			goto IL_0063;
+			goto IL_0075;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Face/AndroidOpenXRFaceSubsystem.cs:170>
-		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_12 = V_0;
-		il2cpp_codegen_initobj((&V_4), sizeof(NativeArray_1_t0B00BCF635A2D57560C3201B063649E2F1E28FAA));
-		NativeArray_1_t0B00BCF635A2D57560C3201B063649E2F1E28FAA L_13 = V_4;
-		Result_1_t34B05C490974B4D32D6E4C46CD4A482CE0B163FB L_14;
-		memset((&L_14), 0, sizeof(L_14));
-		Result_1__ctor_mC573D4646DBF8FC11F65D7BCD08E0EFB5B26513E((&L_14), L_12, L_13, Result_1__ctor_mC573D4646DBF8FC11F65D7BCD08E0EFB5B26513E_RuntimeMethod_var);
-		return L_14;
+		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_14 = V_0;
+		il2cpp_codegen_initobj((&V_5), sizeof(NativeArray_1_t0B00BCF635A2D57560C3201B063649E2F1E28FAA));
+		NativeArray_1_t0B00BCF635A2D57560C3201B063649E2F1E28FAA L_15 = V_5;
+		Result_1_t34B05C490974B4D32D6E4C46CD4A482CE0B163FB L_16;
+		memset((&L_16), 0, sizeof(L_16));
+		Result_1__ctor_mC573D4646DBF8FC11F65D7BCD08E0EFB5B26513E((&L_16), L_14, L_15, Result_1__ctor_mC573D4646DBF8FC11F65D7BCD08E0EFB5B26513E_RuntimeMethod_var);
+		V_6 = L_16;
+		goto IL_009c;
 	}
 
-IL_0063:
+IL_0075:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Face/AndroidOpenXRFaceSubsystem.cs:175>
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Face/AndroidOpenXRFaceSubsystem.cs:176>
-		il2cpp_codegen_initobj((&V_6), sizeof(XRFaceBlendShape_t403DA07D5C73FA8BC6E1C63C1F47045997BD8052));
-		XRFaceBlendShape_t403DA07D5C73FA8BC6E1C63C1F47045997BD8052 L_15 = V_6;
-		intptr_t L_16 = V_1;
-		void* L_17;
-		L_17 = IntPtr_op_Explicit_m2728CBA081E79B97DDCF1D4FAD77B309CA1E94BF(L_16, NULL);
-		int32_t L_18 = V_2;
-		int32_t L_19 = V_3;
-		int32_t L_20 = ___1_allocator;
-		NativeArray_1_t0B00BCF635A2D57560C3201B063649E2F1E28FAA L_21;
-		L_21 = NativeCopyUtility_PtrToNativeArrayWithDefault_TisXRFaceBlendShape_t403DA07D5C73FA8BC6E1C63C1F47045997BD8052_m778E95513D1ACDB12ABC33F4AFF2C7C064C2E1BA(L_15, L_17, L_18, L_19, L_20, NativeCopyUtility_PtrToNativeArrayWithDefault_TisXRFaceBlendShape_t403DA07D5C73FA8BC6E1C63C1F47045997BD8052_m778E95513D1ACDB12ABC33F4AFF2C7C064C2E1BA_RuntimeMethod_var);
-		V_5 = L_21;
+		il2cpp_codegen_initobj((&V_9), sizeof(XRFaceBlendShape_t403DA07D5C73FA8BC6E1C63C1F47045997BD8052));
+		XRFaceBlendShape_t403DA07D5C73FA8BC6E1C63C1F47045997BD8052 L_17 = V_9;
+		intptr_t L_18 = V_1;
+		void* L_19;
+		L_19 = IntPtr_op_Explicit_m2728CBA081E79B97DDCF1D4FAD77B309CA1E94BF(L_18, NULL);
+		int32_t L_20 = V_2;
+		int32_t L_21 = V_3;
+		int32_t L_22 = ___1_allocator;
+		NativeArray_1_t0B00BCF635A2D57560C3201B063649E2F1E28FAA L_23;
+		L_23 = NativeCopyUtility_PtrToNativeArrayWithDefault_TisXRFaceBlendShape_t403DA07D5C73FA8BC6E1C63C1F47045997BD8052_m778E95513D1ACDB12ABC33F4AFF2C7C064C2E1BA(L_17, L_19, L_20, L_21, L_22, NativeCopyUtility_PtrToNativeArrayWithDefault_TisXRFaceBlendShape_t403DA07D5C73FA8BC6E1C63C1F47045997BD8052_m778E95513D1ACDB12ABC33F4AFF2C7C064C2E1BA_RuntimeMethod_var);
+		V_8 = L_23;
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Face/AndroidOpenXRFaceSubsystem.cs:178>
-		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_22 = V_0;
-		NativeArray_1_t0B00BCF635A2D57560C3201B063649E2F1E28FAA L_23 = V_5;
-		Result_1_t34B05C490974B4D32D6E4C46CD4A482CE0B163FB L_24;
-		memset((&L_24), 0, sizeof(L_24));
-		Result_1__ctor_mC573D4646DBF8FC11F65D7BCD08E0EFB5B26513E((&L_24), L_22, L_23, Result_1__ctor_mC573D4646DBF8FC11F65D7BCD08E0EFB5B26513E_RuntimeMethod_var);
-		return L_24;
+		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_24 = V_0;
+		NativeArray_1_t0B00BCF635A2D57560C3201B063649E2F1E28FAA L_25 = V_8;
+		Result_1_t34B05C490974B4D32D6E4C46CD4A482CE0B163FB L_26;
+		memset((&L_26), 0, sizeof(L_26));
+		Result_1__ctor_mC573D4646DBF8FC11F65D7BCD08E0EFB5B26513E((&L_26), L_24, L_25, Result_1__ctor_mC573D4646DBF8FC11F65D7BCD08E0EFB5B26513E_RuntimeMethod_var);
+		V_6 = L_26;
+		goto IL_009c;
+	}
+
+IL_009c:
+	{
+		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Face/AndroidOpenXRFaceSubsystem.cs:180>
+		Result_1_t34B05C490974B4D32D6E4C46CD4A482CE0B163FB L_27 = V_6;
+		return L_27;
 	}
 }
-// Method Definition Index: 90800
+// Method Definition Index: 91633
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Result_1_tD43552713867C6F85601E60D2DD4A0F75528EB44 AndroidOpenXRFaceProvider_TryGetInwardRegionConfidences_m3DC966E9323340644AE313EC4B2364C11B3B9DF4 (AndroidOpenXRFaceProvider_t8E6A90E02807D926411AE1FA3971DA6605A1675E* __this, int32_t ___0_allocator, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11936,17 +12789,25 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Result_1_tD43552713867C6F85601E60D2DD4A0F7552
 	intptr_t V_1;
 	memset((&V_1), 0, sizeof(V_1));
 	int32_t V_2 = 0;
-	NativeArray_1_t3848EE4B6647317212A754634DE6DBC90B99FBEF V_3;
-	memset((&V_3), 0, sizeof(V_3));
+	bool V_3 = false;
 	NativeArray_1_t3848EE4B6647317212A754634DE6DBC90B99FBEF V_4;
 	memset((&V_4), 0, sizeof(V_4));
+	Result_1_tD43552713867C6F85601E60D2DD4A0F75528EB44 V_5;
+	memset((&V_5), 0, sizeof(V_5));
+	bool V_6 = false;
+	NativeArray_1_t3848EE4B6647317212A754634DE6DBC90B99FBEF V_7;
+	memset((&V_7), 0, sizeof(V_7));
+	NativeArray_1_t3848EE4B6647317212A754634DE6DBC90B99FBEF V_8;
+	memset((&V_8), 0, sizeof(V_8));
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Face/AndroidOpenXRFaceSubsystem.cs:187>
 		bool L_0;
 		L_0 = OpenXRRuntime_IsExtensionEnabled_mF0C6FC95EDFD8DA6C5A838EA2053C06F657A2EE5(_stringLiteralA92EC3C9BCC323763FA2E4F7B13901CDB86B2B25, NULL);
-		if (L_0)
+		V_3 = (bool)((((int32_t)L_0) == ((int32_t)0))? 1 : 0);
+		bool L_1 = V_3;
+		if (!L_1)
 		{
-			goto IL_002f;
+			goto IL_003b;
 		}
 	}
 	{
@@ -11956,70 +12817,83 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Result_1_tD43552713867C6F85601E60D2DD4A0F7552
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Face/AndroidOpenXRFaceSubsystem.cs:190>
 		XRResultStatus__ctor_m975A0ECD0F8CD81851F734A4421021FA780715A8((&V_0), ((int32_t)-3), NULL);
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Face/AndroidOpenXRFaceSubsystem.cs:191>
-		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_1 = V_0;
-		il2cpp_codegen_initobj((&V_3), sizeof(NativeArray_1_t3848EE4B6647317212A754634DE6DBC90B99FBEF));
-		NativeArray_1_t3848EE4B6647317212A754634DE6DBC90B99FBEF L_2 = V_3;
-		Result_1_tD43552713867C6F85601E60D2DD4A0F75528EB44 L_3;
-		memset((&L_3), 0, sizeof(L_3));
-		Result_1__ctor_mBFB10FF6AFF0364621880C49574B92A3A950B309((&L_3), L_1, L_2, Result_1__ctor_mBFB10FF6AFF0364621880C49574B92A3A950B309_RuntimeMethod_var);
-		return L_3;
+		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_2 = V_0;
+		il2cpp_codegen_initobj((&V_4), sizeof(NativeArray_1_t3848EE4B6647317212A754634DE6DBC90B99FBEF));
+		NativeArray_1_t3848EE4B6647317212A754634DE6DBC90B99FBEF L_3 = V_4;
+		Result_1_tD43552713867C6F85601E60D2DD4A0F75528EB44 L_4;
+		memset((&L_4), 0, sizeof(L_4));
+		Result_1__ctor_mBFB10FF6AFF0364621880C49574B92A3A950B309((&L_4), L_2, L_3, Result_1__ctor_mBFB10FF6AFF0364621880C49574B92A3A950B309_RuntimeMethod_var);
+		V_5 = L_4;
+		goto IL_0098;
 	}
 
-IL_002f:
+IL_003b:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Face/AndroidOpenXRFaceSubsystem.cs:194>
-		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_4;
-		L_4 = NativeApi_TryGetInwardRegionConfidences_m366A6B46A704F734700451283EECFE42BE35EF7A((&V_1), (&V_2), NULL);
-		V_0 = L_4;
+		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_5;
+		L_5 = NativeApi_TryGetInwardRegionConfidences_m366A6B46A704F734700451283EECFE42BE35EF7A((&V_1), (&V_2), NULL);
+		V_0 = L_5;
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Face/AndroidOpenXRFaceSubsystem.cs:196>
-		bool L_5;
-		L_5 = XRResultStatus_IsError_m6C0D2364D12EC6616288E7CFD60A9537C58D6FE8((&V_0), NULL);
-		if (!L_5)
+		bool L_6;
+		L_6 = XRResultStatus_IsError_m6C0D2364D12EC6616288E7CFD60A9537C58D6FE8((&V_0), NULL);
+		V_6 = L_6;
+		bool L_7 = V_6;
+		if (!L_7)
 		{
-			goto IL_0052;
+			goto IL_0067;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Face/AndroidOpenXRFaceSubsystem.cs:198>
-		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_6 = V_0;
-		il2cpp_codegen_initobj((&V_3), sizeof(NativeArray_1_t3848EE4B6647317212A754634DE6DBC90B99FBEF));
-		NativeArray_1_t3848EE4B6647317212A754634DE6DBC90B99FBEF L_7 = V_3;
-		Result_1_tD43552713867C6F85601E60D2DD4A0F75528EB44 L_8;
-		memset((&L_8), 0, sizeof(L_8));
-		Result_1__ctor_mBFB10FF6AFF0364621880C49574B92A3A950B309((&L_8), L_6, L_7, Result_1__ctor_mBFB10FF6AFF0364621880C49574B92A3A950B309_RuntimeMethod_var);
-		return L_8;
+		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_8 = V_0;
+		il2cpp_codegen_initobj((&V_4), sizeof(NativeArray_1_t3848EE4B6647317212A754634DE6DBC90B99FBEF));
+		NativeArray_1_t3848EE4B6647317212A754634DE6DBC90B99FBEF L_9 = V_4;
+		Result_1_tD43552713867C6F85601E60D2DD4A0F75528EB44 L_10;
+		memset((&L_10), 0, sizeof(L_10));
+		Result_1__ctor_mBFB10FF6AFF0364621880C49574B92A3A950B309((&L_10), L_8, L_9, Result_1__ctor_mBFB10FF6AFF0364621880C49574B92A3A950B309_RuntimeMethod_var);
+		V_5 = L_10;
+		goto IL_0098;
 	}
 
-IL_0052:
+IL_0067:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Face/AndroidOpenXRFaceSubsystem.cs:203>
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Face/AndroidOpenXRFaceSubsystem.cs:204>
-		intptr_t L_9 = V_1;
-		void* L_10;
-		L_10 = IntPtr_op_Explicit_m2728CBA081E79B97DDCF1D4FAD77B309CA1E94BF(L_9, NULL);
-		int32_t L_11 = V_2;
-		NativeArray_1_t3848EE4B6647317212A754634DE6DBC90B99FBEF L_12;
-		L_12 = NativeArrayUnsafeUtility_ConvertExistingDataToNativeArray_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_m774F73A324062BD75AF0FA48903D9C9056F70577(L_10, L_11, 1, NativeArrayUnsafeUtility_ConvertExistingDataToNativeArray_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_m774F73A324062BD75AF0FA48903D9C9056F70577_RuntimeMethod_var);
+		intptr_t L_11 = V_1;
+		void* L_12;
+		L_12 = IntPtr_op_Explicit_m2728CBA081E79B97DDCF1D4FAD77B309CA1E94BF(L_11, NULL);
+		int32_t L_13 = V_2;
+		NativeArray_1_t3848EE4B6647317212A754634DE6DBC90B99FBEF L_14;
+		L_14 = NativeArrayUnsafeUtility_ConvertExistingDataToNativeArray_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_m774F73A324062BD75AF0FA48903D9C9056F70577(L_12, L_13, 1, NativeArrayUnsafeUtility_ConvertExistingDataToNativeArray_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_m774F73A324062BD75AF0FA48903D9C9056F70577_RuntimeMethod_var);
+		V_7 = L_14;
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Face/AndroidOpenXRFaceSubsystem.cs:206>
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Face/AndroidOpenXRFaceSubsystem.cs:207>
-		intptr_t L_13 = V_1;
-		void* L_14;
-		L_14 = IntPtr_op_Explicit_m2728CBA081E79B97DDCF1D4FAD77B309CA1E94BF(L_13, NULL);
-		int32_t L_15 = V_2;
-		int32_t L_16 = ___0_allocator;
-		NativeArray_1_t3848EE4B6647317212A754634DE6DBC90B99FBEF L_17;
-		L_17 = NativeCopyUtility_PtrToNativeArrayWithDefault_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_mC49FD24C1B0627A3A1E52DC113ABD50B09C77F81((0.0f), L_14, 4, L_15, L_16, NativeCopyUtility_PtrToNativeArrayWithDefault_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_mC49FD24C1B0627A3A1E52DC113ABD50B09C77F81_RuntimeMethod_var);
-		V_4 = L_17;
+		intptr_t L_15 = V_1;
+		void* L_16;
+		L_16 = IntPtr_op_Explicit_m2728CBA081E79B97DDCF1D4FAD77B309CA1E94BF(L_15, NULL);
+		int32_t L_17 = V_2;
+		int32_t L_18 = ___0_allocator;
+		NativeArray_1_t3848EE4B6647317212A754634DE6DBC90B99FBEF L_19;
+		L_19 = NativeCopyUtility_PtrToNativeArrayWithDefault_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_mC49FD24C1B0627A3A1E52DC113ABD50B09C77F81((0.0f), L_16, 4, L_17, L_18, NativeCopyUtility_PtrToNativeArrayWithDefault_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_mC49FD24C1B0627A3A1E52DC113ABD50B09C77F81_RuntimeMethod_var);
+		V_8 = L_19;
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Face/AndroidOpenXRFaceSubsystem.cs:208>
-		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_18 = V_0;
-		NativeArray_1_t3848EE4B6647317212A754634DE6DBC90B99FBEF L_19 = V_4;
-		Result_1_tD43552713867C6F85601E60D2DD4A0F75528EB44 L_20;
-		memset((&L_20), 0, sizeof(L_20));
-		Result_1__ctor_mBFB10FF6AFF0364621880C49574B92A3A950B309((&L_20), L_18, L_19, Result_1__ctor_mBFB10FF6AFF0364621880C49574B92A3A950B309_RuntimeMethod_var);
-		return L_20;
+		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_20 = V_0;
+		NativeArray_1_t3848EE4B6647317212A754634DE6DBC90B99FBEF L_21 = V_8;
+		Result_1_tD43552713867C6F85601E60D2DD4A0F75528EB44 L_22;
+		memset((&L_22), 0, sizeof(L_22));
+		Result_1__ctor_mBFB10FF6AFF0364621880C49574B92A3A950B309((&L_22), L_20, L_21, Result_1__ctor_mBFB10FF6AFF0364621880C49574B92A3A950B309_RuntimeMethod_var);
+		V_5 = L_22;
+		goto IL_0098;
+	}
+
+IL_0098:
+	{
+		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Face/AndroidOpenXRFaceSubsystem.cs:210>
+		Result_1_tD43552713867C6F85601E60D2DD4A0F75528EB44 L_23 = V_5;
+		return L_23;
 	}
 }
-// Method Definition Index: 90801
+// Method Definition Index: 91634
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Result_1_t32660709C0F519CE73F57D913821B78C18D1BA19 AndroidOpenXRFaceProvider_TryGetIsFaceTrackingCalibrated_mF3441A9C46BE99566165CCBEC00A567A761A2D98 (AndroidOpenXRFaceProvider_t8E6A90E02807D926411AE1FA3971DA6605A1675E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12034,13 +12908,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Result_1_t32660709C0F519CE73F57D913821B78C18D
 	XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	bool V_1 = false;
+	bool V_2 = false;
+	Result_1_t32660709C0F519CE73F57D913821B78C18D1BA19 V_3;
+	memset((&V_3), 0, sizeof(V_3));
+	bool V_4 = false;
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Face/AndroidOpenXRFaceSubsystem.cs:216>
 		bool L_0;
 		L_0 = OpenXRRuntime_IsExtensionEnabled_mF0C6FC95EDFD8DA6C5A838EA2053C06F657A2EE5(_stringLiteralA92EC3C9BCC323763FA2E4F7B13901CDB86B2B25, NULL);
-		if (L_0)
+		V_2 = (bool)((((int32_t)L_0) == ((int32_t)0))? 1 : 0);
+		bool L_1 = V_2;
+		if (!L_1)
 		{
-			goto IL_0027;
+			goto IL_0031;
 		}
 	}
 	{
@@ -12050,48 +12930,60 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Result_1_t32660709C0F519CE73F57D913821B78C18D
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Face/AndroidOpenXRFaceSubsystem.cs:219>
 		XRResultStatus__ctor_m975A0ECD0F8CD81851F734A4421021FA780715A8((&V_0), ((int32_t)-3), NULL);
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Face/AndroidOpenXRFaceSubsystem.cs:220>
-		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_1 = V_0;
-		Result_1_t32660709C0F519CE73F57D913821B78C18D1BA19 L_2;
-		memset((&L_2), 0, sizeof(L_2));
-		Result_1__ctor_m191C6BAA8F46B818F65D0F789A904476A6C099B8((&L_2), L_1, (bool)0, Result_1__ctor_m191C6BAA8F46B818F65D0F789A904476A6C099B8_RuntimeMethod_var);
-		return L_2;
+		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_2 = V_0;
+		Result_1_t32660709C0F519CE73F57D913821B78C18D1BA19 L_3;
+		memset((&L_3), 0, sizeof(L_3));
+		Result_1__ctor_m191C6BAA8F46B818F65D0F789A904476A6C099B8((&L_3), L_2, (bool)0, Result_1__ctor_m191C6BAA8F46B818F65D0F789A904476A6C099B8_RuntimeMethod_var);
+		V_3 = L_3;
+		goto IL_005b;
 	}
 
-IL_0027:
+IL_0031:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Face/AndroidOpenXRFaceSubsystem.cs:223>
-		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_3;
-		L_3 = NativeApi_TryGetFaceCalibrationState_m55E848A9ADA4E9D41C5E53308FCF03207E537443((&V_1), NULL);
-		V_0 = L_3;
+		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_4;
+		L_4 = NativeApi_TryGetFaceCalibrationState_m55E848A9ADA4E9D41C5E53308FCF03207E537443((&V_1), NULL);
+		V_0 = L_4;
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Face/AndroidOpenXRFaceSubsystem.cs:225>
-		bool L_4;
-		L_4 = XRResultStatus_IsError_m6C0D2364D12EC6616288E7CFD60A9537C58D6FE8((&V_0), NULL);
-		if (!L_4)
+		bool L_5;
+		L_5 = XRResultStatus_IsError_m6C0D2364D12EC6616288E7CFD60A9537C58D6FE8((&V_0), NULL);
+		V_4 = L_5;
+		bool L_6 = V_4;
+		if (!L_6)
 		{
-			goto IL_0040;
+			goto IL_0051;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Face/AndroidOpenXRFaceSubsystem.cs:227>
-		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_5 = V_0;
-		Result_1_t32660709C0F519CE73F57D913821B78C18D1BA19 L_6;
-		memset((&L_6), 0, sizeof(L_6));
-		Result_1__ctor_m191C6BAA8F46B818F65D0F789A904476A6C099B8((&L_6), L_5, (bool)0, Result_1__ctor_m191C6BAA8F46B818F65D0F789A904476A6C099B8_RuntimeMethod_var);
-		return L_6;
+		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_7 = V_0;
+		Result_1_t32660709C0F519CE73F57D913821B78C18D1BA19 L_8;
+		memset((&L_8), 0, sizeof(L_8));
+		Result_1__ctor_m191C6BAA8F46B818F65D0F789A904476A6C099B8((&L_8), L_7, (bool)0, Result_1__ctor_m191C6BAA8F46B818F65D0F789A904476A6C099B8_RuntimeMethod_var);
+		V_3 = L_8;
+		goto IL_005b;
 	}
 
-IL_0040:
+IL_0051:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Face/AndroidOpenXRFaceSubsystem.cs:230>
-		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_7 = V_0;
-		bool L_8 = V_1;
-		Result_1_t32660709C0F519CE73F57D913821B78C18D1BA19 L_9;
-		memset((&L_9), 0, sizeof(L_9));
-		Result_1__ctor_m191C6BAA8F46B818F65D0F789A904476A6C099B8((&L_9), L_7, L_8, Result_1__ctor_m191C6BAA8F46B818F65D0F789A904476A6C099B8_RuntimeMethod_var);
-		return L_9;
+		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_9 = V_0;
+		bool L_10 = V_1;
+		Result_1_t32660709C0F519CE73F57D913821B78C18D1BA19 L_11;
+		memset((&L_11), 0, sizeof(L_11));
+		Result_1__ctor_m191C6BAA8F46B818F65D0F789A904476A6C099B8((&L_11), L_9, L_10, Result_1__ctor_m191C6BAA8F46B818F65D0F789A904476A6C099B8_RuntimeMethod_var);
+		V_3 = L_11;
+		goto IL_005b;
+	}
+
+IL_005b:
+	{
+		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Face/AndroidOpenXRFaceSubsystem.cs:231>
+		Result_1_t32660709C0F519CE73F57D913821B78C18D1BA19 L_12 = V_3;
+		return L_12;
 	}
 }
-// Method Definition Index: 90802
+// Method Definition Index: 91635
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TrackableId_t49EAE8AA4B9584E314518723DC22B66496D47AD7 AndroidOpenXRFaceProvider_get_inwardID_m27F3EAD9E212C3670AF433B0EEDC6224C08BF7C4 (AndroidOpenXRFaceProvider_t8E6A90E02807D926411AE1FA3971DA6605A1675E* __this, const RuntimeMethod* method) 
 {
 	{
@@ -12100,7 +12992,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TrackableId_t49EAE8AA4B9584E314518723DC22B664
 		return L_0;
 	}
 }
-// Method Definition Index: 90803
+// Method Definition Index: 91636
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidOpenXRFaceProvider_get_eyeTrackingStates_m24834E7192FF106DF049BE5FC6DB64B2E9F59C72 (AndroidOpenXRFaceProvider_t8E6A90E02807D926411AE1FA3971DA6605A1675E* __this, const RuntimeMethod* method) 
 {
 	{
@@ -12109,7 +13001,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidOpenXRFaceProvider_get_eyeTrac
 		return L_0;
 	}
 }
-// Method Definition Index: 90804
+// Method Definition Index: 91637
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AndroidOpenXRFaceSubsystem_t9DCB8E183906E88899FC5209262515BDB9ED3A8F* AndroidOpenXRFaceProvider_get_instance_m80028962EA6CD7E7B448EFA82E36DDB9EEBA8943 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12124,7 +13016,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AndroidOpenXRFaceSubsystem_t9DCB8E183906E8889
 		return L_0;
 	}
 }
-// Method Definition Index: 90805
+// Method Definition Index: 91638
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRFaceProvider_set_instance_mF1F608747F6B0927EDFEA210CA7A6FF209934519 (AndroidOpenXRFaceSubsystem_t9DCB8E183906E88899FC5209262515BDB9ED3A8F* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12141,7 +13033,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRFaceProvider_set_instance_m
 		return;
 	}
 }
-// Method Definition Index: 90806
+// Method Definition Index: 91639
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRFaceProvider_RegisterDescriptor_m35B913470508DAD05D16BFEB8029BEEC2AA854F4 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12182,7 +13074,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRFaceProvider_RegisterDescri
 		return;
 	}
 }
-// Method Definition Index: 90807
+// Method Definition Index: 91640
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRFaceProvider__ctor_m8598679BE7ED973DA0F6BC8BB1C4202B89F74D3E (AndroidOpenXRFaceProvider_t8E6A90E02807D926411AE1FA3971DA6605A1675E* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -12199,7 +13091,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRFaceProvider__ctor_m8598679
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 90808
+// Method Definition Index: 91641
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_Create_m029B3C8B131BD7BAE10A46023B47290BE35572D2 (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -12221,7 +13113,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_Create_m029B3C8B131BD7BAE10A46
 	#endif
 
 }
-// Method Definition Index: 90809
+// Method Definition Index: 91642
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_Destroy_mB3D6E505F6F7B2B50A0977B83F1BF86C620A45FD (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -12243,7 +13135,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_Destroy_mB3D6E505F6F7B2B50A097
 	#endif
 
 }
-// Method Definition Index: 90810
+// Method Definition Index: 91643
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TrackableId_t49EAE8AA4B9584E314518723DC22B66496D47AD7 NativeApi_StartAndGetInwardID_m5A2B61B8AEF4FDC799DA9E7604C770F3642E5213 (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -12266,7 +13158,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TrackableId_t49EAE8AA4B9584E314518723DC22B664
 
 	return returnValue;
 }
-// Method Definition Index: 90811
+// Method Definition Index: 91644
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_AcquireChanges_m19EDAA32EF76989DA80968A1ECA3DCC4E9A15C50 (void** ___0_addedPtr, int32_t* ___1_addedCount, void** ___2_updatedPtr, int32_t* ___3_updatedCount, void** ___4_removedPtr, int32_t* ___5_removedCount, int32_t* ___6_elementSize, int32_t* ___7_eyeTrackingStates, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -12309,7 +13201,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_AcquireChanges_m19EDAA32EF7698
 	*___4_removedPtr = _____4_removedPtr_marshaled_unmarshaled_dereferenced;
 
 }
-// Method Definition Index: 90812
+// Method Definition Index: 91645
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_ReleaseChanges_mBBA00D1D74F31B3FC71590C18305C97DBFE361BF (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -12331,7 +13223,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_ReleaseChanges_mBBA00D1D74F31B
 	#endif
 
 }
-// Method Definition Index: 90813
+// Method Definition Index: 91646
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 NativeApi_TryGetInwardFaceBlendShapes_mCCE247B167D26ECCD1120B7215E3F1F71E350A82 (intptr_t* ___0_ptrBlendShapesArray, int32_t* ___1_sizeOfStruct, int32_t* ___2_blendShapeCount, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -12354,7 +13246,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DE
 
 	return returnValue;
 }
-// Method Definition Index: 90814
+// Method Definition Index: 91647
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 NativeApi_TryGetInwardRegionConfidences_m366A6B46A704F734700451283EECFE42BE35EF7A (intptr_t* ___0_ptrRegionConfidencesArray, int32_t* ___1_regionConfidencesCount, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -12377,7 +13269,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DE
 
 	return returnValue;
 }
-// Method Definition Index: 90815
+// Method Definition Index: 91648
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 NativeApi_TryGetFaceCalibrationState_m55E848A9ADA4E9D41C5E53308FCF03207E537443 (bool* ___0_ptrFaceIsCalibratedOutput, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -12431,14 +13323,23 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DE
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 90816
+// Method Definition Index: 91649
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t XRFaceBlendShapeExtensions_AsAndroidXRBlendShapeLocation_m7D34B58D3E6465A63200D3268C2CC40E22D44EC6 (XRFaceBlendShape_t403DA07D5C73FA8BC6E1C63C1F47045997BD8052 ___0_coefficient, const RuntimeMethod* method) 
 {
+	int32_t V_0 = 0;
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Face/XRFaceBlendShapeExtensions.cs:17>
 		int32_t L_0;
 		L_0 = XRFaceBlendShape_get_blendShapeId_mA1E20388F11886FCFB648FEC25E736EDBD750FD1_inline((&___0_coefficient), NULL);
-		return (int32_t)(L_0);
+		V_0 = L_0;
+		goto IL_000b;
+	}
+
+IL_000b:
+	{
+		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Face/XRFaceBlendShapeExtensions.cs:18>
+		int32_t L_1 = V_0;
+		return L_1;
 	}
 }
 #ifdef __clang__
@@ -12449,7 +13350,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t XRFaceBlendShapeExtensions_AsAndroidX
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 90817
+// Method Definition Index: 91650
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARMeshFeature_OnSubsystemCreate_mBC95A415B8E27445E95E08B43C0D3B606812DB9C (ARMeshFeature_tC0644A4FA57702C96B2BDF33572BC46FC0F134D6* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12472,7 +13373,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARMeshFeature_OnSubsystemCreate_mBC95A41
 		return;
 	}
 }
-// Method Definition Index: 90818
+// Method Definition Index: 91651
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARMeshFeature_OnSubsystemDestroy_mAC0B61D56F84605428A13EB83E9AC82FFE75BC04 (ARMeshFeature_tC0644A4FA57702C96B2BDF33572BC46FC0F134D6* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12488,7 +13389,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARMeshFeature_OnSubsystemDestroy_mAC0B61
 		return;
 	}
 }
-// Method Definition Index: 90819
+// Method Definition Index: 91652
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARMeshFeature__ctor_mFABF6D24091337EAEBF16E30D9E2A493C2775102 (ARMeshFeature_tC0644A4FA57702C96B2BDF33572BC46FC0F134D6* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -12497,7 +13398,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARMeshFeature__ctor_mFABF6D24091337EAEBF
 		return;
 	}
 }
-// Method Definition Index: 90820
+// Method Definition Index: 91653
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARMeshFeature__cctor_m042C461A907C42B2F5060010C05E68A10CF62C76 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12525,7 +13426,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARMeshFeature__cctor_m042C461A907C42B2F5
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 90821
+// Method Definition Index: 91654
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AROcclusionFeature_OnSubsystemCreate_m75F7F5874682719EC4DC7C5083D16C5B8D6865D2 (AROcclusionFeature_t0906F1A2671B75D952817BF410D779AF7F207E24* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12548,7 +13449,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AROcclusionFeature_OnSubsystemCreate_m75
 		return;
 	}
 }
-// Method Definition Index: 90822
+// Method Definition Index: 91655
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AROcclusionFeature_OnSubsystemDestroy_mDBD81358495D3A76AA21BC5DF99785AA5EB7CD2C (AROcclusionFeature_t0906F1A2671B75D952817BF410D779AF7F207E24* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12564,7 +13465,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AROcclusionFeature_OnSubsystemDestroy_mD
 		return;
 	}
 }
-// Method Definition Index: 90823
+// Method Definition Index: 91656
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AROcclusionFeature__ctor_m361847687032A1BFE34296E1D710EFDCFBB45F4C (AROcclusionFeature_t0906F1A2671B75D952817BF410D779AF7F207E24* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -12573,7 +13474,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AROcclusionFeature__ctor_m361847687032A1
 		return;
 	}
 }
-// Method Definition Index: 90824
+// Method Definition Index: 91657
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AROcclusionFeature__cctor_m45581B71E35FB4CBDA12B889E0D29CE471BD3651 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12601,7 +13502,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AROcclusionFeature__cctor_m45581B71E35FB
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 90825
+// Method Definition Index: 91658
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXROcclusionSubsystem_RegisterDescriptor_mF263199DBF44D1EE25F9DE6748BD6FA888D8905D (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12661,7 +13562,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXROcclusionSubsystem_Register
 		{
 			G_B2_0 = L_5;
 			G_B2_1 = (&V_0);
-			goto IL_0057;
+			goto IL_005b;
 		}
 		G_B1_0 = L_5;
 		G_B1_1 = (&V_0);
@@ -12678,7 +13579,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXROcclusionSubsystem_Register
 		G_B2_1 = G_B1_1;
 	}
 
-IL_0057:
+IL_005b:
 	{
 		Cinfo_set_environmentDepthTemporalSmoothingSupportedDelegate_m0E662F7A32BA865FF8900298B746CCEA97D89C4D_inline(G_B2_1, G_B2_0, NULL);
 		il2cpp_codegen_runtime_class_init_inline(U3CU3Ec_t4B36B3C74A377A2C00EC032658F6257601C72D9F_il2cpp_TypeInfo_var);
@@ -12688,7 +13589,7 @@ IL_0057:
 		{
 			G_B4_0 = L_10;
 			G_B4_1 = (&V_0);
-			goto IL_007d;
+			goto IL_0082;
 		}
 		G_B3_0 = L_10;
 		G_B3_1 = (&V_0);
@@ -12705,7 +13606,7 @@ IL_0057:
 		G_B4_1 = G_B3_1;
 	}
 
-IL_007d:
+IL_0082:
 	{
 		Cinfo_set_environmentDepthImageSupportedDelegate_m900FD3A63A2D0AA8A6D0285F04A64A51A6F42D76_inline(G_B4_1, G_B4_0, NULL);
 		il2cpp_codegen_runtime_class_init_inline(U3CU3Ec_t4B36B3C74A377A2C00EC032658F6257601C72D9F_il2cpp_TypeInfo_var);
@@ -12715,7 +13616,7 @@ IL_007d:
 		{
 			G_B6_0 = L_15;
 			G_B6_1 = (&V_0);
-			goto IL_00a3;
+			goto IL_00a9;
 		}
 		G_B5_0 = L_15;
 		G_B5_1 = (&V_0);
@@ -12732,7 +13633,7 @@ IL_007d:
 		G_B6_1 = G_B5_1;
 	}
 
-IL_00a3:
+IL_00a9:
 	{
 		Cinfo_set_environmentDepthConfidenceImageSupportedDelegate_mE999526C6DE6B80C2E2FCD06D9D52B01358618A2_inline(G_B6_1, G_B6_0, NULL);
 		Cinfo_tF180C651511FB18D2C47400257F248B0B2989A7B L_19 = V_0;
@@ -12741,7 +13642,7 @@ IL_00a3:
 		return;
 	}
 }
-// Method Definition Index: 90826
+// Method Definition Index: 91659
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXROcclusionSubsystem__ctor_mCCD0E764A47C378022A2EA2E132710A88E3D3D59 (AndroidOpenXROcclusionSubsystem_tBFF4ED5136B4A4018850EE5EDFCEC8934168B052* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -12758,7 +13659,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXROcclusionSubsystem__ctor_mC
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 90827
+// Method Definition Index: 91660
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidOpenXRProvider_get_viewElementCount_mD5EEE507C3E32D72CDD244932EB1E7E851840588 (AndroidOpenXRProvider_t812DF107EDD6F734E453C917B304A8A16D66347F* __this, const RuntimeMethod* method) 
 {
 	{
@@ -12768,7 +13669,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidOpenXRProvider_get_viewElement
 		return ((int32_t)il2cpp_codegen_multiply((int32_t)L_0, (int32_t)L_1));
 	}
 }
-// Method Definition Index: 90828
+// Method Definition Index: 91661
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidOpenXRProvider_get_bufferElementCount_m84D7AE78FF3E31DA6C1219C4CA6DFBFF81368460 (AndroidOpenXRProvider_t812DF107EDD6F734E453C917B304A8A16D66347F* __this, const RuntimeMethod* method) 
 {
 	{
@@ -12778,7 +13679,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidOpenXRProvider_get_bufferEleme
 		return ((int32_t)il2cpp_codegen_multiply(L_0, 2));
 	}
 }
-// Method Definition Index: 90829
+// Method Definition Index: 91662
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidOpenXRProvider_get_environmentDepthTemporalSmoothingRequested_mBD1B879F10F7029EE8DA2B7AB6071667CD9C83C2 (AndroidOpenXRProvider_t812DF107EDD6F734E453C917B304A8A16D66347F* __this, const RuntimeMethod* method) 
 {
 	{
@@ -12787,9 +13688,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidOpenXRProvider_get_environmentDep
 		return L_0;
 	}
 }
-// Method Definition Index: 90830
+// Method Definition Index: 91663
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRProvider_set_environmentDepthTemporalSmoothingRequested_m664BF953E2E00170FB812EE2B4D12455B0913174 (AndroidOpenXRProvider_t812DF107EDD6F734E453C917B304A8A16D66347F* __this, bool ___0_value, const RuntimeMethod* method) 
 {
+	bool V_0 = false;
+	int32_t G_B3_0 = 0;
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:145>
 		bool L_0;
@@ -12797,34 +13700,47 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRProvider_set_environmentDep
 		bool L_1 = ___0_value;
 		if ((((int32_t)L_0) == ((int32_t)L_1)))
 		{
-			goto IL_0023;
+			goto IL_0011;
 		}
 	}
 	{
 		bool L_2 = ___0_value;
 		bool L_3;
 		L_3 = NativeApi_SetUseSmoothing_mB0E1A0E379238E72A6ACD09C6AD84059BC9FA14D(L_2, NULL);
-		if (!L_3)
+		G_B3_0 = ((int32_t)(L_3));
+		goto IL_0012;
+	}
+
+IL_0011:
+	{
+		G_B3_0 = 0;
+	}
+
+IL_0012:
+	{
+		V_0 = (bool)G_B3_0;
+		bool L_4 = V_0;
+		if (!L_4)
 		{
-			goto IL_0023;
+			goto IL_002b;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:147>
-		bool L_4 = ___0_value;
-		__this->___m_EnableTemporalSmoothing = L_4;
+		bool L_5 = ___0_value;
+		__this->___m_EnableTemporalSmoothing = L_5;
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:148>
-		bool L_5 = __this->___m_Started;
-		__this->___m_PendingTemporalSmoothingChange = L_5;
+		bool L_6 = __this->___m_Started;
+		__this->___m_PendingTemporalSmoothingChange = L_6;
 	}
 
-IL_0023:
+IL_002b:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:150>
 		return;
 	}
 }
-// Method Definition Index: 90831
+// Method Definition Index: 91664
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidOpenXRProvider_get_environmentDepthTemporalSmoothingEnabled_m1138EB5FD33A35F36524C9A9F5DE02B15D184F0B (AndroidOpenXRProvider_t812DF107EDD6F734E453C917B304A8A16D66347F* __this, const RuntimeMethod* method) 
 {
 	{
@@ -12833,7 +13749,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidOpenXRProvider_get_environmentDep
 		return L_0;
 	}
 }
-// Method Definition Index: 90832
+// Method Definition Index: 91665
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidOpenXRProvider_TryInitialize_m04DB19FFFDDA2353C92469BE993F4E74609D36EC (AndroidOpenXRProvider_t812DF107EDD6F734E453C917B304A8A16D66347F* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12842,6 +13758,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidOpenXRProvider_TryInitialize_m04D
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral9A89399F2353D4A493BB32F711D223CF8883DF0B);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
+	bool V_1 = false;
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:162>
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:163>
@@ -12850,25 +13768,36 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidOpenXRProvider_TryInitialize_m04D
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:166>
 		bool L_0;
 		L_0 = OpenXRRuntime_IsExtensionEnabled_mF0C6FC95EDFD8DA6C5A838EA2053C06F657A2EE5(_stringLiteral9A89399F2353D4A493BB32F711D223CF8883DF0B, NULL);
-		if (!L_0)
+		V_0 = L_0;
+		bool L_1 = V_0;
+		if (!L_1)
 		{
-			goto IL_0013;
+			goto IL_001a;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:168>
 		NativeApi_Create_m2083D4AF4289408FBA32D73E70403D4333DC136D(NULL);
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:169>
-		return (bool)1;
+		V_1 = (bool)1;
+		goto IL_001e;
 	}
 
-IL_0013:
+IL_001a:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:172>
-		return (bool)0;
+		V_1 = (bool)0;
+		goto IL_001e;
+	}
+
+IL_001e:
+	{
+		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:173>
+		bool L_2 = V_1;
+		return L_2;
 	}
 }
-// Method Definition Index: 90833
+// Method Definition Index: 91666
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRProvider_Destroy_m70631E00E79C8252B2F7A139C4C4691A12B5DC31 (AndroidOpenXRProvider_t812DF107EDD6F734E453C917B304A8A16D66347F* __this, const RuntimeMethod* method) 
 {
 	{
@@ -12878,7 +13807,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRProvider_Destroy_m70631E00E
 		return;
 	}
 }
-// Method Definition Index: 90834
+// Method Definition Index: 91667
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRProvider_Start_m717B8E909197CFF3686684D6974A84CC73029BC4 (AndroidOpenXRProvider_t812DF107EDD6F734E453C917B304A8A16D66347F* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12898,34 +13827,45 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRProvider_Start_m717B8E90919
 		s_Il2CppMethodInitialized = true;
 	}
 	int32_t V_0 = 0;
-	int32_t V_1 = 0;
-	RenderTextureDescriptor_t69845881CE6437E4E61F92074F2F84079F23FA46 V_2;
-	memset((&V_2), 0, sizeof(V_2));
+	bool V_1 = false;
+	bool V_2 = false;
+	bool V_3 = false;
+	bool V_4 = false;
+	int32_t V_5 = 0;
+	RenderTextureDescriptor_t69845881CE6437E4E61F92074F2F84079F23FA46 V_6;
+	memset((&V_6), 0, sizeof(V_6));
+	bool V_7 = false;
+	bool V_8 = false;
+	bool V_9 = false;
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:182>
 		bool L_0 = __this->___m_Started;
-		if (!L_0)
+		V_1 = L_0;
+		bool L_1 = V_1;
+		if (!L_1)
 		{
-			goto IL_0009;
+			goto IL_0011;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:184>
-		return;
+		goto IL_021b;
 	}
 
-IL_0009:
+IL_0011:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:188>
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:189>
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:190>
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:191>
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:192>
-		bool L_1;
-		L_1 = Permission_HasUserAuthorizedPermission_mF4C90E13124E28F6F672200E489CC25A9B645B8B(_stringLiteral9B64E391D40F533D34FB26039288C12DB26E71F2, NULL);
-		if (L_1)
+		bool L_2;
+		L_2 = Permission_HasUserAuthorizedPermission_mF4C90E13124E28F6F672200E489CC25A9B645B8B(_stringLiteral9B64E391D40F533D34FB26039288C12DB26E71F2, NULL);
+		V_2 = (bool)((((int32_t)L_2) == ((int32_t)0))? 1 : 0);
+		bool L_3 = V_2;
+		if (!L_3)
 		{
-			goto IL_001f;
+			goto IL_002f;
 		}
 	}
 	{
@@ -12936,18 +13876,20 @@ IL_0009:
 		Debug_LogWarning_m33EF1B897E0C7C6FF538989610BFAFFEF4628CA9(_stringLiteral89F75E70C1C79C956319CBD7287D6D29F9FB2F8C, NULL);
 	}
 
-IL_001f:
+IL_002f:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:201>
-		bool L_2 = __this->___m_EnableTemporalSmoothing;
-		bool L_3;
-		L_3 = NativeApi_SetUseSmoothing_mB0E1A0E379238E72A6ACD09C6AD84059BC9FA14D(L_2, NULL);
+		bool L_4 = __this->___m_EnableTemporalSmoothing;
+		bool L_5;
+		L_5 = NativeApi_SetUseSmoothing_mB0E1A0E379238E72A6ACD09C6AD84059BC9FA14D(L_4, NULL);
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:203>
-		bool L_4;
-		L_4 = NativeApi_Start_m247CF23CEF7712A4069D44C6211FA32B699A349A(NULL);
-		if (L_4)
+		bool L_6;
+		L_6 = NativeApi_Start_m247CF23CEF7712A4069D44C6211FA32B699A349A(NULL);
+		V_3 = (bool)((((int32_t)L_6) == ((int32_t)0))? 1 : 0);
+		bool L_7 = V_3;
+		if (!L_7)
 		{
-			goto IL_003d;
+			goto IL_0058;
 		}
 	}
 	{
@@ -12955,24 +13897,26 @@ IL_001f:
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_LogError_mB00B2B4468EF3CAF041B038D840820FB84C924B2(_stringLiteral89F14E0D368128E8FBCB4FE2FDAE75A00A62D8B9, NULL);
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:206>
-		return;
+		goto IL_021b;
 	}
 
-IL_003d:
+IL_0058:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:209>
-		uint32_t* L_5 = (uint32_t*)(&__this->___m_Width);
-		uint32_t* L_6 = (uint32_t*)(&__this->___m_Height);
-		NativeApi_GetDepthTextureDimensions_m66F3A84C0157DB078EF631123703A8670BC9EE17(L_5, L_6, NULL);
+		uint32_t* L_8 = (uint32_t*)(&__this->___m_Width);
+		uint32_t* L_9 = (uint32_t*)(&__this->___m_Height);
+		NativeApi_GetDepthTextureDimensions_m66F3A84C0157DB078EF631123703A8670BC9EE17(L_8, L_9, NULL);
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:210>
-		uint32_t L_7;
-		L_7 = NativeApi_GetBufferCount_m6BA26741B41A1FBD555C720862C1FED19F403563(NULL);
-		V_0 = L_7;
+		uint32_t L_10;
+		L_10 = NativeApi_GetBufferCount_m6BA26741B41A1FBD555C720862C1FED19F403563(NULL);
+		V_0 = L_10;
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:211>
-		int32_t L_8 = V_0;
-		if (L_8)
+		int32_t L_11 = V_0;
+		V_4 = (bool)((((int32_t)L_11) == ((int32_t)0))? 1 : 0);
+		bool L_12 = V_4;
+		if (!L_12)
 		{
-			goto IL_0062;
+			goto IL_008b;
 		}
 	}
 	{
@@ -12980,37 +13924,37 @@ IL_003d:
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_LogError_mB00B2B4468EF3CAF041B038D840820FB84C924B2(_stringLiteral4568210B1AB8C1AF677C62867262A49A3EBDDA92, NULL);
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:214>
-		return;
+		goto IL_021b;
 	}
 
-IL_0062:
+IL_008b:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:217>
-		int32_t L_9 = V_0;
-		Texture2DArrayU5BU5D_t9456D972DA008E34088B5EA166B7283976208581* L_10 = (Texture2DArrayU5BU5D_t9456D972DA008E34088B5EA166B7283976208581*)(Texture2DArrayU5BU5D_t9456D972DA008E34088B5EA166B7283976208581*)SZArrayNew(Texture2DArrayU5BU5D_t9456D972DA008E34088B5EA166B7283976208581_il2cpp_TypeInfo_var, (uint32_t)L_9);
-		__this->___m_DepthTextures = L_10;
-		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_DepthTextures), (void*)L_10);
-		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:218>
-		int32_t L_11 = V_0;
-		RenderTextureU5BU5D_t9C963C4B9AAD862BBE402147E82F7BEBF699F6A6* L_12 = (RenderTextureU5BU5D_t9C963C4B9AAD862BBE402147E82F7BEBF699F6A6*)(RenderTextureU5BU5D_t9C963C4B9AAD862BBE402147E82F7BEBF699F6A6*)SZArrayNew(RenderTextureU5BU5D_t9C963C4B9AAD862BBE402147E82F7BEBF699F6A6_il2cpp_TypeInfo_var, (uint32_t)L_11);
-		__this->___m_DepthRTs = L_12;
-		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_DepthRTs), (void*)L_12);
-		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:219>
 		int32_t L_13 = V_0;
 		Texture2DArrayU5BU5D_t9456D972DA008E34088B5EA166B7283976208581* L_14 = (Texture2DArrayU5BU5D_t9456D972DA008E34088B5EA166B7283976208581*)(Texture2DArrayU5BU5D_t9456D972DA008E34088B5EA166B7283976208581*)SZArrayNew(Texture2DArrayU5BU5D_t9456D972DA008E34088B5EA166B7283976208581_il2cpp_TypeInfo_var, (uint32_t)L_13);
-		__this->___m_DepthConfidenceTextures = L_14;
-		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_DepthConfidenceTextures), (void*)L_14);
-		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:220>
+		__this->___m_DepthTextures = L_14;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_DepthTextures), (void*)L_14);
+		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:218>
 		int32_t L_15 = V_0;
 		RenderTextureU5BU5D_t9C963C4B9AAD862BBE402147E82F7BEBF699F6A6* L_16 = (RenderTextureU5BU5D_t9C963C4B9AAD862BBE402147E82F7BEBF699F6A6*)(RenderTextureU5BU5D_t9C963C4B9AAD862BBE402147E82F7BEBF699F6A6*)SZArrayNew(RenderTextureU5BU5D_t9C963C4B9AAD862BBE402147E82F7BEBF699F6A6_il2cpp_TypeInfo_var, (uint32_t)L_15);
-		__this->___m_DepthConfidenceRTs = L_16;
-		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_DepthConfidenceRTs), (void*)L_16);
+		__this->___m_DepthRTs = L_16;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_DepthRTs), (void*)L_16);
+		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:219>
+		int32_t L_17 = V_0;
+		Texture2DArrayU5BU5D_t9456D972DA008E34088B5EA166B7283976208581* L_18 = (Texture2DArrayU5BU5D_t9456D972DA008E34088B5EA166B7283976208581*)(Texture2DArrayU5BU5D_t9456D972DA008E34088B5EA166B7283976208581*)SZArrayNew(Texture2DArrayU5BU5D_t9456D972DA008E34088B5EA166B7283976208581_il2cpp_TypeInfo_var, (uint32_t)L_17);
+		__this->___m_DepthConfidenceTextures = L_18;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_DepthConfidenceTextures), (void*)L_18);
+		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:220>
+		int32_t L_19 = V_0;
+		RenderTextureU5BU5D_t9C963C4B9AAD862BBE402147E82F7BEBF699F6A6* L_20 = (RenderTextureU5BU5D_t9C963C4B9AAD862BBE402147E82F7BEBF699F6A6*)(RenderTextureU5BU5D_t9C963C4B9AAD862BBE402147E82F7BEBF699F6A6*)SZArrayNew(RenderTextureU5BU5D_t9C963C4B9AAD862BBE402147E82F7BEBF699F6A6_il2cpp_TypeInfo_var, (uint32_t)L_19);
+		__this->___m_DepthConfidenceRTs = L_20;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_DepthConfidenceRTs), (void*)L_20);
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:221>
-		V_1 = 0;
-		goto IL_01ad;
+		V_5 = 0;
+		goto IL_0206;
 	}
 
-IL_0099:
+IL_00c3:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:223>
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:224>
@@ -13019,14 +13963,14 @@ IL_0099:
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:227>
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:228>
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:229>
-		Texture2DArrayU5BU5D_t9456D972DA008E34088B5EA166B7283976208581* L_17 = __this->___m_DepthTextures;
-		int32_t L_18 = V_1;
-		uint32_t L_19 = __this->___m_Width;
-		uint32_t L_20 = __this->___m_Height;
-		Texture2DArray_t5ADB8D23A8AA2F2F3916F43852194B78E579E6BA* L_21 = (Texture2DArray_t5ADB8D23A8AA2F2F3916F43852194B78E579E6BA*)il2cpp_codegen_object_new(Texture2DArray_t5ADB8D23A8AA2F2F3916F43852194B78E579E6BA_il2cpp_TypeInfo_var);
-		Texture2DArray__ctor_m02B575835C1D88384829865AAC5A30228AB9C12C(L_21, L_19, L_20, 2, ((int32_t)18), (bool)0, NULL);
-		NullCheck(L_17);
-		(L_17)->SetAt(static_cast<il2cpp_array_size_t>(L_18), (Texture2DArray_t5ADB8D23A8AA2F2F3916F43852194B78E579E6BA*)L_21);
+		Texture2DArrayU5BU5D_t9456D972DA008E34088B5EA166B7283976208581* L_21 = __this->___m_DepthTextures;
+		int32_t L_22 = V_5;
+		uint32_t L_23 = __this->___m_Width;
+		uint32_t L_24 = __this->___m_Height;
+		Texture2DArray_t5ADB8D23A8AA2F2F3916F43852194B78E579E6BA* L_25 = (Texture2DArray_t5ADB8D23A8AA2F2F3916F43852194B78E579E6BA*)il2cpp_codegen_object_new(Texture2DArray_t5ADB8D23A8AA2F2F3916F43852194B78E579E6BA_il2cpp_TypeInfo_var);
+		Texture2DArray__ctor_m02B575835C1D88384829865AAC5A30228AB9C12C(L_25, L_23, L_24, 2, ((int32_t)18), (bool)0, NULL);
+		NullCheck(L_21);
+		(L_21)->SetAt(static_cast<il2cpp_array_size_t>(L_22), (Texture2DArray_t5ADB8D23A8AA2F2F3916F43852194B78E579E6BA*)L_25);
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:230>
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:231>
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:232>
@@ -13038,35 +13982,37 @@ IL_0099:
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:238>
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:239>
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:240>
-		RenderTextureU5BU5D_t9C963C4B9AAD862BBE402147E82F7BEBF699F6A6* L_22 = __this->___m_DepthRTs;
-		int32_t L_23 = V_1;
-		il2cpp_codegen_initobj((&V_2), sizeof(RenderTextureDescriptor_t69845881CE6437E4E61F92074F2F84079F23FA46));
-		uint32_t L_24 = __this->___m_Width;
-		RenderTextureDescriptor_set_width_m3B2494007BFE3AD4D14403407C9B24F5045E7E10_inline((&V_2), L_24, NULL);
-		uint32_t L_25 = __this->___m_Height;
-		RenderTextureDescriptor_set_height_m1FE41111472DAA9B5E80FFAF3445004D72A3CFA5_inline((&V_2), L_25, NULL);
-		RenderTextureDescriptor_set_graphicsFormat_m037DA25F9A8B956D830C7B7E5C6E258DC1133A13((&V_2), ((int32_t)49), NULL);
-		RenderTextureDescriptor_set_dimension_mCE9A4A08454BB2D9DFE3E505EC336FD480078F39_inline((&V_2), 5, NULL);
-		RenderTextureDescriptor_set_volumeDepth_mEF9610D1C14182417A01B7243DEE6B559A13B34D_inline((&V_2), 2, NULL);
-		RenderTextureDescriptor_set_msaaSamples_m6910E09489372746391B14FBAF59A7237539D6C4_inline((&V_2), 1, NULL);
-		RenderTextureDescriptor_t69845881CE6437E4E61F92074F2F84079F23FA46 L_26 = V_2;
-		RenderTexture_tBA90C4C3AD9EECCFDDCC632D97C29FAB80D60D27* L_27 = (RenderTexture_tBA90C4C3AD9EECCFDDCC632D97C29FAB80D60D27*)il2cpp_codegen_object_new(RenderTexture_tBA90C4C3AD9EECCFDDCC632D97C29FAB80D60D27_il2cpp_TypeInfo_var);
-		RenderTexture__ctor_m1CBDB7F13C2CE49A31EE654081F01C4F874EA5E3(L_27, L_26, NULL);
-		NullCheck(L_22);
-		ArrayElementTypeCheck (L_22, L_27);
-		(L_22)->SetAt(static_cast<il2cpp_array_size_t>(L_23), (RenderTexture_tBA90C4C3AD9EECCFDDCC632D97C29FAB80D60D27*)L_27);
+		RenderTextureU5BU5D_t9C963C4B9AAD862BBE402147E82F7BEBF699F6A6* L_26 = __this->___m_DepthRTs;
+		int32_t L_27 = V_5;
+		il2cpp_codegen_initobj((&V_6), sizeof(RenderTextureDescriptor_t69845881CE6437E4E61F92074F2F84079F23FA46));
+		uint32_t L_28 = __this->___m_Width;
+		RenderTextureDescriptor_set_width_m3B2494007BFE3AD4D14403407C9B24F5045E7E10_inline((&V_6), L_28, NULL);
+		uint32_t L_29 = __this->___m_Height;
+		RenderTextureDescriptor_set_height_m1FE41111472DAA9B5E80FFAF3445004D72A3CFA5_inline((&V_6), L_29, NULL);
+		RenderTextureDescriptor_set_graphicsFormat_m037DA25F9A8B956D830C7B7E5C6E258DC1133A13((&V_6), ((int32_t)49), NULL);
+		RenderTextureDescriptor_set_dimension_mCE9A4A08454BB2D9DFE3E505EC336FD480078F39_inline((&V_6), 5, NULL);
+		RenderTextureDescriptor_set_volumeDepth_mEF9610D1C14182417A01B7243DEE6B559A13B34D_inline((&V_6), 2, NULL);
+		RenderTextureDescriptor_set_msaaSamples_m6910E09489372746391B14FBAF59A7237539D6C4_inline((&V_6), 1, NULL);
+		RenderTextureDescriptor_t69845881CE6437E4E61F92074F2F84079F23FA46 L_30 = V_6;
+		RenderTexture_tBA90C4C3AD9EECCFDDCC632D97C29FAB80D60D27* L_31 = (RenderTexture_tBA90C4C3AD9EECCFDDCC632D97C29FAB80D60D27*)il2cpp_codegen_object_new(RenderTexture_tBA90C4C3AD9EECCFDDCC632D97C29FAB80D60D27_il2cpp_TypeInfo_var);
+		RenderTexture__ctor_m1CBDB7F13C2CE49A31EE654081F01C4F874EA5E3(L_31, L_30, NULL);
+		NullCheck(L_26);
+		ArrayElementTypeCheck (L_26, L_31);
+		(L_26)->SetAt(static_cast<il2cpp_array_size_t>(L_27), (RenderTexture_tBA90C4C3AD9EECCFDDCC632D97C29FAB80D60D27*)L_31);
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:241>
-		RenderTextureU5BU5D_t9C963C4B9AAD862BBE402147E82F7BEBF699F6A6* L_28 = __this->___m_DepthRTs;
-		int32_t L_29 = V_1;
-		NullCheck(L_28);
-		int32_t L_30 = L_29;
-		RenderTexture_tBA90C4C3AD9EECCFDDCC632D97C29FAB80D60D27* L_31 = (L_28)->GetAt(static_cast<il2cpp_array_size_t>(L_30));
-		NullCheck(L_31);
-		bool L_32;
-		L_32 = RenderTexture_Create_mA6E4D3CCC84AC3F68E85AA0D6609E1692C672AD2(L_31, NULL);
-		if (L_32)
+		RenderTextureU5BU5D_t9C963C4B9AAD862BBE402147E82F7BEBF699F6A6* L_32 = __this->___m_DepthRTs;
+		int32_t L_33 = V_5;
+		NullCheck(L_32);
+		int32_t L_34 = L_33;
+		RenderTexture_tBA90C4C3AD9EECCFDDCC632D97C29FAB80D60D27* L_35 = (L_32)->GetAt(static_cast<il2cpp_array_size_t>(L_34));
+		NullCheck(L_35);
+		bool L_36;
+		L_36 = RenderTexture_Create_mA6E4D3CCC84AC3F68E85AA0D6609E1692C672AD2(L_35, NULL);
+		V_7 = (bool)((((int32_t)L_36) == ((int32_t)0))? 1 : 0);
+		bool L_37 = V_7;
+		if (!L_37)
 		{
-			goto IL_0121;
+			goto IL_0163;
 		}
 	}
 	{
@@ -13074,10 +14020,10 @@ IL_0099:
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_LogError_mB00B2B4468EF3CAF041B038D840820FB84C924B2(_stringLiteralE711959E0E2F48C101E8D19D2A122A35FFE71CE8, NULL);
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:244>
-		return;
+		goto IL_021b;
 	}
 
-IL_0121:
+IL_0163:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:247>
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:248>
@@ -13086,14 +14032,14 @@ IL_0121:
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:251>
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:252>
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:253>
-		Texture2DArrayU5BU5D_t9456D972DA008E34088B5EA166B7283976208581* L_33 = __this->___m_DepthConfidenceTextures;
-		int32_t L_34 = V_1;
-		uint32_t L_35 = __this->___m_Width;
-		uint32_t L_36 = __this->___m_Height;
-		Texture2DArray_t5ADB8D23A8AA2F2F3916F43852194B78E579E6BA* L_37 = (Texture2DArray_t5ADB8D23A8AA2F2F3916F43852194B78E579E6BA*)il2cpp_codegen_object_new(Texture2DArray_t5ADB8D23A8AA2F2F3916F43852194B78E579E6BA_il2cpp_TypeInfo_var);
-		Texture2DArray__ctor_m02B575835C1D88384829865AAC5A30228AB9C12C(L_37, L_35, L_36, 2, ((int32_t)63), (bool)0, NULL);
-		NullCheck(L_33);
-		(L_33)->SetAt(static_cast<il2cpp_array_size_t>(L_34), (Texture2DArray_t5ADB8D23A8AA2F2F3916F43852194B78E579E6BA*)L_37);
+		Texture2DArrayU5BU5D_t9456D972DA008E34088B5EA166B7283976208581* L_38 = __this->___m_DepthConfidenceTextures;
+		int32_t L_39 = V_5;
+		uint32_t L_40 = __this->___m_Width;
+		uint32_t L_41 = __this->___m_Height;
+		Texture2DArray_t5ADB8D23A8AA2F2F3916F43852194B78E579E6BA* L_42 = (Texture2DArray_t5ADB8D23A8AA2F2F3916F43852194B78E579E6BA*)il2cpp_codegen_object_new(Texture2DArray_t5ADB8D23A8AA2F2F3916F43852194B78E579E6BA_il2cpp_TypeInfo_var);
+		Texture2DArray__ctor_m02B575835C1D88384829865AAC5A30228AB9C12C(L_42, L_40, L_41, 2, ((int32_t)63), (bool)0, NULL);
+		NullCheck(L_38);
+		(L_38)->SetAt(static_cast<il2cpp_array_size_t>(L_39), (Texture2DArray_t5ADB8D23A8AA2F2F3916F43852194B78E579E6BA*)L_42);
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:254>
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:255>
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:256>
@@ -13105,35 +14051,37 @@ IL_0121:
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:262>
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:263>
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:264>
-		RenderTextureU5BU5D_t9C963C4B9AAD862BBE402147E82F7BEBF699F6A6* L_38 = __this->___m_DepthConfidenceRTs;
-		int32_t L_39 = V_1;
-		il2cpp_codegen_initobj((&V_2), sizeof(RenderTextureDescriptor_t69845881CE6437E4E61F92074F2F84079F23FA46));
-		uint32_t L_40 = __this->___m_Width;
-		RenderTextureDescriptor_set_width_m3B2494007BFE3AD4D14403407C9B24F5045E7E10_inline((&V_2), L_40, NULL);
-		uint32_t L_41 = __this->___m_Height;
-		RenderTextureDescriptor_set_height_m1FE41111472DAA9B5E80FFAF3445004D72A3CFA5_inline((&V_2), L_41, NULL);
-		RenderTextureDescriptor_set_graphicsFormat_m037DA25F9A8B956D830C7B7E5C6E258DC1133A13((&V_2), ((int32_t)13), NULL);
-		RenderTextureDescriptor_set_dimension_mCE9A4A08454BB2D9DFE3E505EC336FD480078F39_inline((&V_2), 5, NULL);
-		RenderTextureDescriptor_set_volumeDepth_mEF9610D1C14182417A01B7243DEE6B559A13B34D_inline((&V_2), 2, NULL);
-		RenderTextureDescriptor_set_msaaSamples_m6910E09489372746391B14FBAF59A7237539D6C4_inline((&V_2), 1, NULL);
-		RenderTextureDescriptor_t69845881CE6437E4E61F92074F2F84079F23FA46 L_42 = V_2;
-		RenderTexture_tBA90C4C3AD9EECCFDDCC632D97C29FAB80D60D27* L_43 = (RenderTexture_tBA90C4C3AD9EECCFDDCC632D97C29FAB80D60D27*)il2cpp_codegen_object_new(RenderTexture_tBA90C4C3AD9EECCFDDCC632D97C29FAB80D60D27_il2cpp_TypeInfo_var);
-		RenderTexture__ctor_m1CBDB7F13C2CE49A31EE654081F01C4F874EA5E3(L_43, L_42, NULL);
-		NullCheck(L_38);
-		ArrayElementTypeCheck (L_38, L_43);
-		(L_38)->SetAt(static_cast<il2cpp_array_size_t>(L_39), (RenderTexture_tBA90C4C3AD9EECCFDDCC632D97C29FAB80D60D27*)L_43);
+		RenderTextureU5BU5D_t9C963C4B9AAD862BBE402147E82F7BEBF699F6A6* L_43 = __this->___m_DepthConfidenceRTs;
+		int32_t L_44 = V_5;
+		il2cpp_codegen_initobj((&V_6), sizeof(RenderTextureDescriptor_t69845881CE6437E4E61F92074F2F84079F23FA46));
+		uint32_t L_45 = __this->___m_Width;
+		RenderTextureDescriptor_set_width_m3B2494007BFE3AD4D14403407C9B24F5045E7E10_inline((&V_6), L_45, NULL);
+		uint32_t L_46 = __this->___m_Height;
+		RenderTextureDescriptor_set_height_m1FE41111472DAA9B5E80FFAF3445004D72A3CFA5_inline((&V_6), L_46, NULL);
+		RenderTextureDescriptor_set_graphicsFormat_m037DA25F9A8B956D830C7B7E5C6E258DC1133A13((&V_6), ((int32_t)13), NULL);
+		RenderTextureDescriptor_set_dimension_mCE9A4A08454BB2D9DFE3E505EC336FD480078F39_inline((&V_6), 5, NULL);
+		RenderTextureDescriptor_set_volumeDepth_mEF9610D1C14182417A01B7243DEE6B559A13B34D_inline((&V_6), 2, NULL);
+		RenderTextureDescriptor_set_msaaSamples_m6910E09489372746391B14FBAF59A7237539D6C4_inline((&V_6), 1, NULL);
+		RenderTextureDescriptor_t69845881CE6437E4E61F92074F2F84079F23FA46 L_47 = V_6;
+		RenderTexture_tBA90C4C3AD9EECCFDDCC632D97C29FAB80D60D27* L_48 = (RenderTexture_tBA90C4C3AD9EECCFDDCC632D97C29FAB80D60D27*)il2cpp_codegen_object_new(RenderTexture_tBA90C4C3AD9EECCFDDCC632D97C29FAB80D60D27_il2cpp_TypeInfo_var);
+		RenderTexture__ctor_m1CBDB7F13C2CE49A31EE654081F01C4F874EA5E3(L_48, L_47, NULL);
+		NullCheck(L_43);
+		ArrayElementTypeCheck (L_43, L_48);
+		(L_43)->SetAt(static_cast<il2cpp_array_size_t>(L_44), (RenderTexture_tBA90C4C3AD9EECCFDDCC632D97C29FAB80D60D27*)L_48);
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:265>
-		RenderTextureU5BU5D_t9C963C4B9AAD862BBE402147E82F7BEBF699F6A6* L_44 = __this->___m_DepthConfidenceRTs;
-		int32_t L_45 = V_1;
-		NullCheck(L_44);
-		int32_t L_46 = L_45;
-		RenderTexture_tBA90C4C3AD9EECCFDDCC632D97C29FAB80D60D27* L_47 = (L_44)->GetAt(static_cast<il2cpp_array_size_t>(L_46));
-		NullCheck(L_47);
-		bool L_48;
-		L_48 = RenderTexture_Create_mA6E4D3CCC84AC3F68E85AA0D6609E1692C672AD2(L_47, NULL);
-		if (L_48)
+		RenderTextureU5BU5D_t9C963C4B9AAD862BBE402147E82F7BEBF699F6A6* L_49 = __this->___m_DepthConfidenceRTs;
+		int32_t L_50 = V_5;
+		NullCheck(L_49);
+		int32_t L_51 = L_50;
+		RenderTexture_tBA90C4C3AD9EECCFDDCC632D97C29FAB80D60D27* L_52 = (L_49)->GetAt(static_cast<il2cpp_array_size_t>(L_51));
+		NullCheck(L_52);
+		bool L_53;
+		L_53 = RenderTexture_Create_mA6E4D3CCC84AC3F68E85AA0D6609E1692C672AD2(L_52, NULL);
+		V_8 = (bool)((((int32_t)L_53) == ((int32_t)0))? 1 : 0);
+		bool L_54 = V_8;
+		if (!L_54)
 		{
-			goto IL_01a9;
+			goto IL_01ff;
 		}
 	}
 	{
@@ -13141,34 +14089,40 @@ IL_0121:
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_LogError_mB00B2B4468EF3CAF041B038D840820FB84C924B2(_stringLiteralAA7FCA739E010528AE9BEAAE5CBB8F2C126FB27E, NULL);
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:268>
-		return;
+		goto IL_021b;
 	}
 
-IL_01a9:
+IL_01ff:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:221>
-		int32_t L_49 = V_1;
-		V_1 = ((int32_t)il2cpp_codegen_add(L_49, 1));
+		int32_t L_55 = V_5;
+		V_5 = ((int32_t)il2cpp_codegen_add(L_55, 1));
 	}
 
-IL_01ad:
+IL_0206:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:221>
-		int32_t L_50 = V_1;
-		int32_t L_51 = V_0;
-		if ((((int32_t)L_50) < ((int32_t)L_51)))
+		int32_t L_56 = V_5;
+		int32_t L_57 = V_0;
+		V_9 = (bool)((((int32_t)L_56) < ((int32_t)L_57))? 1 : 0);
+		bool L_58 = V_9;
+		if (L_58)
 		{
-			goto IL_0099;
+			goto IL_00c3;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:272>
 		__this->___m_Started = (bool)1;
+	}
+
+IL_021b:
+	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:273>
 		return;
 	}
 }
-// Method Definition Index: 90835
+// Method Definition Index: 91668
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRProvider_Stop_m164271E52BD8CD22AD3A49DE39E40D795FD7E812 (AndroidOpenXRProvider_t812DF107EDD6F734E453C917B304A8A16D66347F* __this, const RuntimeMethod* method) 
 {
 	{
@@ -13180,7 +14134,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRProvider_Stop_m164271E52BD8
 		return;
 	}
 }
-// Method Definition Index: 90836
+// Method Definition Index: 91669
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRProvider_Restart_m5923A7F611E0D2CC13956D150BB88ACA3E7035D5 (AndroidOpenXRProvider_t812DF107EDD6F734E453C917B304A8A16D66347F* __this, const RuntimeMethod* method) 
 {
 	{
@@ -13192,7 +14146,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRProvider_Restart_m5923A7F61
 		return;
 	}
 }
-// Method Definition Index: 90837
+// Method Definition Index: 91670
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NativeArray_1_t6C2613A1D4A03EFEE59BBADBC529386D1205D01C AndroidOpenXRProvider_GetTextureDescriptors_m816B8F8C3455F61779A09E1A1125DE366EB92DBD (AndroidOpenXRProvider_t812DF107EDD6F734E453C917B304A8A16D66347F* __this, XRTextureDescriptor_t699023EDE6E2593F61CE969A68B5E56CD04CFA19 ___0_defaultDescriptor, int32_t ___1_allocator, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13208,12 +14162,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NativeArray_1_t6C2613A1D4A03EFEE59BBADBC52938
 	memset((&V_1), 0, sizeof(V_1));
 	GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC V_2;
 	memset((&V_2), 0, sizeof(V_2));
+	bool V_3 = false;
+	NativeArray_1_t6C2613A1D4A03EFEE59BBADBC529386D1205D01C V_4;
+	memset((&V_4), 0, sizeof(V_4));
+	int32_t G_B4_0 = 0;
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:299>
 		bool L_0 = __this->___m_Started;
 		if (!L_0)
 		{
-			goto IL_0018;
+			goto IL_001c;
 		}
 	}
 	{
@@ -13221,42 +14179,54 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NativeArray_1_t6C2613A1D4A03EFEE59BBADBC52938
 		L_1 = AndroidOpenXRProvider_UpdateDepthImage_m686D7B999670733FAED46DE8F31D5A746A8FE418(__this, NULL);
 		if (!L_1)
 		{
-			goto IL_0018;
+			goto IL_001c;
 		}
 	}
 	{
 		bool L_2;
 		L_2 = AndroidOpenXRProvider_UpdateDepthConfidenceImage_m4633E72D5F79A59A3192AAA4E0C186FE4963EAE6(__this, NULL);
-		if (L_2)
+		G_B4_0 = ((((int32_t)L_2) == ((int32_t)0))? 1 : 0);
+		goto IL_001d;
+	}
+
+IL_001c:
+	{
+		G_B4_0 = 1;
+	}
+
+IL_001d:
+	{
+		V_3 = (bool)G_B4_0;
+		bool L_3 = V_3;
+		if (!L_3)
 		{
-			goto IL_0021;
+			goto IL_0031;
 		}
 	}
-
-IL_0018:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:301>
-		int32_t L_3 = ___1_allocator;
-		NativeArray_1_t6C2613A1D4A03EFEE59BBADBC529386D1205D01C L_4;
-		memset((&L_4), 0, sizeof(L_4));
-		NativeArray_1__ctor_m2D0E6AF1C419402888254ABD76AFD00EB86E24D7((&L_4), 0, L_3, 1, NativeArray_1__ctor_m2D0E6AF1C419402888254ABD76AFD00EB86E24D7_RuntimeMethod_var);
-		return L_4;
+		int32_t L_4 = ___1_allocator;
+		NativeArray_1_t6C2613A1D4A03EFEE59BBADBC529386D1205D01C L_5;
+		memset((&L_5), 0, sizeof(L_5));
+		NativeArray_1__ctor_m2D0E6AF1C419402888254ABD76AFD00EB86E24D7((&L_5), 0, L_4, 1, NativeArray_1__ctor_m2D0E6AF1C419402888254ABD76AFD00EB86E24D7_RuntimeMethod_var);
+		V_4 = L_5;
+		goto IL_00ba;
 	}
 
-IL_0021:
+IL_0031:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:304>
-		int32_t L_5 = ___1_allocator;
-		NativeArray_1__ctor_m2D0E6AF1C419402888254ABD76AFD00EB86E24D7((&V_0), 2, L_5, 1, NativeArray_1__ctor_m2D0E6AF1C419402888254ABD76AFD00EB86E24D7_RuntimeMethod_var);
+		int32_t L_6 = ___1_allocator;
+		NativeArray_1__ctor_m2D0E6AF1C419402888254ABD76AFD00EB86E24D7((&V_0), 2, L_6, 1, NativeArray_1__ctor_m2D0E6AF1C419402888254ABD76AFD00EB86E24D7_RuntimeMethod_var);
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:306>
-		RenderTextureU5BU5D_t9C963C4B9AAD862BBE402147E82F7BEBF699F6A6* L_6 = __this->___m_DepthRTs;
-		int32_t L_7 = __this->___m_LastReadyIndex;
-		NullCheck(L_6);
-		int32_t L_8 = L_7;
-		RenderTexture_tBA90C4C3AD9EECCFDDCC632D97C29FAB80D60D27* L_9 = (L_6)->GetAt(static_cast<il2cpp_array_size_t>(L_8));
-		GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC L_10;
-		L_10 = GCHandle_Alloc_m845AB5ED62859B099C023F34C05BEAEDB4AFE27D(L_9, NULL);
-		V_1 = L_10;
+		RenderTextureU5BU5D_t9C963C4B9AAD862BBE402147E82F7BEBF699F6A6* L_7 = __this->___m_DepthRTs;
+		int32_t L_8 = __this->___m_LastReadyIndex;
+		NullCheck(L_7);
+		int32_t L_9 = L_8;
+		RenderTexture_tBA90C4C3AD9EECCFDDCC632D97C29FAB80D60D27* L_10 = (L_7)->GetAt(static_cast<il2cpp_array_size_t>(L_9));
+		GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC L_11;
+		L_11 = GCHandle_Alloc_m845AB5ED62859B099C023F34C05BEAEDB4AFE27D(L_10, NULL);
+		V_1 = L_11;
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:307>
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:308>
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:309>
@@ -13267,26 +14237,26 @@ IL_0021:
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:314>
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:315>
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:316>
-		GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC L_11 = V_1;
-		intptr_t L_12;
-		L_12 = GCHandle_ToIntPtr_m45294AA913461A070BD555F81103A8BF2E5ED976(L_11, NULL);
-		uint32_t L_13 = __this->___m_Width;
-		uint32_t L_14 = __this->___m_Height;
+		GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC L_12 = V_1;
+		intptr_t L_13;
+		L_13 = GCHandle_ToIntPtr_m45294AA913461A070BD555F81103A8BF2E5ED976(L_12, NULL);
+		uint32_t L_14 = __this->___m_Width;
+		uint32_t L_15 = __this->___m_Height;
 		il2cpp_codegen_runtime_class_init_inline(AndroidOpenXRProvider_t812DF107EDD6F734E453C917B304A8A16D66347F_il2cpp_TypeInfo_var);
-		int32_t L_15 = ((AndroidOpenXRProvider_t812DF107EDD6F734E453C917B304A8A16D66347F_StaticFields*)il2cpp_codegen_static_fields_for(AndroidOpenXRProvider_t812DF107EDD6F734E453C917B304A8A16D66347F_il2cpp_TypeInfo_var))->___k_EnvironmentDepthTexturePropertyId;
-		XRTextureDescriptor_t699023EDE6E2593F61CE969A68B5E56CD04CFA19 L_16;
-		memset((&L_16), 0, sizeof(L_16));
-		XRTextureDescriptor__ctor_m2FB1D1538997C870AB8282291C6DA87DD5FEBFBA((&L_16), L_12, L_13, L_14, 0, ((int32_t)18), L_15, 2, 6, NULL);
-		IL2CPP_NATIVEARRAY_SET_ITEM(XRTextureDescriptor_t699023EDE6E2593F61CE969A68B5E56CD04CFA19, ((&V_0))->___m_Buffer, 0, (L_16));
+		int32_t L_16 = ((AndroidOpenXRProvider_t812DF107EDD6F734E453C917B304A8A16D66347F_StaticFields*)il2cpp_codegen_static_fields_for(AndroidOpenXRProvider_t812DF107EDD6F734E453C917B304A8A16D66347F_il2cpp_TypeInfo_var))->___k_EnvironmentDepthTexturePropertyId;
+		XRTextureDescriptor_t699023EDE6E2593F61CE969A68B5E56CD04CFA19 L_17;
+		memset((&L_17), 0, sizeof(L_17));
+		XRTextureDescriptor__ctor_m2FB1D1538997C870AB8282291C6DA87DD5FEBFBA((&L_17), L_13, L_14, L_15, 0, ((int32_t)18), L_16, 2, 6, NULL);
+		IL2CPP_NATIVEARRAY_SET_ITEM(XRTextureDescriptor_t699023EDE6E2593F61CE969A68B5E56CD04CFA19, ((&V_0))->___m_Buffer, 0, (L_17));
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:318>
-		RenderTextureU5BU5D_t9C963C4B9AAD862BBE402147E82F7BEBF699F6A6* L_17 = __this->___m_DepthConfidenceRTs;
-		int32_t L_18 = __this->___m_LastReadyIndex;
-		NullCheck(L_17);
-		int32_t L_19 = L_18;
-		RenderTexture_tBA90C4C3AD9EECCFDDCC632D97C29FAB80D60D27* L_20 = (L_17)->GetAt(static_cast<il2cpp_array_size_t>(L_19));
-		GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC L_21;
-		L_21 = GCHandle_Alloc_m845AB5ED62859B099C023F34C05BEAEDB4AFE27D(L_20, NULL);
-		V_2 = L_21;
+		RenderTextureU5BU5D_t9C963C4B9AAD862BBE402147E82F7BEBF699F6A6* L_18 = __this->___m_DepthConfidenceRTs;
+		int32_t L_19 = __this->___m_LastReadyIndex;
+		NullCheck(L_18);
+		int32_t L_20 = L_19;
+		RenderTexture_tBA90C4C3AD9EECCFDDCC632D97C29FAB80D60D27* L_21 = (L_18)->GetAt(static_cast<il2cpp_array_size_t>(L_20));
+		GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC L_22;
+		L_22 = GCHandle_Alloc_m845AB5ED62859B099C023F34C05BEAEDB4AFE27D(L_21, NULL);
+		V_2 = L_22;
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:319>
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:320>
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:321>
@@ -13297,22 +14267,30 @@ IL_0021:
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:326>
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:327>
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:328>
-		GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC L_22 = V_2;
-		intptr_t L_23;
-		L_23 = GCHandle_ToIntPtr_m45294AA913461A070BD555F81103A8BF2E5ED976(L_22, NULL);
-		uint32_t L_24 = __this->___m_Width;
-		uint32_t L_25 = __this->___m_Height;
-		int32_t L_26 = ((AndroidOpenXRProvider_t812DF107EDD6F734E453C917B304A8A16D66347F_StaticFields*)il2cpp_codegen_static_fields_for(AndroidOpenXRProvider_t812DF107EDD6F734E453C917B304A8A16D66347F_il2cpp_TypeInfo_var))->___k_EnvironmentConfidenceTexturePropertyId;
-		XRTextureDescriptor_t699023EDE6E2593F61CE969A68B5E56CD04CFA19 L_27;
-		memset((&L_27), 0, sizeof(L_27));
-		XRTextureDescriptor__ctor_m2FB1D1538997C870AB8282291C6DA87DD5FEBFBA((&L_27), L_23, L_24, L_25, 0, ((int32_t)63), L_26, 2, 6, NULL);
-		IL2CPP_NATIVEARRAY_SET_ITEM(XRTextureDescriptor_t699023EDE6E2593F61CE969A68B5E56CD04CFA19, ((&V_0))->___m_Buffer, 1, (L_27));
+		GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC L_23 = V_2;
+		intptr_t L_24;
+		L_24 = GCHandle_ToIntPtr_m45294AA913461A070BD555F81103A8BF2E5ED976(L_23, NULL);
+		uint32_t L_25 = __this->___m_Width;
+		uint32_t L_26 = __this->___m_Height;
+		int32_t L_27 = ((AndroidOpenXRProvider_t812DF107EDD6F734E453C917B304A8A16D66347F_StaticFields*)il2cpp_codegen_static_fields_for(AndroidOpenXRProvider_t812DF107EDD6F734E453C917B304A8A16D66347F_il2cpp_TypeInfo_var))->___k_EnvironmentConfidenceTexturePropertyId;
+		XRTextureDescriptor_t699023EDE6E2593F61CE969A68B5E56CD04CFA19 L_28;
+		memset((&L_28), 0, sizeof(L_28));
+		XRTextureDescriptor__ctor_m2FB1D1538997C870AB8282291C6DA87DD5FEBFBA((&L_28), L_24, L_25, L_26, 0, ((int32_t)63), L_27, 2, 6, NULL);
+		IL2CPP_NATIVEARRAY_SET_ITEM(XRTextureDescriptor_t699023EDE6E2593F61CE969A68B5E56CD04CFA19, ((&V_0))->___m_Buffer, 1, (L_28));
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:330>
-		NativeArray_1_t6C2613A1D4A03EFEE59BBADBC529386D1205D01C L_28 = V_0;
-		return L_28;
+		NativeArray_1_t6C2613A1D4A03EFEE59BBADBC529386D1205D01C L_29 = V_0;
+		V_4 = L_29;
+		goto IL_00ba;
+	}
+
+IL_00ba:
+	{
+		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:331>
+		NativeArray_1_t6C2613A1D4A03EFEE59BBADBC529386D1205D01C L_30 = V_4;
+		return L_30;
 	}
 }
-// Method Definition Index: 90838
+// Method Definition Index: 91671
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidOpenXRProvider_TryGetEnvironmentDepthConfidence_m54DC235F5B96970579B133E94C9EB63090E50820 (AndroidOpenXRProvider_t812DF107EDD6F734E453C917B304A8A16D66347F* __this, XRTextureDescriptor_t699023EDE6E2593F61CE969A68B5E56CD04CFA19* ___0_environmentDepthConfidenceDescriptor, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13323,6 +14301,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidOpenXRProvider_TryGetEnvironmentD
 	}
 	GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC V_0;
 	memset((&V_0), 0, sizeof(V_0));
+	bool V_1 = false;
+	bool V_2 = false;
+	int32_t G_B3_0 = 0;
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:348>
 		XRTextureDescriptor_t699023EDE6E2593F61CE969A68B5E56CD04CFA19* L_0 = ___0_environmentDepthConfidenceDescriptor;
@@ -13333,35 +14314,47 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidOpenXRProvider_TryGetEnvironmentD
 		bool L_2 = __this->___m_Started;
 		if (!L_2)
 		{
-			goto IL_001b;
+			goto IL_001f;
 		}
 	}
 	{
 		bool L_3;
 		L_3 = AndroidOpenXRProvider_UpdateDepthConfidenceImage_m4633E72D5F79A59A3192AAA4E0C186FE4963EAE6(__this, NULL);
-		if (L_3)
+		G_B3_0 = ((((int32_t)L_3) == ((int32_t)0))? 1 : 0);
+		goto IL_0020;
+	}
+
+IL_001f:
+	{
+		G_B3_0 = 1;
+	}
+
+IL_0020:
+	{
+		V_1 = (bool)G_B3_0;
+		bool L_4 = V_1;
+		if (!L_4)
 		{
-			goto IL_001d;
+			goto IL_0029;
 		}
 	}
-
-IL_001b:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:352>
-		return (bool)0;
+		V_2 = (bool)0;
+		goto IL_0067;
 	}
 
-IL_001d:
+IL_0029:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:355>
-		RenderTextureU5BU5D_t9C963C4B9AAD862BBE402147E82F7BEBF699F6A6* L_4 = __this->___m_DepthConfidenceRTs;
-		int32_t L_5 = __this->___m_LastReadyIndex;
-		NullCheck(L_4);
-		int32_t L_6 = L_5;
-		RenderTexture_tBA90C4C3AD9EECCFDDCC632D97C29FAB80D60D27* L_7 = (L_4)->GetAt(static_cast<il2cpp_array_size_t>(L_6));
-		GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC L_8;
-		L_8 = GCHandle_Alloc_m845AB5ED62859B099C023F34C05BEAEDB4AFE27D(L_7, NULL);
-		V_0 = L_8;
+		RenderTextureU5BU5D_t9C963C4B9AAD862BBE402147E82F7BEBF699F6A6* L_5 = __this->___m_DepthConfidenceRTs;
+		int32_t L_6 = __this->___m_LastReadyIndex;
+		NullCheck(L_5);
+		int32_t L_7 = L_6;
+		RenderTexture_tBA90C4C3AD9EECCFDDCC632D97C29FAB80D60D27* L_8 = (L_5)->GetAt(static_cast<il2cpp_array_size_t>(L_7));
+		GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC L_9;
+		L_9 = GCHandle_Alloc_m845AB5ED62859B099C023F34C05BEAEDB4AFE27D(L_8, NULL);
+		V_0 = L_9;
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:356>
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:357>
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:358>
@@ -13372,23 +14365,31 @@ IL_001d:
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:363>
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:364>
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:365>
-		XRTextureDescriptor_t699023EDE6E2593F61CE969A68B5E56CD04CFA19* L_9 = ___0_environmentDepthConfidenceDescriptor;
-		GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC L_10 = V_0;
-		intptr_t L_11;
-		L_11 = GCHandle_ToIntPtr_m45294AA913461A070BD555F81103A8BF2E5ED976(L_10, NULL);
-		uint32_t L_12 = __this->___m_Width;
-		uint32_t L_13 = __this->___m_Height;
+		XRTextureDescriptor_t699023EDE6E2593F61CE969A68B5E56CD04CFA19* L_10 = ___0_environmentDepthConfidenceDescriptor;
+		GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC L_11 = V_0;
+		intptr_t L_12;
+		L_12 = GCHandle_ToIntPtr_m45294AA913461A070BD555F81103A8BF2E5ED976(L_11, NULL);
+		uint32_t L_13 = __this->___m_Width;
+		uint32_t L_14 = __this->___m_Height;
 		il2cpp_codegen_runtime_class_init_inline(AndroidOpenXRProvider_t812DF107EDD6F734E453C917B304A8A16D66347F_il2cpp_TypeInfo_var);
-		int32_t L_14 = ((AndroidOpenXRProvider_t812DF107EDD6F734E453C917B304A8A16D66347F_StaticFields*)il2cpp_codegen_static_fields_for(AndroidOpenXRProvider_t812DF107EDD6F734E453C917B304A8A16D66347F_il2cpp_TypeInfo_var))->___k_EnvironmentConfidenceTexturePropertyId;
-		XRTextureDescriptor_t699023EDE6E2593F61CE969A68B5E56CD04CFA19 L_15;
-		memset((&L_15), 0, sizeof(L_15));
-		XRTextureDescriptor__ctor_m2FB1D1538997C870AB8282291C6DA87DD5FEBFBA((&L_15), L_11, L_12, L_13, 0, ((int32_t)63), L_14, 2, 6, NULL);
-		*(XRTextureDescriptor_t699023EDE6E2593F61CE969A68B5E56CD04CFA19*)L_9 = L_15;
+		int32_t L_15 = ((AndroidOpenXRProvider_t812DF107EDD6F734E453C917B304A8A16D66347F_StaticFields*)il2cpp_codegen_static_fields_for(AndroidOpenXRProvider_t812DF107EDD6F734E453C917B304A8A16D66347F_il2cpp_TypeInfo_var))->___k_EnvironmentConfidenceTexturePropertyId;
+		XRTextureDescriptor_t699023EDE6E2593F61CE969A68B5E56CD04CFA19 L_16;
+		memset((&L_16), 0, sizeof(L_16));
+		XRTextureDescriptor__ctor_m2FB1D1538997C870AB8282291C6DA87DD5FEBFBA((&L_16), L_12, L_13, L_14, 0, ((int32_t)63), L_15, 2, 6, NULL);
+		*(XRTextureDescriptor_t699023EDE6E2593F61CE969A68B5E56CD04CFA19*)L_10 = L_16;
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:367>
-		return (bool)1;
+		V_2 = (bool)1;
+		goto IL_0067;
+	}
+
+IL_0067:
+	{
+		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:368>
+		bool L_17 = V_2;
+		return L_17;
 	}
 }
-// Method Definition Index: 90839
+// Method Definition Index: 91672
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 AndroidOpenXRProvider_TryGetFrame_mD8D1717233433B588DCE9CDA4AB224A7EB60DD87 (AndroidOpenXRProvider_t812DF107EDD6F734E453C917B304A8A16D66347F* __this, int32_t ___0_allocator, XROcclusionFrame_tAD69FB8401312FF773690ABB523ADE314D3A7704* ___1_frame, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13400,105 +14401,109 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DE
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&XRFovU5BU5D_tA4BD9240E5BF2E9F7CA7FC9DDA13F00246326FCA_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	float V_0 = 0.0f;
+	Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* V_0 = NULL;
 	float V_1 = 0.0f;
-	Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* G_B5_0 = NULL;
-	Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* G_B5_1 = NULL;
-	Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* G_B4_0 = NULL;
-	Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* G_B4_1 = NULL;
-	float G_B6_0 = 0.0f;
-	Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* G_B6_1 = NULL;
-	Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* G_B8_0 = NULL;
-	Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* G_B7_0 = NULL;
-	float G_B9_0 = 0.0f;
+	float V_2 = 0.0f;
+	bool V_3 = false;
+	XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 V_4;
+	memset((&V_4), 0, sizeof(V_4));
+	int32_t G_B3_0 = 0;
+	float G_B8_0 = 0.0f;
+	float G_B11_0 = 0.0f;
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:381>
 		bool L_0 = __this->___m_Started;
 		if (!L_0)
 		{
-			goto IL_0010;
+			goto IL_0014;
 		}
 	}
 	{
 		bool L_1;
 		L_1 = AndroidOpenXRProvider_UpdateDepthImage_m686D7B999670733FAED46DE8F31D5A746A8FE418(__this, NULL);
-		if (L_1)
-		{
-			goto IL_001e;
-		}
+		G_B3_0 = ((((int32_t)L_1) == ((int32_t)0))? 1 : 0);
+		goto IL_0015;
 	}
 
-IL_0010:
+IL_0014:
+	{
+		G_B3_0 = 1;
+	}
+
+IL_0015:
+	{
+		V_3 = (bool)G_B3_0;
+		bool L_2 = V_3;
+		if (!L_2)
+		{
+			goto IL_002e;
+		}
+	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:383>
-		XROcclusionFrame_tAD69FB8401312FF773690ABB523ADE314D3A7704* L_2 = ___1_frame;
-		il2cpp_codegen_initobj(L_2, sizeof(XROcclusionFrame_tAD69FB8401312FF773690ABB523ADE314D3A7704));
+		XROcclusionFrame_tAD69FB8401312FF773690ABB523ADE314D3A7704* L_3 = ___1_frame;
+		il2cpp_codegen_initobj(L_3, sizeof(XROcclusionFrame_tAD69FB8401312FF773690ABB523ADE314D3A7704));
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:384>
-		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_3;
-		L_3 = XRResultStatus_op_Implicit_m32BA3B804441C4F7FBDC903F4E3D934F63E11D23((bool)0, NULL);
-		return L_3;
+		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_4;
+		L_4 = XRResultStatus_op_Implicit_m32BA3B804441C4F7FBDC903F4E3D934F63E11D23((bool)0, NULL);
+		V_4 = L_4;
+		goto IL_00df;
 	}
 
-IL_001e:
+IL_002e:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:387>
-		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_4;
-		L_4 = Camera_get_main_m52C992F18E05355ABB9EEB64A4BF2215E12762DF(NULL);
+		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_5;
+		L_5 = Camera_get_main_m52C992F18E05355ABB9EEB64A4BF2215E12762DF(NULL);
+		V_0 = L_5;
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:388>
-		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_5 = L_4;
-		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_6 = L_5;
+		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_6 = V_0;
 		if (L_6)
 		{
-			G_B5_0 = L_6;
-			G_B5_1 = L_5;
-			goto IL_002f;
+			goto IL_003e;
 		}
-		G_B4_0 = L_6;
-		G_B4_1 = L_5;
 	}
 	{
-		G_B6_0 = (0.0f);
-		G_B6_1 = G_B4_1;
-		goto IL_0034;
+		G_B8_0 = (0.0f);
+		goto IL_0044;
 	}
 
-IL_002f:
+IL_003e:
 	{
-		NullCheck(G_B5_0);
-		float L_7;
-		L_7 = Camera_get_nearClipPlane_m5E8FAF84326E3192CB036BD29DCCDAF6A9861013(G_B5_0, NULL);
-		G_B6_0 = L_7;
-		G_B6_1 = G_B5_1;
+		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_7 = V_0;
+		NullCheck(L_7);
+		float L_8;
+		L_8 = Camera_get_nearClipPlane_m5E8FAF84326E3192CB036BD29DCCDAF6A9861013(L_7, NULL);
+		G_B8_0 = L_8;
 	}
 
-IL_0034:
+IL_0044:
 	{
-		V_0 = G_B6_0;
+		V_1 = G_B8_0;
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:389>
-		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_8 = G_B6_1;
-		if (L_8)
+		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_9 = V_0;
+		if (L_9)
 		{
-			G_B8_0 = L_8;
-			goto IL_0040;
+			goto IL_004f;
 		}
-		G_B7_0 = L_8;
 	}
 	{
-		G_B9_0 = (0.0f);
-		goto IL_0045;
-	}
-
-IL_0040:
-	{
-		NullCheck(G_B8_0);
-		float L_9;
-		L_9 = Camera_get_farClipPlane_m1D7128B85B5DB866F75FBE8CEBA48335716B67BD(G_B8_0, NULL);
-		G_B9_0 = L_9;
+		G_B11_0 = (0.0f);
+		goto IL_0055;
 	}
 
-IL_0045:
+IL_004f:
 	{
-		V_1 = G_B9_0;
+		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_10 = V_0;
+		NullCheck(L_10);
+		float L_11;
+		L_11 = Camera_get_farClipPlane_m1D7128B85B5DB866F75FBE8CEBA48335716B67BD(L_10, NULL);
+		G_B11_0 = L_11;
+	}
+
+IL_0055:
+	{
+		V_2 = G_B11_0;
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:391>
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:392>
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:393>
@@ -13515,55 +14520,63 @@ IL_0045:
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:404>
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:405>
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:406>
-		XROcclusionFrame_tAD69FB8401312FF773690ABB523ADE314D3A7704* L_10 = ___1_frame;
-		AndroidDepthFrameInterchange_tB168E7BFB5435AD99730279F1963270111C4DFDD* L_11 = (AndroidDepthFrameInterchange_tB168E7BFB5435AD99730279F1963270111C4DFDD*)(&__this->___m_LastImage);
-		int64_t L_12 = L_11->___exposureTimestamp;
-		float L_13 = V_0;
-		float L_14 = V_1;
-		XRNearFarPlanes_t9F1B1497CE2B68AC3D3E9053C7EC2A16F4854182 L_15;
-		memset((&L_15), 0, sizeof(L_15));
-		XRNearFarPlanes__ctor_mD7F3C864E8BDE0D2B0313ADAAF4A45232A04D841((&L_15), L_13, L_14, NULL);
-		PoseU5BU5D_tFC818445A5F54FE4CD8B53D645FF0AD0E2A133EB* L_16 = (PoseU5BU5D_tFC818445A5F54FE4CD8B53D645FF0AD0E2A133EB*)(PoseU5BU5D_tFC818445A5F54FE4CD8B53D645FF0AD0E2A133EB*)SZArrayNew(PoseU5BU5D_tFC818445A5F54FE4CD8B53D645FF0AD0E2A133EB_il2cpp_TypeInfo_var, (uint32_t)2);
-		PoseU5BU5D_tFC818445A5F54FE4CD8B53D645FF0AD0E2A133EB* L_17 = L_16;
-		AndroidDepthFrameInterchange_tB168E7BFB5435AD99730279F1963270111C4DFDD* L_18 = (AndroidDepthFrameInterchange_tB168E7BFB5435AD99730279F1963270111C4DFDD*)(&__this->___m_LastImage);
-		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_19 = L_18->___poseLeft;
-		NullCheck(L_17);
-		(L_17)->SetAt(static_cast<il2cpp_array_size_t>(0), (Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971)L_19);
-		PoseU5BU5D_tFC818445A5F54FE4CD8B53D645FF0AD0E2A133EB* L_20 = L_17;
-		AndroidDepthFrameInterchange_tB168E7BFB5435AD99730279F1963270111C4DFDD* L_21 = (AndroidDepthFrameInterchange_tB168E7BFB5435AD99730279F1963270111C4DFDD*)(&__this->___m_LastImage);
-		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_22 = L_21->___poseRight;
-		NullCheck(L_20);
-		(L_20)->SetAt(static_cast<il2cpp_array_size_t>(1), (Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971)L_22);
-		int32_t L_23 = ___0_allocator;
-		NativeArray_1_t36BB6836F4E5DC4D944E821BA8F1E03B91E23347 L_24;
-		memset((&L_24), 0, sizeof(L_24));
-		NativeArray_1__ctor_mF9FAE287B25029FDCEC22755063616D49E110AEC((&L_24), L_20, L_23, NativeArray_1__ctor_mF9FAE287B25029FDCEC22755063616D49E110AEC_RuntimeMethod_var);
-		XRFovU5BU5D_tA4BD9240E5BF2E9F7CA7FC9DDA13F00246326FCA* L_25 = (XRFovU5BU5D_tA4BD9240E5BF2E9F7CA7FC9DDA13F00246326FCA*)(XRFovU5BU5D_tA4BD9240E5BF2E9F7CA7FC9DDA13F00246326FCA*)SZArrayNew(XRFovU5BU5D_tA4BD9240E5BF2E9F7CA7FC9DDA13F00246326FCA_il2cpp_TypeInfo_var, (uint32_t)2);
-		XRFovU5BU5D_tA4BD9240E5BF2E9F7CA7FC9DDA13F00246326FCA* L_26 = L_25;
-		AndroidDepthFrameInterchange_tB168E7BFB5435AD99730279F1963270111C4DFDD* L_27 = (AndroidDepthFrameInterchange_tB168E7BFB5435AD99730279F1963270111C4DFDD*)(&__this->___m_LastImage);
-		XRFov_t51E4BB7B76304E61CF064687586D096CE585817A L_28 = L_27->___fovLeft;
-		NullCheck(L_26);
-		(L_26)->SetAt(static_cast<il2cpp_array_size_t>(0), (XRFov_t51E4BB7B76304E61CF064687586D096CE585817A)L_28);
-		XRFovU5BU5D_tA4BD9240E5BF2E9F7CA7FC9DDA13F00246326FCA* L_29 = L_26;
-		AndroidDepthFrameInterchange_tB168E7BFB5435AD99730279F1963270111C4DFDD* L_30 = (AndroidDepthFrameInterchange_tB168E7BFB5435AD99730279F1963270111C4DFDD*)(&__this->___m_LastImage);
-		XRFov_t51E4BB7B76304E61CF064687586D096CE585817A L_31 = L_30->___fovRight;
-		NullCheck(L_29);
-		(L_29)->SetAt(static_cast<il2cpp_array_size_t>(1), (XRFov_t51E4BB7B76304E61CF064687586D096CE585817A)L_31);
-		int32_t L_32 = ___0_allocator;
-		NativeArray_1_t4272CFD4BB662AC376BD1406F2639C2CDAB93E74 L_33;
-		memset((&L_33), 0, sizeof(L_33));
-		NativeArray_1__ctor_m38F3253B165628BA573433DD9B6542C5E9CDCCE0((&L_33), L_29, L_32, NativeArray_1__ctor_m38F3253B165628BA573433DD9B6542C5E9CDCCE0_RuntimeMethod_var);
-		XROcclusionFrame_tAD69FB8401312FF773690ABB523ADE314D3A7704 L_34;
-		memset((&L_34), 0, sizeof(L_34));
-		XROcclusionFrame__ctor_m2E41C18E8094EF6DB88F38EA1D017F4A9416E053((&L_34), ((int32_t)15), L_12, L_15, L_24, L_33, NULL);
-		*(XROcclusionFrame_tAD69FB8401312FF773690ABB523ADE314D3A7704*)L_10 = L_34;
+		XROcclusionFrame_tAD69FB8401312FF773690ABB523ADE314D3A7704* L_12 = ___1_frame;
+		AndroidDepthFrameInterchange_tB168E7BFB5435AD99730279F1963270111C4DFDD* L_13 = (AndroidDepthFrameInterchange_tB168E7BFB5435AD99730279F1963270111C4DFDD*)(&__this->___m_LastImage);
+		int64_t L_14 = L_13->___exposureTimestamp;
+		float L_15 = V_1;
+		float L_16 = V_2;
+		XRNearFarPlanes_t9F1B1497CE2B68AC3D3E9053C7EC2A16F4854182 L_17;
+		memset((&L_17), 0, sizeof(L_17));
+		XRNearFarPlanes__ctor_mD7F3C864E8BDE0D2B0313ADAAF4A45232A04D841((&L_17), L_15, L_16, NULL);
+		PoseU5BU5D_tFC818445A5F54FE4CD8B53D645FF0AD0E2A133EB* L_18 = (PoseU5BU5D_tFC818445A5F54FE4CD8B53D645FF0AD0E2A133EB*)(PoseU5BU5D_tFC818445A5F54FE4CD8B53D645FF0AD0E2A133EB*)SZArrayNew(PoseU5BU5D_tFC818445A5F54FE4CD8B53D645FF0AD0E2A133EB_il2cpp_TypeInfo_var, (uint32_t)2);
+		PoseU5BU5D_tFC818445A5F54FE4CD8B53D645FF0AD0E2A133EB* L_19 = L_18;
+		AndroidDepthFrameInterchange_tB168E7BFB5435AD99730279F1963270111C4DFDD* L_20 = (AndroidDepthFrameInterchange_tB168E7BFB5435AD99730279F1963270111C4DFDD*)(&__this->___m_LastImage);
+		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_21 = L_20->___poseLeft;
+		NullCheck(L_19);
+		(L_19)->SetAt(static_cast<il2cpp_array_size_t>(0), (Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971)L_21);
+		PoseU5BU5D_tFC818445A5F54FE4CD8B53D645FF0AD0E2A133EB* L_22 = L_19;
+		AndroidDepthFrameInterchange_tB168E7BFB5435AD99730279F1963270111C4DFDD* L_23 = (AndroidDepthFrameInterchange_tB168E7BFB5435AD99730279F1963270111C4DFDD*)(&__this->___m_LastImage);
+		Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971 L_24 = L_23->___poseRight;
+		NullCheck(L_22);
+		(L_22)->SetAt(static_cast<il2cpp_array_size_t>(1), (Pose_t06BA69EAA6E9FAF60056D519A87D25F54AFE7971)L_24);
+		int32_t L_25 = ___0_allocator;
+		NativeArray_1_t36BB6836F4E5DC4D944E821BA8F1E03B91E23347 L_26;
+		memset((&L_26), 0, sizeof(L_26));
+		NativeArray_1__ctor_mF9FAE287B25029FDCEC22755063616D49E110AEC((&L_26), L_22, L_25, NativeArray_1__ctor_mF9FAE287B25029FDCEC22755063616D49E110AEC_RuntimeMethod_var);
+		XRFovU5BU5D_tA4BD9240E5BF2E9F7CA7FC9DDA13F00246326FCA* L_27 = (XRFovU5BU5D_tA4BD9240E5BF2E9F7CA7FC9DDA13F00246326FCA*)(XRFovU5BU5D_tA4BD9240E5BF2E9F7CA7FC9DDA13F00246326FCA*)SZArrayNew(XRFovU5BU5D_tA4BD9240E5BF2E9F7CA7FC9DDA13F00246326FCA_il2cpp_TypeInfo_var, (uint32_t)2);
+		XRFovU5BU5D_tA4BD9240E5BF2E9F7CA7FC9DDA13F00246326FCA* L_28 = L_27;
+		AndroidDepthFrameInterchange_tB168E7BFB5435AD99730279F1963270111C4DFDD* L_29 = (AndroidDepthFrameInterchange_tB168E7BFB5435AD99730279F1963270111C4DFDD*)(&__this->___m_LastImage);
+		XRFov_t51E4BB7B76304E61CF064687586D096CE585817A L_30 = L_29->___fovLeft;
+		NullCheck(L_28);
+		(L_28)->SetAt(static_cast<il2cpp_array_size_t>(0), (XRFov_t51E4BB7B76304E61CF064687586D096CE585817A)L_30);
+		XRFovU5BU5D_tA4BD9240E5BF2E9F7CA7FC9DDA13F00246326FCA* L_31 = L_28;
+		AndroidDepthFrameInterchange_tB168E7BFB5435AD99730279F1963270111C4DFDD* L_32 = (AndroidDepthFrameInterchange_tB168E7BFB5435AD99730279F1963270111C4DFDD*)(&__this->___m_LastImage);
+		XRFov_t51E4BB7B76304E61CF064687586D096CE585817A L_33 = L_32->___fovRight;
+		NullCheck(L_31);
+		(L_31)->SetAt(static_cast<il2cpp_array_size_t>(1), (XRFov_t51E4BB7B76304E61CF064687586D096CE585817A)L_33);
+		int32_t L_34 = ___0_allocator;
+		NativeArray_1_t4272CFD4BB662AC376BD1406F2639C2CDAB93E74 L_35;
+		memset((&L_35), 0, sizeof(L_35));
+		NativeArray_1__ctor_m38F3253B165628BA573433DD9B6542C5E9CDCCE0((&L_35), L_31, L_34, NativeArray_1__ctor_m38F3253B165628BA573433DD9B6542C5E9CDCCE0_RuntimeMethod_var);
+		XROcclusionFrame_tAD69FB8401312FF773690ABB523ADE314D3A7704 L_36;
+		memset((&L_36), 0, sizeof(L_36));
+		XROcclusionFrame__ctor_m2E41C18E8094EF6DB88F38EA1D017F4A9416E053((&L_36), ((int32_t)15), L_14, L_17, L_26, L_35, NULL);
+		*(XROcclusionFrame_tAD69FB8401312FF773690ABB523ADE314D3A7704*)L_12 = L_36;
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:407>
-		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_35;
-		L_35 = XRResultStatus_op_Implicit_m32BA3B804441C4F7FBDC903F4E3D934F63E11D23((bool)1, NULL);
-		return L_35;
+		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_37;
+		L_37 = XRResultStatus_op_Implicit_m32BA3B804441C4F7FBDC903F4E3D934F63E11D23((bool)1, NULL);
+		V_4 = L_37;
+		goto IL_00df;
+	}
+
+IL_00df:
+	{
+		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:408>
+		XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 L_38 = V_4;
+		return L_38;
 	}
 }
-// Method Definition Index: 90840
+// Method Definition Index: 91673
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ShaderKeywords_tF385F5FFD11D104C399F33099B817F4E75C41D99 AndroidOpenXRProvider_GetShaderKeywords_m1D1C5B2E796703574728712094C40AF58D3795DE (AndroidOpenXRProvider_t812DF107EDD6F734E453C917B304A8A16D66347F* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13575,6 +14588,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ShaderKeywords_tF385F5FFD11D104C399F33099B817
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralB317382E9E3231619913526F219B5EF632D72794);
 		s_Il2CppMethodInitialized = true;
 	}
+	ShaderKeywords_tF385F5FFD11D104C399F33099B817F4E75C41D99 V_0;
+	memset((&V_0), 0, sizeof(V_0));
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:415>
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:416>
@@ -13588,27 +14603,52 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ShaderKeywords_tF385F5FFD11D104C399F33099B817
 		ShaderKeywords_tF385F5FFD11D104C399F33099B817F4E75C41D99 L_3;
 		memset((&L_3), 0, sizeof(L_3));
 		ShaderKeywords__ctor_m2A414CDBCF7EBE495A8360E7F07D1420151F0078((&L_3), L_2, (ReadOnlyCollection_1_tE73B24B2BA1845A2CD38DB212B20AC1B5258C14C*)NULL, NULL);
-		return L_3;
+		V_0 = L_3;
+		goto IL_001d;
+	}
+
+IL_001d:
+	{
+		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:418>
+		ShaderKeywords_tF385F5FFD11D104C399F33099B817F4E75C41D99 L_4 = V_0;
+		return L_4;
 	}
 }
-// Method Definition Index: 90841
+// Method Definition Index: 91674
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR XRShaderKeywords_t9EC373FCDC7368C94E34C23A6C318983E277D9FE AndroidOpenXRProvider_GetShaderKeywords2_mE33E0CA498EF4E741EB528492E09B3AFC19F3F76 (AndroidOpenXRProvider_t812DF107EDD6F734E453C917B304A8A16D66347F* __this, const RuntimeMethod* method) 
 {
+	XRShaderKeywords_t9EC373FCDC7368C94E34C23A6C318983E277D9FE V_0;
+	memset((&V_0), 0, sizeof(V_0));
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:422>
 		XRShaderKeywords_t9EC373FCDC7368C94E34C23A6C318983E277D9FE L_0 = __this->___m_XRShaderKeywords;
-		return L_0;
+		V_0 = L_0;
+		goto IL_000a;
+	}
+
+IL_000a:
+	{
+		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:423>
+		XRShaderKeywords_t9EC373FCDC7368C94E34C23A6C318983E277D9FE L_1 = V_0;
+		return L_1;
 	}
 }
-// Method Definition Index: 90842
+// Method Definition Index: 91675
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidOpenXRProvider_TryUpdate_m9DE766F8B7481D29B809F4A10209266EBECE9D09 (AndroidOpenXRProvider_t812DF107EDD6F734E453C917B304A8A16D66347F* __this, int64_t* ___0_previousTimestamp, const RuntimeMethod* method) 
 {
+	bool V_0 = false;
+	int32_t V_1 = 0;
+	bool V_2 = false;
+	bool V_3 = false;
+	bool V_4 = false;
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:427>
 		bool L_0 = __this->___m_PendingTemporalSmoothingChange;
-		if (!L_0)
+		V_0 = L_0;
+		bool L_1 = V_0;
+		if (!L_1)
 		{
-			goto IL_0017;
+			goto IL_001e;
 		}
 	}
 	{
@@ -13617,72 +14657,89 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidOpenXRProvider_TryUpdate_m9DE7
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:430>
 		AndroidOpenXRProvider_Restart_m5923A7F611E0D2CC13956D150BB88ACA3E7035D5(__this, NULL);
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:431>
-		return (int32_t)(2);
+		V_1 = 2;
+		goto IL_0081;
 	}
 
-IL_0017:
+IL_001e:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:434>
-		int32_t L_1 = __this->___m_FrameCountAtLastUpdate;
-		int32_t L_2;
-		L_2 = Time_get_frameCount_m4A42E558A71301A216BDC49EC402D62F19C79667(NULL);
-		if ((((int32_t)L_1) == ((int32_t)L_2)))
+		int32_t L_2 = __this->___m_FrameCountAtLastUpdate;
+		int32_t L_3;
+		L_3 = Time_get_frameCount_m4A42E558A71301A216BDC49EC402D62F19C79667(NULL);
+		V_2 = (bool)((((int32_t)((((int32_t)L_2) == ((int32_t)L_3))? 1 : 0)) == ((int32_t)0))? 1 : 0);
+		bool L_4 = V_2;
+		if (!L_4)
 		{
-			goto IL_003e;
+			goto IL_0056;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:436>
-		AndroidDepthFrameInterchange_tB168E7BFB5435AD99730279F1963270111C4DFDD* L_3 = (AndroidDepthFrameInterchange_tB168E7BFB5435AD99730279F1963270111C4DFDD*)(&__this->___m_LastImage);
-		bool L_4;
-		L_4 = NativeApi_TryGetEnvironmentDepth_mB91BB49B0D4E0C3C3A3AA0066CC1C26952485451(L_3, NULL);
-		if (L_4)
+		AndroidDepthFrameInterchange_tB168E7BFB5435AD99730279F1963270111C4DFDD* L_5 = (AndroidDepthFrameInterchange_tB168E7BFB5435AD99730279F1963270111C4DFDD*)(&__this->___m_LastImage);
+		bool L_6;
+		L_6 = NativeApi_TryGetEnvironmentDepth_mB91BB49B0D4E0C3C3A3AA0066CC1C26952485451(L_5, NULL);
+		V_3 = (bool)((((int32_t)L_6) == ((int32_t)0))? 1 : 0);
+		bool L_7 = V_3;
+		if (!L_7)
 		{
-			goto IL_0033;
+			goto IL_004a;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:438>
-		return (int32_t)((-1));
+		V_1 = (-1);
+		goto IL_0081;
 	}
 
-IL_0033:
+IL_004a:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:440>
-		int32_t L_5;
-		L_5 = Time_get_frameCount_m4A42E558A71301A216BDC49EC402D62F19C79667(NULL);
-		__this->___m_FrameCountAtLastUpdate = L_5;
+		int32_t L_8;
+		L_8 = Time_get_frameCount_m4A42E558A71301A216BDC49EC402D62F19C79667(NULL);
+		__this->___m_FrameCountAtLastUpdate = L_8;
 	}
 
-IL_003e:
+IL_0056:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:443>
-		AndroidDepthFrameInterchange_tB168E7BFB5435AD99730279F1963270111C4DFDD* L_6 = (AndroidDepthFrameInterchange_tB168E7BFB5435AD99730279F1963270111C4DFDD*)(&__this->___m_LastImage);
-		int64_t L_7 = L_6->___exposureTimestamp;
-		int64_t* L_8 = ___0_previousTimestamp;
-		int64_t L_9 = *((int64_t*)L_8);
-		if ((!(((uint64_t)L_7) == ((uint64_t)L_9))))
+		AndroidDepthFrameInterchange_tB168E7BFB5435AD99730279F1963270111C4DFDD* L_9 = (AndroidDepthFrameInterchange_tB168E7BFB5435AD99730279F1963270111C4DFDD*)(&__this->___m_LastImage);
+		int64_t L_10 = L_9->___exposureTimestamp;
+		int64_t* L_11 = ___0_previousTimestamp;
+		int64_t L_12 = *((int64_t*)L_11);
+		V_4 = (bool)((((int64_t)L_10) == ((int64_t)L_12))? 1 : 0);
+		bool L_13 = V_4;
+		if (!L_13)
 		{
-			goto IL_004f;
+			goto IL_0070;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:445>
-		return (int32_t)(1);
+		V_1 = 1;
+		goto IL_0081;
 	}
 
-IL_004f:
+IL_0070:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:448>
-		int64_t* L_10 = ___0_previousTimestamp;
-		AndroidDepthFrameInterchange_tB168E7BFB5435AD99730279F1963270111C4DFDD* L_11 = (AndroidDepthFrameInterchange_tB168E7BFB5435AD99730279F1963270111C4DFDD*)(&__this->___m_LastImage);
-		int64_t L_12 = L_11->___exposureTimestamp;
-		*((int64_t*)L_10) = (int64_t)L_12;
+		int64_t* L_14 = ___0_previousTimestamp;
+		AndroidDepthFrameInterchange_tB168E7BFB5435AD99730279F1963270111C4DFDD* L_15 = (AndroidDepthFrameInterchange_tB168E7BFB5435AD99730279F1963270111C4DFDD*)(&__this->___m_LastImage);
+		int64_t L_16 = L_15->___exposureTimestamp;
+		*((int64_t*)L_14) = (int64_t)L_16;
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:449>
-		return (int32_t)(0);
+		V_1 = 0;
+		goto IL_0081;
+	}
+
+IL_0081:
+	{
+		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:450>
+		int32_t L_17 = V_1;
+		return L_17;
 	}
 }
-// Method Definition Index: 90843
+// Method Definition Index: 91676
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidOpenXRProvider_UpdateDepthImage_m686D7B999670733FAED46DE8F31D5A746A8FE418 (AndroidOpenXRProvider_t812DF107EDD6F734E453C917B304A8A16D66347F* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13696,81 +14753,93 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidOpenXRProvider_UpdateDepthImage_m
 		s_Il2CppMethodInitialized = true;
 	}
 	int32_t V_0 = 0;
-	NativeArray_1_t3848EE4B6647317212A754634DE6DBC90B99FBEF V_1;
-	memset((&V_1), 0, sizeof(V_1));
-	int32_t V_2 = 0;
-	int32_t V_3 = 0;
+	int32_t V_1 = 0;
+	bool V_2 = false;
+	bool V_3 = false;
 	NativeArray_1_t3848EE4B6647317212A754634DE6DBC90B99FBEF V_4;
 	memset((&V_4), 0, sizeof(V_4));
 	int32_t V_5 = 0;
-	bool V_6 = false;
+	int32_t V_6 = 0;
+	NativeArray_1_t3848EE4B6647317212A754634DE6DBC90B99FBEF V_7;
+	memset((&V_7), 0, sizeof(V_7));
+	bool V_8 = false;
+	int32_t V_9 = 0;
+	bool V_10 = false;
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:454>
 		int64_t* L_0 = (int64_t*)(&__this->___m_OcclusionTimestampAtLastUpdate);
 		int32_t L_1;
 		L_1 = AndroidOpenXRProvider_TryUpdate_m9DE766F8B7481D29B809F4A10209266EBECE9D09(__this, L_0, NULL);
-		V_0 = L_1;
-		int32_t L_2 = V_0;
-		switch (((int32_t)il2cpp_codegen_subtract((int32_t)L_2, (-1))))
+		V_1 = L_1;
+		int32_t L_2 = V_1;
+		V_0 = L_2;
+		int32_t L_3 = V_0;
+		switch (((int32_t)il2cpp_codegen_subtract((int32_t)L_3, (-1))))
 		{
 			case 0:
 			{
-				goto IL_0027;
+				goto IL_002a;
 			}
 			case 1:
 			{
-				goto IL_002d;
+				goto IL_003f;
 			}
 			case 2:
 			{
-				goto IL_002b;
+				goto IL_0038;
 			}
 			case 3:
 			{
-				goto IL_0029;
+				goto IL_0031;
 			}
 		}
 	}
 	{
-		goto IL_002d;
+		goto IL_003f;
 	}
 
-IL_0027:
+IL_002a:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:457>
-		return (bool)0;
+		V_2 = (bool)0;
+		goto IL_0130;
 	}
 
-IL_0029:
+IL_0031:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:459>
-		return (bool)0;
+		V_2 = (bool)0;
+		goto IL_0130;
 	}
 
-IL_002b:
+IL_0038:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:461>
-		return (bool)1;
+		V_2 = (bool)1;
+		goto IL_0130;
 	}
 
-IL_002d:
+IL_003f:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:464>
-		AndroidDepthFrameInterchange_tB168E7BFB5435AD99730279F1963270111C4DFDD* L_3 = (AndroidDepthFrameInterchange_tB168E7BFB5435AD99730279F1963270111C4DFDD*)(&__this->___m_LastImage);
-		intptr_t L_4 = L_3->___depthBuffer;
-		bool L_5;
-		L_5 = IntPtr_op_Equality_m7D9CDCDE9DC2A0C2C614633F4921E90187FAB271_inline(L_4, 0, NULL);
-		if (!L_5)
+		AndroidDepthFrameInterchange_tB168E7BFB5435AD99730279F1963270111C4DFDD* L_4 = (AndroidDepthFrameInterchange_tB168E7BFB5435AD99730279F1963270111C4DFDD*)(&__this->___m_LastImage);
+		intptr_t L_5 = L_4->___depthBuffer;
+		bool L_6;
+		L_6 = IntPtr_op_Equality_m7D9CDCDE9DC2A0C2C614633F4921E90187FAB271_inline(L_5, 0, NULL);
+		V_3 = L_6;
+		bool L_7 = V_3;
+		if (!L_7)
 		{
-			goto IL_0046;
+			goto IL_0060;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:466>
-		return (bool)0;
+		V_2 = (bool)0;
+		goto IL_0130;
 	}
 
-IL_0046:
+IL_0060:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:471>
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:472>
@@ -13778,23 +14847,23 @@ IL_0046:
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:474>
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:475>
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:476>
-		AndroidDepthFrameInterchange_tB168E7BFB5435AD99730279F1963270111C4DFDD* L_6 = (AndroidDepthFrameInterchange_tB168E7BFB5435AD99730279F1963270111C4DFDD*)(&__this->___m_LastImage);
-		intptr_t L_7 = L_6->___depthBuffer;
-		void* L_8;
-		L_8 = IntPtr_op_Explicit_m2728CBA081E79B97DDCF1D4FAD77B309CA1E94BF(L_7, NULL);
-		int32_t L_9;
-		L_9 = AndroidOpenXRProvider_get_bufferElementCount_m84D7AE78FF3E31DA6C1219C4CA6DFBFF81368460(__this, NULL);
-		NativeArray_1_t3848EE4B6647317212A754634DE6DBC90B99FBEF L_10;
-		L_10 = NativeArrayUnsafeUtility_ConvertExistingDataToNativeArray_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_m774F73A324062BD75AF0FA48903D9C9056F70577(L_8, L_9, 1, NativeArrayUnsafeUtility_ConvertExistingDataToNativeArray_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_m774F73A324062BD75AF0FA48903D9C9056F70577_RuntimeMethod_var);
-		V_1 = L_10;
+		AndroidDepthFrameInterchange_tB168E7BFB5435AD99730279F1963270111C4DFDD* L_8 = (AndroidDepthFrameInterchange_tB168E7BFB5435AD99730279F1963270111C4DFDD*)(&__this->___m_LastImage);
+		intptr_t L_9 = L_8->___depthBuffer;
+		void* L_10;
+		L_10 = IntPtr_op_Explicit_m2728CBA081E79B97DDCF1D4FAD77B309CA1E94BF(L_9, NULL);
+		int32_t L_11;
+		L_11 = AndroidOpenXRProvider_get_bufferElementCount_m84D7AE78FF3E31DA6C1219C4CA6DFBFF81368460(__this, NULL);
+		NativeArray_1_t3848EE4B6647317212A754634DE6DBC90B99FBEF L_12;
+		L_12 = NativeArrayUnsafeUtility_ConvertExistingDataToNativeArray_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_m774F73A324062BD75AF0FA48903D9C9056F70577(L_10, L_11, 1, NativeArrayUnsafeUtility_ConvertExistingDataToNativeArray_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_m774F73A324062BD75AF0FA48903D9C9056F70577_RuntimeMethod_var);
+		V_4 = L_12;
 	}
 	{
 		auto __finallyBlock = il2cpp::utils::Finally([&]
 		{
 
-FINALLY_00e6:
+FINALLY_0121:
 			{
-				NativeArray_1_Dispose_mC07280A768D065A052D995F3E6175A27CD62E1F6((&V_1), NativeArray_1_Dispose_mC07280A768D065A052D995F3E6175A27CD62E1F6_RuntimeMethod_var);
+				NativeArray_1_Dispose_mC07280A768D065A052D995F3E6175A27CD62E1F6((&V_4), NativeArray_1_Dispose_mC07280A768D065A052D995F3E6175A27CD62E1F6_RuntimeMethod_var);
 				return;
 			}
 		});
@@ -13802,104 +14871,108 @@ FINALLY_00e6:
 		{
 			{
 				//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:479>
-				AndroidDepthFrameInterchange_tB168E7BFB5435AD99730279F1963270111C4DFDD* L_11 = (AndroidDepthFrameInterchange_tB168E7BFB5435AD99730279F1963270111C4DFDD*)(&__this->___m_LastImage);
-				uint32_t L_12 = L_11->___swapchainIndex;
-				V_2 = L_12;
+				AndroidDepthFrameInterchange_tB168E7BFB5435AD99730279F1963270111C4DFDD* L_13 = (AndroidDepthFrameInterchange_tB168E7BFB5435AD99730279F1963270111C4DFDD*)(&__this->___m_LastImage);
+				uint32_t L_14 = L_13->___swapchainIndex;
+				V_5 = L_14;
 				//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:480>
-				V_3 = 0;
-				goto IL_00a0_1;
+				V_6 = 0;
+				goto IL_00c7_1;
 			}
 
-IL_0073_1:
+IL_0092_1:
 			{
 				//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:482>
 				//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:483>
 				//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:484>
 				//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:485>
-				int32_t L_13 = V_3;
-				int32_t L_14;
-				L_14 = AndroidOpenXRProvider_get_viewElementCount_mD5EEE507C3E32D72CDD244932EB1E7E851840588(__this, NULL);
-				int32_t L_15;
-				L_15 = AndroidOpenXRProvider_get_viewElementCount_mD5EEE507C3E32D72CDD244932EB1E7E851840588(__this, NULL);
-				NativeArray_1_t3848EE4B6647317212A754634DE6DBC90B99FBEF L_16;
-				L_16 = NativeArray_1_GetSubArray_m0BC7600912CF86297CD39D1589EF56C563E4A983((&V_1), ((int32_t)il2cpp_codegen_multiply(L_13, L_14)), L_15, NativeArray_1_GetSubArray_m0BC7600912CF86297CD39D1589EF56C563E4A983_RuntimeMethod_var);
-				V_4 = L_16;
+				int32_t L_15 = V_6;
+				int32_t L_16;
+				L_16 = AndroidOpenXRProvider_get_viewElementCount_mD5EEE507C3E32D72CDD244932EB1E7E851840588(__this, NULL);
+				int32_t L_17;
+				L_17 = AndroidOpenXRProvider_get_viewElementCount_mD5EEE507C3E32D72CDD244932EB1E7E851840588(__this, NULL);
+				NativeArray_1_t3848EE4B6647317212A754634DE6DBC90B99FBEF L_18;
+				L_18 = NativeArray_1_GetSubArray_m0BC7600912CF86297CD39D1589EF56C563E4A983((&V_4), ((int32_t)il2cpp_codegen_multiply(L_15, L_16)), L_17, NativeArray_1_GetSubArray_m0BC7600912CF86297CD39D1589EF56C563E4A983_RuntimeMethod_var);
+				V_7 = L_18;
 				//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:486>
-				Texture2DArrayU5BU5D_t9456D972DA008E34088B5EA166B7283976208581* L_17 = __this->___m_DepthTextures;
-				int32_t L_18 = V_2;
-				NullCheck(L_17);
-				int32_t L_19 = L_18;
-				Texture2DArray_t5ADB8D23A8AA2F2F3916F43852194B78E579E6BA* L_20 = (L_17)->GetAt(static_cast<il2cpp_array_size_t>(L_19));
-				NativeArray_1_t3848EE4B6647317212A754634DE6DBC90B99FBEF L_21 = V_4;
-				int32_t L_22 = V_3;
-				NullCheck(L_20);
-				Texture2DArray_SetPixelData_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_mA582DE6A28AD82E5F18AED58DD5EF68859EFD382(L_20, L_21, 0, L_22, 0, Texture2DArray_SetPixelData_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_mA582DE6A28AD82E5F18AED58DD5EF68859EFD382_RuntimeMethod_var);
+				Texture2DArrayU5BU5D_t9456D972DA008E34088B5EA166B7283976208581* L_19 = __this->___m_DepthTextures;
+				int32_t L_20 = V_5;
+				NullCheck(L_19);
+				int32_t L_21 = L_20;
+				Texture2DArray_t5ADB8D23A8AA2F2F3916F43852194B78E579E6BA* L_22 = (L_19)->GetAt(static_cast<il2cpp_array_size_t>(L_21));
+				NativeArray_1_t3848EE4B6647317212A754634DE6DBC90B99FBEF L_23 = V_7;
+				int32_t L_24 = V_6;
+				NullCheck(L_22);
+				Texture2DArray_SetPixelData_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_mA582DE6A28AD82E5F18AED58DD5EF68859EFD382(L_22, L_23, 0, L_24, 0, Texture2DArray_SetPixelData_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_mA582DE6A28AD82E5F18AED58DD5EF68859EFD382_RuntimeMethod_var);
 				//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:480>
-				int32_t L_23 = V_3;
-				V_3 = ((int32_t)il2cpp_codegen_add(L_23, 1));
+				int32_t L_25 = V_6;
+				V_6 = ((int32_t)il2cpp_codegen_add(L_25, 1));
 			}
 
-IL_00a0_1:
+IL_00c7_1:
 			{
 				//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:480>
-				int32_t L_24 = V_3;
-				if ((((int32_t)L_24) < ((int32_t)2)))
+				int32_t L_26 = V_6;
+				V_8 = (bool)((((int32_t)L_26) < ((int32_t)2))? 1 : 0);
+				bool L_27 = V_8;
+				if (L_27)
 				{
-					goto IL_0073_1;
+					goto IL_0092_1;
 				}
 			}
 			{
 				//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:488>
-				Texture2DArrayU5BU5D_t9456D972DA008E34088B5EA166B7283976208581* L_25 = __this->___m_DepthTextures;
-				int32_t L_26 = V_2;
-				NullCheck(L_25);
-				int32_t L_27 = L_26;
-				Texture2DArray_t5ADB8D23A8AA2F2F3916F43852194B78E579E6BA* L_28 = (L_25)->GetAt(static_cast<il2cpp_array_size_t>(L_27));
+				Texture2DArrayU5BU5D_t9456D972DA008E34088B5EA166B7283976208581* L_28 = __this->___m_DepthTextures;
+				int32_t L_29 = V_5;
 				NullCheck(L_28);
-				Texture2DArray_Apply_m5A153F881A3673F7C1D819FDCBE0BC262AC446B0(L_28, NULL);
+				int32_t L_30 = L_29;
+				Texture2DArray_t5ADB8D23A8AA2F2F3916F43852194B78E579E6BA* L_31 = (L_28)->GetAt(static_cast<il2cpp_array_size_t>(L_30));
+				NullCheck(L_31);
+				Texture2DArray_Apply_m5A153F881A3673F7C1D819FDCBE0BC262AC446B0(L_31, NULL);
 				//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:489>
-				V_5 = 0;
-				goto IL_00d5_1;
+				V_9 = 0;
+				goto IL_010a_1;
 			}
 
-IL_00b6_1:
+IL_00e6_1:
 			{
 				//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:491>
-				Texture2DArrayU5BU5D_t9456D972DA008E34088B5EA166B7283976208581* L_29 = __this->___m_DepthTextures;
-				int32_t L_30 = V_2;
-				NullCheck(L_29);
-				int32_t L_31 = L_30;
-				Texture2DArray_t5ADB8D23A8AA2F2F3916F43852194B78E579E6BA* L_32 = (L_29)->GetAt(static_cast<il2cpp_array_size_t>(L_31));
-				RenderTextureU5BU5D_t9C963C4B9AAD862BBE402147E82F7BEBF699F6A6* L_33 = __this->___m_DepthRTs;
-				int32_t L_34 = V_2;
-				NullCheck(L_33);
-				int32_t L_35 = L_34;
-				RenderTexture_tBA90C4C3AD9EECCFDDCC632D97C29FAB80D60D27* L_36 = (L_33)->GetAt(static_cast<il2cpp_array_size_t>(L_35));
+				Texture2DArrayU5BU5D_t9456D972DA008E34088B5EA166B7283976208581* L_32 = __this->___m_DepthTextures;
+				int32_t L_33 = V_5;
+				NullCheck(L_32);
+				int32_t L_34 = L_33;
+				Texture2DArray_t5ADB8D23A8AA2F2F3916F43852194B78E579E6BA* L_35 = (L_32)->GetAt(static_cast<il2cpp_array_size_t>(L_34));
+				RenderTextureU5BU5D_t9C963C4B9AAD862BBE402147E82F7BEBF699F6A6* L_36 = __this->___m_DepthRTs;
 				int32_t L_37 = V_5;
-				int32_t L_38 = V_5;
+				NullCheck(L_36);
+				int32_t L_38 = L_37;
+				RenderTexture_tBA90C4C3AD9EECCFDDCC632D97C29FAB80D60D27* L_39 = (L_36)->GetAt(static_cast<il2cpp_array_size_t>(L_38));
+				int32_t L_40 = V_9;
+				int32_t L_41 = V_9;
 				il2cpp_codegen_runtime_class_init_inline(Graphics_t99CD970FFEA58171C70F54DF0C06D315BD452F2C_il2cpp_TypeInfo_var);
-				Graphics_Blit_m7814EE1806AEAE556D5726A46AAB69EB24A89FD1(L_32, L_36, L_37, L_38, NULL);
+				Graphics_Blit_m7814EE1806AEAE556D5726A46AAB69EB24A89FD1(L_35, L_39, L_40, L_41, NULL);
 				//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:489>
-				int32_t L_39 = V_5;
-				V_5 = ((int32_t)il2cpp_codegen_add(L_39, 1));
+				int32_t L_42 = V_9;
+				V_9 = ((int32_t)il2cpp_codegen_add(L_42, 1));
 			}
 
-IL_00d5_1:
+IL_010a_1:
 			{
 				//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:489>
-				int32_t L_40 = V_5;
-				if ((((int32_t)L_40) < ((int32_t)2)))
+				int32_t L_43 = V_9;
+				V_10 = (bool)((((int32_t)L_43) < ((int32_t)2))? 1 : 0);
+				bool L_44 = V_10;
+				if (L_44)
 				{
-					goto IL_00b6_1;
+					goto IL_00e6_1;
 				}
 			}
 			{
 				//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:493>
-				int32_t L_41 = V_2;
-				__this->___m_LastReadyIndex = L_41;
+				int32_t L_45 = V_5;
+				__this->___m_LastReadyIndex = L_45;
 				//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:494>
-				V_6 = (bool)1;
-				goto IL_00f4;
+				V_2 = (bool)1;
+				goto IL_0130;
 			}
 		}
 		catch(Il2CppExceptionWrapper& e)
@@ -13908,14 +14981,14 @@ IL_00d5_1:
 		}
 	}
 
-IL_00f4:
+IL_0130:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:497>
-		bool L_42 = V_6;
-		return L_42;
+		bool L_46 = V_2;
+		return L_46;
 	}
 }
-// Method Definition Index: 90844
+// Method Definition Index: 91677
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidOpenXRProvider_UpdateDepthConfidenceImage_m4633E72D5F79A59A3192AAA4E0C186FE4963EAE6 (AndroidOpenXRProvider_t812DF107EDD6F734E453C917B304A8A16D66347F* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13929,81 +15002,93 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidOpenXRProvider_UpdateDepthConfide
 		s_Il2CppMethodInitialized = true;
 	}
 	int32_t V_0 = 0;
-	NativeArray_1_t81F55263465517B73C455D3400CF67B4BADD85CF V_1;
-	memset((&V_1), 0, sizeof(V_1));
-	int32_t V_2 = 0;
-	int32_t V_3 = 0;
+	int32_t V_1 = 0;
+	bool V_2 = false;
+	bool V_3 = false;
 	NativeArray_1_t81F55263465517B73C455D3400CF67B4BADD85CF V_4;
 	memset((&V_4), 0, sizeof(V_4));
 	int32_t V_5 = 0;
-	bool V_6 = false;
+	int32_t V_6 = 0;
+	NativeArray_1_t81F55263465517B73C455D3400CF67B4BADD85CF V_7;
+	memset((&V_7), 0, sizeof(V_7));
+	bool V_8 = false;
+	int32_t V_9 = 0;
+	bool V_10 = false;
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:501>
 		int64_t* L_0 = (int64_t*)(&__this->___m_OcclusionTimestampAtLastUpdate);
 		int32_t L_1;
 		L_1 = AndroidOpenXRProvider_TryUpdate_m9DE766F8B7481D29B809F4A10209266EBECE9D09(__this, L_0, NULL);
-		V_0 = L_1;
-		int32_t L_2 = V_0;
-		switch (((int32_t)il2cpp_codegen_subtract((int32_t)L_2, (-1))))
+		V_1 = L_1;
+		int32_t L_2 = V_1;
+		V_0 = L_2;
+		int32_t L_3 = V_0;
+		switch (((int32_t)il2cpp_codegen_subtract((int32_t)L_3, (-1))))
 		{
 			case 0:
 			{
-				goto IL_0027;
+				goto IL_002a;
 			}
 			case 1:
 			{
-				goto IL_002d;
+				goto IL_003f;
 			}
 			case 2:
 			{
-				goto IL_002b;
+				goto IL_0038;
 			}
 			case 3:
 			{
-				goto IL_0029;
+				goto IL_0031;
 			}
 		}
 	}
 	{
-		goto IL_002d;
+		goto IL_003f;
 	}
 
-IL_0027:
+IL_002a:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:504>
-		return (bool)0;
+		V_2 = (bool)0;
+		goto IL_0130;
 	}
 
-IL_0029:
+IL_0031:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:506>
-		return (bool)0;
+		V_2 = (bool)0;
+		goto IL_0130;
 	}
 
-IL_002b:
+IL_0038:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:508>
-		return (bool)1;
+		V_2 = (bool)1;
+		goto IL_0130;
 	}
 
-IL_002d:
+IL_003f:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:511>
-		AndroidDepthFrameInterchange_tB168E7BFB5435AD99730279F1963270111C4DFDD* L_3 = (AndroidDepthFrameInterchange_tB168E7BFB5435AD99730279F1963270111C4DFDD*)(&__this->___m_LastImage);
-		intptr_t L_4 = L_3->___confidenceBuffer;
-		bool L_5;
-		L_5 = IntPtr_op_Equality_m7D9CDCDE9DC2A0C2C614633F4921E90187FAB271_inline(L_4, 0, NULL);
-		if (!L_5)
+		AndroidDepthFrameInterchange_tB168E7BFB5435AD99730279F1963270111C4DFDD* L_4 = (AndroidDepthFrameInterchange_tB168E7BFB5435AD99730279F1963270111C4DFDD*)(&__this->___m_LastImage);
+		intptr_t L_5 = L_4->___confidenceBuffer;
+		bool L_6;
+		L_6 = IntPtr_op_Equality_m7D9CDCDE9DC2A0C2C614633F4921E90187FAB271_inline(L_5, 0, NULL);
+		V_3 = L_6;
+		bool L_7 = V_3;
+		if (!L_7)
 		{
-			goto IL_0046;
+			goto IL_0060;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:513>
-		return (bool)0;
+		V_2 = (bool)0;
+		goto IL_0130;
 	}
 
-IL_0046:
+IL_0060:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:518>
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:519>
@@ -14011,23 +15096,23 @@ IL_0046:
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:521>
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:522>
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:523>
-		AndroidDepthFrameInterchange_tB168E7BFB5435AD99730279F1963270111C4DFDD* L_6 = (AndroidDepthFrameInterchange_tB168E7BFB5435AD99730279F1963270111C4DFDD*)(&__this->___m_LastImage);
-		intptr_t L_7 = L_6->___confidenceBuffer;
-		void* L_8;
-		L_8 = IntPtr_op_Explicit_m2728CBA081E79B97DDCF1D4FAD77B309CA1E94BF(L_7, NULL);
-		int32_t L_9;
-		L_9 = AndroidOpenXRProvider_get_bufferElementCount_m84D7AE78FF3E31DA6C1219C4CA6DFBFF81368460(__this, NULL);
-		NativeArray_1_t81F55263465517B73C455D3400CF67B4BADD85CF L_10;
-		L_10 = NativeArrayUnsafeUtility_ConvertExistingDataToNativeArray_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_m181D7F12EB826B7D6B73742BFD85A667D533BABA(L_8, L_9, 1, NativeArrayUnsafeUtility_ConvertExistingDataToNativeArray_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_m181D7F12EB826B7D6B73742BFD85A667D533BABA_RuntimeMethod_var);
-		V_1 = L_10;
+		AndroidDepthFrameInterchange_tB168E7BFB5435AD99730279F1963270111C4DFDD* L_8 = (AndroidDepthFrameInterchange_tB168E7BFB5435AD99730279F1963270111C4DFDD*)(&__this->___m_LastImage);
+		intptr_t L_9 = L_8->___confidenceBuffer;
+		void* L_10;
+		L_10 = IntPtr_op_Explicit_m2728CBA081E79B97DDCF1D4FAD77B309CA1E94BF(L_9, NULL);
+		int32_t L_11;
+		L_11 = AndroidOpenXRProvider_get_bufferElementCount_m84D7AE78FF3E31DA6C1219C4CA6DFBFF81368460(__this, NULL);
+		NativeArray_1_t81F55263465517B73C455D3400CF67B4BADD85CF L_12;
+		L_12 = NativeArrayUnsafeUtility_ConvertExistingDataToNativeArray_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_m181D7F12EB826B7D6B73742BFD85A667D533BABA(L_10, L_11, 1, NativeArrayUnsafeUtility_ConvertExistingDataToNativeArray_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_m181D7F12EB826B7D6B73742BFD85A667D533BABA_RuntimeMethod_var);
+		V_4 = L_12;
 	}
 	{
 		auto __finallyBlock = il2cpp::utils::Finally([&]
 		{
 
-FINALLY_00e6:
+FINALLY_0121:
 			{
-				NativeArray_1_Dispose_m8B0F342847ECB90EB814E1F6AA5BF7DC2F271AEA((&V_1), NativeArray_1_Dispose_m8B0F342847ECB90EB814E1F6AA5BF7DC2F271AEA_RuntimeMethod_var);
+				NativeArray_1_Dispose_m8B0F342847ECB90EB814E1F6AA5BF7DC2F271AEA((&V_4), NativeArray_1_Dispose_m8B0F342847ECB90EB814E1F6AA5BF7DC2F271AEA_RuntimeMethod_var);
 				return;
 			}
 		});
@@ -14035,67 +15120,69 @@ FINALLY_00e6:
 		{
 			{
 				//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:526>
-				AndroidDepthFrameInterchange_tB168E7BFB5435AD99730279F1963270111C4DFDD* L_11 = (AndroidDepthFrameInterchange_tB168E7BFB5435AD99730279F1963270111C4DFDD*)(&__this->___m_LastImage);
-				uint32_t L_12 = L_11->___swapchainIndex;
-				V_2 = L_12;
+				AndroidDepthFrameInterchange_tB168E7BFB5435AD99730279F1963270111C4DFDD* L_13 = (AndroidDepthFrameInterchange_tB168E7BFB5435AD99730279F1963270111C4DFDD*)(&__this->___m_LastImage);
+				uint32_t L_14 = L_13->___swapchainIndex;
+				V_5 = L_14;
 				//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:527>
-				V_3 = 0;
-				goto IL_00a0_1;
+				V_6 = 0;
+				goto IL_00c7_1;
 			}
 
-IL_0073_1:
+IL_0092_1:
 			{
 				//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:529>
 				//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:530>
 				//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:531>
 				//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:532>
-				int32_t L_13 = V_3;
-				int32_t L_14;
-				L_14 = AndroidOpenXRProvider_get_viewElementCount_mD5EEE507C3E32D72CDD244932EB1E7E851840588(__this, NULL);
-				int32_t L_15;
-				L_15 = AndroidOpenXRProvider_get_viewElementCount_mD5EEE507C3E32D72CDD244932EB1E7E851840588(__this, NULL);
-				NativeArray_1_t81F55263465517B73C455D3400CF67B4BADD85CF L_16;
-				L_16 = NativeArray_1_GetSubArray_mDC383D59C7576118D603C2C49F75BD9D02E60B19((&V_1), ((int32_t)il2cpp_codegen_multiply(L_13, L_14)), L_15, NativeArray_1_GetSubArray_mDC383D59C7576118D603C2C49F75BD9D02E60B19_RuntimeMethod_var);
-				V_4 = L_16;
+				int32_t L_15 = V_6;
+				int32_t L_16;
+				L_16 = AndroidOpenXRProvider_get_viewElementCount_mD5EEE507C3E32D72CDD244932EB1E7E851840588(__this, NULL);
+				int32_t L_17;
+				L_17 = AndroidOpenXRProvider_get_viewElementCount_mD5EEE507C3E32D72CDD244932EB1E7E851840588(__this, NULL);
+				NativeArray_1_t81F55263465517B73C455D3400CF67B4BADD85CF L_18;
+				L_18 = NativeArray_1_GetSubArray_mDC383D59C7576118D603C2C49F75BD9D02E60B19((&V_4), ((int32_t)il2cpp_codegen_multiply(L_15, L_16)), L_17, NativeArray_1_GetSubArray_mDC383D59C7576118D603C2C49F75BD9D02E60B19_RuntimeMethod_var);
+				V_7 = L_18;
 				//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:533>
-				Texture2DArrayU5BU5D_t9456D972DA008E34088B5EA166B7283976208581* L_17 = __this->___m_DepthConfidenceTextures;
-				int32_t L_18 = V_2;
-				NullCheck(L_17);
-				int32_t L_19 = L_18;
-				Texture2DArray_t5ADB8D23A8AA2F2F3916F43852194B78E579E6BA* L_20 = (L_17)->GetAt(static_cast<il2cpp_array_size_t>(L_19));
-				NativeArray_1_t81F55263465517B73C455D3400CF67B4BADD85CF L_21 = V_4;
-				int32_t L_22 = V_3;
-				NullCheck(L_20);
-				Texture2DArray_SetPixelData_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_mF5B47E9AF19C26B6E4584362C0E7BB0DCC95FA5E(L_20, L_21, 0, L_22, 0, Texture2DArray_SetPixelData_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_mF5B47E9AF19C26B6E4584362C0E7BB0DCC95FA5E_RuntimeMethod_var);
+				Texture2DArrayU5BU5D_t9456D972DA008E34088B5EA166B7283976208581* L_19 = __this->___m_DepthConfidenceTextures;
+				int32_t L_20 = V_5;
+				NullCheck(L_19);
+				int32_t L_21 = L_20;
+				Texture2DArray_t5ADB8D23A8AA2F2F3916F43852194B78E579E6BA* L_22 = (L_19)->GetAt(static_cast<il2cpp_array_size_t>(L_21));
+				NativeArray_1_t81F55263465517B73C455D3400CF67B4BADD85CF L_23 = V_7;
+				int32_t L_24 = V_6;
+				NullCheck(L_22);
+				Texture2DArray_SetPixelData_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_mF5B47E9AF19C26B6E4584362C0E7BB0DCC95FA5E(L_22, L_23, 0, L_24, 0, Texture2DArray_SetPixelData_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_mF5B47E9AF19C26B6E4584362C0E7BB0DCC95FA5E_RuntimeMethod_var);
 				//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:527>
-				int32_t L_23 = V_3;
-				V_3 = ((int32_t)il2cpp_codegen_add(L_23, 1));
+				int32_t L_25 = V_6;
+				V_6 = ((int32_t)il2cpp_codegen_add(L_25, 1));
 			}
 
-IL_00a0_1:
+IL_00c7_1:
 			{
 				//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:527>
-				int32_t L_24 = V_3;
-				if ((((int32_t)L_24) < ((int32_t)2)))
+				int32_t L_26 = V_6;
+				V_8 = (bool)((((int32_t)L_26) < ((int32_t)2))? 1 : 0);
+				bool L_27 = V_8;
+				if (L_27)
 				{
-					goto IL_0073_1;
+					goto IL_0092_1;
 				}
 			}
 			{
 				//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:535>
-				Texture2DArrayU5BU5D_t9456D972DA008E34088B5EA166B7283976208581* L_25 = __this->___m_DepthConfidenceTextures;
-				int32_t L_26 = V_2;
-				NullCheck(L_25);
-				int32_t L_27 = L_26;
-				Texture2DArray_t5ADB8D23A8AA2F2F3916F43852194B78E579E6BA* L_28 = (L_25)->GetAt(static_cast<il2cpp_array_size_t>(L_27));
+				Texture2DArrayU5BU5D_t9456D972DA008E34088B5EA166B7283976208581* L_28 = __this->___m_DepthConfidenceTextures;
+				int32_t L_29 = V_5;
 				NullCheck(L_28);
-				Texture2DArray_Apply_m5A153F881A3673F7C1D819FDCBE0BC262AC446B0(L_28, NULL);
+				int32_t L_30 = L_29;
+				Texture2DArray_t5ADB8D23A8AA2F2F3916F43852194B78E579E6BA* L_31 = (L_28)->GetAt(static_cast<il2cpp_array_size_t>(L_30));
+				NullCheck(L_31);
+				Texture2DArray_Apply_m5A153F881A3673F7C1D819FDCBE0BC262AC446B0(L_31, NULL);
 				//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:536>
-				V_5 = 0;
-				goto IL_00d5_1;
+				V_9 = 0;
+				goto IL_010a_1;
 			}
 
-IL_00b6_1:
+IL_00e6_1:
 			{
 				//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:538>
 				//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:539>
@@ -14103,41 +15190,43 @@ IL_00b6_1:
 				//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:541>
 				//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:542>
 				//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:543>
-				Texture2DArrayU5BU5D_t9456D972DA008E34088B5EA166B7283976208581* L_29 = __this->___m_DepthConfidenceTextures;
-				int32_t L_30 = V_2;
-				NullCheck(L_29);
-				int32_t L_31 = L_30;
-				Texture2DArray_t5ADB8D23A8AA2F2F3916F43852194B78E579E6BA* L_32 = (L_29)->GetAt(static_cast<il2cpp_array_size_t>(L_31));
-				RenderTextureU5BU5D_t9C963C4B9AAD862BBE402147E82F7BEBF699F6A6* L_33 = __this->___m_DepthConfidenceRTs;
-				int32_t L_34 = V_2;
-				NullCheck(L_33);
-				int32_t L_35 = L_34;
-				RenderTexture_tBA90C4C3AD9EECCFDDCC632D97C29FAB80D60D27* L_36 = (L_33)->GetAt(static_cast<il2cpp_array_size_t>(L_35));
+				Texture2DArrayU5BU5D_t9456D972DA008E34088B5EA166B7283976208581* L_32 = __this->___m_DepthConfidenceTextures;
+				int32_t L_33 = V_5;
+				NullCheck(L_32);
+				int32_t L_34 = L_33;
+				Texture2DArray_t5ADB8D23A8AA2F2F3916F43852194B78E579E6BA* L_35 = (L_32)->GetAt(static_cast<il2cpp_array_size_t>(L_34));
+				RenderTextureU5BU5D_t9C963C4B9AAD862BBE402147E82F7BEBF699F6A6* L_36 = __this->___m_DepthConfidenceRTs;
 				int32_t L_37 = V_5;
-				int32_t L_38 = V_5;
+				NullCheck(L_36);
+				int32_t L_38 = L_37;
+				RenderTexture_tBA90C4C3AD9EECCFDDCC632D97C29FAB80D60D27* L_39 = (L_36)->GetAt(static_cast<il2cpp_array_size_t>(L_38));
+				int32_t L_40 = V_9;
+				int32_t L_41 = V_9;
 				il2cpp_codegen_runtime_class_init_inline(Graphics_t99CD970FFEA58171C70F54DF0C06D315BD452F2C_il2cpp_TypeInfo_var);
-				Graphics_Blit_m7814EE1806AEAE556D5726A46AAB69EB24A89FD1(L_32, L_36, L_37, L_38, NULL);
+				Graphics_Blit_m7814EE1806AEAE556D5726A46AAB69EB24A89FD1(L_35, L_39, L_40, L_41, NULL);
 				//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:536>
-				int32_t L_39 = V_5;
-				V_5 = ((int32_t)il2cpp_codegen_add(L_39, 1));
+				int32_t L_42 = V_9;
+				V_9 = ((int32_t)il2cpp_codegen_add(L_42, 1));
 			}
 
-IL_00d5_1:
+IL_010a_1:
 			{
 				//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:536>
-				int32_t L_40 = V_5;
-				if ((((int32_t)L_40) < ((int32_t)2)))
+				int32_t L_43 = V_9;
+				V_10 = (bool)((((int32_t)L_43) < ((int32_t)2))? 1 : 0);
+				bool L_44 = V_10;
+				if (L_44)
 				{
-					goto IL_00b6_1;
+					goto IL_00e6_1;
 				}
 			}
 			{
 				//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:545>
-				int32_t L_41 = V_2;
-				__this->___m_LastReadyIndex = L_41;
+				int32_t L_45 = V_5;
+				__this->___m_LastReadyIndex = L_45;
 				//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:546>
-				V_6 = (bool)1;
-				goto IL_00f4;
+				V_2 = (bool)1;
+				goto IL_0130;
 			}
 		}
 		catch(Il2CppExceptionWrapper& e)
@@ -14146,14 +15235,14 @@ IL_00d5_1:
 		}
 	}
 
-IL_00f4:
+IL_0130:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:549>
-		bool L_42 = V_6;
-		return L_42;
+		bool L_46 = V_2;
+		return L_46;
 	}
 }
-// Method Definition Index: 90845
+// Method Definition Index: 91678
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRProvider__ctor_m1819CF064C664F068328724D88C1E29A37C11D57 (AndroidOpenXRProvider_t812DF107EDD6F734E453C917B304A8A16D66347F* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14170,6 +15259,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRProvider__ctor_m1819CF064C6
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:49>
 		__this->___m_EnableTemporalSmoothing = (bool)1;
+		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:50>
+		__this->___m_PendingTemporalSmoothingChange = (bool)0;
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:66>
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:67>
 		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_0 = (List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD*)il2cpp_codegen_object_new(List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD_il2cpp_TypeInfo_var);
@@ -14187,11 +15278,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRProvider__ctor_m1819CF064C6
 		#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
 		Il2CppCodeGenWriteBarrier((void**)&(((&__this->___m_XRShaderKeywords))->___U3CdisabledKeywordsU3Ek__BackingField), (void*)NULL);
 		#endif
+		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:111>
+		__this->___m_Started = (bool)0;
+		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:113>
+		__this->___m_Width = 0;
+		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:115>
+		__this->___m_Height = 0;
 		Provider__ctor_m50964AC0676294C1CDEF2B3C8E05657DE364ED2A(__this, NULL);
 		return;
 	}
 }
-// Method Definition Index: 90846
+// Method Definition Index: 91679
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRProvider__cctor_m5B3377DA015DC7909EA489F980DE182DDE86D04E (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14257,7 +15354,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRProvider__cctor_m5B3377DA01
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 90847
+// Method Definition Index: 91680
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_Create_m2083D4AF4289408FBA32D73E70403D4333DC136D (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -14279,7 +15376,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_Create_m2083D4AF4289408FBA32D7
 	#endif
 
 }
-// Method Definition Index: 90848
+// Method Definition Index: 91681
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_Destroy_m5B9E97FBD01E46A3C40AD6125F51C44EA1904661 (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -14301,7 +15398,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_Destroy_m5B9E97FBD01E46A3C40AD
 	#endif
 
 }
-// Method Definition Index: 90849
+// Method Definition Index: 91682
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NativeApi_Start_m247CF23CEF7712A4069D44C6211FA32B699A349A (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -14324,7 +15421,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NativeApi_Start_m247CF23CEF7712A4069D44C
 
 	return static_cast<bool>(returnValue);
 }
-// Method Definition Index: 90850
+// Method Definition Index: 91683
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_Stop_m07699A7A5F67B1B68855DFACE31A23B2CA641F28 (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -14346,7 +15443,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_Stop_m07699A7A5F67B1B68855DFAC
 	#endif
 
 }
-// Method Definition Index: 90851
+// Method Definition Index: 91684
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NativeApi_GetUseSmoothing_m07C081C923A0299E22296BE85180D5430D853777 (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -14369,7 +15466,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NativeApi_GetUseSmoothing_m07C081C923A02
 
 	return static_cast<bool>(returnValue);
 }
-// Method Definition Index: 90852
+// Method Definition Index: 91685
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NativeApi_SetUseSmoothing_mB0E1A0E379238E72A6ACD09C6AD84059BC9FA14D (bool ___0_useSmoothing, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -14392,7 +15489,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NativeApi_SetUseSmoothing_mB0E1A0E379238
 
 	return static_cast<bool>(returnValue);
 }
-// Method Definition Index: 90853
+// Method Definition Index: 91686
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_GetDepthTextureDimensions_m66F3A84C0157DB078EF631123703A8670BC9EE17 (uint32_t* ___0_width, uint32_t* ___1_height, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -14414,7 +15511,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_GetDepthTextureDimensions_m66F
 	#endif
 
 }
-// Method Definition Index: 90854
+// Method Definition Index: 91687
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t NativeApi_GetBufferCount_m6BA26741B41A1FBD555C720862C1FED19F403563 (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -14437,7 +15534,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t NativeApi_GetBufferCount_m6BA26741B4
 
 	return returnValue;
 }
-// Method Definition Index: 90855
+// Method Definition Index: 91688
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NativeApi_TryGetEnvironmentDepth_mB91BB49B0D4E0C3C3A3AA0066CC1C26952485451 (AndroidDepthFrameInterchange_tB168E7BFB5435AD99730279F1963270111C4DFDD* ___0_environmentDepthDescriptor, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -14468,7 +15565,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NativeApi_TryGetEnvironmentDepth_mB91BB4
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 90856
+// Method Definition Index: 91689
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__cctor_m2025C358CA631DE4DA342686E9292B8EBBEB10A8 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14486,7 +15583,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__cctor_m2025C358CA631DE4DA342686
 		return;
 	}
 }
-// Method Definition Index: 90857
+// Method Definition Index: 91690
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__ctor_mDB190D359FDE4284FC4AAEA3BC8353539598E8AE (U3CU3Ec_t4B36B3C74A377A2C00EC032658F6257601C72D9F* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -14495,7 +15592,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__ctor_mDB190D359FDE4284FC4AAEA3B
 		return;
 	}
 }
-// Method Definition Index: 90858
+// Method Definition Index: 91691
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t U3CU3Ec_U3CRegisterDescriptorU3Eb__1_0_m1A5A1B615C567E22CD8BD653FA496C7D44A5AD14 (U3CU3Ec_t4B36B3C74A377A2C00EC032658F6257601C72D9F* __this, const RuntimeMethod* method) 
 {
 	{
@@ -14503,7 +15600,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t U3CU3Ec_U3CRegisterDescriptorU3Eb__1_
 		return (int32_t)(2);
 	}
 }
-// Method Definition Index: 90859
+// Method Definition Index: 91692
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t U3CU3Ec_U3CRegisterDescriptorU3Eb__1_1_mD0F537A25852BE918036C689A508854897D1FEC1 (U3CU3Ec_t4B36B3C74A377A2C00EC032658F6257601C72D9F* __this, const RuntimeMethod* method) 
 {
 	{
@@ -14511,7 +15608,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t U3CU3Ec_U3CRegisterDescriptorU3Eb__1_
 		return (int32_t)(2);
 	}
 }
-// Method Definition Index: 90860
+// Method Definition Index: 91693
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t U3CU3Ec_U3CRegisterDescriptorU3Eb__1_2_m55A0E467A6E29976CABDF327C54F10655B98A9E4 (U3CU3Ec_t4B36B3C74A377A2C00EC032658F6257601C72D9F* __this, const RuntimeMethod* method) 
 {
 	{
@@ -14527,7 +15624,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t U3CU3Ec_U3CRegisterDescriptorU3Eb__1_
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 90861
+// Method Definition Index: 91694
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t RenderTextureExtensions_GetColorTextureID_m6E8F35822F3C6B26D61CEABFFA423C99703A24F8 (RenderTexture_tBA90C4C3AD9EECCFDDCC632D97C29FAB80D60D27* ___0_rt, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14541,6 +15638,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t RenderTextureExtensions_GetColorTextu
 	memset((&V_0), 0, sizeof(V_0));
 	RenderBuffer_tBE7B342979EF2FA36E24C8A7F9242212F5B89551 V_1;
 	memset((&V_1), 0, sizeof(V_1));
+	bool V_2 = false;
+	int32_t V_3 = 0;
+	RenderBufferPartial_tC887300B080E99A9ABEE63FE703D2193AA0F3CD2 V_4;
+	memset((&V_4), 0, sizeof(V_4));
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:633>
 		RenderTexture_tBA90C4C3AD9EECCFDDCC632D97C29FAB80D60D27* L_0 = ___0_rt;
@@ -14555,26 +15656,39 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t RenderTextureExtensions_GetColorTextu
 		intptr_t L_3 = V_0;
 		bool L_4;
 		L_4 = IntPtr_op_Equality_m7D9CDCDE9DC2A0C2C614633F4921E90187FAB271_inline(L_3, 0, NULL);
-		if (!L_4)
+		V_2 = L_4;
+		bool L_5 = V_2;
+		if (!L_5)
 		{
-			goto IL_001e;
+			goto IL_0024;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:636>
-		return 0;
+		V_3 = 0;
+		goto IL_0037;
 	}
 
-IL_001e:
+IL_0024:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:640>
-		intptr_t L_5 = V_0;
+		intptr_t L_6 = V_0;
 		il2cpp_codegen_runtime_class_init_inline(Marshal_tD976A56A90263C3CE2B780D4B1CADADE2E70B4A7_il2cpp_TypeInfo_var);
-		RenderBufferPartial_tC887300B080E99A9ABEE63FE703D2193AA0F3CD2 L_6;
-		L_6 = Marshal_PtrToStructure_TisRenderBufferPartial_tC887300B080E99A9ABEE63FE703D2193AA0F3CD2_m339C64B0A412C910514ABDEF8E37D1B3364C8CF3(L_5, Marshal_PtrToStructure_TisRenderBufferPartial_tC887300B080E99A9ABEE63FE703D2193AA0F3CD2_m339C64B0A412C910514ABDEF8E37D1B3364C8CF3_RuntimeMethod_var);
+		RenderBufferPartial_tC887300B080E99A9ABEE63FE703D2193AA0F3CD2 L_7;
+		L_7 = Marshal_PtrToStructure_TisRenderBufferPartial_tC887300B080E99A9ABEE63FE703D2193AA0F3CD2_m339C64B0A412C910514ABDEF8E37D1B3364C8CF3(L_6, Marshal_PtrToStructure_TisRenderBufferPartial_tC887300B080E99A9ABEE63FE703D2193AA0F3CD2_m339C64B0A412C910514ABDEF8E37D1B3364C8CF3_RuntimeMethod_var);
+		V_4 = L_7;
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:641>
-		int32_t L_7 = L_6.___textureID;
-		return L_7;
+		RenderBufferPartial_tC887300B080E99A9ABEE63FE703D2193AA0F3CD2 L_8 = V_4;
+		int32_t L_9 = L_8.___textureID;
+		V_3 = L_9;
+		goto IL_0037;
+	}
+
+IL_0037:
+	{
+		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Occlusion/AndroidOpenXROcclusionSubsystem.cs:643>
+		int32_t L_10 = V_3;
+		return L_10;
 	}
 }
 #ifdef __clang__
@@ -14593,7 +15707,7 @@ IL_001e:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 90862
+// Method Definition Index: 91695
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARPlaneFeature_OnSubsystemCreate_m695B8945157F35F445A6F2B810679E425D484498 (ARPlaneFeature_tF26D0C4CF71DFA612789B9281EE9D8C385BD0312* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14615,7 +15729,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARPlaneFeature_OnSubsystemCreate_m695B89
 		return;
 	}
 }
-// Method Definition Index: 90863
+// Method Definition Index: 91696
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARPlaneFeature_OnSubsystemDestroy_mABB7F10AABC136CF48E33675ABCBA67D83DE5EA6 (ARPlaneFeature_tF26D0C4CF71DFA612789B9281EE9D8C385BD0312* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14631,7 +15745,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARPlaneFeature_OnSubsystemDestroy_mABB7F
 		return;
 	}
 }
-// Method Definition Index: 90864
+// Method Definition Index: 91697
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARPlaneFeature__ctor_m4E45DC262AC75B9547CE6BDE1DB8E376F1AE9A69 (ARPlaneFeature_tF26D0C4CF71DFA612789B9281EE9D8C385BD0312* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -14640,7 +15754,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARPlaneFeature__ctor_m4E45DC262AC75B9547
 		return;
 	}
 }
-// Method Definition Index: 90865
+// Method Definition Index: 91698
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARPlaneFeature__cctor_mC7E5E339F75303A0F732EE0ACFA75904A5CEA01B (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14668,7 +15782,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARPlaneFeature__cctor_mC7E5E339F75303A0F
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 90866
+// Method Definition Index: 91699
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRPlaneSubsystem__ctor_m249438323E32CBFE9071A6C20FD3CC6628FE325C (AndroidOpenXRPlaneSubsystem_tEAA0296809C389A4E362B51365CEE19613AD23AC* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -14685,7 +15799,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRPlaneSubsystem__ctor_m24943
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 90867
+// Method Definition Index: 91700
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidOpenXRPlaneProvider_TryInitialize_m60CDDCD227B368F8B4DDF60437D471A6C48B2540 (AndroidOpenXRPlaneProvider_t355240998F3895C2D7491B5145132C475898CDF0* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14694,29 +15808,42 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidOpenXRPlaneProvider_TryInitialize
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralFDAE851BD228E48F68BCDEC4B299EB870F8DE60B);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
+	bool V_1 = false;
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Plane/AndroidOpenXRPlaneSubsystem.cs:23>
 		bool L_0;
 		L_0 = OpenXRRuntime_IsExtensionEnabled_mF0C6FC95EDFD8DA6C5A838EA2053C06F657A2EE5(_stringLiteralFDAE851BD228E48F68BCDEC4B299EB870F8DE60B, NULL);
-		if (!L_0)
+		V_0 = L_0;
+		bool L_1 = V_0;
+		if (!L_1)
 		{
-			goto IL_0013;
+			goto IL_001a;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Plane/AndroidOpenXRPlaneSubsystem.cs:25>
 		NativeApi_Create_mACB8D26B271C913EA280527917B053250DBA6F82(NULL);
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Plane/AndroidOpenXRPlaneSubsystem.cs:26>
-		return (bool)1;
+		V_1 = (bool)1;
+		goto IL_001e;
 	}
 
-IL_0013:
+IL_001a:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Plane/AndroidOpenXRPlaneSubsystem.cs:29>
-		return (bool)0;
+		V_1 = (bool)0;
+		goto IL_001e;
+	}
+
+IL_001e:
+	{
+		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Plane/AndroidOpenXRPlaneSubsystem.cs:30>
+		bool L_2 = V_1;
+		return L_2;
 	}
 }
-// Method Definition Index: 90868
+// Method Definition Index: 91701
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRPlaneProvider_Start_mCCB23220D426C652676C10F70C917FE405F90C39 (AndroidOpenXRPlaneProvider_t355240998F3895C2D7491B5145132C475898CDF0* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14728,6 +15855,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRPlaneProvider_Start_mCCB232
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDCF5206990AD2F996AF17124F5BBDE402E163224);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
+	int32_t G_B3_0 = 0;
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Plane/AndroidOpenXRPlaneSubsystem.cs:35>
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Plane/AndroidOpenXRPlaneSubsystem.cs:36>
@@ -14735,15 +15864,28 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRPlaneProvider_Start_mCCB232
 		L_0 = Permission_HasUserAuthorizedPermission_mF4C90E13124E28F6F672200E489CC25A9B645B8B(_stringLiteral9B64E391D40F533D34FB26039288C12DB26E71F2, NULL);
 		if (L_0)
 		{
-			goto IL_0022;
+			goto IL_001c;
 		}
 	}
 	{
 		bool L_1;
 		L_1 = Permission_HasUserAuthorizedPermission_mF4C90E13124E28F6F672200E489CC25A9B645B8B(_stringLiteral3ED92656BD23CD0345330DD9288F3F1208486820, NULL);
-		if (L_1)
+		G_B3_0 = ((((int32_t)L_1) == ((int32_t)0))? 1 : 0);
+		goto IL_001d;
+	}
+
+IL_001c:
+	{
+		G_B3_0 = 0;
+	}
+
+IL_001d:
+	{
+		V_0 = (bool)G_B3_0;
+		bool L_2 = V_0;
+		if (!L_2)
 		{
-			goto IL_0022;
+			goto IL_002e;
 		}
 	}
 	{
@@ -14752,13 +15894,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRPlaneProvider_Start_mCCB232
 		Debug_LogWarning_m33EF1B897E0C7C6FF538989610BFAFFEF4628CA9(_stringLiteralDCF5206990AD2F996AF17124F5BBDE402E163224, NULL);
 	}
 
-IL_0022:
+IL_002e:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Plane/AndroidOpenXRPlaneSubsystem.cs:41>
 		return;
 	}
 }
-// Method Definition Index: 90869
+// Method Definition Index: 91702
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRPlaneProvider_Stop_mD973B877522374643FA48C852583BC203CF535CB (AndroidOpenXRPlaneProvider_t355240998F3895C2D7491B5145132C475898CDF0* __this, const RuntimeMethod* method) 
 {
 	{
@@ -14766,7 +15908,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRPlaneProvider_Stop_mD973B87
 		return;
 	}
 }
-// Method Definition Index: 90870
+// Method Definition Index: 91703
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRPlaneProvider_Destroy_m4CEAC20A06F5476244D014220E990F38A02671AB (AndroidOpenXRPlaneProvider_t355240998F3895C2D7491B5145132C475898CDF0* __this, const RuntimeMethod* method) 
 {
 	{
@@ -14775,7 +15917,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRPlaneProvider_Destroy_m4CEA
 		return;
 	}
 }
-// Method Definition Index: 90871
+// Method Definition Index: 91704
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidOpenXRPlaneProvider_get_requestedPlaneDetectionMode_mD1ADBC7A1D411D8553FC884825B4746478B9ADE5 (AndroidOpenXRPlaneProvider_t355240998F3895C2D7491B5145132C475898CDF0* __this, const RuntimeMethod* method) 
 {
 	{
@@ -14785,7 +15927,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidOpenXRPlaneProvider_get_reques
 		return L_0;
 	}
 }
-// Method Definition Index: 90872
+// Method Definition Index: 91705
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRPlaneProvider_set_requestedPlaneDetectionMode_m6802FD95B8253258E188B097B2F7E8EE19380B0C (AndroidOpenXRPlaneProvider_t355240998F3895C2D7491B5145132C475898CDF0* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -14795,7 +15937,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRPlaneProvider_set_requested
 		return;
 	}
 }
-// Method Definition Index: 90873
+// Method Definition Index: 91706
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidOpenXRPlaneProvider_get_currentPlaneDetectionMode_m0948F67ED5947E28602220190F6DE4976AA7819E (AndroidOpenXRPlaneProvider_t355240998F3895C2D7491B5145132C475898CDF0* __this, const RuntimeMethod* method) 
 {
 	{
@@ -14805,7 +15947,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidOpenXRPlaneProvider_get_curren
 		return L_0;
 	}
 }
-// Method Definition Index: 90874
+// Method Definition Index: 91707
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TrackableChanges_1_tFC79B2E1FF9EFB1D5754F6995583D33A519F300F AndroidOpenXRPlaneProvider_GetChanges_m13E83CFF74A9DDA66CB94672FF3ADB8310B00509 (AndroidOpenXRPlaneProvider_t355240998F3895C2D7491B5145132C475898CDF0* __this, BoundedPlane_tF51C315A8961EB42F0A1B60D47158646E5AF75CE ___0_defaultPlane, int32_t ___1_allocator, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14835,11 +15977,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TrackableChanges_1_tFC79B2E1FF9EFB1D5754F6995
 		auto __finallyBlock = il2cpp::utils::Finally([&]
 		{
 
-FINALLY_0028:
+FINALLY_002b:
 			{
 				//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Plane/AndroidOpenXRPlaneSubsystem.cs:73>
 				NativeApi_ClearChanges_mC32C4F278069C1639A49BB04B778F66D222C13C3(NULL);
-				//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Plane/AndroidOpenXRPlaneSubsystem.cs:74>
 				return;
 			}
 		});
@@ -14864,7 +16005,7 @@ FINALLY_0028:
 			memset((&L_9), 0, sizeof(L_9));
 			TrackableChanges_1__ctor_m20EC72CF73EBF4EFF269979448BF3DF59AE27ECD((&L_9), L_0, L_1, L_2, L_3, L_4, L_5, L_6, L_7, L_8, TrackableChanges_1__ctor_m20EC72CF73EBF4EFF269979448BF3DF59AE27ECD_RuntimeMethod_var);
 			V_7 = L_9;
-			goto IL_002e;
+			goto IL_0034;
 		}
 		catch(Il2CppExceptionWrapper& e)
 		{
@@ -14872,14 +16013,14 @@ FINALLY_0028:
 		}
 	}
 
-IL_002e:
+IL_0034:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Plane/AndroidOpenXRPlaneSubsystem.cs:75>
 		TrackableChanges_1_tFC79B2E1FF9EFB1D5754F6995583D33A519F300F L_10 = V_7;
 		return L_10;
 	}
 }
-// Method Definition Index: 90875
+// Method Definition Index: 91708
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRPlaneProvider_GetBoundary_m0952DC327E6F8C7E02466C5DFF8DD990F35D9BED (AndroidOpenXRPlaneProvider_t355240998F3895C2D7491B5145132C475898CDF0* __this, TrackableId_t49EAE8AA4B9584E314518723DC22B66496D47AD7 ___0_trackableId, int32_t ___1_allocator, NativeArray_1_t0BB246A2F65C2C705F83BEBE1B62D9543C330B70* ___2_boundary, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14891,85 +16032,94 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRPlaneProvider_GetBoundary_m
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Provider_CreateOrResizeNativeArrayIfNecessary_TisVector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_m3FF6126D31B18EF8F02A921B6EF41A436C07AB3E_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	int32_t V_0 = 0;
-	uint32_t G_B2_0 = 0;
-	uint32_t G_B1_0 = 0;
+	uint32_t V_0 = 0;
+	int32_t V_1 = 0;
+	bool V_2 = false;
+	int32_t V_3 = 0;
+	bool V_4 = false;
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Plane/AndroidOpenXRPlaneSubsystem.cs:82>
 		uint32_t L_0;
 		L_0 = NativeApi_GetBoundaryVertexCount_m9CBA6307B9B631E1191D3A7BC631D00632DB4C8C((&___0_trackableId), NULL);
+		V_0 = L_0;
+		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Plane/AndroidOpenXRPlaneSubsystem.cs:83>
+		uint32_t L_1 = V_0;
+		V_1 = L_1;
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Plane/AndroidOpenXRPlaneSubsystem.cs:85>
-		uint32_t L_1 = L_0;
-		if ((((int32_t)L_1) >= ((int32_t)0)))
+		int32_t L_2 = V_1;
+		V_2 = (bool)((((int32_t)L_2) < ((int32_t)0))? 1 : 0);
+		bool L_3 = V_2;
+		if (!L_3)
 		{
-			G_B2_0 = L_1;
-			goto IL_0016;
+			goto IL_001f;
 		}
-		G_B1_0 = L_1;
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Plane/AndroidOpenXRPlaneSubsystem.cs:87>
-		OverflowException_t6F6AD8CACE20C37F701C05B373A215C4802FAB0C* L_2 = (OverflowException_t6F6AD8CACE20C37F701C05B373A215C4802FAB0C*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&OverflowException_t6F6AD8CACE20C37F701C05B373A215C4802FAB0C_il2cpp_TypeInfo_var)));
-		OverflowException__ctor_m2B99D79236B7B87C0BB6C9AB2E557DECE481C264(L_2, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral19CE8DFC402EF5AD8A190A0419FFD7C926359698)), NULL);
-		IL2CPP_RAISE_MANAGED_EXCEPTION(L_2, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&AndroidOpenXRPlaneProvider_GetBoundary_m0952DC327E6F8C7E02466C5DFF8DD990F35D9BED_RuntimeMethod_var)));
+		OverflowException_t6F6AD8CACE20C37F701C05B373A215C4802FAB0C* L_4 = (OverflowException_t6F6AD8CACE20C37F701C05B373A215C4802FAB0C*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&OverflowException_t6F6AD8CACE20C37F701C05B373A215C4802FAB0C_il2cpp_TypeInfo_var)));
+		OverflowException__ctor_m2B99D79236B7B87C0BB6C9AB2E557DECE481C264(L_4, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral19CE8DFC402EF5AD8A190A0419FFD7C926359698)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_4, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&AndroidOpenXRPlaneProvider_GetBoundary_m0952DC327E6F8C7E02466C5DFF8DD990F35D9BED_RuntimeMethod_var)));
 	}
 
-IL_0016:
+IL_001f:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Plane/AndroidOpenXRPlaneSubsystem.cs:90>
-		int32_t L_3 = ___1_allocator;
-		NativeArray_1_t0BB246A2F65C2C705F83BEBE1B62D9543C330B70* L_4 = ___2_boundary;
-		Provider_CreateOrResizeNativeArrayIfNecessary_TisVector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_m3FF6126D31B18EF8F02A921B6EF41A436C07AB3E(G_B2_0, L_3, L_4, Provider_CreateOrResizeNativeArrayIfNecessary_TisVector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_m3FF6126D31B18EF8F02A921B6EF41A436C07AB3E_RuntimeMethod_var);
+		int32_t L_5 = V_1;
+		int32_t L_6 = ___1_allocator;
+		NativeArray_1_t0BB246A2F65C2C705F83BEBE1B62D9543C330B70* L_7 = ___2_boundary;
+		Provider_CreateOrResizeNativeArrayIfNecessary_TisVector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_m3FF6126D31B18EF8F02A921B6EF41A436C07AB3E(L_5, L_6, L_7, Provider_CreateOrResizeNativeArrayIfNecessary_TisVector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_m3FF6126D31B18EF8F02A921B6EF41A436C07AB3E_RuntimeMethod_var);
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Plane/AndroidOpenXRPlaneSubsystem.cs:91>
-		NativeArray_1_t0BB246A2F65C2C705F83BEBE1B62D9543C330B70* L_5 = ___2_boundary;
-		NativeArray_1_t0BB246A2F65C2C705F83BEBE1B62D9543C330B70 L_6 = (*(NativeArray_1_t0BB246A2F65C2C705F83BEBE1B62D9543C330B70*)L_5);
-		void* L_7;
-		L_7 = NativeArrayUnsafeUtility_GetUnsafePtr_TisVector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_m2B0D2CB30FDAA96454AA1E55D86254BBE984DA53(L_6, NativeArrayUnsafeUtility_GetUnsafePtr_TisVector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_m2B0D2CB30FDAA96454AA1E55D86254BBE984DA53_RuntimeMethod_var);
-		NativeApi_GetBoundaryVertexData_m797945053E51BE802E110CD56BFF869C0E6D1567((&___0_trackableId), L_7, NULL);
-		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Plane/AndroidOpenXRPlaneSubsystem.cs:94>
 		NativeArray_1_t0BB246A2F65C2C705F83BEBE1B62D9543C330B70* L_8 = ___2_boundary;
-		Span_1_t176257933B4F95507A92292ED5363CE3EFE12BB5 L_9;
-		L_9 = NativeArray_1_AsSpan_m1D68FF4E8830396AE6933F3086FFE7CC27CAC944(L_8, NativeArray_1_AsSpan_m1D68FF4E8830396AE6933F3086FFE7CC27CAC944_RuntimeMethod_var);
-		MemoryExtensions_Reverse_TisVector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_m6FB14AD004BF43B6D4D6D996DE43EA9FFAFB1DE6(L_9, MemoryExtensions_Reverse_TisVector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_m6FB14AD004BF43B6D4D6D996DE43EA9FFAFB1DE6_RuntimeMethod_var);
+		NativeArray_1_t0BB246A2F65C2C705F83BEBE1B62D9543C330B70 L_9 = (*(NativeArray_1_t0BB246A2F65C2C705F83BEBE1B62D9543C330B70*)L_8);
+		void* L_10;
+		L_10 = NativeArrayUnsafeUtility_GetUnsafePtr_TisVector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_m2B0D2CB30FDAA96454AA1E55D86254BBE984DA53(L_9, NativeArrayUnsafeUtility_GetUnsafePtr_TisVector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_m2B0D2CB30FDAA96454AA1E55D86254BBE984DA53_RuntimeMethod_var);
+		NativeApi_GetBoundaryVertexData_m797945053E51BE802E110CD56BFF869C0E6D1567((&___0_trackableId), L_10, NULL);
+		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Plane/AndroidOpenXRPlaneSubsystem.cs:94>
+		NativeArray_1_t0BB246A2F65C2C705F83BEBE1B62D9543C330B70* L_11 = ___2_boundary;
+		Span_1_t176257933B4F95507A92292ED5363CE3EFE12BB5 L_12;
+		L_12 = NativeArray_1_AsSpan_m1D68FF4E8830396AE6933F3086FFE7CC27CAC944(L_11, NativeArray_1_AsSpan_m1D68FF4E8830396AE6933F3086FFE7CC27CAC944_RuntimeMethod_var);
+		MemoryExtensions_Reverse_TisVector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_m6FB14AD004BF43B6D4D6D996DE43EA9FFAFB1DE6(L_12, MemoryExtensions_Reverse_TisVector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_m6FB14AD004BF43B6D4D6D996DE43EA9FFAFB1DE6_RuntimeMethod_var);
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Plane/AndroidOpenXRPlaneSubsystem.cs:97>
-		V_0 = 0;
-		goto IL_0067;
+		V_3 = 0;
+		goto IL_0077;
 	}
 
-IL_003e:
+IL_004b:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Plane/AndroidOpenXRPlaneSubsystem.cs:99>
-		NativeArray_1_t0BB246A2F65C2C705F83BEBE1B62D9543C330B70* L_10 = ___2_boundary;
-		int32_t L_11 = V_0;
-		NativeArray_1_t0BB246A2F65C2C705F83BEBE1B62D9543C330B70* L_12 = ___2_boundary;
-		int32_t L_13 = V_0;
-		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_14;
-		L_14 = IL2CPP_NATIVEARRAY_GET_ITEM(Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7, (L_12)->___m_Buffer, L_13);
-		float L_15 = L_14.___x;
-		NativeArray_1_t0BB246A2F65C2C705F83BEBE1B62D9543C330B70* L_16 = ___2_boundary;
-		int32_t L_17 = V_0;
-		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_18;
-		L_18 = IL2CPP_NATIVEARRAY_GET_ITEM(Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7, (L_16)->___m_Buffer, L_17);
-		float L_19 = L_18.___y;
-		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_20;
-		memset((&L_20), 0, sizeof(L_20));
-		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&L_20), L_15, ((-L_19)), NULL);
-		IL2CPP_NATIVEARRAY_SET_ITEM(Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7, (L_10)->___m_Buffer, L_11, (L_20));
+		NativeArray_1_t0BB246A2F65C2C705F83BEBE1B62D9543C330B70* L_13 = ___2_boundary;
+		int32_t L_14 = V_3;
+		NativeArray_1_t0BB246A2F65C2C705F83BEBE1B62D9543C330B70* L_15 = ___2_boundary;
+		int32_t L_16 = V_3;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_17;
+		L_17 = IL2CPP_NATIVEARRAY_GET_ITEM(Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7, (L_15)->___m_Buffer, L_16);
+		float L_18 = L_17.___x;
+		NativeArray_1_t0BB246A2F65C2C705F83BEBE1B62D9543C330B70* L_19 = ___2_boundary;
+		int32_t L_20 = V_3;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_21;
+		L_21 = IL2CPP_NATIVEARRAY_GET_ITEM(Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7, (L_19)->___m_Buffer, L_20);
+		float L_22 = L_21.___y;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_23;
+		memset((&L_23), 0, sizeof(L_23));
+		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&L_23), L_18, ((-L_22)), NULL);
+		IL2CPP_NATIVEARRAY_SET_ITEM(Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7, (L_13)->___m_Buffer, L_14, (L_23));
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Plane/AndroidOpenXRPlaneSubsystem.cs:97>
-		int32_t L_21 = V_0;
-		V_0 = ((int32_t)il2cpp_codegen_add(L_21, 1));
+		int32_t L_24 = V_3;
+		V_3 = ((int32_t)il2cpp_codegen_add(L_24, 1));
 	}
 
-IL_0067:
+IL_0077:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Plane/AndroidOpenXRPlaneSubsystem.cs:97>
-		int32_t L_22 = V_0;
-		NativeArray_1_t0BB246A2F65C2C705F83BEBE1B62D9543C330B70* L_23 = ___2_boundary;
-		int32_t L_24;
-		L_24 = IL2CPP_NATIVEARRAY_GET_LENGTH((L_23)->___m_Length);
-		if ((((int32_t)L_22) < ((int32_t)L_24)))
+		int32_t L_25 = V_3;
+		NativeArray_1_t0BB246A2F65C2C705F83BEBE1B62D9543C330B70* L_26 = ___2_boundary;
+		int32_t L_27;
+		L_27 = IL2CPP_NATIVEARRAY_GET_LENGTH((L_26)->___m_Length);
+		V_4 = (bool)((((int32_t)L_25) < ((int32_t)L_27))? 1 : 0);
+		bool L_28 = V_4;
+		if (L_28)
 		{
-			goto IL_003e;
+			goto IL_004b;
 		}
 	}
 	{
@@ -14977,7 +16127,7 @@ IL_0067:
 		return;
 	}
 }
-// Method Definition Index: 90876
+// Method Definition Index: 91709
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRPlaneProvider_RegisterDescriptor_m4ACDB120CCDF7F50DA88D9F0766BE2FC05BBFB51 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15040,7 +16190,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRPlaneProvider_RegisterDescr
 		{
 			G_B2_0 = L_5;
 			G_B2_1 = (&V_0);
-			goto IL_006f;
+			goto IL_0076;
 		}
 		G_B1_0 = L_5;
 		G_B1_1 = (&V_0);
@@ -15057,7 +16207,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRPlaneProvider_RegisterDescr
 		G_B2_1 = G_B1_1;
 	}
 
-IL_006f:
+IL_0076:
 	{
 		Cinfo_set_supportsBoundaryVerticesDelegate_m9E4CB5E3145C5691042D4D7EC9D344348DD77060_inline(G_B2_1, G_B2_0, NULL);
 		il2cpp_codegen_runtime_class_init_inline(U3CU3Ec_tFF29B616914EB6569F5044FF79711FA7976CE68B_il2cpp_TypeInfo_var);
@@ -15067,7 +16217,7 @@ IL_006f:
 		{
 			G_B4_0 = L_10;
 			G_B4_1 = (&V_0);
-			goto IL_0095;
+			goto IL_009d;
 		}
 		G_B3_0 = L_10;
 		G_B3_1 = (&V_0);
@@ -15084,7 +16234,7 @@ IL_006f:
 		G_B4_1 = G_B3_1;
 	}
 
-IL_0095:
+IL_009d:
 	{
 		Cinfo_set_supportsClassificationDelegate_m30C061F8E786F4DA4B374B9CAEB2353FE8AA2204_inline(G_B4_1, G_B4_0, NULL);
 		Cinfo_t57E1E8AC6F3FC47FFC7506106F86DAAA1A353D6F L_14 = V_0;
@@ -15093,7 +16243,7 @@ IL_0095:
 		return;
 	}
 }
-// Method Definition Index: 90877
+// Method Definition Index: 91710
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRPlaneProvider__ctor_m459B2BF5B78BD2804BEF94D854C89C3029239845 (AndroidOpenXRPlaneProvider_t355240998F3895C2D7491B5145132C475898CDF0* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -15110,7 +16260,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRPlaneProvider__ctor_m459B2B
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 90878
+// Method Definition Index: 91711
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_Create_mACB8D26B271C913EA280527917B053250DBA6F82 (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -15132,7 +16282,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_Create_mACB8D26B271C913EA28052
 	#endif
 
 }
-// Method Definition Index: 90879
+// Method Definition Index: 91712
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_Destroy_mF3AC702B476B4C9927EE66156021E236077E97EA (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -15154,7 +16304,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_Destroy_mF3AC702B476B4C9927EE6
 	#endif
 
 }
-// Method Definition Index: 90880
+// Method Definition Index: 91713
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_GetChanges_m48D6DD75AF1B94DBA341BE030CEC73CD4729817D (void** ___0_addedPtr, int32_t* ___1_addedCount, void** ___2_updatedPtr, int32_t* ___3_updatedCount, void** ___4_removedPtr, int32_t* ___5_removedCount, int32_t* ___6_elementSize, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -15197,7 +16347,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_GetChanges_m48D6DD75AF1B94DBA3
 	*___4_removedPtr = _____4_removedPtr_marshaled_unmarshaled_dereferenced;
 
 }
-// Method Definition Index: 90881
+// Method Definition Index: 91714
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_SetPlaneDetectionMode_m999FEE3C9BA630630A244E23B99090C3EC669B44 (int32_t ___0_planeDetectionMode, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -15219,7 +16369,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_SetPlaneDetectionMode_m999FEE3
 	#endif
 
 }
-// Method Definition Index: 90882
+// Method Definition Index: 91715
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t NativeApi_GetPlaneDetectionMode_m43628B5DD8E15FB44B01E1FA68939FA941756FC1 (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -15242,7 +16392,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t NativeApi_GetPlaneDetectionMode_m4362
 
 	return returnValue;
 }
-// Method Definition Index: 90883
+// Method Definition Index: 91716
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t NativeApi_GetBoundaryVertexCount_m9CBA6307B9B631E1191D3A7BC631D00632DB4C8C (TrackableId_t49EAE8AA4B9584E314518723DC22B66496D47AD7* ___0_trackableId, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -15265,7 +16415,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t NativeApi_GetBoundaryVertexCount_m9C
 
 	return returnValue;
 }
-// Method Definition Index: 90884
+// Method Definition Index: 91717
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_GetBoundaryVertexData_m797945053E51BE802E110CD56BFF869C0E6D1567 (TrackableId_t49EAE8AA4B9584E314518723DC22B66496D47AD7* ___0_trackableId, void* ___1_boundary, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -15287,7 +16437,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_GetBoundaryVertexData_m7979450
 	#endif
 
 }
-// Method Definition Index: 90885
+// Method Definition Index: 91718
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_ClearChanges_mC32C4F278069C1639A49BB04B778F66D222C13C3 (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -15317,7 +16467,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_ClearChanges_mC32C4F278069C163
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 90886
+// Method Definition Index: 91719
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__cctor_mD4DE04A38146E566ECC23A23B386302E96D921AA (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15335,7 +16485,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__cctor_mD4DE04A38146E566ECC23A23
 		return;
 	}
 }
-// Method Definition Index: 90887
+// Method Definition Index: 91720
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__ctor_mAE6372C26B45369DEF440FA7083181B67A239738 (U3CU3Ec_tFF29B616914EB6569F5044FF79711FA7976CE68B* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -15344,7 +16494,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__ctor_mAE6372C26B45369DEF440FA70
 		return;
 	}
 }
-// Method Definition Index: 90888
+// Method Definition Index: 91721
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CU3Ec_U3CRegisterDescriptorU3Eb__11_0_mFD444FC8AC090008653068EAD7ABF513234009F8 (U3CU3Ec_tFF29B616914EB6569F5044FF79711FA7976CE68B* __this, const RuntimeMethod* method) 
 {
 	{
@@ -15352,7 +16502,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CU3Ec_U3CRegisterDescriptorU3Eb__11_0_
 		return (bool)1;
 	}
 }
-// Method Definition Index: 90889
+// Method Definition Index: 91722
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CU3Ec_U3CRegisterDescriptorU3Eb__11_1_mCC21FDC9439FEF6E0D8B49E3A4D8A9F8E65C0E58 (U3CU3Ec_tFF29B616914EB6569F5044FF79711FA7976CE68B* __this, const RuntimeMethod* method) 
 {
 	{
@@ -15368,7 +16518,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CU3Ec_U3CRegisterDescriptorU3Eb__11_1_
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 90890
+// Method Definition Index: 91723
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARRaycastFeature_OnSubsystemCreate_mBCB6E9E4E0B4E01784F4B570779A36165180B628 (ARRaycastFeature_tE46B34599A5909AE66652D87C5B18D2C93519D5B* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15390,7 +16540,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARRaycastFeature_OnSubsystemCreate_mBCB6
 		return;
 	}
 }
-// Method Definition Index: 90891
+// Method Definition Index: 91724
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARRaycastFeature_OnSubsystemDestroy_m833BE4FA009019F142DBBF25A3900C17BDDD3905 (ARRaycastFeature_tE46B34599A5909AE66652D87C5B18D2C93519D5B* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15406,7 +16556,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARRaycastFeature_OnSubsystemDestroy_m833
 		return;
 	}
 }
-// Method Definition Index: 90892
+// Method Definition Index: 91725
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARRaycastFeature__ctor_m5B7D0191D6EE53F717C852C0CE89C6BC2C2F8A11 (ARRaycastFeature_tE46B34599A5909AE66652D87C5B18D2C93519D5B* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -15415,7 +16565,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARRaycastFeature__ctor_m5B7D0191D6EE53F7
 		return;
 	}
 }
-// Method Definition Index: 90893
+// Method Definition Index: 91726
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARRaycastFeature__cctor_mA9617AE5B8DB6C2C56F7856437DD1B3D421BB584 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15443,7 +16593,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARRaycastFeature__cctor_mA9617AE5B8DB6C2
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 90894
+// Method Definition Index: 91727
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRRaycastSubsystem_RegisterDescriptor_m8C6D22054C7EF4178AF834FCC3CF8227225CBA50 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15490,7 +16640,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRRaycastSubsystem_RegisterDe
 		return;
 	}
 }
-// Method Definition Index: 90895
+// Method Definition Index: 91728
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRRaycastSubsystem__ctor_mFE3E35F3F5CA83633A2EFB3B77A76B45E0E803EC (AndroidOpenXRRaycastSubsystem_tEFFFC600EB51E7CA3B14B1B97EACADFC498D0A75* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -15507,7 +16657,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRRaycastSubsystem__ctor_mFE3
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 90896
+// Method Definition Index: 91729
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidOpenXRRaycastPovider_TryInitialize_mF94BB54301DDBBAF049F47A2268A54D0379206AE (AndroidOpenXRRaycastPovider_t50F53AA81CB1899BA461E1535BB2FB6559C18639* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15517,6 +16667,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidOpenXRRaycastPovider_TryInitializ
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralFDAE851BD228E48F68BCDEC4B299EB870F8DE60B);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
+	bool V_1 = false;
+	int32_t G_B3_0 = 0;
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Raycast/AndroidOpenXRRaycastSubsystem.cs:23>
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Raycast/AndroidOpenXRRaycastSubsystem.cs:24>
@@ -15524,31 +16677,53 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidOpenXRRaycastPovider_TryInitializ
 		L_0 = OpenXRRuntime_IsExtensionEnabled_mF0C6FC95EDFD8DA6C5A838EA2053C06F657A2EE5(_stringLiteralFDAE851BD228E48F68BCDEC4B299EB870F8DE60B, NULL);
 		if (!L_0)
 		{
-			goto IL_001f;
+			goto IL_0019;
 		}
 	}
 	{
 		bool L_1;
 		L_1 = OpenXRRuntime_IsExtensionEnabled_mF0C6FC95EDFD8DA6C5A838EA2053C06F657A2EE5(_stringLiteralBB69B503D5F2F1194C901B7634CA55C9F76166D6, NULL);
-		if (!L_1)
+		G_B3_0 = ((int32_t)(L_1));
+		goto IL_001a;
+	}
+
+IL_0019:
+	{
+		G_B3_0 = 0;
+	}
+
+IL_001a:
+	{
+		V_0 = (bool)G_B3_0;
+		bool L_2 = V_0;
+		if (!L_2)
 		{
-			goto IL_001f;
+			goto IL_0029;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Raycast/AndroidOpenXRRaycastSubsystem.cs:26>
 		NativeApi_Create_m4341CBFDDCB24C6C03C34258F848BAED907713A5(NULL);
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Raycast/AndroidOpenXRRaycastSubsystem.cs:27>
-		return (bool)1;
+		V_1 = (bool)1;
+		goto IL_002d;
 	}
 
-IL_001f:
+IL_0029:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Raycast/AndroidOpenXRRaycastSubsystem.cs:29>
-		return (bool)0;
+		V_1 = (bool)0;
+		goto IL_002d;
+	}
+
+IL_002d:
+	{
+		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Raycast/AndroidOpenXRRaycastSubsystem.cs:30>
+		bool L_3 = V_1;
+		return L_3;
 	}
 }
-// Method Definition Index: 90897
+// Method Definition Index: 91730
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRRaycastPovider_Start_m3BD6A2DA60510BD5ECC4C270B358B196BC66CBD8 (AndroidOpenXRRaycastPovider_t50F53AA81CB1899BA461E1535BB2FB6559C18639* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15561,13 +16736,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRRaycastPovider_Start_m3BD6A
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDFD9AEE8A1FBF6F6AD79B8D288626470F38CE212);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
+	bool V_1 = false;
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Raycast/AndroidOpenXRRaycastSubsystem.cs:36>
 		bool L_0;
 		L_0 = Permission_HasUserAuthorizedPermission_mF4C90E13124E28F6F672200E489CC25A9B645B8B(_stringLiteral9B64E391D40F533D34FB26039288C12DB26E71F2, NULL);
-		if (L_0)
+		V_0 = (bool)((((int32_t)L_0) == ((int32_t)0))? 1 : 0);
+		bool L_1 = V_0;
+		if (!L_1)
 		{
-			goto IL_002c;
+			goto IL_003d;
 		}
 	}
 	{
@@ -15575,11 +16754,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRRaycastPovider_Start_m3BD6A
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_LogWarning_m33EF1B897E0C7C6FF538989610BFAFFEF4628CA9(_stringLiteral59BD85E1F1C91CED2CAA40A198318C6B59975555, NULL);
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Raycast/AndroidOpenXRRaycastSubsystem.cs:40>
-		bool L_1;
-		L_1 = Permission_HasUserAuthorizedPermission_mF4C90E13124E28F6F672200E489CC25A9B645B8B(_stringLiteral3ED92656BD23CD0345330DD9288F3F1208486820, NULL);
-		if (L_1)
+		bool L_2;
+		L_2 = Permission_HasUserAuthorizedPermission_mF4C90E13124E28F6F672200E489CC25A9B645B8B(_stringLiteral3ED92656BD23CD0345330DD9288F3F1208486820, NULL);
+		V_1 = (bool)((((int32_t)L_2) == ((int32_t)0))? 1 : 0);
+		bool L_3 = V_1;
+		if (!L_3)
 		{
-			goto IL_002c;
+			goto IL_003c;
 		}
 	}
 	{
@@ -15588,13 +16769,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRRaycastPovider_Start_m3BD6A
 		Debug_LogWarning_m33EF1B897E0C7C6FF538989610BFAFFEF4628CA9(_stringLiteralDFD9AEE8A1FBF6F6AD79B8D288626470F38CE212, NULL);
 	}
 
-IL_002c:
+IL_003c:
+	{
+	}
+
+IL_003d:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Raycast/AndroidOpenXRRaycastSubsystem.cs:46>
 		return;
 	}
 }
-// Method Definition Index: 90898
+// Method Definition Index: 91731
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRRaycastPovider_Destroy_m0AA2B94BBDF5E9C4075B9A7BB5818B7E15E470BA (AndroidOpenXRRaycastPovider_t50F53AA81CB1899BA461E1535BB2FB6559C18639* __this, const RuntimeMethod* method) 
 {
 	{
@@ -15603,7 +16788,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRRaycastPovider_Destroy_m0AA
 		return;
 	}
 }
-// Method Definition Index: 90899
+// Method Definition Index: 91732
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NativeArray_1_t1ABEAB84724CAEAFCB8767B8502FD3185AC9CAD0 AndroidOpenXRRaycastPovider_Raycast_m7DEE24D5CF2CFAC97D42E0FE95953031C5134497 (AndroidOpenXRRaycastPovider_t50F53AA81CB1899BA461E1535BB2FB6559C18639* __this, XRRaycastHit_t87A29A58C1D41AF1B3995B73777A7494B0695780 ___0_defaultRaycastHit, Ray_t2B1742D7958DC05BDC3EFC7461D3593E1430DC00 ___1_ray, int32_t ___2_trackableTypeMask, int32_t ___3_allocator, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15640,12 +16825,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NativeArray_1_t1ABEAB84724CAEAFCB8767B8502FD3
 		auto __finallyBlock = il2cpp::utils::Finally([&]
 		{
 
-FINALLY_002c:
+FINALLY_002f:
 			{
 				//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Raycast/AndroidOpenXRRaycastSubsystem.cs:76>
 				void* L_3 = V_0;
 				NativeApi_ReleaseHitResults_m323330AA8101241CBD17F59EF84F334AF25398D3(L_3, NULL);
-				//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Raycast/AndroidOpenXRRaycastSubsystem.cs:77>
 				return;
 			}
 		});
@@ -15663,7 +16847,7 @@ FINALLY_002c:
 			NativeArray_1_t1ABEAB84724CAEAFCB8767B8502FD3185AC9CAD0 L_9;
 			L_9 = NativeCopyUtility_PtrToNativeArrayWithDefault_TisXRRaycastHit_t87A29A58C1D41AF1B3995B73777A7494B0695780_m2DBC49A37FAB938DC67DB6443873A837B0809B82(L_4, L_5, L_6, L_7, L_8, NativeCopyUtility_PtrToNativeArrayWithDefault_TisXRRaycastHit_t87A29A58C1D41AF1B3995B73777A7494B0695780_m2DBC49A37FAB938DC67DB6443873A837B0809B82_RuntimeMethod_var);
 			V_3 = L_9;
-			goto IL_0033;
+			goto IL_0039;
 		}
 		catch(Il2CppExceptionWrapper& e)
 		{
@@ -15671,14 +16855,14 @@ FINALLY_002c:
 		}
 	}
 
-IL_0033:
+IL_0039:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Raycast/AndroidOpenXRRaycastSubsystem.cs:78>
 		NativeArray_1_t1ABEAB84724CAEAFCB8767B8502FD3185AC9CAD0 L_10 = V_3;
 		return L_10;
 	}
 }
-// Method Definition Index: 90900
+// Method Definition Index: 91733
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRRaycastPovider__ctor_m50AA996346C82E8A5FAEBDE0C0D76E6705F7C696 (AndroidOpenXRRaycastPovider_t50F53AA81CB1899BA461E1535BB2FB6559C18639* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -15695,7 +16879,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRRaycastPovider__ctor_m50AA9
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 90901
+// Method Definition Index: 91734
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_Create_m4341CBFDDCB24C6C03C34258F848BAED907713A5 (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -15717,7 +16901,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_Create_m4341CBFDDCB24C6C03C342
 	#endif
 
 }
-// Method Definition Index: 90902
+// Method Definition Index: 91735
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_Destroy_mF2B7AE855EF8D790D49BA7920A1BB92F2F2BAC8D (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -15739,7 +16923,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_Destroy_mF2B7AE855EF8D790D49BA
 	#endif
 
 }
-// Method Definition Index: 90903
+// Method Definition Index: 91736
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_AcquireHitResults_m0109ECFC44BCE77161737AD133DA56B7269297BF (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_rayOrigin, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_rayDirection, int32_t ___2_filter, void** ___3_hitBuffer, int32_t* ___4_hitCount, int32_t* ___5_elementSize, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -15768,7 +16952,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_AcquireHitResults_m0109ECFC44B
 	*___3_hitBuffer = _____3_hitBuffer_marshaled_unmarshaled_dereferenced;
 
 }
-// Method Definition Index: 90904
+// Method Definition Index: 91737
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_ReleaseHitResults_m323330AA8101241CBD17F59EF84F334AF25398D3 (void* ___0_buffer, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -15798,7 +16982,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_ReleaseHitResults_m323330AA810
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 90905
+// Method Definition Index: 91738
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARSessionFeature_OnSessionCreate_mE0A1A1F1EB29721F0EFD34E35ED43B6EA9CF197B (ARSessionFeature_tB886A55BC36731DADAC51BFB8295F7ACFB54AB1F* __this, uint64_t ___0_xrSession, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15818,21 +17002,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARSessionFeature_OnSessionCreate_mE0A1A1
 		if (L_1)
 		{
 			G_B2_0 = L_1;
-			goto IL_000b;
+			goto IL_000c;
 		}
 		G_B1_0 = L_1;
 	}
 	{
-		goto IL_0010;
+		goto IL_0012;
 	}
 
-IL_000b:
+IL_000c:
 	{
 		NullCheck(G_B2_0);
 		AndroidOpenXRSessionSubsystem_RefreshSessionId_m7B14F18765D9E8D2AE5F45C4B89EDB8C4D44981F(G_B2_0, NULL);
 	}
 
-IL_0010:
+IL_0012:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Session/ARSessionFeature.cs:53>
 		il2cpp_codegen_runtime_class_init_inline(FingerShapeConfigs_tF54109FF4EC0C175D8CF65080E268EA410E8C0BB_il2cpp_TypeInfo_var);
@@ -15855,7 +17039,7 @@ IL_0010:
 		return;
 	}
 }
-// Method Definition Index: 90906
+// Method Definition Index: 91739
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARSessionFeature_OnSessionStateChange_mBDADCCD31C4D4327A4A17321BA6649B7BA087E3E (ARSessionFeature_tB886A55BC36731DADAC51BFB8295F7ACFB54AB1F* __this, int32_t ___0_oldState, int32_t ___1_newState, const RuntimeMethod* method) 
 {
 	AndroidOpenXRSessionSubsystem_t8912D76688205192172362CA2B9A14676513BA0A* G_B2_0 = NULL;
@@ -15868,24 +17052,28 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARSessionFeature_OnSessionStateChange_mB
 		if (L_1)
 		{
 			G_B2_0 = L_1;
-			goto IL_000a;
+			goto IL_000b;
 		}
 		G_B1_0 = L_1;
 	}
 	{
-		return;
+		goto IL_0013;
 	}
 
-IL_000a:
+IL_000b:
 	{
 		int32_t L_2 = ___0_oldState;
 		int32_t L_3 = ___1_newState;
 		NullCheck(G_B2_0);
 		AndroidOpenXRSessionSubsystem_OnSessionStateChange_m1089058BF5666822EE0F3011E3434DF5348FCADF(G_B2_0, L_2, L_3, NULL);
+	}
+
+IL_0013:
+	{
 		return;
 	}
 }
-// Method Definition Index: 90907
+// Method Definition Index: 91740
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARSessionFeature_OnSubsystemCreate_m3BB12D1B2FDB36AACC7471ABC37D8BC19119A21E (ARSessionFeature_tB886A55BC36731DADAC51BFB8295F7ACFB54AB1F* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15907,7 +17095,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARSessionFeature_OnSubsystemCreate_m3BB1
 		return;
 	}
 }
-// Method Definition Index: 90908
+// Method Definition Index: 91741
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARSessionFeature_OnSubsystemDestroy_m329D021645CAE82A90D6C2775337CB1AC401AA69 (ARSessionFeature_tB886A55BC36731DADAC51BFB8295F7ACFB54AB1F* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15923,7 +17111,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARSessionFeature_OnSubsystemDestroy_m329
 		return;
 	}
 }
-// Method Definition Index: 90909
+// Method Definition Index: 91742
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARSessionFeature__ctor_m732D30F2661D647B27B8CE3030DAAEBD5AF00C32 (ARSessionFeature_tB886A55BC36731DADAC51BFB8295F7ACFB54AB1F* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -15932,7 +17120,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARSessionFeature__ctor_m732D30F2661D647B
 		return;
 	}
 }
-// Method Definition Index: 90910
+// Method Definition Index: 91743
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARSessionFeature__cctor_m8F21006E41B0950976D6D72B878200E90BF993AF (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15960,7 +17148,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ARSessionFeature__cctor_m8F21006E41B0950
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 90911
+// Method Definition Index: 91744
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FingerShapeConfigs__cctor_m766632948BBD2D5485260FF4B546B387BE22518A (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16357,7 +17545,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FingerShapeConfigs__cctor_m766632948BBD2
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 90912
+// Method Definition Index: 91745
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AndroidOpenXRSessionSubsystem_t8912D76688205192172362CA2B9A14676513BA0A* AndroidOpenXRSessionSubsystem_get_instance_m90EF45ECC7BA220E28A583C93FFEBE14AA849465 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16372,7 +17560,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AndroidOpenXRSessionSubsystem_t8912D766882051
 		return L_0;
 	}
 }
-// Method Definition Index: 90913
+// Method Definition Index: 91746
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRSessionSubsystem_set_instance_m9393DBDB375AB4BFB898BB832B63AED9C130BF5C (AndroidOpenXRSessionSubsystem_t8912D76688205192172362CA2B9A14676513BA0A* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16389,7 +17577,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRSessionSubsystem_set_instan
 		return;
 	}
 }
-// Method Definition Index: 90914
+// Method Definition Index: 91747
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRSessionSubsystem__ctor_m032F5E1FE54213DFD229792A62EA86BBBAE0DA15 (AndroidOpenXRSessionSubsystem_t8912D76688205192172362CA2B9A14676513BA0A* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16408,7 +17596,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRSessionSubsystem__ctor_m032
 		return;
 	}
 }
-// Method Definition Index: 90915
+// Method Definition Index: 91748
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRSessionSubsystem_OnSessionStateChange_m1089058BF5666822EE0F3011E3434DF5348FCADF (AndroidOpenXRSessionSubsystem_t8912D76688205192172362CA2B9A14676513BA0A* __this, int32_t ___0_oldState, int32_t ___1_newState, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16429,7 +17617,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRSessionSubsystem_OnSessionS
 		return;
 	}
 }
-// Method Definition Index: 90916
+// Method Definition Index: 91749
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRSessionSubsystem_RefreshSessionId_m7B14F18765D9E8D2AE5F45C4B89EDB8C4D44981F (AndroidOpenXRSessionSubsystem_t8912D76688205192172362CA2B9A14676513BA0A* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16448,7 +17636,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRSessionSubsystem_RefreshSes
 		return;
 	}
 }
-// Method Definition Index: 90917
+// Method Definition Index: 91750
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRSessionSubsystem_RegisterDescriptor_m8EE1F52FFD8FC5FD6C1462BC4628B74700DED732 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16497,7 +17685,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRSessionSubsystem_RegisterDe
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 90918
+// Method Definition Index: 91751
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRProvider_RefreshSessionId_m05C440A30AD949EBAE863C15A5F74EBF690D9B2B (AndroidOpenXRProvider_t2C331E1AE968EC76D37F96F49DEC9BD8AA85A82C* __this, const RuntimeMethod* method) 
 {
 	{
@@ -16508,7 +17696,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRProvider_RefreshSessionId_m
 		return;
 	}
 }
-// Method Definition Index: 90919
+// Method Definition Index: 91752
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Guid_t AndroidOpenXRProvider_get_sessionId_m458913DCFEF4D0ADDFFE4EFF0D227ACB8B375147 (AndroidOpenXRProvider_t2C331E1AE968EC76D37F96F49DEC9BD8AA85A82C* __this, const RuntimeMethod* method) 
 {
 	{
@@ -16517,149 +17705,177 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Guid_t AndroidOpenXRProvider_get_sessionId_m4
 		return L_0;
 	}
 }
-// Method Definition Index: 90920
+// Method Definition Index: 91753
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidOpenXRProvider_get_trackingState_mCBE998A1A991DF9560FD88C13AC24667B2D4FE5F (AndroidOpenXRProvider_t2C331E1AE968EC76D37F96F49DEC9BD8AA85A82C* __this, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
+	int32_t V_1 = 0;
+	int32_t V_2 = 0;
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Session/AndroidOpenXRSessionSubsystem.cs:42>
 		int32_t L_0 = __this->___m_SessionState;
-		V_0 = L_0;
-		int32_t L_1 = V_0;
-		switch (L_1)
+		V_1 = L_0;
+		int32_t L_1 = V_1;
+		V_0 = L_1;
+		int32_t L_2 = V_0;
+		switch (L_2)
 		{
 			case 0:
 			{
-				goto IL_0037;
+				goto IL_003e;
 			}
 			case 1:
 			{
-				goto IL_0033;
+				goto IL_0036;
 			}
 			case 2:
 			{
-				goto IL_0033;
+				goto IL_0036;
 			}
 			case 3:
 			{
-				goto IL_0033;
+				goto IL_0036;
 			}
 			case 4:
 			{
-				goto IL_0035;
+				goto IL_003a;
 			}
 			case 5:
 			{
-				goto IL_0035;
+				goto IL_003a;
 			}
 			case 6:
 			{
-				goto IL_0037;
+				goto IL_003e;
 			}
 			case 7:
 			{
-				goto IL_0037;
+				goto IL_003e;
 			}
 			case 8:
 			{
-				goto IL_0037;
+				goto IL_003e;
 			}
 		}
 	}
 	{
-		goto IL_0037;
+		goto IL_003e;
 	}
 
-IL_0033:
+IL_0036:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Session/AndroidOpenXRSessionSubsystem.cs:47>
-		return (int32_t)(1);
+		V_2 = 1;
+		goto IL_0042;
 	}
 
-IL_0035:
+IL_003a:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Session/AndroidOpenXRSessionSubsystem.cs:51>
-		return (int32_t)(2);
+		V_2 = 2;
+		goto IL_0042;
 	}
 
-IL_0037:
+IL_003e:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Session/AndroidOpenXRSessionSubsystem.cs:58>
-		return (int32_t)(0);
+		V_2 = 0;
+		goto IL_0042;
+	}
+
+IL_0042:
+	{
+		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Session/AndroidOpenXRSessionSubsystem.cs:60>
+		int32_t L_3 = V_2;
+		return L_3;
 	}
 }
-// Method Definition Index: 90921
+// Method Definition Index: 91754
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidOpenXRProvider_get_notTrackingReason_mD96A318367983F6578AFD7E47E23F26BDBE11A10 (AndroidOpenXRProvider_t2C331E1AE968EC76D37F96F49DEC9BD8AA85A82C* __this, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
+	int32_t V_1 = 0;
+	int32_t V_2 = 0;
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Session/AndroidOpenXRSessionSubsystem.cs:67>
 		int32_t L_0 = __this->___m_SessionState;
-		V_0 = L_0;
-		int32_t L_1 = V_0;
-		switch (L_1)
+		V_1 = L_0;
+		int32_t L_1 = V_1;
+		V_0 = L_1;
+		int32_t L_2 = V_0;
+		switch (L_2)
 		{
 			case 0:
 			{
-				goto IL_0037;
+				goto IL_003e;
 			}
 			case 1:
 			{
-				goto IL_0033;
+				goto IL_0036;
 			}
 			case 2:
 			{
-				goto IL_0033;
+				goto IL_0036;
 			}
 			case 3:
 			{
-				goto IL_0033;
+				goto IL_0036;
 			}
 			case 4:
 			{
-				goto IL_0035;
+				goto IL_003a;
 			}
 			case 5:
 			{
-				goto IL_0035;
+				goto IL_003a;
 			}
 			case 6:
 			{
-				goto IL_0037;
+				goto IL_003e;
 			}
 			case 7:
 			{
-				goto IL_0037;
+				goto IL_003e;
 			}
 			case 8:
 			{
-				goto IL_0037;
+				goto IL_003e;
 			}
 		}
 	}
 	{
-		goto IL_0037;
+		goto IL_003e;
 	}
 
-IL_0033:
+IL_0036:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Session/AndroidOpenXRSessionSubsystem.cs:72>
-		return (int32_t)(1);
+		V_2 = 1;
+		goto IL_0042;
 	}
 
-IL_0035:
+IL_003a:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Session/AndroidOpenXRSessionSubsystem.cs:76>
-		return (int32_t)(0);
+		V_2 = 0;
+		goto IL_0042;
 	}
 
-IL_0037:
+IL_003e:
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Session/AndroidOpenXRSessionSubsystem.cs:83>
-		return (int32_t)(6);
+		V_2 = 6;
+		goto IL_0042;
+	}
+
+IL_0042:
+	{
+		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Session/AndroidOpenXRSessionSubsystem.cs:85>
+		int32_t L_3 = V_2;
+		return L_3;
 	}
 }
-// Method Definition Index: 90922
+// Method Definition Index: 91755
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRProvider__ctor_m896A586D19D2D9B44732C58B7F90EAC4DEA187B9 (AndroidOpenXRProvider_t2C331E1AE968EC76D37F96F49DEC9BD8AA85A82C* __this, const RuntimeMethod* method) 
 {
 	{
@@ -16669,7 +17885,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRProvider__ctor_m896A586D19D
 		return;
 	}
 }
-// Method Definition Index: 90923
+// Method Definition Index: 91756
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRProvider_Start_m80898C3FD4338EF015691660A19B347751F46CA9 (AndroidOpenXRProvider_t2C331E1AE968EC76D37F96F49DEC9BD8AA85A82C* __this, const RuntimeMethod* method) 
 {
 	{
@@ -16677,7 +17893,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRProvider_Start_m80898C3FD43
 		return;
 	}
 }
-// Method Definition Index: 90924
+// Method Definition Index: 91757
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRProvider_Stop_m981A16CAF20BAFACE045E2946D81E91B00C26B7E (AndroidOpenXRProvider_t2C331E1AE968EC76D37F96F49DEC9BD8AA85A82C* __this, const RuntimeMethod* method) 
 {
 	{
@@ -16685,7 +17901,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRProvider_Stop_m981A16CAF20B
 		return;
 	}
 }
-// Method Definition Index: 90925
+// Method Definition Index: 91758
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRProvider_Destroy_m43EEE66A9308898F8B417CB1255DFE482309976F (AndroidOpenXRProvider_t2C331E1AE968EC76D37F96F49DEC9BD8AA85A82C* __this, const RuntimeMethod* method) 
 {
 	{
@@ -16695,7 +17911,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRProvider_Destroy_m43EEE66A9
 		return;
 	}
 }
-// Method Definition Index: 90926
+// Method Definition Index: 91759
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Promise_1_t7BC5F1754A27CF06571C0C51E5893AE44146B274* AndroidOpenXRProvider_GetAvailabilityAsync_m4ED166ABBEC896227029E6A03990AC9E2F3D4AD7 (AndroidOpenXRProvider_t2C331E1AE968EC76D37F96F49DEC9BD8AA85A82C* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16734,7 +17950,7 @@ IL_000b:
 		return L_1;
 	}
 }
-// Method Definition Index: 90927
+// Method Definition Index: 91760
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRProvider_OnSessionStateChange_mD961A5BDBB8472B69CD269C08F4ED7F98AFA354E (AndroidOpenXRProvider_t2C331E1AE968EC76D37F96F49DEC9BD8AA85A82C* __this, int32_t ___0_oldState, int32_t ___1_newState, const RuntimeMethod* method) 
 {
 	{
@@ -16761,7 +17977,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidOpenXRProvider_OnSessionStateChan
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 90928
+// Method Definition Index: 91761
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NativeApi_UnityOpenXRAndroid_Session_IsSupported_mE4CE8D5DB0B165476FCADF32E607F5DB05F85241 (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -16784,7 +18000,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NativeApi_UnityOpenXRAndroid_Session_IsS
 
 	return static_cast<bool>(returnValue);
 }
-// Method Definition Index: 90929
+// Method Definition Index: 91762
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_SessionDestruct_mAABDF7FE45C9F86029295105FBC1B249E09E2BBD (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -16814,7 +18030,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_SessionDestruct_mAABDF7FE45C9F
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 90930
+// Method Definition Index: 91763
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XrFuncTableUtils_ClearCachedFunc_m5DA3A7EC26F774475CD9C47C31231F6CBA7838B5 (String_t* ___0_methodName, const RuntimeMethod* method) 
 {
 	{
@@ -16833,7 +18049,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XrFuncTableUtils_ClearCachedFunc_m5DA3A7
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 90931
+// Method Definition Index: 91764
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_ClearCachedFunc_m445995ABDAF347063831E8F12656D03070CC817A (String_t* ___0_methodName, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -16869,36 +18085,29 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeApi_ClearCachedFunc_m445995ABDAF34
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 90932
+// Method Definition Index: 91765
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t XRResultStatusExtensions_AsXrResult_m3C79E00990DB6D73034BBF46B379038171336418 (XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941 ___0_status, const RuntimeMethod* method) 
 {
+	int32_t V_0 = 0;
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/XRResultStatusExtensions.cs:19>
 		int32_t L_0;
 		L_0 = XRResultStatus_get_nativeStatusCode_m58E220BF58FFB6EAEDF2D30F00803726FC23F948_inline((&___0_status), NULL);
-		return (int32_t)(L_0);
+		V_0 = L_0;
+		goto IL_000b;
+	}
+
+IL_000b:
+	{
+		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/XRResultStatusExtensions.cs:20>
+		int32_t L_1 = V_0;
+		return L_1;
 	}
 }
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
-// Method Definition Index: 90729
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ARCameraFeature_GetPassthrough_mBCAB489AD78BDF1800331A74815BBC7F6472CB29_inline (const RuntimeMethod* method) 
-{
-	static bool s_Il2CppMethodInitialized;
-	if (!s_Il2CppMethodInitialized)
-	{
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ARCameraFeature_t1513526CA3DC30EBB0E1A6DFB1CF04884714B72C_il2cpp_TypeInfo_var);
-		s_Il2CppMethodInitialized = true;
-	}
-	{
-		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/Subsystems/Camera/ARCameraFeature.cs:134>
-		il2cpp_codegen_runtime_class_init_inline(ARCameraFeature_t1513526CA3DC30EBB0E1A6DFB1CF04884714B72C_il2cpp_TypeInfo_var);
-		bool L_0 = ((ARCameraFeature_t1513526CA3DC30EBB0E1A6DFB1CF04884714B72C_StaticFields*)il2cpp_codegen_static_fields_for(ARCameraFeature_t1513526CA3DC30EBB0E1A6DFB1CF04884714B72C_il2cpp_TypeInfo_var))->___s_PassthroughEnabled;
-		return L_0;
-	}
-}
-// Method Definition Index: 82747
+// Method Definition Index: 83184
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR XRHandMeshData_tEFF8D4C31C74592FEC9F6DA672B2AF9B431F4BB6 XRHandMeshDataQueryResult_get_leftHand_m0AF3981474F9C9CFDE7DF92C5D1DF0538E95B10D_inline (XRHandMeshDataQueryResult_t31A040EB23A57CAAFEC4227E049BA03F8C1638F5* __this, const RuntimeMethod* method) 
 {
 	{
@@ -16907,7 +18116,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR XRHandMeshData_tEFF8D4C31C74592FE
 		return L_0;
 	}
 }
-// Method Definition Index: 82744
+// Method Definition Index: 83181
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t XRHandMeshDataQueryParams_get_allocator_mAEC1A96EDDB235C4C9151AEDE3C51647B314A90C_inline (XRHandMeshDataQueryParams_tD2F5B8FA7C69F106E535B66025498042C430A7C9* __this, const RuntimeMethod* method) 
 {
 	{
@@ -16916,7 +18125,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t XRHandMeshDataQueryParams
 		return L_0;
 	}
 }
-// Method Definition Index: 82749
+// Method Definition Index: 83186
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR XRHandMeshData_tEFF8D4C31C74592FEC9F6DA672B2AF9B431F4BB6 XRHandMeshDataQueryResult_get_rightHand_m140AF204DC793948EF032F9218892B205F916AF3_inline (XRHandMeshDataQueryResult_t31A040EB23A57CAAFEC4227E049BA03F8C1638F5* __this, const RuntimeMethod* method) 
 {
 	{
@@ -16925,7 +18134,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR XRHandMeshData_tEFF8D4C31C74592FE
 		return L_0;
 	}
 }
-// Method Definition Index: 82707
+// Method Definition Index: 83144
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void OpenXRHandProvider_set_handMeshDataSupplier_m90F86479CABEE6580957B4DFA390A3BEC74055FF_inline (OpenXRHandProvider_t2C7AE9EA8D6684D804E1EA6CE4060638FFDCEDC1* __this, RuntimeObject* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -16945,7 +18154,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t String_get_Length_m42625D
 		return L_0;
 	}
 }
-// Method Definition Index: 3747
+// Method Definition Index: 3798
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void IntPtr__ctor_m4F9A9B80F01996B610D5AE4797F20B98ECD0A3D9_inline (intptr_t* __this, void* ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -16955,7 +18164,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void IntPtr__ctor_m4F9A9B80F01996
 		return;
 	}
 }
-// Method Definition Index: 90631
+// Method Definition Index: 91464
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint32_t XrEventDataGlobalDimmingLevelChangedANDROID_get_type_m0DD3BF0D2775F48A1408D372C2A867834720F163_inline (XrEventDataGlobalDimmingLevelChangedANDROID_t0187011B96BB74EEAE527B18D8E00801570742DF* __this, const RuntimeMethod* method) 
 {
 	{
@@ -16964,7 +18173,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint32_t XrEventDataGlobalDimming
 		return L_0;
 	}
 }
-// Method Definition Index: 90632
+// Method Definition Index: 91465
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void* XrEventDataGlobalDimmingLevelChangedANDROID_get_next_m74FBE4E720870F66C330885C49389AEBD122FD63_inline (XrEventDataGlobalDimmingLevelChangedANDROID_t0187011B96BB74EEAE527B18D8E00801570742DF* __this, const RuntimeMethod* method) 
 {
 	{
@@ -16973,7 +18182,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void* XrEventDataGlobalDimmingLev
 		return L_0;
 	}
 }
-// Method Definition Index: 90633
+// Method Definition Index: 91466
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint64_t XrEventDataGlobalDimmingLevelChangedANDROID_get_session_mD91CCBEEA63F67BED27EA1F428A36E0BEE00EE25_inline (XrEventDataGlobalDimmingLevelChangedANDROID_t0187011B96BB74EEAE527B18D8E00801570742DF* __this, const RuntimeMethod* method) 
 {
 	{
@@ -16982,7 +18191,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint64_t XrEventDataGlobalDimming
 		return L_0;
 	}
 }
-// Method Definition Index: 80194
+// Method Definition Index: 80629
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_id_m6344F3700C1D743D82AB9E74925F7687925734A6_inline (Cinfo_t935E3721D062C7CF3DB741A91D425DFE99290384* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -16993,7 +18202,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_id_m6344F3700C1D74
 		return;
 	}
 }
-// Method Definition Index: 80196
+// Method Definition Index: 80631
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_providerType_m0E291C22B0B2CF634024F32ECA2E424F18157ACF_inline (Cinfo_t935E3721D062C7CF3DB741A91D425DFE99290384* __this, Type_t* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -17004,7 +18213,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_providerType_m0E29
 		return;
 	}
 }
-// Method Definition Index: 80198
+// Method Definition Index: 80633
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_subsystemTypeOverride_mD5C5CAAC167444FE1BD48C1A16AA904E8DFF7052_inline (Cinfo_t935E3721D062C7CF3DB741A91D425DFE99290384* __this, Type_t* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -17015,7 +18224,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_subsystemTypeOverr
 		return;
 	}
 }
-// Method Definition Index: 80200
+// Method Definition Index: 80635
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_supportsTrackableAttachments_m58F12783B1EF42ED420CC99E0585FA6ED046C4AD_inline (Cinfo_t935E3721D062C7CF3DB741A91D425DFE99290384* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -17025,7 +18234,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_supportsTrackableA
 		return;
 	}
 }
-// Method Definition Index: 80202
+// Method Definition Index: 80637
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_supportsSynchronousAdd_m4EE2BE17F57E62ADC471B35BC0640049F1AD93E1_inline (Cinfo_t935E3721D062C7CF3DB741A91D425DFE99290384* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -17035,7 +18244,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_supportsSynchronou
 		return;
 	}
 }
-// Method Definition Index: 80214
+// Method Definition Index: 80649
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_supportsSaveAnchorDelegate_mA7D4D7C53E5BD766D2F0FCAD2EB476ED8B503DBC_inline (Cinfo_t935E3721D062C7CF3DB741A91D425DFE99290384* __this, Func_1_t2BE7F58348C9CC544A8973B3A9E55541DE43C457* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -17046,7 +18255,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_supportsSaveAnchor
 		return;
 	}
 }
-// Method Definition Index: 80216
+// Method Definition Index: 80651
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_supportsLoadAnchorDelegate_m4C897F705CFDE76AE534D17D2265DBEEFD3838AE_inline (Cinfo_t935E3721D062C7CF3DB741A91D425DFE99290384* __this, Func_1_t2BE7F58348C9CC544A8973B3A9E55541DE43C457* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -17057,7 +18266,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_supportsLoadAnchor
 		return;
 	}
 }
-// Method Definition Index: 80218
+// Method Definition Index: 80653
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_supportsEraseAnchorDelegate_m25A4569298598CA2682F6C7DCF9953E0C4F825FE_inline (Cinfo_t935E3721D062C7CF3DB741A91D425DFE99290384* __this, Func_1_t2BE7F58348C9CC544A8973B3A9E55541DE43C457* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -17068,7 +18277,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_supportsEraseAncho
 		return;
 	}
 }
-// Method Definition Index: 80220
+// Method Definition Index: 80655
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_supportsGetSavedAnchorIdsDelegate_m6314B843F350838434A2F8156E0768B176352A81_inline (Cinfo_t935E3721D062C7CF3DB741A91D425DFE99290384* __this, Func_1_t2BE7F58348C9CC544A8973B3A9E55541DE43C457* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -17079,7 +18288,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_supportsGetSavedAn
 		return;
 	}
 }
-// Method Definition Index: 80212
+// Method Definition Index: 80647
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_supportsAsyncCancellation_m4209A908D8C293DAD9F2AFB7157E8004A9E6D96C_inline (Cinfo_t935E3721D062C7CF3DB741A91D425DFE99290384* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -17089,7 +18298,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_supportsAsyncCance
 		return;
 	}
 }
-// Method Definition Index: 80843
+// Method Definition Index: 81278
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t XRResultStatus_get_nativeStatusCode_m58E220BF58FFB6EAEDF2D30F00803726FC23F948_inline (XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941* __this, const RuntimeMethod* method) 
 {
 	{
@@ -17098,7 +18307,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t XRResultStatus_get_native
 		return L_0;
 	}
 }
-// Method Definition Index: 80842
+// Method Definition Index: 81277
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t XRResultStatus_get_statusCode_m2E3CD927B0CCE57E915A7CC4EE384EB84B44D1AA_inline (XRResultStatus_tCC9883C2EC8AE64CE75A3B0BD56DEFB134CEC941* __this, const RuntimeMethod* method) 
 {
 	{
@@ -17107,7 +18316,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t XRResultStatus_get_status
 		return L_0;
 	}
 }
-// Method Definition Index: 80635
+// Method Definition Index: 81070
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR SerializableGuid_tCEABDCED6CD954AC100159BDEFC5D414049C0378 SerializableGuid_get_empty_m4E3F843DBDDCC5A4B19A19FBDF2F9B53EEAA0073_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17123,7 +18332,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR SerializableGuid_tCEABDCED6CD954A
 		return L_0;
 	}
 }
-// Method Definition Index: 80265
+// Method Definition Index: 80700
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_id_m172BEDBF188D121EBFE1FF658328955DA092CC4C_inline (Cinfo_t3DE8D5EB11358AE6FB4373757AE9130372A52718* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -17134,7 +18343,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_id_m172BEDBF188D12
 		return;
 	}
 }
-// Method Definition Index: 80267
+// Method Definition Index: 80702
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_providerType_mB32642C0F151A0CBB6EC9F0F20813B6A61ACF706_inline (Cinfo_t3DE8D5EB11358AE6FB4373757AE9130372A52718* __this, Type_t* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -17145,7 +18354,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_providerType_mB326
 		return;
 	}
 }
-// Method Definition Index: 80269
+// Method Definition Index: 80704
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_subsystemTypeOverride_m741AE5BF88628677B878FCE7DE3A1664C83F54B8_inline (Cinfo_t3DE8D5EB11358AE6FB4373757AE9130372A52718* __this, Type_t* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -17156,7 +18365,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_subsystemTypeOverr
 		return;
 	}
 }
-// Method Definition Index: 80271
+// Method Definition Index: 80706
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_supportsClassification_m95FAE748501A8FD23465071CC4D46497B62BB9BB_inline (Cinfo_t3DE8D5EB11358AE6FB4373757AE9130372A52718* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -17173,7 +18382,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_Invoke_m7126A54DACA72
 	typedef void (*FunctionPointerType) (RuntimeObject*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 45535
+// Method Definition Index: 55271
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Clamp01_mA7E048DBDA832D399A581BE4D6DED9FA44CE0F14_inline (float ___0_value, const RuntimeMethod* method) 
 {
 	bool V_0 = false;
@@ -17227,7 +18436,7 @@ IL_002d:
 		return L_5;
 	}
 }
-// Method Definition Index: 80565
+// Method Definition Index: 81000
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_id_mCDA4BA4F5DEE54D214ED396C2B1C353B4DFC753C_inline (Cinfo_tFF240AD751E63C8F5232A59FB4186E9E55C41891* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -17238,7 +18447,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_id_mCDA4BA4F5DEE54
 		return;
 	}
 }
-// Method Definition Index: 80567
+// Method Definition Index: 81002
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_providerType_m81F03DBA6BBDD6F0838F730C034915A7B6018DC6_inline (Cinfo_tFF240AD751E63C8F5232A59FB4186E9E55C41891* __this, Type_t* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -17249,7 +18458,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_providerType_m81F0
 		return;
 	}
 }
-// Method Definition Index: 80569
+// Method Definition Index: 81004
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_subsystemTypeOverride_mC046F0A9565AF052C1E74528D5C06FC81CF1F181_inline (Cinfo_tFF240AD751E63C8F5232A59FB4186E9E55C41891* __this, Type_t* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -17260,7 +18469,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_subsystemTypeOverr
 		return;
 	}
 }
-// Method Definition Index: 80571
+// Method Definition Index: 81006
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_supportsAverageBrightness_mBB822980343C923A5C581FD71F04A6A55BC122A3_inline (Cinfo_tFF240AD751E63C8F5232A59FB4186E9E55C41891* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -17270,7 +18479,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_supportsAverageBri
 		return;
 	}
 }
-// Method Definition Index: 80573
+// Method Definition Index: 81008
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_supportsAverageColorTemperature_m5323B2372F68CE7AF412BCD1916B6E9C6D77AF2D_inline (Cinfo_tFF240AD751E63C8F5232A59FB4186E9E55C41891* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -17280,7 +18489,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_supportsAverageCol
 		return;
 	}
 }
-// Method Definition Index: 80579
+// Method Definition Index: 81014
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_supportsColorCorrection_m1910CCA57E67041692CE1E8B34BA1407279210CA_inline (Cinfo_tFF240AD751E63C8F5232A59FB4186E9E55C41891* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -17290,7 +18499,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_supportsColorCorre
 		return;
 	}
 }
-// Method Definition Index: 80581
+// Method Definition Index: 81016
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_supportsDisplayMatrix_m77E84E493C00AB52B3857FD6214A9312F6D29844_inline (Cinfo_tFF240AD751E63C8F5232A59FB4186E9E55C41891* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -17300,7 +18509,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_supportsDisplayMat
 		return;
 	}
 }
-// Method Definition Index: 80583
+// Method Definition Index: 81018
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_supportsProjectionMatrix_mF5723A8E9E7D4001AD5112DE59FA088EE5B93CF4_inline (Cinfo_tFF240AD751E63C8F5232A59FB4186E9E55C41891* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -17310,7 +18519,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_supportsProjection
 		return;
 	}
 }
-// Method Definition Index: 80585
+// Method Definition Index: 81020
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_supportsTimestamp_m43A888F359796732AF40EED748C63339CE9B4BDE_inline (Cinfo_tFF240AD751E63C8F5232A59FB4186E9E55C41891* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -17320,7 +18529,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_supportsTimestamp_
 		return;
 	}
 }
-// Method Definition Index: 80587
+// Method Definition Index: 81022
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_supportsCameraConfigurations_m69AC77B8F6AB912B6B49F3D11779CC338D5C24E2_inline (Cinfo_tFF240AD751E63C8F5232A59FB4186E9E55C41891* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -17330,7 +18539,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_supportsCameraConf
 		return;
 	}
 }
-// Method Definition Index: 80589
+// Method Definition Index: 81024
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_supportsCameraImage_m0C44A3361659BA45AC98FFADDA58EB7988F4A65B_inline (Cinfo_tFF240AD751E63C8F5232A59FB4186E9E55C41891* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -17340,7 +18549,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_supportsCameraImag
 		return;
 	}
 }
-// Method Definition Index: 80575
+// Method Definition Index: 81010
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_supportsAverageIntensityInLumens_m6A029948585A70EBE19757F621790793D5A25E25_inline (Cinfo_tFF240AD751E63C8F5232A59FB4186E9E55C41891* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -17350,7 +18559,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_supportsAverageInt
 		return;
 	}
 }
-// Method Definition Index: 80591
+// Method Definition Index: 81026
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_supportsFocusModes_mC7DA5488419AEE23B7120DC615821A6990B5BFDC_inline (Cinfo_tFF240AD751E63C8F5232A59FB4186E9E55C41891* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -17360,7 +18569,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_supportsFocusModes
 		return;
 	}
 }
-// Method Definition Index: 80595
+// Method Definition Index: 81030
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_supportsFaceTrackingAmbientIntensityLightEstimation_mDDB9F6FAA031D2FCCFBCF437576B13E6AD5F652E_inline (Cinfo_tFF240AD751E63C8F5232A59FB4186E9E55C41891* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -17370,7 +18579,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_supportsFaceTracki
 		return;
 	}
 }
-// Method Definition Index: 80597
+// Method Definition Index: 81032
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_supportsFaceTrackingHDRLightEstimation_mC2BCC7CAC78219A209B897E0200E81EF43F72D45_inline (Cinfo_tFF240AD751E63C8F5232A59FB4186E9E55C41891* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -17380,7 +18589,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_supportsFaceTracki
 		return;
 	}
 }
-// Method Definition Index: 80599
+// Method Definition Index: 81034
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_supportsWorldTrackingAmbientIntensityLightEstimation_m6C40F6AB331373E5A7ABB9FB47AEF56CD2861B88_inline (Cinfo_tFF240AD751E63C8F5232A59FB4186E9E55C41891* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -17390,7 +18599,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_supportsWorldTrack
 		return;
 	}
 }
-// Method Definition Index: 80601
+// Method Definition Index: 81036
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_supportsWorldTrackingHDRLightEstimation_m43D86272D708D7884C1E334538B0A4B25D1C200E_inline (Cinfo_tFF240AD751E63C8F5232A59FB4186E9E55C41891* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -17400,7 +18609,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_supportsWorldTrack
 		return;
 	}
 }
-// Method Definition Index: 80577
+// Method Definition Index: 81012
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_supportsCameraGrain_m190714314785A8E1C543FD70872E5E4974107477_inline (Cinfo_tFF240AD751E63C8F5232A59FB4186E9E55C41891* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -17410,7 +18619,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_supportsCameraGrai
 		return;
 	}
 }
-// Method Definition Index: 93648
+// Method Definition Index: 94284
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool SubsystemProvider_get_running_m0331B5275B76BA00ACD2635216B455B599E41420_inline (SubsystemProvider_tE1865B8FE698C81A59AED35E0E536BD53F402455* __this, const RuntimeMethod* method) 
 {
 	{
@@ -17419,7 +18628,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool SubsystemProvider_get_runnin
 		return L_0;
 	}
 }
-// Method Definition Index: 84805
+// Method Definition Index: 85245
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void CompositionLayerManager_set_PassthroughLayerType_mE1D7B94EA9C0C1A7967DA6E851AE6BCB5763604F_inline (Type_t* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17437,7 +18646,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void CompositionLayerManager_set_
 		return;
 	}
 }
-// Method Definition Index: 80969
+// Method Definition Index: 81404
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR TrackableId_t49EAE8AA4B9584E314518723DC22B66496D47AD7 XRFace_get_trackableId_m9FC29FB643FFBAB989AB8179F57CDB52D14737B3_inline (XRFace_t235F951F4AC7CC6A0CA6829CECA05210D64982FB* __this, const RuntimeMethod* method) 
 {
 	{
@@ -17446,7 +18655,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR TrackableId_t49EAE8AA4B9584E31451
 		return L_0;
 	}
 }
-// Method Definition Index: 90792
+// Method Definition Index: 91625
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR AndroidOpenXRFaceSubsystem_t9DCB8E183906E88899FC5209262515BDB9ED3A8F* AndroidOpenXRFaceSubsystem_get_instance_m655A28F328451F88664505529D7F6BC35ADDCCA4_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17461,7 +18670,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR AndroidOpenXRFaceSubsystem_t9DCB8
 		return L_0;
 	}
 }
-// Method Definition Index: 90793
+// Method Definition Index: 91626
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AndroidOpenXRFaceSubsystem_set_instance_m580DD733A29E7AF24DE646BBF36BEED9149B268F_inline (AndroidOpenXRFaceSubsystem_t9DCB8E183906E88899FC5209262515BDB9ED3A8F* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17478,7 +18687,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AndroidOpenXRFaceSubsystem_s
 		return;
 	}
 }
-// Method Definition Index: 90802
+// Method Definition Index: 91635
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR TrackableId_t49EAE8AA4B9584E314518723DC22B66496D47AD7 AndroidOpenXRFaceProvider_get_inwardID_m27F3EAD9E212C3670AF433B0EEDC6224C08BF7C4_inline (AndroidOpenXRFaceProvider_t8E6A90E02807D926411AE1FA3971DA6605A1675E* __this, const RuntimeMethod* method) 
 {
 	{
@@ -17487,7 +18696,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR TrackableId_t49EAE8AA4B9584E31451
 		return L_0;
 	}
 }
-// Method Definition Index: 90803
+// Method Definition Index: 91636
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t AndroidOpenXRFaceProvider_get_eyeTrackingStates_m24834E7192FF106DF049BE5FC6DB64B2E9F59C72_inline (AndroidOpenXRFaceProvider_t8E6A90E02807D926411AE1FA3971DA6605A1675E* __this, const RuntimeMethod* method) 
 {
 	{
@@ -17496,7 +18705,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t AndroidOpenXRFaceProvider
 		return L_0;
 	}
 }
-// Method Definition Index: 81051
+// Method Definition Index: 81486
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_id_mDA1C59B59BB5F9D03D221DA9869977543B70C441_inline (Cinfo_t6A283DE918CC68867B33F673029F5BF7885EDCFD* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -17507,7 +18716,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_id_mDA1C59B59BB5F9
 		return;
 	}
 }
-// Method Definition Index: 81053
+// Method Definition Index: 81488
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_providerType_mF768B68E006C63A92846B1847C5E856957A3E8D4_inline (Cinfo_t6A283DE918CC68867B33F673029F5BF7885EDCFD* __this, Type_t* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -17518,7 +18727,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_providerType_mF768
 		return;
 	}
 }
-// Method Definition Index: 81055
+// Method Definition Index: 81490
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_subsystemTypeOverride_mBF153FFAF78FFFF644E207F4968F54B2DF3173B3_inline (Cinfo_t6A283DE918CC68867B33F673029F5BF7885EDCFD* __this, Type_t* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -17529,7 +18738,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_subsystemTypeOverr
 		return;
 	}
 }
-// Method Definition Index: 80983
+// Method Definition Index: 81418
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t XRFaceBlendShape_get_blendShapeId_mA1E20388F11886FCFB648FEC25E736EDBD750FD1_inline (XRFaceBlendShape_t403DA07D5C73FA8BC6E1C63C1F47045997BD8052* __this, const RuntimeMethod* method) 
 {
 	{
@@ -17538,7 +18747,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t XRFaceBlendShape_get_blen
 		return L_0;
 	}
 }
-// Method Definition Index: 81593
+// Method Definition Index: 82028
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_id_m9DB3FE0C880BFD78AE8D3887A2D55AFD5EA584AF_inline (Cinfo_tF180C651511FB18D2C47400257F248B0B2989A7B* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -17549,7 +18758,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_id_m9DB3FE0C880BFD
 		return;
 	}
 }
-// Method Definition Index: 81595
+// Method Definition Index: 82030
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_providerType_m634F40D7DD2683609CD9C4AA1B8B18076B3DDFF7_inline (Cinfo_tF180C651511FB18D2C47400257F248B0B2989A7B* __this, Type_t* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -17560,7 +18769,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_providerType_m634F
 		return;
 	}
 }
-// Method Definition Index: 81597
+// Method Definition Index: 82032
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_subsystemTypeOverride_m0DB4010C0F4747E655E82EB04ABB03338560017A_inline (Cinfo_tF180C651511FB18D2C47400257F248B0B2989A7B* __this, Type_t* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -17571,7 +18780,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_subsystemTypeOverr
 		return;
 	}
 }
-// Method Definition Index: 81603
+// Method Definition Index: 82038
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_environmentDepthTemporalSmoothingSupportedDelegate_m0E662F7A32BA865FF8900298B746CCEA97D89C4D_inline (Cinfo_tF180C651511FB18D2C47400257F248B0B2989A7B* __this, Func_1_t778056BE8A070F696DB064AC7FBD1F996A928ED2* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -17582,7 +18791,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_environmentDepthTe
 		return;
 	}
 }
-// Method Definition Index: 81605
+// Method Definition Index: 82040
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_environmentDepthImageSupportedDelegate_m900FD3A63A2D0AA8A6D0285F04A64A51A6F42D76_inline (Cinfo_tF180C651511FB18D2C47400257F248B0B2989A7B* __this, Func_1_t778056BE8A070F696DB064AC7FBD1F996A928ED2* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -17593,7 +18802,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_environmentDepthIm
 		return;
 	}
 }
-// Method Definition Index: 81607
+// Method Definition Index: 82042
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_environmentDepthConfidenceImageSupportedDelegate_mE999526C6DE6B80C2E2FCD06D9D52B01358618A2_inline (Cinfo_tF180C651511FB18D2C47400257F248B0B2989A7B* __this, Func_1_t778056BE8A070F696DB064AC7FBD1F996A928ED2* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -17604,7 +18813,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_environmentDepthCo
 		return;
 	}
 }
-// Method Definition Index: 45111
+// Method Definition Index: 54845
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void RenderTextureDescriptor_set_width_m3B2494007BFE3AD4D14403407C9B24F5045E7E10_inline (RenderTextureDescriptor_t69845881CE6437E4E61F92074F2F84079F23FA46* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -17614,7 +18823,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void RenderTextureDescriptor_set_
 		return;
 	}
 }
-// Method Definition Index: 45113
+// Method Definition Index: 54847
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void RenderTextureDescriptor_set_height_m1FE41111472DAA9B5E80FFAF3445004D72A3CFA5_inline (RenderTextureDescriptor_t69845881CE6437E4E61F92074F2F84079F23FA46* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -17624,7 +18833,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void RenderTextureDescriptor_set_
 		return;
 	}
 }
-// Method Definition Index: 45132
+// Method Definition Index: 54866
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void RenderTextureDescriptor_set_dimension_mCE9A4A08454BB2D9DFE3E505EC336FD480078F39_inline (RenderTextureDescriptor_t69845881CE6437E4E61F92074F2F84079F23FA46* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -17634,7 +18843,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void RenderTextureDescriptor_set_
 		return;
 	}
 }
-// Method Definition Index: 45117
+// Method Definition Index: 54851
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void RenderTextureDescriptor_set_volumeDepth_mEF9610D1C14182417A01B7243DEE6B559A13B34D_inline (RenderTextureDescriptor_t69845881CE6437E4E61F92074F2F84079F23FA46* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -17644,7 +18853,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void RenderTextureDescriptor_set_
 		return;
 	}
 }
-// Method Definition Index: 45115
+// Method Definition Index: 54849
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void RenderTextureDescriptor_set_msaaSamples_m6910E09489372746391B14FBAF59A7237539D6C4_inline (RenderTextureDescriptor_t69845881CE6437E4E61F92074F2F84079F23FA46* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -17654,7 +18863,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void RenderTextureDescriptor_set_
 		return;
 	}
 }
-// Method Definition Index: 3758
+// Method Definition Index: 3809
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool IntPtr_op_Equality_m7D9CDCDE9DC2A0C2C614633F4921E90187FAB271_inline (intptr_t ___0_value1, intptr_t ___1_value2, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -17664,7 +18873,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool IntPtr_op_Equality_m7D9CDCDE
 		return (bool)((((intptr_t)L_0) == ((intptr_t)L_1))? 1 : 0);
 	}
 }
-// Method Definition Index: 45557
+// Method Definition Index: 55293
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* __this, float ___0_x, float ___1_y, const RuntimeMethod* method) 
 {
 	{
@@ -17678,7 +18887,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector2__ctor_m9525B79969AFF
 		return;
 	}
 }
-// Method Definition Index: 81719
+// Method Definition Index: 82154
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_id_mCADBFEB62A645F33A8FE7684CE21D11A837FB6F9_inline (Cinfo_t57E1E8AC6F3FC47FFC7506106F86DAAA1A353D6F* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -17689,7 +18898,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_id_mCADBFEB62A645F
 		return;
 	}
 }
-// Method Definition Index: 81721
+// Method Definition Index: 82156
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_providerType_m75AA9217739457DA075AB764BF440217E87A1126_inline (Cinfo_t57E1E8AC6F3FC47FFC7506106F86DAAA1A353D6F* __this, Type_t* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -17700,7 +18909,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_providerType_m75AA
 		return;
 	}
 }
-// Method Definition Index: 81723
+// Method Definition Index: 82158
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_subsystemTypeOverride_m8880B201EBF541B726CA629EF2DBA762E5ACB010_inline (Cinfo_t57E1E8AC6F3FC47FFC7506106F86DAAA1A353D6F* __this, Type_t* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -17711,7 +18920,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_subsystemTypeOverr
 		return;
 	}
 }
-// Method Definition Index: 81725
+// Method Definition Index: 82160
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_supportsHorizontalPlaneDetection_m73E4DE44A091E9B268214E732EFA29174703EEF1_inline (Cinfo_t57E1E8AC6F3FC47FFC7506106F86DAAA1A353D6F* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -17721,7 +18930,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_supportsHorizontal
 		return;
 	}
 }
-// Method Definition Index: 81727
+// Method Definition Index: 82162
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_supportsVerticalPlaneDetection_m989F6D7C88D39981D1DD342DEC887E9DB3E44AF3_inline (Cinfo_t57E1E8AC6F3FC47FFC7506106F86DAAA1A353D6F* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -17731,7 +18940,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_supportsVerticalPl
 		return;
 	}
 }
-// Method Definition Index: 81729
+// Method Definition Index: 82164
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_supportsArbitraryPlaneDetection_m423FEFB76FB81C496A35BB358EF04592C8EE9C10_inline (Cinfo_t57E1E8AC6F3FC47FFC7506106F86DAAA1A353D6F* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -17741,7 +18950,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_supportsArbitraryP
 		return;
 	}
 }
-// Method Definition Index: 81735
+// Method Definition Index: 82170
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_supportsBoundaryVerticesDelegate_m9E4CB5E3145C5691042D4D7EC9D344348DD77060_inline (Cinfo_t57E1E8AC6F3FC47FFC7506106F86DAAA1A353D6F* __this, Func_1_t2BE7F58348C9CC544A8973B3A9E55541DE43C457* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -17752,7 +18961,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_supportsBoundaryVe
 		return;
 	}
 }
-// Method Definition Index: 81737
+// Method Definition Index: 82172
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_supportsClassificationDelegate_m30C061F8E786F4DA4B374B9CAEB2353FE8AA2204_inline (Cinfo_t57E1E8AC6F3FC47FFC7506106F86DAAA1A353D6F* __this, Func_1_t2BE7F58348C9CC544A8973B3A9E55541DE43C457* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -17763,7 +18972,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_supportsClassifica
 		return;
 	}
 }
-// Method Definition Index: 81902
+// Method Definition Index: 82337
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_id_m962E07A26F49D8C32DAEFEC4F9E0F79EBC128533_inline (Cinfo_tC395DCF8065A911EBBE735F59B56243617EE2F54* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -17774,7 +18983,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_id_m962E07A26F49D8
 		return;
 	}
 }
-// Method Definition Index: 81904
+// Method Definition Index: 82339
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_providerType_m5D183591B4A3ECA1EC2AA9015C02DCD1EB1F076F_inline (Cinfo_tC395DCF8065A911EBBE735F59B56243617EE2F54* __this, Type_t* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -17785,7 +18994,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_providerType_m5D18
 		return;
 	}
 }
-// Method Definition Index: 81906
+// Method Definition Index: 82341
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_subsystemTypeOverride_m20C9DAD8677611ACD22689DA249911EEDE46EBF7_inline (Cinfo_tC395DCF8065A911EBBE735F59B56243617EE2F54* __this, Type_t* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -17796,7 +19005,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_subsystemTypeOverr
 		return;
 	}
 }
-// Method Definition Index: 81908
+// Method Definition Index: 82343
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_supportsViewportBasedRaycast_mC7DB604D2E288A145177EC66F8C1DAA50F38693F_inline (Cinfo_tC395DCF8065A911EBBE735F59B56243617EE2F54* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -17806,7 +19015,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_supportsViewportBa
 		return;
 	}
 }
-// Method Definition Index: 81910
+// Method Definition Index: 82345
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_supportsWorldBasedRaycast_m05D5BC11896AED796A6E237BBB98FA4EF3CF17A4_inline (Cinfo_tC395DCF8065A911EBBE735F59B56243617EE2F54* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -17816,7 +19025,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_supportsWorldBased
 		return;
 	}
 }
-// Method Definition Index: 81912
+// Method Definition Index: 82347
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_supportedTrackableTypes_m319BC9C9EB554C35CD40B791917A603D63BEEE0A_inline (Cinfo_tC395DCF8065A911EBBE735F59B56243617EE2F54* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -17826,7 +19035,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_supportedTrackable
 		return;
 	}
 }
-// Method Definition Index: 81914
+// Method Definition Index: 82349
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_supportsTrackedRaycasts_m7E65DAEB9ED0CB4C4C83DB751C1547145949AA41_inline (Cinfo_tC395DCF8065A911EBBE735F59B56243617EE2F54* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -17836,7 +19045,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_supportsTrackedRay
 		return;
 	}
 }
-// Method Definition Index: 43790
+// Method Definition Index: 53512
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Ray_get_origin_m97604A8F180316A410DCD77B7D74D04522FA1BA6_inline (Ray_t2B1742D7958DC05BDC3EFC7461D3593E1430DC00* __this, const RuntimeMethod* method) 
 {
 	{
@@ -17845,7 +19054,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_0;
 	}
 }
-// Method Definition Index: 43792
+// Method Definition Index: 53514
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Ray_get_direction_m21C2D22D3BD4A683BD4DC191AB22DD05F5EC2086_inline (Ray_t2B1742D7958DC05BDC3EFC7461D3593E1430DC00* __this, const RuntimeMethod* method) 
 {
 	{
@@ -17854,7 +19063,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_0;
 	}
 }
-// Method Definition Index: 90912
+// Method Definition Index: 91745
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR AndroidOpenXRSessionSubsystem_t8912D76688205192172362CA2B9A14676513BA0A* AndroidOpenXRSessionSubsystem_get_instance_m90EF45ECC7BA220E28A583C93FFEBE14AA849465_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17869,7 +19078,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR AndroidOpenXRSessionSubsystem_t89
 		return L_0;
 	}
 }
-// Method Definition Index: 90913
+// Method Definition Index: 91746
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AndroidOpenXRSessionSubsystem_set_instance_m9393DBDB375AB4BFB898BB832B63AED9C130BF5C_inline (AndroidOpenXRSessionSubsystem_t8912D76688205192172362CA2B9A14676513BA0A* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17886,7 +19095,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AndroidOpenXRSessionSubsyste
 		return;
 	}
 }
-// Method Definition Index: 82031
+// Method Definition Index: 82468
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_id_m7ABF4746E3D8D5C9F5E845638AB861FFBF665594_inline (Cinfo_t1B9B24C41EB37E2062FF49A3978D5E26D43A5D03* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -17897,7 +19106,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_id_m7ABF4746E3D8D5
 		return;
 	}
 }
-// Method Definition Index: 82033
+// Method Definition Index: 82470
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_providerType_m2B27139CECCAF21A444D7891124893D11B7B6484_inline (Cinfo_t1B9B24C41EB37E2062FF49A3978D5E26D43A5D03* __this, Type_t* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -17908,7 +19117,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_providerType_m2B27
 		return;
 	}
 }
-// Method Definition Index: 82035
+// Method Definition Index: 82472
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_subsystemTypeOverride_m5DD40EFEE5ADFC4A6624E1EF7345F63D66027423_inline (Cinfo_t1B9B24C41EB37E2062FF49A3978D5E26D43A5D03* __this, Type_t* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -17919,7 +19128,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_subsystemTypeOverr
 		return;
 	}
 }
-// Method Definition Index: 82027
+// Method Definition Index: 82464
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_supportsInstall_mA4CF39BDB54C42BC8CBD401F6A77353B59EB074F_inline (Cinfo_t1B9B24C41EB37E2062FF49A3978D5E26D43A5D03* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -17929,7 +19138,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_supportsInstall_mA
 		return;
 	}
 }
-// Method Definition Index: 82029
+// Method Definition Index: 82466
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_supportsMatchFrameRate_mC501E193696EC21EF655C7B789CABFE2D7D2B3E4_inline (Cinfo_t1B9B24C41EB37E2062FF49A3978D5E26D43A5D03* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -17939,7 +19148,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Cinfo_set_supportsMatchFrame
 		return;
 	}
 }
-// Method Definition Index: 10525
+// Method Definition Index: 10710
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Enumerator_get_Current_m8B42D4B2DE853B9D11B997120CD0228D4780E394_gshared_inline (Enumerator_tF5AC6CD19D283FBD724440520CEE68FE2602F7AF* __this, Il2CppFullySharedGenericAny* il2cppRetVal, const RuntimeMethod* method) 
 {
 	const uint32_t SizeOf_T_t010616E3077234188F9BB4FAF369F8571BC5F2E1 = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(InitializedTypeInfo(method->klass)->rgctx_data, 2));
@@ -17951,7 +19160,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Enumerator_get_Current_m8B42
 		return;
 	}
 }
-// Method Definition Index: 43149
+// Method Definition Index: 52859
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Enumerator_get_Current_mF9A198DACCE8ED0DC6FD097825D7A0F82D149DBA_gshared_inline (Enumerator_t82F77221EB09A3A14061DC0C6965526D856BC405* __this, Il2CppFullySharedGenericStruct* il2cppRetVal, const RuntimeMethod* method) 
 {
 	const uint32_t SizeOf_T_tCB2B4AD90EC47251952F0D7CF84CE2365DFB7790 = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(InitializedTypeInfo(method->klass)->rgctx_data, 3));
@@ -17974,7 +19183,7 @@ IL_000a:
 		return;
 	}
 }
-// Method Definition Index: 10476
+// Method Definition Index: 10661
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_mD4F3498FBD3BDD3F03CBCFB38041CBAC9C28CAFC_gshared_inline (List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A* __this, Il2CppFullySharedGenericAny ___0_item, const RuntimeMethod* method) 
 {
 	const uint32_t SizeOf_T_t664E2061A913AF1FEE499655BC64F0FDE10D2A5E = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 9));
@@ -18018,7 +19227,7 @@ IL_0034:
 		return;
 	}
 }
-// Method Definition Index: 43147
+// Method Definition Index: 52857
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Enumerator_MoveNext_mC9099E56E01AB33169AB4EE888BD9A2B752961DE_gshared_inline (Enumerator_t82F77221EB09A3A14061DC0C6965526D856BC405* __this, const RuntimeMethod* method) 
 {
 	const uint32_t SizeOf_T_tCB2B4AD90EC47251952F0D7CF84CE2365DFB7790 = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(InitializedTypeInfo(method->klass)->rgctx_data, 3));
@@ -18066,7 +19275,7 @@ IL_0057:
 		return L_7;
 	}
 }
-// Method Definition Index: 3155
+// Method Definition Index: 3203
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR __Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* Array_Empty_TisIl2CppFullySharedGenericAny_m244E2A51B33F845A2093F0862FBCE502E4FDD868_gshared_inline (const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
@@ -18077,7 +19286,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR __Il2CppFullySharedGenericTypeU5B
 		return L_0;
 	}
 }
-// Method Definition Index: 45974
+// Method Definition Index: 55709
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Awaitable_1_t7F2FEF7F3E53E010671259DFBDCF40FEA65869CE* AwaitableCompletionSource_1_get_Awaitable_m6237326FB8EAB750CFEE60C404CB98C48CFF13A9_gshared_inline (AwaitableCompletionSource_1_t13046545B390F657C439285B31F050D2914038F9* __this, const RuntimeMethod* method) 
 {
 	{
@@ -18086,7 +19295,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Awaitable_1_t7F2FEF7F3E53E0106712
 		return L_0;
 	}
 }
-// Method Definition Index: 62809
+// Method Definition Index: 63213
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void LinkedListNode_1_set_Value_m8C940727DD10CE2EE905B6D321C6961531E4A8F1_gshared_inline (LinkedListNode_1_tB885B6403BB775D7A06ED42A773BC5EB23FDE7E9* __this, Il2CppFullySharedGenericAny ___0_value, const RuntimeMethod* method) 
 {
 	const uint32_t SizeOf_T_tD35F114112C8EBEAD274D7F6267468B20051DAC1 = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0));
@@ -18098,7 +19307,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void LinkedListNode_1_set_Value_m
 		return;
 	}
 }
-// Method Definition Index: 93670
+// Method Definition Index: 94306
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* SubsystemWithProvider_3_get_provider_m963D70D839CE42A2C17A2C183A61C25F0E2C6732_gshared_inline (SubsystemWithProvider_3_t548D9C2A4778C7ADB62496A2A07F8B7563309893* __this, const RuntimeMethod* method) 
 {
 	{
@@ -18107,7 +19316,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* SubsystemWithProvi
 		return L_0;
 	}
 }
-// Method Definition Index: 43110
+// Method Definition Index: 52818
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool NativeArray_1_get_IsCreated_m527A2C3B75C25BFF29D1D9EA88C81172FF4F5A5A_gshared_inline (NativeArray_1_tDB8B8DC66CC8E16ED6D9A8C75D2C1AFC80AC1E18* __this, const RuntimeMethod* method) 
 {
 	{
@@ -18116,7 +19325,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool NativeArray_1_get_IsCreated_
 		return (bool)((((int32_t)((((intptr_t)L_0) == ((intptr_t)((uintptr_t)0)))? 1 : 0)) == ((int32_t)0))? 1 : 0);
 	}
 }
-// Method Definition Index: 90634
+// Method Definition Index: 91467
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool OpenXRUtility_IsOpenXRFeatureEnabled_TisRuntimeObject_mB961F39BD2F1E699100F5CC03A50CDD67DDF5132_gshared_inline (const RuntimeMethod* method) 
 {
 	if (!il2cpp_rgctx_is_initialized(method))
@@ -18125,6 +19334,8 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool OpenXRUtility_IsOpenXRFeatur
 		il2cpp_rgctx_method_init(method);
 	}
 	RuntimeObject* V_0 = NULL;
+	bool V_1 = false;
+	int32_t G_B3_0 = 0;
 	{
 		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/OpenXRUtility.cs:10>
 		OpenXRSettings_tC785370EE9F65516FED2B31400BF71DC84F94B55* L_0;
@@ -18140,7 +19351,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool OpenXRUtility_IsOpenXRFeatur
 		L_3 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_2, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
 		if (!L_3)
 		{
-			goto IL_0025;
+			goto IL_0027;
 		}
 	}
 	{
@@ -18148,15 +19359,29 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool OpenXRUtility_IsOpenXRFeatur
 		NullCheck((OpenXRFeature_tC2F8F480D62C277B2ECDD605F64E45053CD85143*)L_4);
 		bool L_5;
 		L_5 = OpenXRFeature_get_enabled_m958523A02F396C1623F2C7D7292B2E96A26270CD((OpenXRFeature_tC2F8F480D62C277B2ECDD605F64E45053CD85143*)L_4, NULL);
-		return L_5;
+		G_B3_0 = ((int32_t)(L_5));
+		goto IL_0028;
 	}
 
-IL_0025:
+IL_0027:
 	{
-		return (bool)0;
+		G_B3_0 = 0;
+	}
+
+IL_0028:
+	{
+		V_1 = (bool)G_B3_0;
+		goto IL_002b;
+	}
+
+IL_002b:
+	{
+		//<source_info:./Library/PackageCache/com.unity.xr.androidxr-openxr@85a4ea3b26b6/Runtime/OpenXRUtility.cs:12>
+		bool L_6 = V_1;
+		return L_6;
 	}
 }
-// Method Definition Index: 43251
+// Method Definition Index: 52971
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtility_ReadArrayElement_TisIl2CppFullySharedGenericAny_m295186AA082411C57485F8BDB824E4D8AC1C6D93_gshared_inline (void* ___0_source, int32_t ___1_index, Il2CppFullySharedGenericAny* il2cppRetVal, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);

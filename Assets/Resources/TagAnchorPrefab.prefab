@@ -100,9 +100,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CurvedDrawingSurface
   sphereRadius: 4
+  isFull360Sphere: 1
   horizontalAngle: 360
   verticalAngle: 160
-  wrapAroundViewer: 1
   horizontalSegments: 36
   verticalSegments: 24
 --- !u!23 &5746386637815722977
@@ -129,8 +129,7 @@ MeshRenderer:
   m_MeshLodSelectionBias: 0
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
-  m_Materials:
-  - {fileID: 2100000, guid: d3d2c64941dfd9082b96404a6b612f66, type: 2}
+  m_Materials: []
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
