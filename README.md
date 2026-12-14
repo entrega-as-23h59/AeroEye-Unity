@@ -1,0 +1,150 @@
+# AeroEye — VR annotation client
+
+Meta Quest 3 VR client for AeroEye. It plays a live 360° drone feed, tracks AprilTags in the
+video to anchor virtual drawing surfaces, and lets the wearer annotate what they see
+(pen, arrow, circle, rectangle and text boxes). Annotations are streamed to the AeroEye
+backend over WebSocket.
+
+## Requirements
+
+- Unity **6000.3.26f1** (Unity 6.3)
+- Meta Quest 3 / Quest 3S (OpenXR + Meta OpenXR features)
+- Android build support
+- Packages are already pinned in `Packages/manifest.json` (URP, XR Interaction Toolkit,
+  XR Hands, WebRTC, AprilTag, TextMesh Pro, Unified Universal Blur)
+
+## Scenes
+
+| Scene | Purpose |
+| --- | --- |
+| `Assets/Scenes/DroneStreamScene.unity` | Main scene: video stream, tag detection, hand menu, annotations |
+| `Assets/Scenes/BasicScene.unity` | Minimal test scene |
+| `Assets/Scenes/SampleScene.unity` | Unity template scene |
+
+## Running
+
+1. Open the project in the pinned Unity version.
+2. Open `Assets/Scenes/DroneStreamScene.unity`.
+3. Press Play with the XR Device Simulator, or build and run on the headset:
+   `File > Build Settings > Android > Build And Run`.
+
+### Stream and backend endpoints
+
+`Assets/Resources/IntentReceiver.cs` reads these Android intent extras at launch (Android
+builds only) and falls back to the Inspector defaults:
+
+| Extra | Used for |
+| --- | --- |
+| `MOVEMENT_SOCKET_URL` | Camera/player movement WebSocket |
+| `DRAW_SOCKET_URL` | Annotation WebSocket (`.../ws/draw`) |
+| `VIDEO_WEBRTC_URL` | WHEP endpoint for the 360° stream |
+| `LARAVEL_SESSION_TOKEN` | `Authorization: Bearer <token>` on the sockets and WHEP request |
+| `ANOMALY_TYPE` | Anomaly being annotated (shown on the hand toolbox) |
+| `BUSINESS_NAME` | Business / company name (shown on the hand toolbox) |
+| `FACTORY_NAME` | Factory / site name (shown on the hand toolbox) |
+| `MACHINE` | Machine or asset id (shown on the hand toolbox) |
+
+Example launch command:
+
+```bash
+adb shell am start -n com.DefaultCompany.AeroEye \
+  -e VIDEO_WEBRTC_URL http://192.168.1.20:8889/test/whep \
+  -e DRAW_SOCKET_URL ws://192.168.1.20:8080/ws/draw \
+  -e MOVEMENT_SOCKET_URL ws://192.168.1.20:8080/ws/movement \
+  -e LARAVEL_SESSION_TOKEN dev-token \
+  -e ANOMALY_TYPE "Cracked rotor blade" \
+  -e BUSINESS_NAME "AeroEye" \
+  -e FACTORY_NAME "Factory 1" \
+  -e MACHINE "Drone 01"
+```
+
+## Controls
+
+| Input | Action |
+| --- | --- |
+| Right trigger (draw tool) | Draw a freehand stroke |
+| Right trigger (arrow) | Tap the tail, then the head |
+| Right trigger (circle/square) | Tap two opposite corners |
+| Right trigger (text) | Tap two opposite corners, then type |
+| Right trigger (text) on an existing box | Re-open that box and edit its text |
+| Right grip | Undo the last annotation (or cancel the pending one) |
+| Hand menu buttons | Switch tool / color, undo |
+| Toolbox session labels | Show anomaly, business, factory and machine from the launch intent |
+| EXIT button | Finishes the Unity activity and returns to the host Compose app |
+
+### Text boxes
+
+The text tool uses a world-space QWERTY keyboard that is built at runtime and driven by the
+same controller/hand ray as the annotations. This is deliberate: with the Android
+**GameActivity** entry point (the default in Unity 6 for Quest), Unity's
+`TouchScreenKeyboard` is hidden, so the old implementation opened a text box that could
+never be typed into.
+
+- `DONE` commits the text and sends the annotation; `X` undoes the edit (and removes a new
+  empty box).
+- `SHIFT` toggles capitals for one character; the keyboard also has punctuation and numbers.
+- Text boxes are light and translucent with black text so the stream stays visible behind them.
+- A physical/Bluetooth keyboard can always type into the active box (Backspace, Enter and
+  Escape included).
+- If you want the platform keyboard as well, enable `usePlatformKeyboard` on
+  `TagAnnotationPlacer`. The in-world keyboard is controlled by `useInWorldKeyboard` and
+  `keyboardWidthMeters`.
+
+### Annotation payload
+
+Text boxes are sent on the same draw socket as strokes:
+
+```json
+{
+  "tagId": 1,
+  "toolType": "textbox",
+  "colorHex": "#FF0000FF",
+  "width": 0.015,
+  "text": "Rotor damage here",
+  "localCenter": { "x": 0.0, "y": 0.0, "z": 0.0 },
+  "localRotation": { "x": 0.0, "y": 0.0, "z": 0.0, "w": 1.0 },
+  "boxSizeMeters": { "x": 0.3, "y": 0.12 }
+}
+```
+
+Strokes use `toolType: "draw" | "circle" | "square"` plus `localPoints`, arrows use
+`arrow_shaft` / `arrow_head`.
+
+## Project layout
+
+```
+Assets/Resources/
+  AprilTagAnchorManager.cs   tag detection -> anchor transforms
+  TagAnnotationPlacer.cs     tools, drawing, text boxes, WebSocket output
+  AnnotationKeyboard.cs      in-world ray keyboard for text boxes
+  CurvedDrawingSurface.cs    sphere mesh that annotations are projected on
+  LivreStreamReceiver.cs     WHEP/WebRTC 360 video receiver
+  GrabMovementInput.cs       left/right thumbstick movement over the socket
+  IntentReceiver.cs          Android intent extras -> endpoint configuration
+Testing/                     local MediaMTX / ffmpeg test harness (server.ts, socket.ts)
+```
+
+### Session info on the toolbox
+
+Add your own TMP text objects to the hand toolbox and drag them onto `TagAnnotationPlacer`;
+the script fills them at startup from the launch intent:
+
+| Inspector field | Filled with |
+| --- | --- |
+| `anomalyTypeLabel` | `ANOMALY_TYPE` |
+| `businessNameLabel` | `BUSINESS_NAME` |
+| `factoryNameLabel` | `FACTORY_NAME` |
+| `machineLabel` | `MACHINE` |
+| `sessionInfoLabel` | All four on separate labelled lines (optional) |
+
+Empty values render as `—`. Call `RefreshSessionInfo()` if the session changes at runtime.
+For the close button, either drag a uGUI Button into `exitButton` (its onClick is wired
+automatically) or wire `TagAnnotationPlacer.CloseToAnomalies()` manually in the Inspector.
+`CloseToAnomalies()` calls `finish()` on the Unity activity; the Compose app underneath
+(the anomalies page) comes back to the front.
+
+## Repository notes
+
+Build outputs (`run.apk`, `run_*BackUpThisFolder*`, `export_result/`) and Unity caches are
+ignored by `.gitignore` and have been removed from version control. They are regenerated by
+Unity and are never needed to build the project.

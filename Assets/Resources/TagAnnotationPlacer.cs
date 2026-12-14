@@ -68,12 +68,42 @@ public class TagAnnotationPlacer : MonoBehaviour
     [Header("Text Box Tool Settings")]
     [Tooltip("Assign your 9-sliced rounded background sprite for placed text boxes")]
     public Sprite textBoxSprite;
-    public Color textBoxBackgroundColor = new Color(0.10f, 0.12f, 0.16f, 0.90f);
+    [Tooltip("Light, translucent fill so the feed stays visible behind the note")]
+    public Color textBoxFillColor = new Color(0.97f, 0.98f, 1f, 0.50f);
+    [Tooltip("Colour of the annotation text inside a text box")]
+    public Color textBoxTextColor = Color.black;
     public TMP_FontAsset textBoxFont;
-    public float textFontSize = 36f;
-    public float textPaddingPixels = 24f;
+    public float textBoxFontSize = 72f;
+    public float textPaddingPixels = 32f;
     [Tooltip("Pixels per meter for World Space text boxes (higher = crisper text)")]
     public float textPixelsPerMeter = 1000f;
+
+    [Header("VR Text Entry")]
+    [Tooltip("Show a world-space QWERTY keyboard when a text box is created. This does not depend on the platform keyboard, which Quest hides while using the GameActivity entry point.")]
+    public bool useInWorldKeyboard = true;
+    [Tooltip("Also show the in-world keyboard while testing in the Unity Editor (a physical keyboard already types there).")]
+    public bool showInWorldKeyboardInEditor = false;
+    [Tooltip("Open the platform keyboard as well (TouchScreenKeyboard). Useful on desktop/mobile, hidden on Quest.")]
+    public bool usePlatformKeyboard = false;
+    [Tooltip("Total width of the in-world keyboard in meters")]
+    public float keyboardWidthMeters = 0.78f;
+    public Color keyboardKeyColor = new Color(0.16f, 0.18f, 0.23f, 1f);
+    public Color keyboardHoverColor = new Color(0.30f, 0.62f, 1f, 1f);
+    public Color keyboardTextColor = new Color(0.93f, 0.95f, 0.99f, 1f);
+
+    [Header("Session Info Labels (assign TMP texts from your toolbox)")]
+    [Tooltip("Optional toolbox label that receives ANOMALY_TYPE")]
+    public TMP_Text anomalyTypeLabel;
+    [Tooltip("Optional toolbox label that receives BUSINESS_NAME")]
+    public TMP_Text businessNameLabel;
+    [Tooltip("Optional toolbox label that receives FACTORY_NAME")]
+    public TMP_Text factoryNameLabel;
+    [Tooltip("Optional toolbox label that receives MACHINE")]
+    public TMP_Text machineLabel;
+    [Tooltip("Optional single label that receives all four values on separate lines")]
+    public TMP_Text sessionInfoLabel;
+    [Tooltip("Optional EXIT button. Its onClick is wired to CloseToAnomalies() automatically.")]
+    public Button exitButton;
 
     [Header("Undo Keybind (Right Controller Side / Grip Button)")]
     public InputActionProperty undoAction;
@@ -125,9 +155,14 @@ public class TagAnnotationPlacer : MonoBehaviour
     private TextBoxAnnotation activeTextBoxPreview;
     private TextBoxAnnotation editingTextBox;
     private TouchScreenKeyboard systemKeyboard;
+    private AnnotationKeyboard activeKeyboard;
     private string editorTypingBuffer = "";
+    private string editingOriginalText = "";
+
+    private const string TextBoxPlaceholder = "Tap trigger & type...";
 
     private readonly List<GameObject> strokeHistory = new List<GameObject>();
+    private readonly List<TextBoxAnnotation> textBoxes = new List<TextBoxAnnotation>();
 
     private GameObject aimPointerInstance;
     private Renderer aimPointerRenderer;
@@ -143,7 +178,6 @@ public class TagAnnotationPlacer : MonoBehaviour
         public RectTransform canvasRect;
         public Image bgImage;
         public TextMeshProUGUI tmpText;
-        public BoxCollider hitCollider;
         public Vector3 topCenterLocal;
         public Vector3 inwardNormalLocal;
         public Quaternion baseLocalRotation;
@@ -167,8 +201,86 @@ public class TagAnnotationPlacer : MonoBehaviour
         CreateAimPointer();
         RefreshToolVisuals();
 
+        if (exitButton != null)
+        {
+            exitButton.onClick.RemoveListener(CloseToAnomalies);
+            exitButton.onClick.AddListener(CloseToAnomalies);
+        }
+
+        RefreshSessionInfo();
+
         activeDrawServerUrl = ResolveDrawServerUrl();
         await ConnectDrawSocket();
+    }
+
+    /// <summary>
+    /// Copies the values received through the launch intent into the toolbox labels
+    /// assigned in the Inspector. Safe to call again if the session changes.
+    /// </summary>
+    public void RefreshSessionInfo()
+    {
+        SetSessionLabel(anomalyTypeLabel, IntentReceiver.AnomalyType);
+        SetSessionLabel(businessNameLabel, IntentReceiver.BusinessName);
+        SetSessionLabel(factoryNameLabel, IntentReceiver.FactoryName);
+        SetSessionLabel(machineLabel, IntentReceiver.Machine);
+
+        if (sessionInfoLabel != null)
+        {
+            sessionInfoLabel.text =
+                $"ANOMALY: {SessionValue(IntentReceiver.AnomalyType)}\n" +
+                $"BUSINESS: {SessionValue(IntentReceiver.BusinessName)}\n" +
+                $"FACTORY: {SessionValue(IntentReceiver.FactoryName)}\n" +
+                $"MACHINE: {SessionValue(IntentReceiver.Machine)}";
+        }
+
+        if (enableDebugLogs)
+            Debug.Log("[TagPlacer] Toolbox session labels refreshed.");
+    }
+
+    private static void SetSessionLabel(TMP_Text label, string value)
+    {
+        if (label != null)
+            label.text = SessionValue(value);
+    }
+
+    private static string SessionValue(string value)
+    {
+        return string.IsNullOrWhiteSpace(value) ? "—" : value.Trim();
+    }
+
+    /// <summary>
+    /// Closes the Unity activity so the host (Jetpack Compose) app comes back to the front
+    /// on its anomalies page. Also wired to the EXIT button in the hand toolbox.
+    /// </summary>
+    public void CloseToAnomalies()
+    {
+        Debug.Log("[TagPlacer] Exiting Unity and returning to the anomalies page.");
+
+#if UNITY_ANDROID && !UNITY_EDITOR
+        try
+        {
+            using (AndroidJavaClass unityPlayer = new AndroidJavaClass("com.unity3d.player.UnityPlayer"))
+            {
+                AndroidJavaObject activity = unityPlayer.GetStatic<AndroidJavaObject>("currentActivity");
+                if (activity != null)
+                {
+                    AndroidJavaRunnable finishOnUiThread = new AndroidJavaRunnable(() => activity.Call("finish"));
+                    activity.Call("runOnUiThread", finishOnUiThread);
+                    return;
+                }
+            }
+        }
+        catch (System.Exception ex)
+        {
+            Debug.LogWarning($"[TagPlacer] Could not close the Unity activity: {ex.Message}");
+        }
+
+        Application.Quit();
+#elif UNITY_EDITOR
+        UnityEditor.EditorApplication.isPlaying = false;
+#else
+        Application.Quit();
+#endif
     }
 
     // --- PUBLIC UI METHODS FOR TOOL SELECTION ---
@@ -265,12 +377,6 @@ public class TagAnnotationPlacer : MonoBehaviour
             ApplyLineColor(shapePreviewLine, activeDrawColor);
         }
 
-        if (editingTextBox != null && editingTextBox.tmpText != null)
-        {
-            editingTextBox.textColor = activeDrawColor;
-            editingTextBox.tmpText.color = activeDrawColor;
-        }
-
         if (enableDebugLogs)
             Debug.Log($"[TagPlacer] 🎨 Brush color changed to #{ColorUtility.ToHtmlStringRGB(activeDrawColor)}");
     }
@@ -322,6 +428,8 @@ public class TagAnnotationPlacer : MonoBehaviour
             currentLine = null;
             currentAnchor = null;
         }
+
+        textBoxes.RemoveAll(box => box == null || box.rootObj == null || box.rootObj == lastStroke);
 
         Destroy(lastStroke);
 
@@ -449,6 +557,13 @@ public class TagAnnotationPlacer : MonoBehaviour
             UndoLastStroke();
         }
 
+        // While the text keyboard is open the right-hand ray types instead of drawing.
+        if (activeKeyboard != null)
+        {
+            UpdateKeyboardPointer();
+            return;
+        }
+
         if (triggerAction.action == null || rightHandRayOrigin == null) return;
 
         bool pointingAtUI = IsPointerOverHandMenu();
@@ -467,6 +582,20 @@ public class TagAnnotationPlacer : MonoBehaviour
 
         bool isPressed = triggerAction.action.IsPressed();
         bool justPressed = triggerAction.action.WasPressedThisFrame();
+
+        // Text tool: pointing at a finished note selects it for editing instead of
+        // starting another box. Only boxes that were already finalized are considered.
+        if (activeTool == AnnotationTool.Text && !isPlacingTextBox &&
+            TryGetTextBoxUnderRay(rightHandRayOrigin.position, rightHandRayOrigin.forward,
+                out TextBoxAnnotation hoveredBox, out Vector3 boxHitPoint))
+        {
+            UpdateAimPointer(true, boxHitPoint, -rightHandRayOrigin.forward, hoveredBox.rootObj.layer);
+
+            if (justPressed)
+                OpenTextBoxForEdit(hoveredBox);
+
+            return;
+        }
 
         if (Physics.Raycast(rightHandRayOrigin.position, rightHandRayOrigin.forward, out RaycastHit hit, 15f, drawingSurfaceMask))
         {
@@ -583,7 +712,9 @@ public class TagAnnotationPlacer : MonoBehaviour
                 textBoxAnchor = null;
                 isPlacingTextBox = false;
 
-                // Open VR keyboard immediately so user can type into the new rounded box
+                textBoxes.Add(finalizedBox);
+
+                // Open text entry immediately so the user can type into the new rounded box
                 OpenKeyboardForTextBox(finalizedBox);
 
                 if (enableDebugLogs)
@@ -620,7 +751,7 @@ public class TagAnnotationPlacer : MonoBehaviour
         Image bgImage = bgObj.AddComponent<Image>();
         bgImage.sprite = textBoxSprite;
         bgImage.type = Image.Type.Sliced; // Keeps rounded corners crisp at any box width/height
-        bgImage.color = textBoxBackgroundColor;
+        bgImage.color = textBoxFillColor;
 
         // TextMeshProUGUI child with word-wrapping enabled
         GameObject textObj = new GameObject("Label");
@@ -634,13 +765,14 @@ public class TagAnnotationPlacer : MonoBehaviour
         textRect.offsetMax = new Vector2(-textPaddingPixels, -textPaddingPixels);
 
         TextMeshProUGUI tmp = textObj.AddComponent<TextMeshProUGUI>();
-        if (textBoxFont != null) tmp.font = textBoxFont;
-        tmp.fontSize = textFontSize;
-        tmp.color = activeDrawColor;
+        TMP_FontAsset font = textBoxFont != null ? textBoxFont : TMP_Settings.defaultFontAsset;
+        if (font != null) tmp.font = font;
+        tmp.fontSize = textBoxFontSize;
+        tmp.color = textBoxTextColor;
         tmp.textWrappingMode = TextWrappingModes.Normal;
         tmp.overflowMode = TextOverflowModes.Overflow;
         tmp.alignment = TextAlignmentOptions.TopLeft;
-        tmp.text = "Tap trigger & type...";
+        tmp.text = TextBoxPlaceholder;
 
         return new TextBoxAnnotation
         {
@@ -649,7 +781,7 @@ public class TagAnnotationPlacer : MonoBehaviour
             canvasRect = canvasRect,
             bgImage = bgImage,
             tmpText = tmp,
-            textColor = activeDrawColor
+            textColor = textBoxTextColor
         };
     }
 
@@ -675,7 +807,7 @@ public class TagAnnotationPlacer : MonoBehaviour
         Vector3 horiz1 = (u1 - up * Vector3.Dot(u1, up)).normalized;
         Vector3 horiz2 = (u2 - up * Vector3.Dot(u2, up)).normalized;
         float horizAngleRad = Vector3.Angle(horiz1, horiz2) * Mathf.Deg2Rad;
-        float widthMeters = Mathf.Max(0.08f, horizAngleRad * radius);
+        float widthMeters = Mathf.Max(0.15f, horizAngleRad * radius);
 
         Vector3 vert1 = (u1 - right * Vector3.Dot(u1, right)).normalized;
         Vector3 vert2 = (u2 - right * Vector3.Dot(u2, right)).normalized;
@@ -726,101 +858,329 @@ public class TagAnnotationPlacer : MonoBehaviour
     private void OpenKeyboardForTextBox(TextBoxAnnotation box)
     {
         editingTextBox = box;
-        if (box.tmpText.text == "Tap trigger & type...")
+        if (box.tmpText.text == TextBoxPlaceholder)
             box.tmpText.text = "";
 
         editorTypingBuffer = box.tmpText.text;
+        editingOriginalText = editorTypingBuffer;
         RecalculateTextBoxVerticalFit(box);
 
-        // Opens the native Meta Quest 3 virtual keyboard on headset
-        systemKeyboard = TouchScreenKeyboard.Open(
-            editorTypingBuffer,
-            TouchScreenKeyboardType.Default,
-            autocorrection: true,
-            multiline: true,
-            secure: false,
-            alert: false,
-            textPlaceholder: "Enter annotation text..."
-        );
+        AttachHardwareTextInput();
+
+        // 1. Preferred: in-world keyboard driven by the same ray as the annotations.
+        //    Quest hides the platform keyboard when the app uses the GameActivity entry point.
+        bool allowVirtualKeyboard = useInWorldKeyboard &&
+            (!Application.isEditor || showInWorldKeyboardInEditor);
+
+        if (allowVirtualKeyboard)
+        {
+            Transform view = ResolveViewTransform();
+
+            activeKeyboard = AnnotationKeyboard.Create(
+                view,
+                lineMaterial,
+                textBoxFont != null ? textBoxFont : TMP_Settings.defaultFontAsset,
+                keyboardKeyColor,
+                keyboardHoverColor,
+                keyboardTextColor,
+                keyboardWidthMeters,
+                editorTypingBuffer);
+
+            activeKeyboard.TextChanged += OnKeyboardTextChanged;
+            activeKeyboard.Done += OnKeyboardDone;
+            activeKeyboard.Cancel += OnKeyboardCancel;
+        }
+
+        // 2. Optional platform keyboard (desktop / touch devices).
+        if (usePlatformKeyboard && TouchScreenKeyboard.isSupported)
+        {
+            systemKeyboard = TouchScreenKeyboard.Open(
+                editorTypingBuffer,
+                TouchScreenKeyboardType.Default,
+                autocorrection: true,
+                multiline: true,
+                secure: false,
+                alert: false,
+                textPlaceholder: "Enter annotation text..."
+            );
+        }
+    }
+
+    private Transform ResolveViewTransform()
+    {
+        if (Camera.main != null)
+            return Camera.main.transform;
+
+        if (rightHandRayOrigin != null)
+        {
+            // In XR the head camera lives in the same rig as the hand ray origin.
+            Camera[] cameras = rightHandRayOrigin.root.GetComponentsInChildren<Camera>(true);
+            foreach (Camera cam in cameras)
+            {
+                if (cam.isActiveAndEnabled)
+                    return cam.transform;
+            }
+
+            return rightHandRayOrigin;
+        }
+
+        return null;
+    }
+
+    private void OpenTextBoxForEdit(TextBoxAnnotation box)
+    {
+        if (box == null || editingTextBox != null) return;
+
+        if (enableDebugLogs)
+            Debug.Log($"[TagPlacer] ✏️ Editing text box on '{(box.anchor != null ? box.anchor.name : "?")}'.");
+
+        OpenKeyboardForTextBox(box);
+    }
+
+    /// <summary>
+    /// True when the ray crosses the flat rectangle of a finished text box. This is done in
+    /// the box's local space instead of with a collider so notes never block drawing or the
+    /// two-click placement raycasts.
+    /// </summary>
+    private bool TryGetTextBoxUnderRay(
+        Vector3 worldOrigin,
+        Vector3 worldDirection,
+        out TextBoxAnnotation hitBox,
+        out Vector3 hitPoint)
+    {
+        hitBox = null;
+        hitPoint = Vector3.zero;
+        float bestDistance = float.MaxValue;
+
+        for (int i = textBoxes.Count - 1; i >= 0; i--)
+        {
+            TextBoxAnnotation box = textBoxes[i];
+            if (box == null || box.rootObj == null || box.canvasRect == null)
+            {
+                textBoxes.RemoveAt(i);
+                continue;
+            }
+
+            Transform boxTransform = box.rootObj.transform;
+            Vector3 localOrigin = boxTransform.InverseTransformPoint(worldOrigin);
+            Vector3 localDirection = boxTransform.InverseTransformDirection(worldDirection);
+
+            if (Mathf.Abs(localDirection.z) < 0.00001f) continue;
+
+            float distanceAlongRay = -localOrigin.z / localDirection.z;
+            if (distanceAlongRay <= 0f) continue;
+
+            Vector3 localPoint = localOrigin + localDirection * distanceAlongRay;
+            Vector2 size = box.canvasRect.sizeDelta;
+
+            // The RectTransform pivot sits at the top-centre, so the rect is
+            // x in [-w/2, w/2] and y in [-h, 0].
+            if (localPoint.x < -size.x * 0.5f || localPoint.x > size.x * 0.5f) continue;
+            if (localPoint.y < -size.y || localPoint.y > 0f) continue;
+
+            Vector3 worldPoint = boxTransform.TransformPoint(localPoint);
+            float distance = Vector3.Distance(worldOrigin, worldPoint);
+
+            if (distance < bestDistance)
+            {
+                bestDistance = distance;
+                hitBox = box;
+                hitPoint = worldPoint;
+            }
+        }
+
+        return hitBox != null;
+    }
+
+    private void UpdateKeyboardPointer()
+    {
+        if (activeKeyboard == null || rightHandRayOrigin == null) return;
+
+        Vector3 origin = rightHandRayOrigin.position;
+        Vector3 direction = rightHandRayOrigin.forward;
+
+        bool overKey = activeKeyboard.UpdateHover(origin, direction, out Vector3 hitPoint);
+        UpdateAimPointer(overKey, hitPoint, -direction, 0);
+
+        if (triggerAction.action != null && triggerAction.action.WasPressedThisFrame())
+        {
+            activeKeyboard.PressHoveredKey();
+        }
+    }
+
+    private void OnKeyboardTextChanged()
+    {
+        if (editingTextBox == null || activeKeyboard == null) return;
+
+        editorTypingBuffer = activeKeyboard.Text;
+        ApplyTypedText(editorTypingBuffer);
+    }
+
+    private void OnKeyboardDone()
+    {
+        CloseKeyboardEditing(sendFinalPayload: true);
+    }
+
+    private void OnKeyboardCancel()
+    {
+        CancelKeyboardEditing();
+    }
+
+    private void AttachHardwareTextInput()
+    {
+        if (Keyboard.current == null) return;
+        Keyboard.current.onTextInput -= OnHardwareTextInput;
+        Keyboard.current.onTextInput += OnHardwareTextInput;
+    }
+
+    private void DetachHardwareTextInput()
+    {
+        if (Keyboard.current == null) return;
+        Keyboard.current.onTextInput -= OnHardwareTextInput;
+    }
+
+    // Physical / Bluetooth keyboards, on any platform. Control keys are polled in Update so
+    // Backspace, Enter and Escape never depend on the text-input callback.
+    private void OnHardwareTextInput(char c)
+    {
+        if (editingTextBox == null || char.IsControl(c)) return;
+        if (editorTypingBuffer.Length >= AnnotationKeyboard.MaxTextLength) return;
+
+        editorTypingBuffer += c;
+        PushTypingBuffer();
     }
 
     private void UpdateActiveTextBoxKeyboard()
     {
         if (editingTextBox == null) return;
 
-        // 1. Meta Quest 3 native virtual keyboard
+        bool changed = false;
+        Keyboard keyboard = Keyboard.current;
+
+        if (keyboard != null)
+        {
+            if (keyboard.escapeKey.wasPressedThisFrame)
+            {
+                CancelKeyboardEditing();
+                return;
+            }
+
+            if (keyboard.backspaceKey.wasPressedThisFrame && editorTypingBuffer.Length > 0)
+            {
+                editorTypingBuffer = editorTypingBuffer.Substring(0, editorTypingBuffer.Length - 1);
+                changed = true;
+            }
+
+            if ((keyboard.enterKey.wasPressedThisFrame || keyboard.numpadEnterKey.wasPressedThisFrame) &&
+                editorTypingBuffer.Length < AnnotationKeyboard.MaxTextLength)
+            {
+                editorTypingBuffer += "\n";
+                changed = true;
+            }
+        }
+
         if (systemKeyboard != null)
         {
-            if (editingTextBox.tmpText.text != systemKeyboard.text)
+            string platformText = systemKeyboard.text ?? "";
+            if (platformText != editorTypingBuffer)
             {
-                editingTextBox.tmpText.text = systemKeyboard.text;
-                RecalculateTextBoxVerticalFit(editingTextBox);
+                editorTypingBuffer = platformText;
+                changed = true;
             }
 
             if (systemKeyboard.status == TouchScreenKeyboard.Status.Done ||
                 systemKeyboard.status == TouchScreenKeyboard.Status.Canceled ||
                 systemKeyboard.status == TouchScreenKeyboard.Status.LostFocus)
             {
-                CloseKeyboardEditing(sendFinalPayload: true);
+                bool canceled = systemKeyboard.status == TouchScreenKeyboard.Status.Canceled;
+                systemKeyboard = null;
+
+                if (canceled)
+                    CancelKeyboardEditing();
+                else
+                    CloseKeyboardEditing(sendFinalPayload: true);
+                return;
             }
+        }
+
+        if (changed) PushTypingBuffer();
+    }
+
+    private void PushTypingBuffer()
+    {
+        if (activeKeyboard != null)
+        {
+            // Keep the in-world keyboard's own buffer in sync with a physical keyboard.
+            activeKeyboard.SetText(editorTypingBuffer);
             return;
         }
 
-        // 2. Desktop / Unity Editor physical keyboard fallback so you can test typing without a headset
-#if UNITY_EDITOR
-        if (Keyboard.current != null)
+        ApplyTypedText(editorTypingBuffer);
+    }
+
+    private void ApplyTypedText(string text)
+    {
+        if (editingTextBox == null) return;
+
+        editingTextBox.tmpText.text = text;
+        RecalculateTextBoxVerticalFit(editingTextBox);
+    }
+
+    private void CancelKeyboardEditing()
+    {
+        if (editingTextBox != null)
         {
-            foreach (char c in Input.inputString)
-            {
-                if (c == '\b') // Backspace
-                {
-                    if (editorTypingBuffer.Length > 0)
-                        editorTypingBuffer = editorTypingBuffer.Substring(0, editorTypingBuffer.Length - 1);
-                }
-                else if (c == '\n' || c == '\r') // Enter
-                {
-                    editorTypingBuffer += "\n";
-                }
-                else
-                {
-                    editorTypingBuffer += c;
-                }
-            }
+            editingTextBox.tmpText.text = editingOriginalText;
 
-            if (editingTextBox.tmpText.text != editorTypingBuffer)
+            // A brand-new box that was never typed into should not be left behind.
+            if (string.IsNullOrWhiteSpace(editingOriginalText))
             {
-                editingTextBox.tmpText.text = editorTypingBuffer;
-                RecalculateTextBoxVerticalFit(editingTextBox);
-            }
-
-            if (Keyboard.current.escapeKey.wasPressedThisFrame)
-            {
-                CloseKeyboardEditing(sendFinalPayload: true);
+                strokeHistory.Remove(editingTextBox.rootObj);
+                textBoxes.Remove(editingTextBox);
+                Destroy(editingTextBox.rootObj);
+                editingTextBox = null;
             }
         }
-#endif
+
+        CloseKeyboardEditing(sendFinalPayload: false);
     }
 
     private void CloseKeyboardEditing(bool sendFinalPayload)
     {
+        DestroyActiveKeyboard();
+        DetachHardwareTextInput();
+        systemKeyboard = null;
+
         if (editingTextBox == null) return;
 
-        if (sendFinalPayload)
-        {
-            if (string.IsNullOrWhiteSpace(editingTextBox.tmpText.text))
-            {
-                // Remove empty text boxes cleanly
-                strokeHistory.Remove(editingTextBox.rootObj);
-                Destroy(editingTextBox.rootObj);
-            }
-            else
-            {
-                SendCompletedTextBox(editingTextBox);
-            }
-        }
-
-        systemKeyboard = null;
+        TextBoxAnnotation box = editingTextBox;
         editingTextBox = null;
+
+        if (!sendFinalPayload) return;
+
+        if (string.IsNullOrWhiteSpace(box.tmpText.text))
+        {
+            // Remove empty text boxes cleanly
+            strokeHistory.Remove(box.rootObj);
+            textBoxes.Remove(box);
+            Destroy(box.rootObj);
+        }
+        else if (box.tmpText.text != editingOriginalText)
+        {
+            // Re-sending an unchanged note would just duplicate it on the server.
+            SendCompletedTextBox(box);
+        }
+    }
+
+    private void DestroyActiveKeyboard()
+    {
+        if (activeKeyboard == null) return;
+
+        activeKeyboard.TextChanged -= OnKeyboardTextChanged;
+        activeKeyboard.Done -= OnKeyboardDone;
+        activeKeyboard.Cancel -= OnKeyboardCancel;
+        Destroy(activeKeyboard.gameObject);
+        activeKeyboard = null;
     }
 
     private void CancelPendingTextBox()
@@ -1398,6 +1758,9 @@ public class TagAnnotationPlacer : MonoBehaviour
 
     private async void OnDestroy()
     {
+        DestroyActiveKeyboard();
+        DetachHardwareTextInput();
+
         if (aimPointerInstance != null) Destroy(aimPointerInstance);
         if (arrowPreviewObj != null) Destroy(arrowPreviewObj);
         if (shapePreviewObj != null) Destroy(shapePreviewObj);
