@@ -887,8 +887,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::IntentReceiver
   defaultMovementSocketUrl: ws://aeroeye-socket.redylab.dpdns.org/ws/movement
   defaultDrawSocketUrl: ws://aeroeye-socket.redylab.dpdns.org/ws/draw
-  defaultVideoWebrtcUrl: http://aeroeye-video.redylab.dpdns.org/test/whep
+  defaultVideoWebrtcUrl: http://aeroeye-video.redylab.dpdns.org/cam360/whep
   defaultLaravelSessionToken: default-token-from-unity
+  sessionTokenQueryParam: session_token
   defaultAnomalyType: Cracked rotor blade
   defaultBusinessName: AeroEye
   defaultFactoryName: Factory 1

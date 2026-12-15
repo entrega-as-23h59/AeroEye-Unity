@@ -38,11 +38,16 @@ builds only) and falls back to the Inspector defaults:
 | `MOVEMENT_SOCKET_URL` | Camera/player movement WebSocket |
 | `DRAW_SOCKET_URL` | Annotation WebSocket (`.../ws/draw`) |
 | `VIDEO_WEBRTC_URL` | WHEP endpoint for the 360° stream |
-| `LARAVEL_SESSION_TOKEN` | `Authorization: Bearer <token>` on the sockets and WHEP request |
+| `LARAVEL_SESSION_TOKEN` | **Required for the sockets.** Sent as `Authorization: Bearer <token>` and as the `session_token` query parameter on the movement and draw WebSocket URLs; also used on the WHEP request |
 | `ANOMALY_TYPE` | Anomaly being annotated (shown on the hand toolbox) |
 | `BUSINESS_NAME` | Business / company name (shown on the hand toolbox) |
 | `FACTORY_NAME` | Factory / site name (shown on the hand toolbox) |
 | `MACHINE` | Machine or asset id (shown on the hand toolbox) |
+
+On Android builds the token must come from the intent: the movement and draw sockets are
+**not connected** when it is missing (the editor keeps using its Inspector fallback token).
+The query parameter name is configurable on `IntentReceiver` (`sessionTokenQueryParam`,
+default `session_token`).
 
 Example launch command:
 

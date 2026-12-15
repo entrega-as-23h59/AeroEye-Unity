@@ -48,26 +48,32 @@ public class GrabMovementInput : MonoBehaviour
 
     private async Task ConnectWebSocket()
     {
+        // The session token is required: without it the server rejects the handshake.
+        if (!IntentReceiver.HasSessionToken)
+        {
+            Debug.LogError("[Movement] No session token from the launch intent. Movement socket not connected.");
+            return;
+        }
+
         cts = new CancellationTokenSource();
         webSocket = new ClientWebSocket();
 
-        // Attach the Laravel session token as a Bearer header
-        if (!string.IsNullOrEmpty(IntentReceiver.LaravelSessionToken))
-        {
-            webSocket.Options.SetRequestHeader(
-                "Authorization",
-                $"Bearer {IntentReceiver.LaravelSessionToken}"
-            );
-        }
+        // Attach the session token as a Bearer header and as a query parameter.
+        webSocket.Options.SetRequestHeader(
+            "Authorization",
+            $"Bearer {IntentReceiver.LaravelSessionToken}"
+        );
+
+        string authenticatedUrl = IntentReceiver.BuildAuthenticatedUrl(activeServerUrl);
 
         try
         {
-            await webSocket.ConnectAsync(new Uri(activeServerUrl), cts.Token);
-            Debug.Log($"🟢 Connected to WebSocket: {activeServerUrl}");
+            await webSocket.ConnectAsync(new Uri(authenticatedUrl), cts.Token);
+            Debug.Log($"🟢 Connected to movement WebSocket: {activeServerUrl}");
         }
         catch (Exception ex)
         {
-            Debug.LogWarning($"🔴 WebSocket connection failed: {ex.Message}");
+            Debug.LogWarning($"🔴 Movement WebSocket connection failed: {ex.Message}");
         }
     }
 

@@ -489,20 +489,26 @@ public class TagAnnotationPlacer : MonoBehaviour
 
     private async Task ConnectDrawSocket()
     {
+        // The session token is required: without it the server rejects the handshake.
+        if (!IntentReceiver.HasSessionToken)
+        {
+            Debug.LogError("[TagPlacer] No session token from the launch intent. Draw socket not connected.");
+            return;
+        }
+
         cts = new CancellationTokenSource();
         drawSocket = new ClientWebSocket();
 
-        if (!string.IsNullOrEmpty(IntentReceiver.LaravelSessionToken))
-        {
-            drawSocket.Options.SetRequestHeader(
-                "Authorization",
-                $"Bearer {IntentReceiver.LaravelSessionToken}"
-            );
-        }
+        drawSocket.Options.SetRequestHeader(
+            "Authorization",
+            $"Bearer {IntentReceiver.LaravelSessionToken}"
+        );
+
+        string authenticatedUrl = IntentReceiver.BuildAuthenticatedUrl(activeDrawServerUrl);
 
         try
         {
-            await drawSocket.ConnectAsync(new Uri(activeDrawServerUrl), cts.Token);
+            await drawSocket.ConnectAsync(new Uri(authenticatedUrl), cts.Token);
             if (enableDebugLogs)
                 Debug.Log($"🟢 [TagPlacer] Connected to Draw WebSocket: {activeDrawServerUrl}");
         }

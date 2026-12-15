@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 
 public class IntentReceiver : MonoBehaviour
@@ -7,6 +8,10 @@ public class IntentReceiver : MonoBehaviour
     public string defaultDrawSocketUrl = "ws://192.168.1.100:8080/ws/draw";
     public string defaultVideoWebrtcUrl = "http://192.168.1.100:8889/mystream/whep";
     public string defaultLaravelSessionToken = "dev-editor-session-token";
+
+    [Header("Session Auth")]
+    [Tooltip("Query parameter name used to pass the session token on the WebSocket URLs")]
+    public string sessionTokenQueryParam = "session_token";
 
     [Header("Session Context (overridden by intent extras on Android)")]
     public string defaultAnomalyType = "Cracked rotor blade";
@@ -18,6 +23,9 @@ public class IntentReceiver : MonoBehaviour
     public static string DrawSocketUrl { get; private set; }
     public static string VideoWebrtcUrl { get; private set; }
     public static string LaravelSessionToken { get; private set; }
+    public static string SessionTokenQueryParam { get; private set; } = "session_token";
+
+    public static bool HasSessionToken => !string.IsNullOrWhiteSpace(LaravelSessionToken);
 
     // Session context shown in the hand toolbox.
     public static string AnomalyType { get; private set; }
@@ -39,8 +47,15 @@ public class IntentReceiver : MonoBehaviour
         BusinessName = defaultBusinessName;
         FactoryName = defaultFactoryName;
         Machine = defaultMachine;
+        SessionTokenQueryParam = string.IsNullOrWhiteSpace(sessionTokenQueryParam)
+            ? "session_token"
+            : sessionTokenQueryParam.Trim();
 
 #if UNITY_ANDROID && !UNITY_EDITOR
+        // A build must get the token from the host app. The Inspector fallback is only for
+        // the editor, so a missing intent extra really means "not authenticated".
+        LaravelSessionToken = "";
+
         try
         {
             using (AndroidJavaClass unityPlayer = new AndroidJavaClass("com.unity3d.player.UnityPlayer"))
@@ -72,6 +87,9 @@ public class IntentReceiver : MonoBehaviour
                     Machine = intent.Call<string>("getStringExtra", "MACHINE");
             }
 
+            if (!HasSessionToken)
+                Debug.LogError("[Auth] No LARAVEL_SESSION_TOKEN intent extra. Movement and draw sockets will not connect.");
+
             Debug.Log($"[Auth] Session config | Movement: {MovementSocketUrl} | WebRTC: {VideoWebrtcUrl} | Token len: {LaravelSessionToken?.Length ?? 0}");
             Debug.Log($"[Session] Anomaly: '{AnomalyType}' | Business: '{BusinessName}' | Factory: '{FactoryName}' | Machine: '{Machine}'");
         }
@@ -80,5 +98,21 @@ public class IntentReceiver : MonoBehaviour
             Debug.LogError($"[Auth] Failed to read Intent extras: {ex.Message}");
         }
 #endif
+    }
+
+    /// <summary>
+    /// Appends the session token as a query parameter (the Authorization header is also set
+    /// by the sockets). Servers that authenticate the WebSocket upgrade can read it from
+    /// either place. Returns the URL unchanged when there is no token.
+    /// </summary>
+    public static string BuildAuthenticatedUrl(string url)
+    {
+        if (string.IsNullOrWhiteSpace(url) || !HasSessionToken)
+            return url;
+
+        string separator = url.Contains("?") ? "&" : "?";
+        return url + separator
+            + Uri.EscapeDataString(SessionTokenQueryParam)
+            + "=" + Uri.EscapeDataString(LaravelSessionToken);
     }
 }
