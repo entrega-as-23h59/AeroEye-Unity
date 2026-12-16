@@ -115,6 +115,22 @@ Text boxes are sent on the same draw socket as strokes:
 Strokes use `toolType: "draw" | "circle" | "square"` plus `localPoints`, arrows use
 `arrow_shaft` / `arrow_head`.
 
+## AprilTag anchoring
+
+The drawing sphere never moves away from the wearer. `AprilTagAnchorManager` keeps each
+`Anchor_Tag_<id>` on a sphere whose centre is the viewer (`Camera.main`, with a fallback to
+the head/screen camera). A detection only changes:
+
+- **rotation** — the tag's up axis sets the roll around the radial direction,
+- **scale** — the sphere radius follows the tag's estimated distance, so annotations keep
+  the same apparent size as the tag (`panelDistanceMeters` is the distance that maps to
+  scale 1; `minAnchorScale`/`maxAnchorScale` clamp it).
+
+Anchors whose tag is out of view are re-pinned to the viewer every frame, so the sphere
+stays centred even when tracking is lost. Tunables are in the Inspector on
+`AprilTagAnchorManager` (`viewerTransform`, `scaleWithTagDistance`, `panelDistanceMeters`,
+`minAnchorScale`, `maxAnchorScale`, `scaleSmoothSpeed`).
+
 ## Project layout
 
 ```
