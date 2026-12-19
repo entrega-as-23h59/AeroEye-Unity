@@ -110,6 +110,12 @@ with the existing text. Press `Enter` (submit) or `Hide` (close) to commit; an u
 note is not re-sent and an empty new box is removed. While the keyboard is open the right
 hand ray belongs to the keyboard, so the drawing tools are paused until it closes.
 
+`TagAnnotationPlacer` also restyles the keyboard at runtime into a light theme (white keys,
+dark letters, blue press state, light panel) and hides the sample's grab/scale handles,
+which are pink in URP and need grab interactors the rig does not have. Colors are in the
+Inspector under **Spatial Keyboard Theme**; `applySpatialKeyboardTheme` switches the restyle
+off. Enter is forced to submit and close the keyboard (`submitOnEnter` / `closeOnSubmit`).
+
 Text boxes are light and translucent with black text so the stream stays visible behind
 them.
 

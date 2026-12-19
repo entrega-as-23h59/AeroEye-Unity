@@ -85,6 +85,16 @@ public class TagAnnotationPlacer : MonoBehaviour
     [Tooltip("Optional scene XRKeyboard. Leave empty to use the keyboard spawned by the Global Keyboard Manager.")]
     public XRKeyboard spatialKeyboard;
 
+    [Header("Spatial Keyboard Theme")]
+    [Tooltip("Restyle the XRI spatial keyboard to a light theme with dark letters.")]
+    public bool applySpatialKeyboardTheme = true;
+    public Color keyboardPanelColor = new Color(0.97f, 0.98f, 1f, 0.94f);
+    public Color keyboardKeyColor = Color.white;
+    public Color keyboardKeyHighlightColor = new Color(0.80f, 0.90f, 1f, 1f);
+    public Color keyboardKeyPressedColor = new Color(0.20f, 0.52f, 0.98f, 1f);
+    public Color keyboardTextColor = new Color(0.08f, 0.10f, 0.16f, 1f);
+    public Color keyboardAccentColor = new Color(0.20f, 0.52f, 0.98f, 1f);
+
     [Header("Session Info Labels (assign TMP texts from your toolbox)")]
     [Tooltip("Optional toolbox label that receives ANOMALY_TYPE")]
     public TMP_Text anomalyTypeLabel;
@@ -888,6 +898,7 @@ public class TagAnnotationPlacer : MonoBehaviour
         keyboard.onTextUpdated.AddListener(OnSpatialTextUpdated);
         keyboard.onTextSubmitted.AddListener(OnSpatialTextSubmitted);
         keyboard.onClosed.AddListener(OnSpatialClosed);
+        keyboard.submitOnEnter = true;
         keyboard.closeOnSubmit = true;
 
         GlobalNonNativeKeyboard manager = ResolveKeyboardManager();
@@ -907,6 +918,11 @@ public class TagAnnotationPlacer : MonoBehaviour
         {
             keyboard.Open(editorTypingBuffer);
         }
+
+        if (applySpatialKeyboardTheme)
+            StyleSpatialKeyboard(keyboard);
+
+        HideSpatialKeyboardHandles(keyboard);
 
         if (enableDebugLogs)
             Debug.Log($"[TagPlacer] ⌨️ Spatial keyboard opened for text box ({editorTypingBuffer.Length} chars).");
@@ -1017,7 +1033,18 @@ public class TagAnnotationPlacer : MonoBehaviour
     {
         if (editingTextBox == null) return;
 
-        editorTypingBuffer = args.keyboardText ?? string.Empty;
+        string text = args.keyboardText ?? string.Empty;
+
+        // Some layouts insert a carriage return instead of submitting: treat it as Enter.
+        if (text.IndexOf('\r') >= 0)
+        {
+            editorTypingBuffer = text.Replace("\r", string.Empty);
+            ApplyTypedText(editorTypingBuffer);
+            CloseKeyboardEditing(sendFinalPayload: true);
+            return;
+        }
+
+        editorTypingBuffer = text;
         ApplyTypedText(editorTypingBuffer);
     }
 
@@ -1025,12 +1052,16 @@ public class TagAnnotationPlacer : MonoBehaviour
     {
         if (editingTextBox == null) return;
 
-        editorTypingBuffer = args.keyboardText ?? editorTypingBuffer;
+        editorTypingBuffer = (args.keyboardText ?? editorTypingBuffer).Replace("\r", string.Empty);
         ApplyTypedText(editorTypingBuffer);
 
-        // closeOnSubmit closes the keyboard itself right after this event.
+        XRKeyboard keyboard = activeSpatialKeyboard;
         DetachSpatialKeyboard();
         FinalizeEditing(sendFinalPayload: true);
+
+        // Make sure Enter hides the keyboard even if the prefab has Close On Submit off.
+        if (keyboard != null && keyboard.isOpen)
+            keyboard.Close(false);
     }
 
     private void OnSpatialClosed(KeyboardTextEventArgs args)
@@ -1089,6 +1120,107 @@ public class TagAnnotationPlacer : MonoBehaviour
         keyboard.onTextUpdated.RemoveListener(OnSpatialTextUpdated);
         keyboard.onTextSubmitted.RemoveListener(OnSpatialTextSubmitted);
         keyboard.onClosed.RemoveListener(OnSpatialClosed);
+    }
+
+    private void StyleSpatialKeyboard(XRKeyboard keyboard)
+    {
+        if (keyboard == null) return;
+
+        Transform root = keyboard.transform;
+
+        // Light panel, accent border and light input preview bar.
+        SetImageColorByName(root, "Background", keyboardPanelColor);
+        SetImageColorByName(root, "PanelOutline", keyboardAccentColor);
+        SetImageColorByName(root, "Input Field", new Color(0.90f, 0.93f, 0.98f, 1f));
+
+        Transform inputField = FindChildByName(root, "Input Field");
+        if (inputField != null)
+        {
+            foreach (TMP_Text text in inputField.GetComponentsInChildren<TMP_Text>(true))
+            {
+                bool isPlaceholder = text.name == "Placeholder";
+                text.color = isPlaceholder
+                    ? new Color(0.45f, 0.48f, 0.55f, 1f)
+                    : keyboardTextColor;
+            }
+        }
+
+        // Keys: white pills with dark letters/icons and a blue press state.
+        foreach (XRKeyboardKey key in keyboard.GetComponentsInChildren<XRKeyboardKey>(true))
+        {
+            if (key == null) continue;
+
+            if (key.targetGraphic is Image background)
+                background.color = keyboardKeyColor;
+
+            ColorBlock colors = key.colors;
+            colors.normalColor = Color.white;
+            colors.highlightedColor = keyboardKeyHighlightColor;
+            colors.pressedColor = keyboardKeyPressedColor;
+            colors.selectedColor = keyboardKeyPressedColor;
+            colors.disabledColor = new Color(0.72f, 0.75f, 0.80f, 0.55f);
+            colors.colorMultiplier = 1f;
+            colors.fadeDuration = 0.08f;
+            key.colors = colors;
+            key.transition = Selectable.Transition.ColorTint;
+
+            if (key.textComponent != null)
+                key.textComponent.color = keyboardTextColor;
+
+            if (key.iconComponent != null)
+                key.iconComponent.color = keyboardTextColor;
+
+            if (key.highlightComponent != null)
+                key.highlightComponent.color = keyboardAccentColor;
+        }
+    }
+
+    // The sample's grab/scale handles use built-in shaders (pink in URP) and need grab
+    // interactors the rig does not have, so hide them; the keyboard is placed in front of
+    // the camera by the Global Keyboard Manager when it opens.
+    private static void HideSpatialKeyboardHandles(XRKeyboard keyboard)
+    {
+        if (keyboard == null) return;
+
+        Transform root = keyboard.transform;
+        while (root.parent != null &&
+               root.parent.name.IndexOf("Keyboard", StringComparison.OrdinalIgnoreCase) >= 0)
+        {
+            root = root.parent;
+        }
+
+        foreach (Transform t in root.GetComponentsInChildren<Transform>(true))
+        {
+            if (t == root) continue;
+
+            string n = t.name;
+            if (n.IndexOf("Handle", StringComparison.OrdinalIgnoreCase) >= 0 ||
+                n.IndexOf("Affordance", StringComparison.OrdinalIgnoreCase) >= 0 ||
+                n.IndexOf("Manipulator", StringComparison.OrdinalIgnoreCase) >= 0)
+            {
+                t.gameObject.SetActive(false);
+            }
+        }
+    }
+
+    private static Transform FindChildByName(Transform root, string name)
+    {
+        foreach (Transform t in root.GetComponentsInChildren<Transform>(true))
+        {
+            if (string.Equals(t.name, name, StringComparison.Ordinal))
+                return t;
+        }
+        return null;
+    }
+
+    private static void SetImageColorByName(Transform root, string name, Color color)
+    {
+        Transform t = FindChildByName(root, name);
+        if (t == null) return;
+
+        Image image = t.GetComponent<Image>();
+        if (image != null)
+            image.color = color;
     }
 
     private void FinalizeEditing(bool sendFinalPayload)
