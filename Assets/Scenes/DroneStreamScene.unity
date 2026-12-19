@@ -1251,6 +1251,78 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 5712684618771745601, guid: e2698219e3231e94c8765d49b9dd5cff, type: 3}
   m_PrefabInstance: {fileID: 986423099}
   m_PrefabAsset: {fileID: 0}
+--- !u!1001 &228813860
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 2314523925997562660, guid: 763522a439f36ac4d881f5652181a2ee, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -0.20841
+      objectReference: {fileID: 0}
+    - target: {fileID: 2314523925997562660, guid: 763522a439f36ac4d881f5652181a2ee, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2314523925997562660, guid: 763522a439f36ac4d881f5652181a2ee, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 9.70066
+      objectReference: {fileID: 0}
+    - target: {fileID: 2314523925997562660, guid: 763522a439f36ac4d881f5652181a2ee, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2314523925997562660, guid: 763522a439f36ac4d881f5652181a2ee, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2314523925997562660, guid: 763522a439f36ac4d881f5652181a2ee, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2314523925997562660, guid: 763522a439f36ac4d881f5652181a2ee, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2314523925997562660, guid: 763522a439f36ac4d881f5652181a2ee, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2314523925997562660, guid: 763522a439f36ac4d881f5652181a2ee, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2314523925997562660, guid: 763522a439f36ac4d881f5652181a2ee, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2314523925997562666, guid: 763522a439f36ac4d881f5652181a2ee, type: 3}
+      propertyPath: m_Name
+      value: XRI Global Keyboard Manager
+      objectReference: {fileID: 0}
+    - target: {fileID: 2314523925997562667, guid: 763522a439f36ac4d881f5652181a2ee, type: 3}
+      propertyPath: m_PlayerRoot
+      value: 
+      objectReference: {fileID: 1085820343}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 763522a439f36ac4d881f5652181a2ee, type: 3}
+--- !u!114 &228813861 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2314523925997562667, guid: 763522a439f36ac4d881f5652181a2ee, type: 3}
+  m_PrefabInstance: {fileID: 228813860}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 015b50343a7cf174ebb7703245f6ba72, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1 &279090180
 GameObject:
   m_ObjectHideFlags: 0
@@ -5656,7 +5728,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!114 &844110378
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -8206,6 +8278,11 @@ PrefabInstance:
       insertIndex: -1
       addedObject: {fileID: 1878612014}
   m_SourcePrefab: {fileID: 100100000, guid: d6878e1999eb4b44a9f5a263af86c185, type: 3}
+--- !u!4 &1085820343 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 2218496723442559053, guid: d6878e1999eb4b44a9f5a263af86c185, type: 3}
+  m_PrefabInstance: {fileID: 1085820342}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1094967774
 GameObject:
   m_ObjectHideFlags: 0
@@ -15122,13 +15199,8 @@ MonoBehaviour:
   textBoxFontSize: 400
   textPaddingPixels: 32
   textPixelsPerMeter: 1000
-  useInWorldKeyboard: 1
-  showInWorldKeyboardInEditor: 1
-  usePlatformKeyboard: 0
-  keyboardWidthMeters: 0.78
-  keyboardKeyColor: {r: 0.16, g: 0.18, b: 0.23, a: 1}
-  keyboardHoverColor: {r: 0.3, g: 0.62, b: 1, a: 1}
-  keyboardTextColor: {r: 0.93, g: 0.95, b: 0.99, a: 1}
+  spatialKeyboardManager: {fileID: 228813861}
+  spatialKeyboard: {fileID: 0}
   anomalyTypeLabel: {fileID: 1480333301}
   businessNameLabel: {fileID: 0}
   factoryNameLabel: {fileID: 844895602}
@@ -17434,6 +17506,7 @@ SceneRoots:
   - {fileID: 1969539077}
   - {fileID: 1487302071}
   - {fileID: 1368668620}
+  - {fileID: 228813860}
   - {fileID: 1085820342}
   - {fileID: 651539023}
   - {fileID: 1975057548}

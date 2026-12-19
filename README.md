@@ -86,23 +86,32 @@ ray hit point (`strokeSmoothingSeconds`, default 0.055 s), points closer than
 the Inspector under **Stroke Smoothing** on `TagAnnotationPlacer`; set
 `strokeSmoothingSeconds` to 0 for raw, unsmoothed input.
 
-### Text boxes
+### Text boxes (XR Interaction Toolkit spatial keyboard)
 
-The text tool uses a world-space QWERTY keyboard that is built at runtime and driven by the
-same controller/hand ray as the annotations. This is deliberate: with the Android
-**GameActivity** entry point (the default in Unity 6 for Quest), Unity's
-`TouchScreenKeyboard` is hidden, so the old implementation opened a text box that could
-never be typed into.
+Typing uses the XRI 3.5.1 **Spatial Keyboard** sample that is imported under
+`Assets/Samples/XR Interaction Toolkit/3.5.1/Spatial Keyboard`. The old custom in-world
+keyboard (`AnnotationKeyboard.cs`) was removed.
 
-- `DONE` commits the text and sends the annotation; `X` undoes the edit (and removes a new
-  empty box).
-- `SHIFT` toggles capitals for one character; the keyboard also has punctuation and numbers.
-- Text boxes are light and translucent with black text so the stream stays visible behind them.
-- A physical/Bluetooth keyboard can always type into the active box (Backspace, Enter and
-  Escape included).
-- If you want the platform keyboard as well, enable `usePlatformKeyboard` on
-  `TagAnnotationPlacer`. The in-world keyboard is controlled by `useInWorldKeyboard` and
-  `keyboardWidthMeters`.
+Scene setup:
+
+1. Drag `Samples/XR Interaction Toolkit/3.5.1/Spatial Keyboard/Prefabs/XRI Global Keyboard
+   Manager.prefab` into `DroneStreamScene`. It spawns `XRI Spatial Keyboard.prefab` at
+   runtime and places it in front of the camera (`Keyboard Offset`, default 0 / -0.35 /
+   0.25). Leave `Keyboard Prefab` as the spatial keyboard. Assign `Camera Transform` (the XR
+   camera) if `Camera.main` is missing; `TagAnnotationPlacer` also resolves it at runtime.
+2. Make sure the scene has an active `EventSystem` with the `XRUIInputModule`, and the XR
+   rig has a ray/poke interactor with UI interaction enabled — the keyboard keys are uGUI
+   buttons (the keyboard prefab brings its own Canvas + raycasters).
+3. On `TagAnnotationPlacer`, `Spatial Keyboard Manager` and `Spatial Keyboard` are optional:
+   leave them empty to use the manager/keyboard in the scene automatically.
+
+When a text box is created (or clicked with the text tool) the script opens the keyboard
+with the existing text. Press `Enter` (submit) or `Hide` (close) to commit; an unchanged
+note is not re-sent and an empty new box is removed. While the keyboard is open the right
+hand ray belongs to the keyboard, so the drawing tools are paused until it closes.
+
+Text boxes are light and translucent with black text so the stream stays visible behind
+them.
 
 ### Annotation payload
 

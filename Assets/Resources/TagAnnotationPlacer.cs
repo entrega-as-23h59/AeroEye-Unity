@@ -9,6 +9,7 @@ using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.InputSystem;
 using UnityEngine.UI;
+using UnityEngine.XR.Interaction.Toolkit.Samples.SpatialKeyboard;
 
 [Serializable]
 public class StrokePayload
@@ -78,18 +79,11 @@ public class TagAnnotationPlacer : MonoBehaviour
     [Tooltip("Pixels per meter for World Space text boxes (higher = crisper text)")]
     public float textPixelsPerMeter = 1000f;
 
-    [Header("VR Text Entry")]
-    [Tooltip("Show a world-space QWERTY keyboard when a text box is created. This does not depend on the platform keyboard, which Quest hides while using the GameActivity entry point.")]
-    public bool useInWorldKeyboard = true;
-    [Tooltip("Also show the in-world keyboard while testing in the Unity Editor (a physical keyboard already types there).")]
-    public bool showInWorldKeyboardInEditor = false;
-    [Tooltip("Open the platform keyboard as well (TouchScreenKeyboard). Useful on desktop/mobile, hidden on Quest.")]
-    public bool usePlatformKeyboard = false;
-    [Tooltip("Total width of the in-world keyboard in meters")]
-    public float keyboardWidthMeters = 0.78f;
-    public Color keyboardKeyColor = new Color(0.16f, 0.18f, 0.23f, 1f);
-    public Color keyboardHoverColor = new Color(0.30f, 0.62f, 1f, 1f);
-    public Color keyboardTextColor = new Color(0.93f, 0.95f, 0.99f, 1f);
+    [Header("Spatial Keyboard (XR Interaction Toolkit)")]
+    [Tooltip("The 'XRI Global Keyboard Manager' in the scene. Leave empty to use the one in the scene automatically.")]
+    public GlobalNonNativeKeyboard spatialKeyboardManager;
+    [Tooltip("Optional scene XRKeyboard. Leave empty to use the keyboard spawned by the Global Keyboard Manager.")]
+    public XRKeyboard spatialKeyboard;
 
     [Header("Session Info Labels (assign TMP texts from your toolbox)")]
     [Tooltip("Optional toolbox label that receives ANOMALY_TYPE")]
@@ -169,8 +163,7 @@ public class TagAnnotationPlacer : MonoBehaviour
     private Vector3 textCorner1Normal;
     private TextBoxAnnotation activeTextBoxPreview;
     private TextBoxAnnotation editingTextBox;
-    private TouchScreenKeyboard systemKeyboard;
-    private AnnotationKeyboard activeKeyboard;
+    private XRKeyboard activeSpatialKeyboard;
     private string editorTypingBuffer = "";
     private string editingOriginalText = "";
 
@@ -570,18 +563,15 @@ public class TagAnnotationPlacer : MonoBehaviour
 
     void Update()
     {
-        // Poll active VR / Editor keyboard input for the currently editing text box
-        UpdateActiveTextBoxKeyboard();
-
         if (undoAction.action != null && undoAction.action.WasPressedThisFrame())
         {
             UndoLastStroke();
         }
 
-        // While the text keyboard is open the right-hand ray types instead of drawing.
-        if (activeKeyboard != null)
+        // While a text box is being edited, the ray belongs to the spatial keyboard.
+        if (editingTextBox != null)
         {
-            UpdateKeyboardPointer();
+            UpdateAimPointer(false, Vector3.zero, Vector3.up, 0);
             return;
         }
 
@@ -886,45 +876,54 @@ public class TagAnnotationPlacer : MonoBehaviour
         editingOriginalText = editorTypingBuffer;
         RecalculateTextBoxVerticalFit(box);
 
-        AttachHardwareTextInput();
-
-        // 1. Preferred: in-world keyboard driven by the same ray as the annotations.
-        //    Quest hides the platform keyboard when the app uses the GameActivity entry point.
-        bool allowVirtualKeyboard = useInWorldKeyboard &&
-            (!Application.isEditor || showInWorldKeyboardInEditor);
-
-        if (allowVirtualKeyboard)
+        XRKeyboard keyboard = ResolveSpatialKeyboard();
+        if (keyboard == null)
         {
-            Transform view = ResolveViewTransform();
-
-            activeKeyboard = AnnotationKeyboard.Create(
-                view,
-                lineMaterial,
-                textBoxFont != null ? textBoxFont : TMP_Settings.defaultFontAsset,
-                keyboardKeyColor,
-                keyboardHoverColor,
-                keyboardTextColor,
-                keyboardWidthMeters,
-                editorTypingBuffer);
-
-            activeKeyboard.TextChanged += OnKeyboardTextChanged;
-            activeKeyboard.Done += OnKeyboardDone;
-            activeKeyboard.Cancel += OnKeyboardCancel;
+            Debug.LogError("[TagPlacer] No XR spatial keyboard found. Add the 'XRI Global Keyboard Manager' prefab to the scene or assign one on TagAnnotationPlacer.");
+            return;
         }
 
-        // 2. Optional platform keyboard (desktop / touch devices).
-        if (usePlatformKeyboard && TouchScreenKeyboard.isSupported)
+        activeSpatialKeyboard = keyboard;
+
+        keyboard.onTextUpdated.AddListener(OnSpatialTextUpdated);
+        keyboard.onTextSubmitted.AddListener(OnSpatialTextSubmitted);
+        keyboard.onClosed.AddListener(OnSpatialClosed);
+        keyboard.closeOnSubmit = true;
+
+        GlobalNonNativeKeyboard manager = ResolveKeyboardManager();
+        if (manager != null && manager.keyboard == keyboard)
         {
-            systemKeyboard = TouchScreenKeyboard.Open(
-                editorTypingBuffer,
-                TouchScreenKeyboardType.Default,
-                autocorrection: true,
-                multiline: true,
-                secure: false,
-                alert: false,
-                textPlaceholder: "Enter annotation text..."
-            );
+            // Let the XRI manager put the keyboard in front of the camera and open it.
+            if (manager.cameraTransform == null)
+            {
+                Transform view = ResolveViewTransform();
+                if (view != null)
+                    manager.cameraTransform = view;
+            }
+
+            manager.ShowKeyboard(editorTypingBuffer);
         }
+        else
+        {
+            keyboard.Open(editorTypingBuffer);
+        }
+
+        if (enableDebugLogs)
+            Debug.Log($"[TagPlacer] ⌨️ Spatial keyboard opened for text box ({editorTypingBuffer.Length} chars).");
+    }
+
+    private GlobalNonNativeKeyboard ResolveKeyboardManager()
+    {
+        return spatialKeyboardManager != null ? spatialKeyboardManager : GlobalNonNativeKeyboard.instance;
+    }
+
+    private XRKeyboard ResolveSpatialKeyboard()
+    {
+        if (spatialKeyboard != null)
+            return spatialKeyboard;
+
+        GlobalNonNativeKeyboard manager = ResolveKeyboardManager();
+        return manager != null ? manager.keyboard : null;
     }
 
     private Transform ResolveViewTransform()
@@ -932,20 +931,21 @@ public class TagAnnotationPlacer : MonoBehaviour
         if (Camera.main != null)
             return Camera.main.transform;
 
-        if (rightHandRayOrigin != null)
+        Camera[] cameras = Camera.allCameras;
+        for (int i = 0; i < cameras.Length; i++)
         {
-            // In XR the head camera lives in the same rig as the hand ray origin.
-            Camera[] cameras = rightHandRayOrigin.root.GetComponentsInChildren<Camera>(true);
-            foreach (Camera cam in cameras)
-            {
-                if (cam.isActiveAndEnabled)
-                    return cam.transform;
-            }
-
-            return rightHandRayOrigin;
+            Camera cam = cameras[i];
+            if (cam == null || cam.targetTexture != null) continue;
+            if (cam.stereoTargetEye != StereoTargetEyeMask.None) return cam.transform;
         }
 
-        return null;
+        for (int i = 0; i < cameras.Length; i++)
+        {
+            Camera cam = cameras[i];
+            if (cam != null && cam.targetTexture == null) return cam.transform;
+        }
+
+        return rightHandRayOrigin != null ? rightHandRayOrigin.root : null;
     }
 
     private void OpenTextBoxForEdit(TextBoxAnnotation box)
@@ -1013,130 +1013,33 @@ public class TagAnnotationPlacer : MonoBehaviour
         return hitBox != null;
     }
 
-    private void UpdateKeyboardPointer()
-    {
-        if (activeKeyboard == null || rightHandRayOrigin == null) return;
-
-        Vector3 origin = rightHandRayOrigin.position;
-        Vector3 direction = rightHandRayOrigin.forward;
-
-        bool overKey = activeKeyboard.UpdateHover(origin, direction, out Vector3 hitPoint);
-        UpdateAimPointer(overKey, hitPoint, -direction, 0);
-
-        if (triggerAction.action != null && triggerAction.action.WasPressedThisFrame())
-        {
-            activeKeyboard.PressHoveredKey();
-        }
-    }
-
-    private void OnKeyboardTextChanged()
-    {
-        if (editingTextBox == null || activeKeyboard == null) return;
-
-        editorTypingBuffer = activeKeyboard.Text;
-        ApplyTypedText(editorTypingBuffer);
-    }
-
-    private void OnKeyboardDone()
-    {
-        CloseKeyboardEditing(sendFinalPayload: true);
-    }
-
-    private void OnKeyboardCancel()
-    {
-        CancelKeyboardEditing();
-    }
-
-    private void AttachHardwareTextInput()
-    {
-        if (Keyboard.current == null) return;
-        Keyboard.current.onTextInput -= OnHardwareTextInput;
-        Keyboard.current.onTextInput += OnHardwareTextInput;
-    }
-
-    private void DetachHardwareTextInput()
-    {
-        if (Keyboard.current == null) return;
-        Keyboard.current.onTextInput -= OnHardwareTextInput;
-    }
-
-    // Physical / Bluetooth keyboards, on any platform. Control keys are polled in Update so
-    // Backspace, Enter and Escape never depend on the text-input callback.
-    private void OnHardwareTextInput(char c)
-    {
-        if (editingTextBox == null || char.IsControl(c)) return;
-        if (editorTypingBuffer.Length >= AnnotationKeyboard.MaxTextLength) return;
-
-        editorTypingBuffer += c;
-        PushTypingBuffer();
-    }
-
-    private void UpdateActiveTextBoxKeyboard()
+    private void OnSpatialTextUpdated(KeyboardTextEventArgs args)
     {
         if (editingTextBox == null) return;
 
-        bool changed = false;
-        Keyboard keyboard = Keyboard.current;
-
-        if (keyboard != null)
-        {
-            if (keyboard.escapeKey.wasPressedThisFrame)
-            {
-                CancelKeyboardEditing();
-                return;
-            }
-
-            if (keyboard.backspaceKey.wasPressedThisFrame && editorTypingBuffer.Length > 0)
-            {
-                editorTypingBuffer = editorTypingBuffer.Substring(0, editorTypingBuffer.Length - 1);
-                changed = true;
-            }
-
-            if ((keyboard.enterKey.wasPressedThisFrame || keyboard.numpadEnterKey.wasPressedThisFrame) &&
-                editorTypingBuffer.Length < AnnotationKeyboard.MaxTextLength)
-            {
-                editorTypingBuffer += "\n";
-                changed = true;
-            }
-        }
-
-        if (systemKeyboard != null)
-        {
-            string platformText = systemKeyboard.text ?? "";
-            if (platformText != editorTypingBuffer)
-            {
-                editorTypingBuffer = platformText;
-                changed = true;
-            }
-
-            if (systemKeyboard.status == TouchScreenKeyboard.Status.Done ||
-                systemKeyboard.status == TouchScreenKeyboard.Status.Canceled ||
-                systemKeyboard.status == TouchScreenKeyboard.Status.LostFocus)
-            {
-                bool canceled = systemKeyboard.status == TouchScreenKeyboard.Status.Canceled;
-                systemKeyboard = null;
-
-                if (canceled)
-                    CancelKeyboardEditing();
-                else
-                    CloseKeyboardEditing(sendFinalPayload: true);
-                return;
-            }
-        }
-
-        if (changed) PushTypingBuffer();
+        editorTypingBuffer = args.keyboardText ?? string.Empty;
+        ApplyTypedText(editorTypingBuffer);
     }
 
-    private void PushTypingBuffer()
+    private void OnSpatialTextSubmitted(KeyboardTextEventArgs args)
     {
-        if (activeKeyboard != null)
-        {
-            // Keep the in-world keyboard's own buffer in sync with a physical keyboard.
-            activeKeyboard.SetText(editorTypingBuffer);
-            return;
-        }
+        if (editingTextBox == null) return;
 
+        editorTypingBuffer = args.keyboardText ?? editorTypingBuffer;
         ApplyTypedText(editorTypingBuffer);
+
+        // closeOnSubmit closes the keyboard itself right after this event.
+        DetachSpatialKeyboard();
+        FinalizeEditing(sendFinalPayload: true);
+    }
+
+    private void OnSpatialClosed(KeyboardTextEventArgs args)
+    {
+        // The keyboard was hidden (Hide key) without Enter: commit whatever was typed.
+        if (editingTextBox == null) return;
+
+        DetachSpatialKeyboard();
+        FinalizeEditing(sendFinalPayload: true);
     }
 
     private void ApplyTypedText(string text)
@@ -1168,10 +1071,28 @@ public class TagAnnotationPlacer : MonoBehaviour
 
     private void CloseKeyboardEditing(bool sendFinalPayload)
     {
-        DestroyActiveKeyboard();
-        DetachHardwareTextInput();
-        systemKeyboard = null;
+        XRKeyboard keyboard = activeSpatialKeyboard;
+        DetachSpatialKeyboard();
 
+        if (keyboard != null && keyboard.isOpen)
+            keyboard.Close();
+
+        FinalizeEditing(sendFinalPayload);
+    }
+
+    private void DetachSpatialKeyboard()
+    {
+        XRKeyboard keyboard = activeSpatialKeyboard;
+        activeSpatialKeyboard = null;
+        if (keyboard == null) return;
+
+        keyboard.onTextUpdated.RemoveListener(OnSpatialTextUpdated);
+        keyboard.onTextSubmitted.RemoveListener(OnSpatialTextSubmitted);
+        keyboard.onClosed.RemoveListener(OnSpatialClosed);
+    }
+
+    private void FinalizeEditing(bool sendFinalPayload)
+    {
         if (editingTextBox == null) return;
 
         TextBoxAnnotation box = editingTextBox;
@@ -1191,17 +1112,6 @@ public class TagAnnotationPlacer : MonoBehaviour
             // Re-sending an unchanged note would just duplicate it on the server.
             SendCompletedTextBox(box);
         }
-    }
-
-    private void DestroyActiveKeyboard()
-    {
-        if (activeKeyboard == null) return;
-
-        activeKeyboard.TextChanged -= OnKeyboardTextChanged;
-        activeKeyboard.Done -= OnKeyboardDone;
-        activeKeyboard.Cancel -= OnKeyboardCancel;
-        Destroy(activeKeyboard.gameObject);
-        activeKeyboard = null;
     }
 
     private void CancelPendingTextBox()
@@ -1834,8 +1744,9 @@ public class TagAnnotationPlacer : MonoBehaviour
 
     private async void OnDestroy()
     {
-        DestroyActiveKeyboard();
-        DetachHardwareTextInput();
+        XRKeyboard keyboard = activeSpatialKeyboard;
+        DetachSpatialKeyboard();
+        if (keyboard != null && keyboard.isOpen) keyboard.Close();
 
         if (aimPointerInstance != null) Destroy(aimPointerInstance);
         if (arrowPreviewObj != null) Destroy(arrowPreviewObj);
