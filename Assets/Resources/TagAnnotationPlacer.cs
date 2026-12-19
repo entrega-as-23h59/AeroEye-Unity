@@ -112,6 +112,16 @@ public class TagAnnotationPlacer : MonoBehaviour
     public AnnotationTool activeTool = AnnotationTool.Draw;
     public Color activeDrawColor = Color.red;
     public float strokeWidth = 0.015f;
+
+    [Header("Stroke Smoothing (hand tremor filter)")]
+    [Tooltip("Low-pass filter time constant in seconds. Higher = smoother line, but it lags behind the hand a little.")]
+    [Range(0f, 0.25f)]
+    public float strokeSmoothingSeconds = 0.055f;
+    [Tooltip("Minimum world distance between recorded points. Larger = fewer points and less jitter.")]
+    public float minPointDistance = 0.012f;
+    [Tooltip("Extra smoothing passes applied to the finished freehand stroke")]
+    [Range(0, 3)]
+    public int strokeFinalSmoothingPasses = 1;
     public float arrowHeadLength = 0.12f;
     public float arrowHeadAngle = 30f;
     [Range(24, 96)]
@@ -129,6 +139,11 @@ public class TagAnnotationPlacer : MonoBehaviour
     private Transform currentAnchor;
     private int pointCount = 0;
     private bool wasHittingLastFrame = false;
+
+    // Stroke smoothing state
+    private Vector3 smoothedStrokeWorldPos;
+    private Vector3 lastAppendedStrokeWorldPos;
+    private bool hasLastAppendedStrokePoint = false;
 
     // 2-Click Arrow state
     private bool isPlacingArrow = false;
@@ -1653,25 +1668,80 @@ public class TagAnnotationPlacer : MonoBehaviour
             Debug.Log($"[TagPlacer] ✏️ Started new stroke on '{anchor.name}'");
         }
 
-        AddPointToStroke(anchor, worldHitPoint, worldHitNormal);
+        Vector3 firstPoint = worldHitPoint + worldHitNormal * 0.01f;
+        smoothedStrokeWorldPos = firstPoint;
+        lastAppendedStrokeWorldPos = firstPoint;
+        hasLastAppendedStrokePoint = true;
+        AppendStrokePoint(anchor, firstPoint, force: true);
     }
 
     private void AddPointToStroke(Transform anchor, Vector3 worldHitPoint, Vector3 worldHitNormal)
     {
         Vector3 worldOffsetPoint = worldHitPoint + worldHitNormal * 0.01f;
-        Vector3 localPos = anchor.InverseTransformPoint(worldOffsetPoint);
 
-        if (pointCount == 0 || Vector3.Distance(currentLine.GetPosition(pointCount - 1), localPos) > 0.01f)
+        // Low-pass filter: removes the high-frequency hand tremor while keeping the overall shape.
+        if (strokeSmoothingSeconds > 0.0001f)
         {
-            pointCount++;
-            currentLine.positionCount = pointCount;
-            currentLine.SetPosition(pointCount - 1, localPos);
+            float dt = Mathf.Max(Time.deltaTime, 0.0001f);
+            float alpha = 1f - Mathf.Exp(-dt / strokeSmoothingSeconds);
+            smoothedStrokeWorldPos = Vector3.Lerp(smoothedStrokeWorldPos, worldOffsetPoint, alpha);
         }
+        else
+        {
+            smoothedStrokeWorldPos = worldOffsetPoint;
+        }
+
+        AppendStrokePoint(anchor, smoothedStrokeWorldPos, force: false);
+    }
+
+    private void AppendStrokePoint(Transform anchor, Vector3 worldPoint, bool force)
+    {
+        if (currentLine == null || anchor == null) return;
+
+        float minDistance = Mathf.Max(0.0005f, minPointDistance);
+        if (!force && hasLastAppendedStrokePoint &&
+            Vector3.Distance(lastAppendedStrokeWorldPos, worldPoint) < minDistance)
+            return;
+
+        Vector3 localPos = anchor.InverseTransformPoint(worldPoint);
+
+        pointCount++;
+        currentLine.positionCount = pointCount;
+        currentLine.SetPosition(pointCount - 1, localPos);
+
+        lastAppendedStrokeWorldPos = worldPoint;
+        hasLastAppendedStrokePoint = true;
+    }
+
+    // Extra Laplacian pass so the finished stroke has no residual zig-zag. Endpoints are kept.
+    private static void SmoothStrokeLine(LineRenderer line, int passes)
+    {
+        if (line == null || passes <= 0 || line.positionCount < 3) return;
+
+        Vector3[] points = new Vector3[line.positionCount];
+        line.GetPositions(points);
+
+        for (int pass = 0; pass < passes; pass++)
+        {
+            Vector3[] source = points;
+            points = new Vector3[source.Length];
+
+            points[0] = source[0];
+            points[source.Length - 1] = source[source.Length - 1];
+
+            for (int i = 1; i < source.Length - 1; i++)
+                points[i] = (source[i - 1] + source[i] * 2f + source[i + 1]) * 0.25f;
+        }
+
+        line.SetPositions(points);
     }
 
     private void SendCompletedStroke(Transform anchor, LineRenderer line, string toolType)
     {
         if (line.positionCount == 0) return;
+
+        if (toolType == "draw" && strokeFinalSmoothingPasses > 0)
+            SmoothStrokeLine(line, strokeFinalSmoothingPasses);
 
         int tagId = ExtractTagId(anchor);
 

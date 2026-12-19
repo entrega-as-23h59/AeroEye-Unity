@@ -77,6 +77,15 @@ adb shell am start -n com.DefaultCompany.AeroEye \
 | Toolbox session labels | Show anomaly, business, factory and machine from the launch intent |
 | EXIT button | Finishes the Unity activity and returns to the host Compose app |
 
+### Stroke smoothing
+
+Freehand strokes are filtered so hand tremor does not show: a low-pass filter smooths the
+ray hit point (`strokeSmoothingSeconds`, default 0.055 s), points closer than
+`minPointDistance` (12 mm) are merged, and a final Laplacian pass
+(`strokeFinalSmoothingPasses`, default 1) is applied when the stroke ends. All three are in
+the Inspector under **Stroke Smoothing** on `TagAnnotationPlacer`; set
+`strokeSmoothingSeconds` to 0 for raw, unsmoothed input.
+
 ### Text boxes
 
 The text tool uses a world-space QWERTY keyboard that is built at runtime and driven by the
